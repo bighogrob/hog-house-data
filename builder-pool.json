@@ -1,77 +1,9 @@
 {
- "generated_at": 1797363676,
- "generated_label": "Tuesday Dec 15 \u00b7 2:39 PM ET",
+ "generated_at": 1797365589,
+ "generated_label": "Tuesday Dec 15 \u00b7 3:13 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
-  {
-   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 69,
-   "hits": 6,
-   "sample": 7,
-   "hit_pct": 85.7,
-   "last5": "4/5",
-   "edge_points": 8.8,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "Strawther has cleared this line in 6 of 7 (85.7%) and 4 of the last five \u2014 the numbers, not a promise."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 89,
-   "hits": 24,
-   "sample": 24,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 7.2,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Mitchell has cleared this line in 24 of 24 (100.0%) and 5 of the last five \u2014 the numbers, not a promise."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
-   "player": "Christian Braun",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 73,
-   "hits": 18,
-   "sample": 22,
-   "hit_pct": 81.8,
-   "last5": "4/5",
-   "edge_points": 6.2,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "Braun has cleared this line in 18 of 22 (81.8%) and 4 of the last five \u2014 the numbers, not a promise."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
-   "player": "James Harden",
-   "team": "CLE",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 90,
-   "hits": 23,
-   "sample": 23,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 6.0,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Harden has cleared this line in 23 of 23 (100.0%) and 5 of the last five \u2014 the numbers, not a promise."
-  },
   {
    "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
    "player": "Jackson Blake",
@@ -88,7 +20,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Jackson Blake is 27/32 on the season with a 5/5 run and +21.4 edge at 61\u00a2 \u2014 hot hand, just mind the unconfirmed goalie."
+   "note": "Blake is scorching \u2014 27 point nights in 32 games, 5-for-5 lately, and a +21.4 edge at 61 cents with the goalie unconfirmed across the ice."
   },
   {
    "id": "KXNHLPTS-26DEC15LADET-LAAPANARIN10-1",
@@ -106,7 +38,7 @@
    "tip": "7:30 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Artemi Panarin is 19/26 on the season with a 5/5 run and +6.4 edge at 65\u00a2 \u2014 hot hand, just mind the unconfirmed goalie."
+   "note": "Panarin keeps cashing \u2014 19 point nights in 26 games, 5-for-5 lately, and a +6.4 edge at 65 cents with the goalie unconfirmed across the ice."
   }
  ]
 }
