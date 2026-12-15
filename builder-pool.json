@@ -1,6 +1,6 @@
 {
- "generated_at": 1797315076,
- "generated_label": "Tuesday Dec 15 \u00b7 1:11 AM ET",
+ "generated_at": 1797316967,
+ "generated_label": "Tuesday Dec 15 \u00b7 1:42 AM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -27,16 +27,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 88,
+   "ask_cents": 89,
    "hits": 23,
    "sample": 23,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 8.0,
+   "edge_points": 7.0,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 23-for-23 at the strike with a +8.0 edge \u2014 Harden only needs one to fall."
+   "note": "Perfect 23-for-23 at the strike with a +7.0 edge \u2014 Harden only needs one to fall."
   }
  ]
 }
