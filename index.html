@@ -1177,11 +1177,13 @@
       }
 
       function todayBoardHtml() {
+        // Records section (books + LOCK $500 paper test) removed from
+        // TODAY on 2026-12-16 at Robert's direction. recordsBoardHtml
+        // stays in the file but is no longer rendered anywhere.
         var h = '<div class="flicker-in">';
         h += slipBoardHtml();
         h += hogfatherSectionHtml();
         h += moneyTopHtml();
-        h += recordsBoardHtml();
         h += "</div>";
         return h;
       }
