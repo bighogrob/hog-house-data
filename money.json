@@ -1,65 +1,65 @@
 {
- "generated_at": 1797330083,
+ "generated_at": 1797331351,
  "entries": [
   {
    "rank": 1,
-   "title": "Uganda vs Italy",
-   "money": 372761.6526,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215itauga"
-  },
-  {
-   "rank": 2,
    "title": "Kravchenko vs Massard",
-   "money": 281452.7374,
+   "money": 486438.09719999996,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15kramas"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Brisbane Heat vs Sydney Sixers",
-   "money": 264148.9011,
+   "money": 274219.1142,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150315ssbh"
   },
   {
+   "rank": 3,
+   "title": "Ren vs Pieroni",
+   "money": 199460.4388,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15renpie"
+  },
+  {
    "rank": 4,
-   "title": "Adelaide vs Brisbane",
-   "money": 188610.51520000002,
-   "link": "https://kalshi.com/markets/kxaleaguegame/kxaleaguegame-26dec15adubrr"
+   "title": "Ristic vs Iatcenko",
+   "money": 121705.5403,
+   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec15risiat"
   },
   {
    "rank": 5,
    "title": "Sri Lanka vs Australia",
-   "money": 105164.7221,
+   "money": 113988.90479999999,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec142330aussri"
   },
   {
    "rank": 6,
-   "title": "Gasparini vs Anikina",
-   "money": 101333.29149999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15gasani"
+   "title": "Manuel vs Peranovic",
+   "money": 67633.6178,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15manper"
   },
   {
    "rank": 7,
-   "title": "Ren vs Pieroni",
-   "money": 100210.05300000001,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15renpie"
+   "title": "Nidunjianzan vs Herrmann",
+   "money": 63015.70970000001,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15nidher"
   },
   {
    "rank": 8,
-   "title": "Gatoto vs Nortey",
-   "money": 89782.6194,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15gatnor"
+   "title": "Dugardin vs Pontjodikromo",
+   "money": 45335.4577,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15dugpon"
   },
   {
    "rank": 9,
-   "title": "Ristic vs Iatcenko",
-   "money": 80410.62199999999,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec15risiat"
+   "title": "Leong vs Sornlaksup",
+   "money": 43758.6218,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15leosor"
   },
   {
    "rank": 10,
-   "title": "Manuel vs Peranovic",
-   "money": 46332.3627,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15manper"
+   "title": "G2 Ares vs. GenOne",
+   "money": 33169.1258,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150400g2ag1"
   }
  ]
 }
