@@ -1,6 +1,6 @@
 {
- "generated_at": 1797356738,
- "generated_label": "Tuesday Dec 15 \u00b7 12:45 PM ET",
+ "generated_at": 1797358464,
+ "generated_label": "Tuesday Dec 15 \u00b7 1:14 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -10,16 +10,16 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 70,
+   "ask_cents": 68,
    "hits": 6,
    "sample": 7,
    "hit_pct": 85.7,
    "last5": "4/5",
-   "edge_points": 7.8,
+   "edge_points": 9.8,
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "clear",
-   "note": "Strawther's cleared 10 PRA in 6 of 7 \u2014 85.7% at the strike with a +7.8 edge, priced at 70 cents."
+   "note": "Strawther has cleared 10+ PRA in 6 of 7 (85.7%) and 4 of his last five, priced 68\u00a2 against a +9.8 edge \u2014 the cheapest strong leg on the board."
   },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
@@ -27,16 +27,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 88,
    "hits": 24,
    "sample": 24,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.2,
+   "edge_points": 8.2,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Mitchell's made a three in all 24 \u2014 perfect at the strike, last 5 a clean 5/5, edge +7.2 over the 89-cent ask."
+   "note": "Mitchell has made a three in all 24 games (100%) and 5/5 in his last five, priced 88\u00a2 against a +8.2 edge \u2014 perfect form, premium price."
   },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
@@ -44,16 +44,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 88,
    "hits": 23,
    "sample": 23,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.0,
+   "edge_points": 8.0,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Harden's 23 for 23 on a made three this season \u2014 5/5 in his last five and a +7.0 edge at 89 cents."
+   "note": "Harden has made a three in all 23 games (100%) and 5/5 in his last five, priced 88\u00a2 against a +8.0 edge \u2014 same perfect record as his teammate."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
@@ -70,7 +70,7 @@
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "clear",
-   "note": "Braun's hit a three in 18 of 22 \u2014 81.8% at the strike, 4 of his last 5, edge +6.2 at 73 cents."
+   "note": "Braun has made a three in 18 of 22 (81.8%) and 4 of his last five, priced 73\u00a2 against a +6.2 edge \u2014 the leg that gets tonight's slip to 2x."
   },
   {
    "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
@@ -88,7 +88,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Blake's cashed a point in 27 of 32 \u2014 84.4% with a +21.4 edge, and the goalie across from him is still unnamed."
+   "note": "Jackson Blake has a point in 27 of 32 (84.4%) and 5/5 in his last five, priced 61\u00a2 against a +21.4 edge with goalie unconfirmed on the other side \u2014 that's the number doing the talking."
   },
   {
    "id": "KXNHLPTS-26DEC15LADET-LAAPANARIN10-1",
@@ -106,7 +106,7 @@
    "tip": "7:30 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Panarin's 19-for-26 and a perfect 5-for-5 lately \u2014 +6.4 edge, and Detroit still hasn't tipped its goalie."
+   "note": "Artemi Panarin has a point in 19 of 26 (73.1%) and 5/5 in his last five, priced 65\u00a2 against a +6.4 edge with goalie unconfirmed on the other side \u2014 that's the number doing the talking."
   }
  ]
 }
