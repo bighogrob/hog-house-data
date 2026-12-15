@@ -1,65 +1,65 @@
 {
- "generated_at": 1797324973,
+ "generated_at": 1797326211,
  "entries": [
   {
    "rank": 1,
    "title": "Uganda vs Italy",
-   "money": 226186.1134,
+   "money": 251296.268,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215itauga"
   },
   {
    "rank": 2,
-   "title": "Brisbane Heat vs Sydney Sixers",
-   "money": 119953.90769999998,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150315ssbh"
-  },
-  {
-   "rank": 3,
    "title": "United Arab Emirates vs Kuwait",
-   "money": 115136.3307,
+   "money": 147355.6366,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215kuwuae"
   },
   {
+   "rank": 3,
+   "title": "Brisbane Heat vs Sydney Sixers",
+   "money": 144947.8329,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150315ssbh"
+  },
+  {
    "rank": 4,
-   "title": "Sri Lanka vs Australia",
-   "money": 84488.4795,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec142330aussri"
+   "title": "Adelaide vs Brisbane",
+   "money": 97692.4021,
+   "link": "https://kalshi.com/markets/kxaleaguegame/kxaleaguegame-26dec15adubrr"
   },
   {
    "rank": 5,
-   "title": "Adelaide vs Brisbane",
-   "money": 56821.774399999995,
-   "link": "https://kalshi.com/markets/kxaleaguegame/kxaleaguegame-26dec15adubrr"
+   "title": "Sri Lanka vs Australia",
+   "money": 90219.4446,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec142330aussri"
   },
   {
    "rank": 6,
    "title": "Wu vs Danilova",
-   "money": 48685.0579,
+   "money": 83109.9454,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15wuxdan"
   },
   {
    "rank": 7,
-   "title": "eBasketball: Los Angeles Lakers (Larry) vs New York Knicks (Walt)",
-   "money": 41720.2155,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150316larrwalt"
+   "title": "eBasketball: Los Angeles Lakers (Larry) vs New York Knicks (Tyler)",
+   "money": 34440.9211,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150344larrtyle"
   },
   {
    "rank": 8,
    "title": "Srimuk / Tadkaew vs Onozawa / Panwar",
-   "money": 17054.7772,
+   "money": 30861.8017,
    "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec15sritadonopan"
   },
   {
    "rank": 9,
-   "title": "eSoccer: Olympique Lyon (Skillz) vs Paris Saint-Germain (Nyvex)",
-   "money": 14917.6055,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150332skilnyve"
+   "title": "Ren vs Pieroni",
+   "money": 21320.0777,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15renpie"
   },
   {
    "rank": 10,
-   "title": "Sydney Flames vs Canberra Capitals",
-   "money": 11214.3888,
-   "link": "https://kalshi.com/markets/kxwnblgame/kxwnblgame-26dec150300sydcan"
+   "title": "Ogunsakin vs Hooper",
+   "money": 19755.7952,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15oguhoo"
   }
  ]
 }
