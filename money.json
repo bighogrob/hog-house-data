@@ -1,65 +1,65 @@
 {
- "generated_at": 1797341063,
+ "generated_at": 1797342293,
  "entries": [
   {
    "rank": 1,
-   "title": "Avengers vs. NEXVOID",
-   "money": 88941.7287,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150500avgnex"
-  },
-  {
-   "rank": 2,
    "title": "Shandong Kirin vs Shenzhen Leopards",
-   "money": 73007.7848,
+   "money": 102910.8726,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec150635shaleo"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Xinjiang Flying Tigers vs Qingdao Eagles",
-   "money": 32723.769900000003,
+   "money": 34795.1278,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec150635xinqin"
   },
   {
-   "rank": 4,
-   "title": "eSoccer: England (Lucy) vs France (Quinnie)",
-   "money": 17128.3874,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150804lucyquin"
-  },
-  {
-   "rank": 5,
-   "title": "Drama eSports vs. Nice Try",
-   "money": 13620.1345,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150630dramanic"
-  },
-  {
-   "rank": 6,
-   "title": "Xinjiang Flying Tigers vs Qingdao Eagles: Spread",
-   "money": 8635.501699999999,
-   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec150635xinqin"
-  },
-  {
-   "rank": 7,
-   "title": "eSoccer: Portugal (Lexi) vs United States (Alicia)",
-   "money": 7604.649200000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150802lexialic"
-  },
-  {
-   "rank": 8,
-   "title": "Avengers vs. NEXVOID: Total Maps",
-   "money": 5842.3662,
-   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec150500avgnex"
-  },
-  {
-   "rank": 9,
+   "rank": 3,
    "title": "South Africa vs. Iran",
-   "money": 5163.704100000001,
+   "money": 8268.4728,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150730zafirn"
   },
   {
+   "rank": 4,
+   "title": "Shandong Kirin vs Shenzhen Leopards: Spread",
+   "money": 7426.987300000002,
+   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec150635shaleo"
+  },
+  {
+   "rank": 5,
+   "title": "Mongolia vs. Romania",
+   "money": 5495.6167,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150730monrou"
+  },
+  {
+   "rank": 6,
+   "title": "Argentina vs. Australia",
+   "money": 4892.845499999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150730argaus"
+  },
+  {
+   "rank": 7,
+   "title": "SKA St. Petersburg vs Sibir Novosibirsk",
+   "money": 3229.5838999999996,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec150730skasib"
+  },
+  {
+   "rank": 8,
+   "title": "Level UP vs. MODUS",
+   "money": 2576.2261000000003,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150600lvlupmodus"
+  },
+  {
+   "rank": 9,
+   "title": "eBasketball: New Orleans Pelicans (Larry) vs Indiana Pacers (Tyler)",
+   "money": 2396.0679999999998,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150822larrtyle"
+  },
+  {
    "rank": 10,
-   "title": "Shanghai Pudong Development Bank vs Hefei Cultural Tourism",
-   "money": 4407.959,
-   "link": "https://kalshi.com/markets/kxwcbagame/kxwcbagame-26dec150630shahef"
+   "title": "Gambia vs Mali",
+   "money": 2266.4926,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150800malgambi"
   }
  ]
 }
