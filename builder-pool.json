@@ -1,6 +1,6 @@
 {
- "generated_at": 1797338529,
- "generated_label": "Tuesday Dec 15 \u00b7 7:42 AM ET",
+ "generated_at": 1797340408,
+ "generated_label": "Tuesday Dec 15 \u00b7 8:13 AM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -10,16 +10,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 91,
    "hits": 24,
    "sample": 24,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.2,
+   "edge_points": 5.2,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 24/24 at the 1+ strike, 5/5 in his last five \u2014 +7.2 of smoothed edge at 89\u00a2."
+   "note": "Perfect 24/24 at the 1+ strike, 5/5 in his last five \u2014 +5.2 of smoothed edge at 91\u00a2 after the ask rose from 89\u00a2."
   },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
@@ -27,50 +27,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 91,
    "hits": 23,
    "sample": 23,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.0,
+   "edge_points": 5.0,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 23/23 at the 1+ strike, 5/5 in his last five \u2014 +7.0 of smoothed edge at 89\u00a2."
-  },
-  {
-   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 72,
-   "hits": 6,
-   "sample": 7,
-   "hit_pct": 85.7,
-   "last5": "4/5",
-   "edge_points": 5.8,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "6/7 at the 10+ strike, 4/5 in his last five \u2014 +5.8 of smoothed edge at 72\u00a2 on a thin 7-game sample."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
-   "player": "Christian Braun",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 74,
-   "hits": 18,
-   "sample": 22,
-   "hit_pct": 81.8,
-   "last5": "4/5",
-   "edge_points": 5.2,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "18/22 at the 1+ strike, 4/5 in his last five \u2014 +5.2 of smoothed edge at 74\u00a2."
+   "note": "Perfect 23/23 at the 1+ strike, 5/5 in his last five \u2014 right on the +5.0 edge line at 91\u00a2."
   }
  ]
 }
