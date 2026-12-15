@@ -1,65 +1,65 @@
 {
- "generated_at": 1797343528,
+ "generated_at": 1797344788,
  "entries": [
   {
    "rank": 1,
+   "title": "Fire Flux Esports vs. MOUZ NXT",
+   "money": 11782.4722,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150900firemouzn"
+  },
+  {
+   "rank": 2,
+   "title": "WBT Academy vs. Aimclub Academy",
+   "money": 11312.8179,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150830wbtacademyaa"
+  },
+  {
+   "rank": 3,
+   "title": "Gambia vs Mali",
+   "money": 7662.131300000001,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150800malgambi"
+  },
+  {
+   "rank": 4,
+   "title": "XMETA vs. VELQOR",
+   "money": 6310.1436,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150900xmetavlq"
+  },
+  {
+   "rank": 5,
    "title": "Rockets (SA) vs Hurricanes (SA)",
    "money": 4261.96,
    "link": "https://kalshi.com/markets/kxt10match/kxt10match-26dec150825hrcnsrckt"
   },
   {
-   "rank": 2,
-   "title": "Gambia vs Mali",
-   "money": 3954.3055999999997,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150800malgambi"
-  },
-  {
-   "rank": 3,
-   "title": "eSoccer: Spurs (Trinity) vs Manchester City (Gigi)",
-   "money": 3335.7108,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150842tringigi"
-  },
-  {
-   "rank": 4,
+   "rank": 6,
    "title": "SKA St. Petersburg vs Sibir Novosibirsk",
-   "money": 2968.3636,
+   "money": 3576.3621000000003,
    "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec150730skasib"
   },
   {
-   "rank": 5,
-   "title": "eBasketball: Denver Nuggets (Jimmy) vs Dallas Mavericks (Devin)",
-   "money": 2857.7456,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150850jimmdevi"
-  },
-  {
-   "rank": 6,
-   "title": "Level UP vs. MODUS",
-   "money": 2596.815,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150600lvlupmodus"
-  },
-  {
    "rank": 7,
-   "title": "Zero Tenacity vs. casinOK",
-   "money": 2578.075,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150800z10cok"
+   "title": "Young TigeRES vs. Spectre Esports",
+   "money": 3325.7154,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150900ytigeresspe"
   },
   {
    "rank": 8,
-   "title": "Zero Tenacity vs. casinOK: Map 1 Winner",
-   "money": 1990.4625,
-   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec150800z10cok-1"
+   "title": "Zero Tenacity vs. casinOK",
+   "money": 2916.2402999999995,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150800z10cok"
   },
   {
    "rank": 9,
-   "title": "eBasketball: New Orleans Pelicans (Tyler) vs Indiana Pacers (Walt)",
-   "money": 1432.7298,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150850tylewalt"
+   "title": "4Pirates vs. MODUS",
+   "money": 2645.9363000000003,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec1509004pmodus"
   },
   {
    "rank": 10,
-   "title": "HC Barys vs HK Avangard Omsk",
-   "money": 964.9903,
-   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec150830hcbhka"
+   "title": "Level UP vs. MODUS",
+   "money": 2596.815,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150600lvlupmodus"
   }
  ]
 }
