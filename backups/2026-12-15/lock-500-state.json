@@ -1,0 +1,35 @@
+{
+  "start_ts": 1797293100,
+  "stake": 500,
+  "per_day": 5,
+  "target_bets": 50,
+  "bets": [
+    {
+      "n": 1,
+      "candle": 1797303600,
+      "manila_date": "2026-12-15",
+      "manila_time": "11:00",
+      "call": "UP",
+      "price": 88.0,
+      "correct": true,
+      "pnl": 63.98,
+      "running": 63.98
+    },
+    {
+      "n": 2,
+      "candle": 1797308100,
+      "manila_date": "2026-12-15",
+      "manila_time": "12:15",
+      "call": "UP",
+      "price": 85.0,
+      "correct": true,
+      "pnl": 82.99,
+      "running": 146.97
+    }
+  ],
+  "days": {
+    "2026-12-15": 2
+  },
+  "complete": false,
+  "reported": false
+}
