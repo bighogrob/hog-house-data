@@ -1,42 +1,7 @@
 {
- "generated_at": 1797302532,
- "generated_label": "Mon Dec 14 \u00b7 9:42 PM ET",
- "record_line": "Era 5 legs 41\u201312",
+ "generated_at": 1797304922,
+ "generated_label": "Mon Dec 14 \u00b7 10:22 PM ET",
+ "record_line": "Era 5 legs 42\u201314",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
- "legs": [
-  {
-   "id": "KXNBAPRA-26DEC14NOPLAL-NOPZWILLIAMSON1-25",
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "sport": "NBA",
-   "market": "PRA 25+",
-   "ask_cents": 77,
-   "hits": 21,
-   "sample": 23,
-   "hit_pct": 91.3,
-   "last5": "5/5",
-   "edge_points": 11.0,
-   "game": "NO @ LAL",
-   "tip_label": "10:00 PM ET",
-   "context": "clear",
-   "note": "Zion's cleared 25+ PRA in 91.3% of his games and all of his last 5 \u2014 77c is a toll worth paying at +11.0 edge."
-  },
-  {
-   "id": "KXNBA3PT-26DEC14NOPLAL-NOPSBEY41-1",
-   "player": "Saddiq Bey",
-   "team": "NOP",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 80,
-   "hits": 23,
-   "sample": 26,
-   "hit_pct": 88.5,
-   "last5": "5/5",
-   "edge_points": 5.7,
-   "game": "NO @ LAL",
-   "tip_label": "10:00 PM ET",
-   "context": "clear",
-   "note": "Bey's made a three in 88.5% of his games and all of his last 5 at 29.8 minutes a night \u2014 80c leaves +5.7 of edge."
-  }
- ]
+ "legs": []
 }
