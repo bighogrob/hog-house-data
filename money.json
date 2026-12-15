@@ -1,65 +1,65 @@
 {
- "generated_at": 1797335126,
+ "generated_at": 1797336337,
  "entries": [
   {
    "rank": 1,
-   "title": "Dugardin vs Pontjodikromo",
-   "money": 214790.03729999997,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15dugpon"
-  },
-  {
-   "rank": 2,
    "title": "de Stefano vs Gorgodze",
-   "money": 177190.61650000003,
+   "money": 284165.8388,
    "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec15degor"
   },
   {
-   "rank": 3,
-   "title": "KT Sonicboom vs Seoul SK Knights",
-   "money": 55717.099,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec150500sonkni"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "title": "Milic vs Bouzige",
-   "money": 43179.299000000006,
+   "money": 149350.3436,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15milbou"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "title": "Collignon vs Bazil",
-   "money": 35988.429000000004,
+   "money": 95805.19529999999,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15colbaz"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "Makk vs Perego",
-   "money": 34386.95510000001,
+   "money": 79775.279,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15makper"
   },
   {
+   "rank": 5,
+   "title": "Avengers vs. NEXVOID: Map 2 Winner",
+   "money": 31204.252600000003,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec150500avgnex-2"
+  },
+  {
+   "rank": 6,
+   "title": "Antoni vs Grasso",
+   "money": 29423.7436,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15antgra"
+  },
+  {
    "rank": 7,
-   "title": "Ambarzumjan vs Riu",
-   "money": 22061.0858,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15ambriu"
+   "title": "Milev vs Debru",
+   "money": 27758.3165,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15mildeb"
   },
   {
    "rank": 8,
-   "title": "eBasketball: Golden State Warriors (Larry) vs Brooklyn Nets (Walt)",
-   "money": 20657.9735,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150604larrwalt"
+   "title": "Avengers vs. NEXVOID",
+   "money": 26115.904799999997,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150500avgnex"
   },
   {
    "rank": 9,
-   "title": "Legends Gaming vs. 7Hope eSports",
-   "money": 19751.4155,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150300leghop"
+   "title": "Monte vs. Luminosity",
+   "money": 23634.089399999997,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150645mntelg"
   },
   {
    "rank": 10,
-   "title": "Pascual Montalvo vs Skopintseva",
-   "money": 18055.2297,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15passko"
+   "title": "Peniston vs Abibsi",
+   "money": 23633.4538,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15penabi"
   }
  ]
 }
