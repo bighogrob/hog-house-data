@@ -1,65 +1,65 @@
 {
- "generated_at": 1797355925,
+ "generated_at": 1797358527,
  "entries": [
   {
    "rank": 1,
-   "title": "Grenier vs Iannaccone",
-   "money": 416101.9176,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15greian"
-  },
-  {
-   "rank": 2,
-   "title": "Munoz vs Kawada",
-   "money": 283174.8876,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15munkaw"
-  },
-  {
-   "rank": 3,
    "title": "Canisius vs Wright St.",
-   "money": 259229.38160000002,
+   "money": 542579.6730000001,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15canwrst"
   },
   {
-   "rank": 4,
+   "rank": 2,
    "title": "Zamburek vs Ceuca",
-   "money": 194769.8543,
+   "money": 400282.2729,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15zamceu"
   },
   {
+   "rank": 3,
+   "title": "Dellien vs Ambrogi",
+   "money": 338465.9461,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15devamb"
+  },
+  {
+   "rank": 4,
+   "title": "Deckers vs Bertola",
+   "money": 205541.85450000002,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15decber"
+  },
+  {
    "rank": 5,
-   "title": "Beckles vs Meneo",
-   "money": 146285.79899999997,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15becmen"
-  },
-  {
-   "rank": 6,
-   "title": "Western Carolina vs Clemson",
-   "money": 143092.875,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15wcuclem"
-  },
-  {
-   "rank": 7,
-   "title": "Dutra Da Silva vs Rodriguez Taverna",
-   "money": 132343.4993,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15dutrod"
-  },
-  {
-   "rank": 8,
-   "title": "XMETA vs. VELQOR",
-   "money": 84905.9139,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150900xmetavlq"
-  },
-  {
-   "rank": 9,
    "title": "Bianchi vs Guerrero Hernandez",
-   "money": 62322.373999999996,
+   "money": 144947.24310000002,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15biague"
   },
   {
+   "rank": 6,
+   "title": "Zeballos vs Andrade Da Silva",
+   "money": 118876.0735,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15zeband"
+  },
+  {
+   "rank": 7,
+   "title": "Alexandrova vs Falkowska",
+   "money": 90075.5211,
+   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec15alefal"
+  },
+  {
+   "rank": 8,
+   "title": "Vasquez vs Barreiro",
+   "money": 73319.6194,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15vasbar"
+  },
+  {
+   "rank": 9,
+   "title": "West Indies vs Pakistan",
+   "money": 59250.113099999995,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
+  },
+  {
    "rank": 10,
-   "title": "Aguilar Cardozo vs Estevez",
-   "money": 57316.4422,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15aguest"
+   "title": "BC Zalgiris Kaunas vs Maccabi Tel-Aviv",
+   "money": 48167.3762,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151200zalmta"
   }
  ]
 }
