@@ -1,7 +1,42 @@
 {
- "generated_at": 1797308711,
- "generated_label": "Monday Dec 14 \u00b7 11:25 PM ET",
+ "generated_at": 1797310117,
+ "generated_label": "Monday Dec 14 \u00b7 11:48 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
- "legs": []
+ "legs": [
+  {
+   "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 88,
+   "hits": 24,
+   "sample": 24,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 8.2,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "24-for-24 at this strike and 5-for-5 lately \u2014 the man does not miss the one-three line."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
+   "player": "James Harden",
+   "team": "CLE",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 88,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 8.0,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "Perfect 23-for-23 at the strike with a +8.0 edge \u2014 Harden only needs one to fall."
+  }
+ ]
 }
