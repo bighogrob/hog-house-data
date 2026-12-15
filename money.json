@@ -1,65 +1,65 @@
 {
- "generated_at": 1797359876,
+ "generated_at": 1797361205,
  "entries": [
   {
    "rank": 1,
-   "title": "Zamburek vs Ceuca",
-   "money": 685392.138,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15zamceu"
-  },
-  {
-   "rank": 2,
-   "title": "Dellien vs Ambrogi",
-   "money": 476023.72069999995,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15devamb"
-  },
-  {
-   "rank": 3,
    "title": "Deckers vs Bertola",
-   "money": 285209.2964,
+   "money": 505422.68969999993,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15decber"
   },
   {
-   "rank": 4,
+   "rank": 2,
    "title": "Bianchi vs Guerrero Hernandez",
-   "money": 225649.3735,
+   "money": 377196.353,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15biague"
   },
   {
-   "rank": 5,
-   "title": "Zeballos vs Andrade Da Silva",
-   "money": 175944.5733,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15zeband"
-  },
-  {
-   "rank": 6,
-   "title": "Alexandrova vs Falkowska",
-   "money": 135424.30169999998,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec15alefal"
-  },
-  {
-   "rank": 7,
-   "title": "West Indies vs Pakistan",
-   "money": 78204.816,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
-  },
-  {
-   "rank": 8,
+   "rank": 3,
    "title": "Garcia vs Peet",
-   "money": 75628.9712,
+   "money": 219067.5426,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15garpee"
   },
   {
-   "rank": 9,
+   "rank": 4,
+   "title": "West Indies vs Pakistan",
+   "money": 103197.7498,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
+  },
+  {
+   "rank": 5,
+   "title": "Bernardes vs Sigrist",
+   "money": 103162.47040000002,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15bersig"
+  },
+  {
+   "rank": 6,
+   "title": "BC Zalgiris Kaunas vs Maccabi Tel-Aviv",
+   "money": 102629.5081,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151200zalmta"
+  },
+  {
+   "rank": 7,
    "title": "Zamora vs Real Betis",
-   "money": 66961.4356,
+   "money": 94781.1936,
    "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec15zamrbb"
   },
   {
+   "rank": 8,
+   "title": "Garcia Vidal vs Schincariol Delatorre Barbosa",
+   "money": 93430.952,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15garsch"
+  },
+  {
+   "rank": 9,
+   "title": "KK Partizan Belgrade vs Anadolu Efes SK",
+   "money": 77121.0533,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151215kpbefs"
+  },
+  {
    "rank": 10,
-   "title": "BC Zalgiris Kaunas vs Maccabi Tel-Aviv",
-   "money": 63443.3114,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151200zalmta"
+   "title": "Europa vs Malaga",
+   "money": 62943.3462,
+   "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec15eurmcf"
   }
  ]
 }
