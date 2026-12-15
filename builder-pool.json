@@ -1,9 +1,77 @@
 {
- "generated_at": 1797365589,
- "generated_label": "Tuesday Dec 15 \u00b7 3:13 PM ET",
+ "generated_at": 1797367541,
+ "generated_label": "Tuesday Dec 15 \u00b7 3:45 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 68,
+   "hits": 6,
+   "sample": 7,
+   "hit_pct": 85.7,
+   "last5": "4/5",
+   "edge_points": 9.8,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "note": "6-for-7 at 10+ PRA on a thin 7-game sample \u2014 +9.8 edge, the cheapest real number on the board."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 90,
+   "hits": 24,
+   "sample": 24,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 6.2,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "24-for-24 at the strike and 5-for-5 lately \u2014 even priced up to 90\u00a2 the math still clears by +6.2."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
+   "player": "Christian Braun",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 73,
+   "hits": 18,
+   "sample": 22,
+   "hit_pct": 81.8,
+   "last5": "4/5",
+   "edge_points": 6.2,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "note": "18-for-22 with 4-for-5 form \u2014 steady, not flashy, +6.2 at 73\u00a2."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
+   "player": "James Harden",
+   "team": "CLE",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 91,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 5.0,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "23-for-23, 5-for-5 form \u2014 priced up to 91\u00a2 and still sitting exactly on the +5.0 edge line."
+  },
   {
    "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
    "player": "Jackson Blake",
@@ -20,7 +88,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Blake is scorching \u2014 27 point nights in 32 games, 5-for-5 lately, and a +21.4 edge at 61 cents with the goalie unconfirmed across the ice."
+   "note": "Blake is 27-for-32 with a +21.4 edge and 5-for-5 form \u2014 goalie unconfirmed, so I respect the heater but I don't pretend the net is settled."
   },
   {
    "id": "KXNHLPTS-26DEC15LADET-LAAPANARIN10-1",
@@ -38,7 +106,7 @@
    "tip": "7:30 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Panarin keeps cashing \u2014 19 point nights in 26 games, 5-for-5 lately, and a +6.4 edge at 65 cents with the goalie unconfirmed across the ice."
+   "note": "Panarin is 19-for-26 with a +6.4 edge and 5-for-5 form \u2014 goalie unconfirmed, so the streak carries it, not certainty about who's in net."
   }
  ]
 }
