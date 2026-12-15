@@ -1,65 +1,65 @@
 {
- "generated_at": 1797318448,
+ "generated_at": 1797319699,
  "entries": [
   {
    "rank": 1,
    "title": "Uganda vs Italy",
-   "money": 114863.2548,
+   "money": 125249.06400000001,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215itauga"
   },
   {
    "rank": 2,
    "title": "United Arab Emirates vs Kuwait",
-   "money": 72918.443,
+   "money": 73973.4979,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215kuwuae"
   },
   {
    "rank": 3,
    "title": "Sri Lanka vs Australia",
-   "money": 44375.2956,
+   "money": 55813.587100000004,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec142330aussri"
   },
   {
    "rank": 4,
-   "title": "eSoccer: Chelsea (Lexi) vs Manchester Utd (Nicol)",
-   "money": 9736.211,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150149lexinico"
-  },
-  {
-   "rank": 5,
    "title": "eBasketball: Indiana Pacers (Larry) vs New Orleans Pelicans (Walt)",
-   "money": 6096.792,
+   "money": 20435.5754,
    "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150152larrwalt"
   },
   {
-   "rank": 6,
-   "title": "eBasketball: Dallas Mavericks (Jimmy) vs Denver Nuggets (Devin)",
-   "money": 3487.6062,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150152jimmdevi"
-  },
-  {
-   "rank": 7,
-   "title": "eSoccer: FC Barcelona (Bony) vs Girona (Fede)",
-   "money": 2754.095,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150150bonyfede"
-  },
-  {
-   "rank": 8,
-   "title": "eSoccer: Getafe CF (Eder) vs CA Osasuna (Antonio)",
-   "money": 2386.4392000000003,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150150ederanto"
-  },
-  {
-   "rank": 9,
+   "rank": 5,
    "title": "eSoccer: AS Monaco (Skillz) vs Toulouse FC (Zaroth)",
-   "money": 1388.8682,
+   "money": 19683.536399999997,
    "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150154skilzaro"
   },
   {
+   "rank": 6,
+   "title": "eSoccer: Manchester Utd (Nicol) vs Arsenal (Alicia)",
+   "money": 8887.5895,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150203nicoalic"
+  },
+  {
+   "rank": 7,
+   "title": "eBasketball: Dallas Mavericks (Jimmy) vs Denver Nuggets (Devin)",
+   "money": 7651.1377,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150152jimmdevi"
+  },
+  {
+   "rank": 8,
+   "title": "eFootball: Philadelphia (Knox) vs Buffalo (Joshua)",
+   "money": 3716.5546000000004,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec150158knoxjosh"
+  },
+  {
+   "rank": 9,
+   "title": "eSoccer: Real Madrid (Eder) vs Sevilla FC (Hurricane)",
+   "money": 1864.347,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150204ederhurr"
+  },
+  {
    "rank": 10,
-   "title": "eSoccer: Spurs (July) vs Everton (Lucy)",
-   "money": 1045.3871000000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150151julylucy"
+   "title": "Sudur Paschim Province Women vs Gandaki Province Women",
+   "money": 860.0493,
+   "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec150215gdkpwsppw"
   }
  ]
 }
