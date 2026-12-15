@@ -1,64 +1,64 @@
 {
- "generated_at": 1797353366,
+ "generated_at": 1797354651,
  "entries": [
   {
    "rank": 1,
    "title": "Barrera Aguirre vs Rain",
-   "money": 437915.7228,
+   "money": 634822.1816,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15barrai"
   },
   {
    "rank": 2,
    "title": "Bonding vs Wehnelt",
-   "money": 278644.6664,
+   "money": 570287.3108,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15bonweh"
   },
   {
    "rank": 3,
    "title": "Grenier vs Iannaccone",
-   "money": 212900.6546,
+   "money": 296108.4918000001,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15greian"
   },
   {
    "rank": 4,
-   "title": "Agamenone vs Hernandez",
-   "money": 163145.7629,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15agaher"
+   "title": "Munoz vs Kawada",
+   "money": 188185.6886,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15munkaw"
   },
   {
    "rank": 5,
-   "title": "Western Carolina vs Clemson",
-   "money": 131937.8665,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15wcuclem"
-  },
-  {
-   "rank": 6,
-   "title": "Canisius vs Wright St.",
-   "money": 99501.7541,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15canwrst"
-  },
-  {
-   "rank": 7,
    "title": "Gambia vs Mali",
-   "money": 97444.7575,
+   "money": 169564.2972,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150800malgambi"
   },
   {
-   "rank": 8,
+   "rank": 6,
+   "title": "Western Carolina vs Clemson",
+   "money": 165042.87209999998,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15wcuclem"
+  },
+  {
+   "rank": 7,
    "title": "Zamburek vs Ceuca",
-   "money": 92531.6796,
+   "money": 164105.15279999998,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15zamceu"
   },
   {
+   "rank": 8,
+   "title": "Canisius vs Wright St.",
+   "money": 163561.0266,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15canwrst"
+  },
+  {
    "rank": 9,
-   "title": "Fire Flux Esports vs. MOUZ NXT",
-   "money": 88985.8648,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150900firemouzn"
+   "title": "Dutra Da Silva vs Rodriguez Taverna",
+   "money": 101589.3166,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15dutrod"
   },
   {
    "rank": 10,
    "title": "Infinite vs. Monte",
-   "money": 88549.2712,
+   "money": 89867.73610000001,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151015infmnte"
   }
  ]
