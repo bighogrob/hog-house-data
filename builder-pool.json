@@ -1,26 +1,9 @@
 {
- "generated_at": 1797367541,
- "generated_label": "Tuesday Dec 15 \u00b7 3:45 PM ET",
- "record_line": "Era 5 legs 43\u201315",
- "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
+ "generated_at": 1797369209,
+ "generated_label": "Tuesday Dec 15 · 4:13 PM ET",
+ "record_line": "Era 5 legs 43–15",
+ "nhl_record_line": "NHL points shelf · legs 2–0",
  "legs": [
-  {
-   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 68,
-   "hits": 6,
-   "sample": 7,
-   "hit_pct": 85.7,
-   "last5": "4/5",
-   "edge_points": 9.8,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "6-for-7 at 10+ PRA on a thin 7-game sample \u2014 +9.8 edge, the cheapest real number on the board."
-  },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
    "player": "Donovan Mitchell",
@@ -36,7 +19,7 @@
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "24-for-24 at the strike and 5-for-5 lately \u2014 even priced up to 90\u00a2 the math still clears by +6.2."
+   "note": "24-for-24 at the strike and 5-for-5 lately — even priced up to 90¢ the math still clears by +6.2."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
@@ -53,7 +36,7 @@
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "clear",
-   "note": "18-for-22 with 4-for-5 form \u2014 steady, not flashy, +6.2 at 73\u00a2."
+   "note": "18-for-22 with 4-for-5 form — steady, not flashy, +6.2 at 73¢."
   },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
@@ -70,7 +53,7 @@
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "23-for-23, 5-for-5 form \u2014 priced up to 91\u00a2 and still sitting exactly on the +5.0 edge line."
+   "note": "23-for-23, 5-for-5 form — priced up to 91¢ and still sitting exactly on the +5.0 edge line."
   },
   {
    "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
@@ -86,9 +69,9 @@
    "edge_points": 21.4,
    "game": "CAR @ CBJ",
    "tip": "7:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
+   "context": "caution — goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Blake is 27-for-32 with a +21.4 edge and 5-for-5 form \u2014 goalie unconfirmed, so I respect the heater but I don't pretend the net is settled."
+   "note": "Blake is 27-for-32 with a +21.4 edge and 5-for-5 form — goalie unconfirmed, so I respect the heater but I don't pretend the net is settled."
   },
   {
    "id": "KXNHLPTS-26DEC15LADET-LAAPANARIN10-1",
@@ -104,9 +87,119 @@
    "edge_points": 6.4,
    "game": "LA @ DET",
    "tip": "7:30 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
+   "context": "caution — goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Panarin is 19-for-26 with a +6.4 edge and 5-for-5 form \u2014 goalie unconfirmed, so the streak carries it, not certainty about who's in net."
+   "note": "Panarin is 19-for-26 with a +6.4 edge and 5-for-5 form — goalie unconfirmed, so the streak carries it, not certainty about who's in net."
+  }
+ ],
+ "bench": [
+  {
+   "id": "KXNBA3PT-26DEC15DENPOR-DENJSTRAWTHER1-1",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 74,
+   "hits": 6,
+   "sample": 7,
+   "hit_pct": 85.7,
+   "last5": "4/5",
+   "edge_points": 3.8,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "6-for-7 from deep on the thin sample — missed the big board on edge alone, +3.8 is next in line."
+  },
+  {
+   "id": "KXNBAPRA-26DEC15SASCLE-CLEPWATSON8-10",
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 88,
+   "hits": 20,
+   "sample": 21,
+   "hit_pct": 95.2,
+   "last5": "4/5",
+   "edge_points": 3.3,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "20-for-21 at 10+ PRA — the record is pure; the price at 88¢ is the only argument against it."
+  },
+  {
+   "id": "KXNBAPRA-26DEC15SASCLE-SASDHARPER2-20",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 84,
+   "hits": 19,
+   "sample": 21,
+   "hit_pct": 90.5,
+   "last5": "5/5",
+   "edge_points": 3.0,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "19-for-21 and perfect in his last five — +3.0 edge, first reserve if the target needs a push."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15DENPOR-DENCJOHNSON23-1",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 85,
+   "hits": 18,
+   "sample": 20,
+   "hit_pct": 90.0,
+   "last5": "5/5",
+   "edge_points": 1.4,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "caution: minutes trending down (last-3 20.7 vs season 28.3)",
+   "bench": true,
+   "note": "18-for-20 from three, 5-for-5 lately — but his minutes are sliding, so he rides the bench with a caution tag."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15DENPOR-DENNJOKIC15-1",
+   "player": "Nikola Jokić",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 79,
+   "hits": 19,
+   "sample": 23,
+   "hit_pct": 82.6,
+   "last5": "4/5",
+   "edge_points": 1.0,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "19-for-23 from deep — the big man clears the number, the +1.0 edge is why he's holding a clipboard."
+  },
+  {
+   "id": "KXNBAPRA-26DEC15DENPOR-DENAGORDON32-10",
+   "player": "Aaron Gordon",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 87,
+   "hits": 20,
+   "sample": 22,
+   "hit_pct": 90.9,
+   "last5": "4/5",
+   "edge_points": 0.5,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "20-for-22 at 10+ PRA — steady as they come; at 87¢ the edge is a coin flip, +0.5."
   }
  ]
 }
