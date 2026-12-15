@@ -1,6 +1,6 @@
 {
- "generated_at": 1797311679,
- "generated_label": "Tuesday Dec 15 \u00b7 12:14 AM ET",
+ "generated_at": 1797313359,
+ "generated_label": "Tuesday Dec 15 \u00b7 12:42 AM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -37,23 +37,6 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "Perfect 23-for-23 at the strike with a +8.0 edge \u2014 Harden only needs one to fall."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15DENPOR-DENNJOKIC15-1",
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 75,
-   "hits": 19,
-   "sample": 23,
-   "hit_pct": 82.6,
-   "last5": "4/5",
-   "edge_points": 5.0,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "19-for-23 at the strike, 4 of his last 5, at 75 cents \u2014 the big man just needs one triple."
   }
  ]
 }
