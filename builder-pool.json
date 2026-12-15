@@ -1,9 +1,26 @@
 {
- "generated_at": 1797347493,
- "generated_label": "Tuesday Dec 15 \u00b7 10:11 AM ET",
+ "generated_at": 1797351167,
+ "generated_label": "Tuesday Dec 15 \u00b7 11:12 AM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 70,
+   "hits": 6,
+   "sample": 7,
+   "hit_pct": 85.7,
+   "last5": "4/5",
+   "edge_points": 7.8,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "note": "6 of 7 at the 10+ strike, 4/5 in his last five \u2014 +7.8 of smoothed edge at 70\u00a2."
+  },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
    "player": "Donovan Mitchell",
@@ -37,23 +54,6 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "Perfect 23/23 at the 1+ strike, 5/5 in his last five \u2014 +7.0 of smoothed edge at 89\u00a2."
-  },
-  {
-   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 71,
-   "hits": 6,
-   "sample": 7,
-   "hit_pct": 85.7,
-   "last5": "4/5",
-   "edge_points": 6.8,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "6 of 7 at the 10+ strike, 4/5 in his last five \u2014 +6.8 of smoothed edge at 71\u00a2."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
