@@ -1,9 +1,26 @@
 {
- "generated_at": 1797353172,
- "generated_label": "Tuesday Dec 15 \u00b7 11:46 AM ET",
+ "generated_at": 1797354740,
+ "generated_label": "Tuesday Dec 15 \u00b7 12:11 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 70,
+   "hits": 6,
+   "sample": 7,
+   "hit_pct": 85.7,
+   "last5": "4/5",
+   "edge_points": 7.8,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "note": "Strawther's cleared 10 PRA in 6 of 7 \u2014 85.7% at the strike with a +7.8 edge, priced at 70 cents."
+  },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
    "player": "Donovan Mitchell",
@@ -19,7 +36,7 @@
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 24/24 at the 1+ strike, 5/5 in his last five \u2014 +7.2 of smoothed edge at 89\u00a2."
+   "note": "Mitchell's made a three in all 24 \u2014 perfect at the strike, last 5 a clean 5/5, edge +7.2 over the 89-cent ask."
   },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
@@ -36,24 +53,7 @@
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 23/23 at the 1+ strike, 5/5 in his last five \u2014 +7.0 of smoothed edge at 89\u00a2."
-  },
-  {
-   "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 71,
-   "hits": 6,
-   "sample": 7,
-   "hit_pct": 85.7,
-   "last5": "4/5",
-   "edge_points": 6.8,
-   "game": "DEN @ POR",
-   "tip_label": "11:00 PM ET",
-   "context": "clear",
-   "note": "6 of 7 at the 10+ strike, 4/5 in his last five \u2014 +6.8 of smoothed edge at 71\u00a2."
+   "note": "Harden's 23 for 23 on a made three this season \u2014 5/5 in his last five and a +7.0 edge at 89 cents."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
@@ -70,7 +70,43 @@
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "clear",
-   "note": "18 of 22 at the 1+ strike, 4/5 in his last five \u2014 +6.2 of smoothed edge at 73\u00a2."
+   "note": "Braun's hit a three in 18 of 22 \u2014 81.8% at the strike, 4 of his last 5, and the cheapest qualifier on the board at 73 cents."
+  },
+  {
+   "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
+   "player": "Jackson Blake",
+   "team": "CAR",
+   "sport": "NHL",
+   "market": "1+ PTS",
+   "ask_cents": 61,
+   "hits": 27,
+   "sample": 32,
+   "hit_pct": 84.4,
+   "last5": "5/5",
+   "edge_points": 21.4,
+   "game": "CAR @ CBJ",
+   "tip": "7:00 PM ET",
+   "context": "caution \u2014 goalie unconfirmed",
+   "shelf": "nhl",
+   "note": "Blake's cashed a point in 27 of 32 \u2014 84.4% with a +21.4 edge, and the goalie across from him is still unnamed."
+  },
+  {
+   "id": "KXNHLPTS-26DEC15LADET-LAAPANARIN10-1",
+   "player": "Artemi Panarin",
+   "team": "LA",
+   "sport": "NHL",
+   "market": "1+ PTS",
+   "ask_cents": 65,
+   "hits": 19,
+   "sample": 26,
+   "hit_pct": 73.1,
+   "last5": "5/5",
+   "edge_points": 6.4,
+   "game": "LA @ DET",
+   "tip": "7:30 PM ET",
+   "context": "caution \u2014 goalie unconfirmed",
+   "shelf": "nhl",
+   "note": "Panarin's 19-for-26 and a perfect 5-for-5 lately \u2014 +6.4 edge, and Detroit still hasn't tipped its goalie."
   }
  ]
 }
