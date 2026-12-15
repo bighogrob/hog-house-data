@@ -1,0 +1,231 @@
+{
+ "generated_at": 1797312132,
+ "generated_label": "Tue Dec 15 \u00b7 12:22 AM ET",
+ "books": [
+  {
+   "name": "Game Day Slip \u2014 Era 5",
+   "line": "Slips 13\u201311 \u00b7 Legs 43\u201315",
+   "pnl": "+5.06u"
+  },
+  {
+   "name": "The Wick \u2014 BTC 15m calls",
+   "line": "1035\u2013382 \u00b7 73%",
+   "pnl": "hypo \u221219.72u"
+  },
+  {
+   "name": "The Bluff \u2014 disagreements",
+   "line": "167\u2013500"
+  },
+  {
+   "name": "\ud83d\udd12 LOCK Alerts",
+   "line": "10\u20130 since Dec 14"
+  },
+  {
+   "name": "Prime Calls \u2014 grading quietly",
+   "line": "18 bets \u00b7 \u22126.09u"
+  },
+  {
+   "name": "Hogfather \u2014 Daily Pick",
+   "line": "13\u20132"
+  },
+  {
+   "name": "Hogfather \u2014 Lean",
+   "line": "7\u20131"
+  },
+  {
+   "name": "Hog Fade",
+   "line": "16\u20138 \u00b7 67%",
+   "pnl": "+20.3%"
+  },
+  {
+   "name": "Hog Hold",
+   "line": "11\u20138",
+   "pnl": "+5.60u"
+  }
+ ],
+ "lock500": {
+  "stake": 500,
+  "target": 50,
+  "count": 2,
+  "record": "2\u20130",
+  "running": 146.97,
+  "complete": false,
+  "bets": [
+   {
+    "n": 1,
+    "date": "2026-12-15",
+    "time": "11:00",
+    "call": "UP",
+    "price": 88.0,
+    "result": "W",
+    "pnl": 63.98,
+    "running": 63.98
+   },
+   {
+    "n": 2,
+    "date": "2026-12-15",
+    "time": "12:15",
+    "call": "UP",
+    "price": 85.0,
+    "result": "W",
+    "pnl": 82.99,
+    "running": 146.97
+   }
+  ]
+ },
+ "recent_slips": [
+  {
+   "key": "settle-2026-12-14-nfl",
+   "date": "2026-12-14",
+   "sport": "NFL",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Pat Freiermuth",
+     "market": "REC_YDS",
+     "line": 9.5,
+     "price": 73,
+     "result": "W"
+    },
+    {
+     "player": "Michael Pittman Jr.",
+     "market": "REC_YDS",
+     "line": 9.5,
+     "price": 59,
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "key": "settle-2026-12-14",
+   "date": "2026-12-14",
+   "sport": "NBA",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "LeBron James",
+     "market": "PRA",
+     "line": 24.5,
+     "price": 71,
+     "result": "L"
+    },
+    {
+     "player": "Tyrese Maxey",
+     "market": "PRA",
+     "line": 24.5,
+     "price": 80,
+     "result": "L"
+    },
+    {
+     "player": "Boston",
+     "market": "WIN",
+     "line": 0,
+     "price": 81,
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "key": "settle-2026-12-12-nfl",
+   "date": "2026-12-12",
+   "sport": "NFL",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Jonah Coleman",
+     "market": "REC_YDS",
+     "line": 9.5,
+     "price": 63,
+     "result": "L"
+    },
+    {
+     "player": "Jahan Dotson",
+     "market": "REC_YDS",
+     "line": 9.5,
+     "price": 69,
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "key": "settle-2026-12-12",
+   "date": "2026-12-12",
+   "sport": "NBA",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "VJ Edgecombe",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 67,
+     "result": "W"
+    },
+    {
+     "player": "Tristan da Silva",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 88,
+     "result": "W"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 83,
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "key": "settle-2026-12-11",
+   "date": "2026-12-11",
+   "sport": "NBA",
+   "result": "HIT",
+   "legs": [
+    {
+     "player": "Derrick White",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 85,
+     "result": "W"
+    },
+    {
+     "player": "Neemias Queta",
+     "market": "PRA",
+     "line": 14.5,
+     "price": 72,
+     "result": "W"
+    },
+    {
+     "player": "Dylan Harper",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 79,
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "key": "settle-2026-12-10-2",
+   "date": "2026-12-10",
+   "sport": "NBA",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Kris Dunn",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 59,
+     "result": "L"
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 74,
+     "result": "W"
+    }
+   ]
+  }
+ ]
+}
