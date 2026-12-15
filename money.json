@@ -1,29 +1,29 @@
 {
- "generated_at": 1797376769,
+ "generated_at": 1797378113,
  "entries": [
   {
    "rank": 1,
    "title": "Kennesaw St. vs Tulsa",
-   "money": 1177831.4046999998,
+   "money": 1767731.3104,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15kenntlsa"
   },
   {
    "rank": 2,
-   "title": "West Indies vs Pakistan",
-   "money": 487956.2237000001,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
-  },
-  {
-   "rank": 3,
    "title": "North Alabama vs Morehead St.",
-   "money": 370839.0904,
+   "money": 518503.3829,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15unamore"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Siena vs Monmouth",
-   "money": 347018.8481,
+   "money": 495167.43150000006,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15siemonm"
+  },
+  {
+   "rank": 4,
+   "title": "Stony Brook vs Ohio St.",
+   "money": 98798.8412,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15stonosu"
   },
   {
    "rank": 5,
@@ -33,33 +33,33 @@
   },
   {
    "rank": 6,
-   "title": "Stony Brook vs Ohio St.",
-   "money": 38134.941999999995,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15stonosu"
+   "title": "eSoccer: Chelsea (Kate) vs Arsenal (Rose)",
+   "money": 12081.556199999999,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec151816katerose"
   },
   {
    "rank": 7,
-   "title": "Young27 vs. Fortress: Map 2 Winner",
-   "money": 36613.8842,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec151645youfor-2"
+   "title": "eSoccer: Spurs (Kitana) vs Manchester City (Maddy)",
+   "money": 11280.659,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec151818kitamadd"
   },
   {
    "rank": 8,
    "title": "Texas College vs Prairie View A&M",
-   "money": 8918.9424,
+   "money": 9013.0079,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15texcpv"
   },
   {
    "rank": 9,
-   "title": "Young27 vs. Fortress",
-   "money": 7224.0076,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151645youfor"
+   "title": "Auscon Melbourne United vs Melbourne Pirates",
+   "money": 8906.3362,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec151730melpiramlbutd"
   },
   {
    "rank": 10,
-   "title": "Auscon Melbourne United vs Melbourne Pirates",
-   "money": 6972.0444,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec151730melpiramlbutd"
+   "title": "CS Larranaga vs Club Union Atletica",
+   "money": 3883.7680000000005,
+   "link": "https://kalshi.com/markets/kxlubgame/kxlubgame-26dec151715laruna"
   }
  ]
 }
