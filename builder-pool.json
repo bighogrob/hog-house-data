@@ -1,8 +1,8 @@
 {
- "generated_at": 1797327664,
- "generated_label": "Tuesday Dec 15 · 4:40 AM ET",
- "record_line": "Era 5 legs 43–15",
- "nhl_record_line": "NHL points shelf · legs 2–0",
+ "generated_at": 1797331319,
+ "generated_label": "Tuesday Dec 15 \u00b7 5:41 AM ET",
+ "record_line": "Era 5 legs 43\u201315",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
@@ -10,16 +10,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 88,
+   "ask_cents": 89,
    "hits": 24,
    "sample": 24,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 8.2,
+   "edge_points": 7.2,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 24/24 at the 1+ strike, 5/5 in his last five — the market still leaves +8.2 of edge on the table."
+   "note": "Perfect 24/24 at the 1+ strike, 5/5 in his last five \u2014 +7.2 of smoothed edge at 89\u00a2 after the ask ticked up a cent."
   },
   {
    "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
@@ -36,7 +36,7 @@
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Perfect 23/23 at the 1+ strike, 5/5 in his last five — +7.0 of smoothed edge at 89¢."
+   "note": "Perfect 23/23 at the 1+ strike, 5/5 in his last five \u2014 +7.0 of smoothed edge at 89\u00a2."
   },
   {
    "id": "KXNBAPRA-26DEC15DENPOR-DENJSTRAWTHER1-10",
@@ -44,16 +44,33 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 71,
+   "ask_cents": 72,
    "hits": 6,
    "sample": 7,
    "hit_pct": 85.7,
    "last5": "4/5",
-   "edge_points": 6.8,
+   "edge_points": 5.8,
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "clear",
-   "note": "6/7 at the 10+ strike, 4/5 in his last five — thin seven-game sample, but +6.8 of smoothed edge at 71¢."
+   "note": "6/7 at the 10+ strike, 4/5 in his last five \u2014 back in the pool at 72\u00a2 with +5.8 of smoothed edge on a thin 7-game sample."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
+   "player": "Christian Braun",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 74,
+   "hits": 18,
+   "sample": 22,
+   "hit_pct": 81.8,
+   "last5": "4/5",
+   "edge_points": 5.2,
+   "game": "DEN @ POR",
+   "tip_label": "11:00 PM ET",
+   "context": "clear",
+   "note": "18/22 at the 1+ strike, 4/5 in his last five \u2014 +5.2 of smoothed edge at 74\u00a2."
   }
  ]
 }
