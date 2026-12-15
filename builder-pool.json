@@ -1,6 +1,6 @@
 {
- "generated_at": 1797370864,
- "generated_label": "Tuesday Dec 15 \u00b7 4:40 PM ET",
+ "generated_at": 1797372709,
+ "generated_label": "Tuesday Dec 15 \u00b7 5:11 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -10,12 +10,12 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 90,
+   "ask_cents": 89,
    "hits": 24,
    "sample": 24,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 6.2,
+   "edge_points": 7.2,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -94,6 +94,24 @@
  ],
  "bench": [
   {
+   "id": "KXNBAPRA-26DEC15SASCLE-SASDHARPER2-20",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 83,
+   "hits": 19,
+   "sample": 21,
+   "hit_pct": 90.5,
+   "last5": "5/5",
+   "edge_points": 4.0,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "19-for-21 and perfect in his last five \u2014 +3.0 edge, first reserve if the target needs a push."
+  },
+  {
    "id": "KXNBA3PT-26DEC15DENPOR-DENJSTRAWTHER1-1",
    "player": "Julian Strawther",
    "team": "DEN",
@@ -128,24 +146,6 @@
    "context": "clear",
    "bench": true,
    "note": "20-for-21 at 10+ PRA \u2014 the record is pure; the price at 88\u00a2 is the only argument against it."
-  },
-  {
-   "id": "KXNBAPRA-26DEC15SASCLE-SASDHARPER2-20",
-   "player": "Dylan Harper",
-   "team": "SA",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 84,
-   "hits": 19,
-   "sample": 21,
-   "hit_pct": 90.5,
-   "last5": "5/5",
-   "edge_points": 3.0,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "bench": true,
-   "note": "19-for-21 and perfect in his last five \u2014 +3.0 edge, first reserve if the target needs a push."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCJOHNSON23-1",
