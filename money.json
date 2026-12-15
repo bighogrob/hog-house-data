@@ -1,65 +1,65 @@
 {
- "generated_at": 1797342293,
+ "generated_at": 1797343528,
  "entries": [
   {
    "rank": 1,
-   "title": "Shandong Kirin vs Shenzhen Leopards",
-   "money": 102910.8726,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec150635shaleo"
+   "title": "Rockets (SA) vs Hurricanes (SA)",
+   "money": 4261.96,
+   "link": "https://kalshi.com/markets/kxt10match/kxt10match-26dec150825hrcnsrckt"
   },
   {
    "rank": 2,
-   "title": "Xinjiang Flying Tigers vs Qingdao Eagles",
-   "money": 34795.1278,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec150635xinqin"
+   "title": "Gambia vs Mali",
+   "money": 3954.3055999999997,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150800malgambi"
   },
   {
    "rank": 3,
-   "title": "South Africa vs. Iran",
-   "money": 8268.4728,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150730zafirn"
+   "title": "eSoccer: Spurs (Trinity) vs Manchester City (Gigi)",
+   "money": 3335.7108,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150842tringigi"
   },
   {
    "rank": 4,
-   "title": "Shandong Kirin vs Shenzhen Leopards: Spread",
-   "money": 7426.987300000002,
-   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec150635shaleo"
-  },
-  {
-   "rank": 5,
-   "title": "Mongolia vs. Romania",
-   "money": 5495.6167,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150730monrou"
-  },
-  {
-   "rank": 6,
-   "title": "Argentina vs. Australia",
-   "money": 4892.845499999999,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150730argaus"
-  },
-  {
-   "rank": 7,
    "title": "SKA St. Petersburg vs Sibir Novosibirsk",
-   "money": 3229.5838999999996,
+   "money": 2968.3636,
    "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec150730skasib"
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "title": "eBasketball: Denver Nuggets (Jimmy) vs Dallas Mavericks (Devin)",
+   "money": 2857.7456,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150850jimmdevi"
+  },
+  {
+   "rank": 6,
    "title": "Level UP vs. MODUS",
-   "money": 2576.2261000000003,
+   "money": 2596.815,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150600lvlupmodus"
   },
   {
+   "rank": 7,
+   "title": "Zero Tenacity vs. casinOK",
+   "money": 2578.075,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec150800z10cok"
+  },
+  {
+   "rank": 8,
+   "title": "Zero Tenacity vs. casinOK: Map 1 Winner",
+   "money": 1990.4625,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec150800z10cok-1"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: New Orleans Pelicans (Larry) vs Indiana Pacers (Tyler)",
-   "money": 2396.0679999999998,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150822larrtyle"
+   "title": "eBasketball: New Orleans Pelicans (Tyler) vs Indiana Pacers (Walt)",
+   "money": 1432.7298,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec150850tylewalt"
   },
   {
    "rank": 10,
-   "title": "Gambia vs Mali",
-   "money": 2266.4926,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150800malgambi"
+   "title": "HC Barys vs HK Avangard Omsk",
+   "money": 964.9903,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec150830hcbhka"
   }
  ]
 }
