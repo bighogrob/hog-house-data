@@ -281,75 +281,34 @@
          ──────────────────────────────────────────────────────────── */
       var SLIPS = [
         {
-          id: "settle-2026-12-13",
+          id: "settle-2026-12-15",
           chain: "NBA",
-          etDate: "2026-12-13",
-          combinedMultiple: 2.16,
+          etDate: "2026-12-15",
+          combinedMultiple: 2.01,
           legs: [
             {
-              playerName: "RJ Barrett",
-              playerTeam: "Toronto Raptors",
-              statKind: "PRA",
-              statLabel: "PRA",
-              statDetail: "",
-              target: 20,
-              gameLabel: "Toronto at Oklahoma City",
-              espnLeague: "basketball/nba",
-              espnEventId: "401910099",
-            },
-            {
-              playerName: "Ja'Kobe Walter",
-              playerTeam: "Toronto Raptors",
+              playerName: "Julian Strawther",
+              playerTeam: "Denver Nuggets",
               statKind: "PRA",
               statLabel: "PRA",
               statDetail: "",
               target: 10,
-              gameLabel: "Toronto at Oklahoma City",
+              priceCents: 68,
+              gameLabel: "Denver at Portland",
               espnLeague: "basketball/nba",
-              espnEventId: "401910099",
+              espnEventId: "401910116",
             },
             {
-              playerName: "Tyrese Haliburton",
-              playerTeam: "Indiana Pacers",
-              statKind: "PRA",
-              statLabel: "PRA",
+              playerName: "Christian Braun",
+              playerTeam: "Denver Nuggets",
+              statKind: "3PM",
+              statLabel: "3PM",
               statDetail: "",
-              target: 20,
-              gameLabel: "Detroit at Indiana",
-              espnLeague: "basketball/nba",
-              espnEventId: "401910100",
-            },
-          ],
-        },
-        {
-          id: "settle-2026-12-14-nfl",
-          chain: "NFL",
-          etDate: "2026-12-14",
-          combinedMultiple: 2.32,
-          legs: [
-            {
-              playerName: "Pat Freiermuth",
-              playerTeam: "PIT",
-              statKind: "REC_YDS",
-              statLabel: "REC YDS",
-              statDetail: "",
-              target: 10,
+              target: 1,
               priceCents: 73,
-              gameLabel: "Pittsburgh at Jacksonville",
-              espnLeague: "football/nfl",
-              espnEventId: "401873123",
-            },
-            {
-              playerName: "Michael Pittman Jr.",
-              playerTeam: "PIT",
-              statKind: "REC_YDS",
-              statLabel: "REC YDS",
-              statDetail: "",
-              target: 10,
-              priceCents: 59,
-              gameLabel: "Pittsburgh at Jacksonville",
-              espnLeague: "football/nfl",
-              espnEventId: "401873123",
+              gameLabel: "Denver at Portland",
+              espnLeague: "basketball/nba",
+              espnEventId: "401910116",
             },
           ],
         },
@@ -418,20 +377,6 @@
         },
       };
 
-      var ALIASES = {
-        NFL: "NFL", FOOTBALL: "NFL", PRO: "NFL",
-        NBA: "NBA", BASKETBALL: "NBA", HOOPS: "NBA",
-        NHL: "NHL", HOCKEY: "NHL",
-        MLB: "MLB", BASEBALL: "MLB",
-        CBB: "CBB", NCAAB: "CBB", COLLEGE: "CBB",
-        CFB: "CFB", NCAAF: "CFB",
-        SOCCER: "SOCCER", FUTBOL: "SOCCER", EPL: "SOCCER",
-        ALL: "ALL", HOME: "ALL", MAIN: "ALL",
-        SLIP: "SLIP", MONEY: "MONEY",
-        BUILDER: "BUILDER", PARLAY: "BUILDER", HOGFATHER: "BUILDER",
-        RECORDS: "RECORDS", BOOKS: "RECORDS", RECORD: "RECORDS",
-      };
-
       var BOOT_LINES = [
         "LST BIOS v2.6 ......... DISPLAY OK",
         "MEM 640K OK ........... KEYBOARD OK",
@@ -441,25 +386,7 @@
         "SLIP + MONEY BOARDS ... LOADED",
         "HOGFATHER BUILDER ..... LOADED",
         "ACCENT ................ HOG HOUSE GOLD",
-        'TYPE "HELP" FOR COMMANDS. AUTO-REFRESH: 30S',
-      ];
-
-      var HELP_LINES = [
-        "AVAILABLE COMMANDS",
-        "  NFL / NBA / NHL / MLB .... pro boards",
-        "  CBB / CFB ................ college boards",
-        "  SOCCER ................... world soccer board",
-        "  ALL ...................... NFL+NBA+NHL+MLB on one screen",
-        "  SLIP ..................... Game Day Slip — live leg progress",
-        "  MONEY .................... Follow the Money — live Kalshi top 10",
-        "  BUILDER .................. Hogfather parlay builder — pick a target, build a parlay",
-        "  RECORDS .................. the books — every desk's record, posted openly",
-        "  LIVE ..................... toggle live-games-only filter",
-        "  REFRESH (R) .............. force a fresh sync now",
-        "  AUTO ON / AUTO OFF ....... toggle 30s auto-refresh",
-        "  CLEAR .................... clear this console log",
-        "  HELP ..................... this list",
-        "TIP: the [BOARD] keys above the screen work too.",
+        "TAP A BOARD ABOVE TO NAVIGATE. AUTO-REFRESH: 30S",
       ];
 
       /* ---------------- small helpers ---------------- */
@@ -497,7 +424,7 @@
       var state = {
         booted: false,
         bootCount: 0,
-        board: "BUILDER",
+        board: "TODAY",
         auto: true,
         liveOnly: false,
         log: [],
@@ -863,7 +790,7 @@
           .catch(function () { slot.error = true; })
           .then(function () {
             slot.loading = false;
-            if (state.board === "SLIP") render();
+            if (state.board === "SLIP" || state.board === "TODAY") render();
           });
       }
 
@@ -931,7 +858,7 @@
           })
           .then(function () {
             moneyFeed.loading = false;
-            if (state.board === "MONEY") render();
+            if (state.board === "MONEY" || state.board === "TODAY") render();
           });
       }
 
@@ -962,9 +889,19 @@
          "shelf": "nhl" (and "tip" instead of "tip_label"); they
          render under their own 🏒 NHL POINTS SHELF section, while
          assembly mixes all legs together.
+         BENCH (added 2026-12-16 at Robert's direction): the feed may
+         also carry a "bench" array — screened legs that passed every
+         gate except the edge gate (edge in [0, +5)), each marked
+         "bench": true. They render under their own 🪑 THE BENCH
+         section, always labeled BENCH with their real edge printed.
+         Assembly works the screened pool first; only when the pool
+         alone cannot reach the target does it fill from the bench,
+         best edge first (never a negative-edge leg), up to 8 legs
+         total — so any target populates when the data honestly can.
          ================================================================ */
       var builderPool = {
         legs: [],          // normalized pool legs from the feed
+        bench: [],         // normalized bench legs (missed only the edge gate)
         generatedAt: null, // ms epoch from the feed's generated_at
         generatedLabel: "",
         recordLine: "",
@@ -994,6 +931,7 @@
           game: String(e.game || ""),
           tip_label: String(e.tip_label || e.tip || ""),
           shelf: e.shelf === "nhl" ? "nhl" : "main",
+          bench: e.bench === true,
           context: String(e.context || ""),
           note: String(e.note || ""),
         };
@@ -1013,11 +951,17 @@
               var leg = normalizePoolLeg(e);
               if (leg) legs.push(leg);
             });
+            var bench = [];
+            ((json && json.bench) || []).forEach(function (e) {
+              var leg = normalizePoolLeg(e);
+              if (leg) { leg.bench = true; bench.push(leg); }
+            });
             var gen = json && typeof json.generated_at === "number"
               ? json.generated_at * 1000
               : null;
             var changed = gen !== builderPool.generatedAt || !builderPool.everLoaded;
             builderPool.legs = legs;
+            builderPool.bench = bench;
             builderPool.generatedAt = gen;
             builderPool.generatedLabel = (json && json.generated_label) || "";
             builderPool.recordLine = (json && json.record_line) || "";
@@ -1076,7 +1020,7 @@
           })
           .then(function () {
             recordsFeed.loading = false;
-            if (state.board === "RECORDS") render();
+            if (state.board === "RECORDS" || state.board === "TODAY") render();
           });
       }
 
@@ -1131,6 +1075,154 @@
         return h;
       }
 
+      /* ================================================================
+         TODAY + WEATHER boards (added 2026-12-16, Robert's direction).
+         Two small JSON feeds published alongside this page: hogfather.json
+         (today's Daily Pick & Lean) and rain.json (the Rain Gauge's live
+         reads). TODAY is the landing board: the slip, the Pick & Lean,
+         the money top 5, and the records, folded into one screen.
+         A failed fetch leaves the last good data standing.
+         ================================================================ */
+      var hogfatherFeed = { data: null, error: false, loading: false, everLoaded: false };
+      var rainFeed = { data: null, error: false, loading: false, everLoaded: false };
+
+      function refreshHogfather(force) {
+        if (hogfatherFeed.loading) return Promise.resolve();
+        hogfatherFeed.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/hogfather.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("hogfather.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            hogfatherFeed.data = json;
+            hogfatherFeed.error = false;
+            hogfatherFeed.everLoaded = true;
+          })
+          .catch(function () { hogfatherFeed.error = true; })
+          .then(function () {
+            hogfatherFeed.loading = false;
+            if (state.board === "TODAY") render();
+          });
+      }
+
+      function refreshRain(force) {
+        if (rainFeed.loading) return Promise.resolve();
+        rainFeed.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/rain.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("rain.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            rainFeed.data = json;
+            rainFeed.error = false;
+            rainFeed.everLoaded = true;
+          })
+          .catch(function () { rainFeed.error = true; })
+          .then(function () {
+            rainFeed.loading = false;
+            if (state.board === "WEATHER" || state.board === "TODAY") render();
+          });
+      }
+
+      function hogfatherSideHtml(label, side, record) {
+        var h = '<article class="money-row sans"><div class="money-top"><p class="mtitle">' +
+          esc(label) + (record ? ' <span class="rank">(' + esc(record) + ")</span>" : "") + "</p>";
+        if (!side) {
+          h += '<p class="dollars">—</p></div><p class="empty-note">NO ' + esc(label) + " YET TODAY</p></article>";
+          return h;
+        }
+        h += '<p class="dollars">' + esc(side.price_text || "") + "</p></div>";
+        h += '<p class="mtitle">' + esc(side.headline || "") + "</p>";
+        if (side.status) h += '<p class="board-meta">' + esc(String(side.status).toUpperCase()) + "</p>";
+        if (side.note) h += '<p class="board-meta">' + esc(side.note) + "</p>";
+        h += "</article>";
+        return h;
+      }
+
+      function hogfatherSectionHtml() {
+        var h = '<div class="board-head"><h1 class="board-title phosphor">THE HOGFATHER — DAILY PICK &amp; LEAN</h1></div>';
+        var d = hogfatherFeed.data;
+        if (!d) {
+          h += hogfatherFeed.error && !hogfatherFeed.everLoaded
+            ? '<p class="empty-note">PICK FEED UNAVAILABLE — RETRYING</p>'
+            : '<p class="empty-note">LOADING PICKS<span class="term-cursor">_</span></p>';
+          return h;
+        }
+        h += hogfatherSideHtml("PICK", d.pick, d.pick_record);
+        h += hogfatherSideHtml("LEAN", d.lean, d.lean_record);
+        return h;
+      }
+
+      function moneyTopHtml() {
+        var entries = (moneyFeed.entries || []).slice(0, 5);
+        var h = '<div class="board-head"><h1 class="board-title phosphor">FOLLOW THE MONEY — TOP 5</h1></div>';
+        if (entries.length === 0) {
+          h += '<p class="empty-note">NOTHING LIVE RIGHT NOW.</p>';
+          return h;
+        }
+        entries.forEach(function (e) {
+          h += '<article class="money-row sans" aria-label="' + esc(e.title) + '"><div class="money-top">';
+          h += '<p class="mtitle"><span class="rank">#' + e.rank + "</span>";
+          if (e.url) {
+            h += '<a href="' + esc(e.url) + '" target="_blank" rel="noreferrer">' + esc(e.title) + "</a>";
+          } else {
+            h += esc(e.title);
+          }
+          h += "</p>";
+          h += '<p class="dollars">' + esc(fmtMoney(e.dollars)) + "</p></div></article>";
+        });
+        return h;
+      }
+
+      function todayBoardHtml() {
+        var h = '<div class="flicker-in">';
+        h += slipBoardHtml();
+        h += hogfatherSectionHtml();
+        h += moneyTopHtml();
+        h += recordsBoardHtml();
+        h += "</div>";
+        return h;
+      }
+
+      function weatherBoardHtml() {
+        var d = rainFeed.data;
+        var h = '<div class="flicker-in"><div class="board-head"><h1 class="board-title phosphor">WEATHER — THE RAIN GAUGE</h1>';
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh weather board">' + (rainFeed.loading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        if (!d) {
+          h += rainFeed.error && !rainFeed.everLoaded
+            ? '<p class="empty-note">RAIN FEED UNAVAILABLE — RETRYING</p>'
+            : '<p class="empty-note">LOADING RAIN FEED<span class="term-cursor">_</span></p>';
+          h += "</div>";
+          return h;
+        }
+        if (d.tally_line) h += '<p class="board-meta">' + esc(d.tally_line).toUpperCase() + "</p>";
+        var cities = d.cities || [];
+        if (cities.length === 0) {
+          h += '<p class="empty-note">NO LIVE READS RIGHT NOW.</p>';
+        } else {
+          cities.forEach(function (c) {
+            h += '<article class="money-row sans"><div class="money-top"><p class="mtitle">';
+            if (c.url) {
+              h += '<a href="' + esc(c.url) + '" target="_blank" rel="noreferrer">' + esc(c.city) + "</a>";
+            } else {
+              h += esc(c.city);
+            }
+            h += " — " + esc(c.side) + "</p>";
+            h += '<p class="dollars">FAIR ' + esc(String(c.fair_pct)) + "% · " + esc(String(c.price_cents)) + "¢</p></div>";
+            var meta = [];
+            if (c.live_fair_pct !== null && c.live_fair_pct !== undefined) meta.push("LIVE FAIR " + c.live_fair_pct + "%");
+            if (c.live_price_cents !== null && c.live_price_cents !== undefined) meta.push("LIVE " + c.live_price_cents + "¢");
+            if (c.peak) meta.push("PEAK " + String(c.peak).toUpperCase());
+            if (meta.length) h += '<p class="board-meta">' + esc(meta.join(" · ")) + "</p>";
+            h += "</article>";
+          });
+        }
+        h += "</div>";
+        return h;
+      }
+
       // The target the BUILD button works to: a valid custom entry
       // (1.5–20) wins over the preset buttons.
       function effectiveTarget() {
@@ -1141,12 +1233,17 @@
 
       // Game Day Slip assembly math: sort by edge, then hit rate;
       // add strongest-first until the prices multiply to the target
-      // (product of asks ≤ 1/target) or the pool runs out. Cap 6.
+      // (product of asks ≤ 1/target) or the pool runs out. Cap 6 from
+      // the screened pool. BENCH FILL (2026-12-16): if the pool alone
+      // cannot reach the target, keep adding bench legs (best edge
+      // first, never a negative edge) until the target is reached or
+      // the bench runs out — 8 legs total at most.
       function assembleParlay(target) {
-        var sorted = builderPool.legs.slice().sort(function (a, b) {
+        var byEdge = function (a, b) {
           if (b.edge_points !== a.edge_points) return b.edge_points - a.edge_points;
           return b.hit_pct - a.hit_pct;
-        });
+        };
+        var sorted = builderPool.legs.slice().sort(byEdge);
         var chosen = [];
         var product = 1;
         var hitProduct = 1;
@@ -1156,6 +1253,18 @@
           product *= sorted[i].ask_cents / 100;
           hitProduct *= sorted[i].hit_pct / 100;
         }
+        var usedBench = 0;
+        if (product > 1 / target + 1e-9) {
+          var bench = (builderPool.bench || []).slice().sort(byEdge);
+          for (var j = 0; j < bench.length && chosen.length < 8; j++) {
+            if (product <= 1 / target) break;
+            if (bench[j].edge_points < 0) continue;
+            chosen.push(bench[j]);
+            usedBench++;
+            product *= bench[j].ask_cents / 100;
+            hitProduct *= bench[j].hit_pct / 100;
+          }
+        }
         return {
           target: target,
           legs: chosen,
@@ -1163,6 +1272,7 @@
           multiple: product > 0 ? 1 / product : 0,
           hitEst: hitProduct * 100,
           reachable: chosen.length > 0 && product <= 1 / target + 1e-9,
+          usedBench: usedBench,
         };
       }
 
@@ -1458,6 +1568,7 @@
         h += '</div><div class="value-box"><p class="value"><span class="cur">' + leg.ask_cents + "¢</span></p>";
         h += '<p class="stat-label">' + esc(leg.market) + (leg.sport ? " · " + esc(leg.sport.toUpperCase()) : "") + "</p></div></div>";
         h += '<p class="builder-figs">';
+        if (leg.bench) h += '<span class="edge">🪑 BENCH</span> · ';
         if (caution) h += "⚠️ ";
         h += esc(leg.hits + "/" + leg.sample + " (" + fmtPct(leg.hit_pct) + ")") + " AT THE NUMBER";
         if (leg.last5) h += " · LAST 5 " + esc(leg.last5);
@@ -1477,6 +1588,9 @@
         if (builderPool.recordLine) h += " · " + esc(builderPool.recordLine.toUpperCase());
         h += "</p></div>";
         result.legs.forEach(function (leg) { h += builderLegHtml(leg, true); });
+        if (result.usedBench) {
+          h += '<p class="builder-note">🪑 Filled to target with ' + result.usedBench + (result.usedBench === 1 ? " bench leg" : " bench legs") + " — bench legs passed every screen except the edge gate; their real edge is printed on each leg.</p>";
+        }
         if (!result.reachable) {
           h += '<p class="builder-warn">The pool won\'t honestly make ' + esc(fmtTarget(result.target)) + "x right now — this is as far as it goes.</p>";
         }
@@ -1488,10 +1602,11 @@
         return h;
       }
 
-      // The pool sections: main legs under THE SCREENED POOL, and —
-      // when the feed carries an nhl_record_line — the NHL points
-      // legs under their own 🏒 NHL POINTS SHELF section.
-      function builderPoolSectionsHtml(mainLegs, nhlLegs, withMeta) {
+      // The pool sections: main legs under THE SCREENED POOL, the
+      // bench under 🪑 THE BENCH, and — when the feed carries an
+      // nhl_record_line — the NHL points legs under their own
+      // 🏒 NHL POINTS SHELF section.
+      function builderPoolSectionsHtml(mainLegs, nhlLegs, benchLegs, withMeta) {
         var h = "";
         if (mainLegs.length) {
           h += '<section class="slip-section" aria-label="Builder pool">';
@@ -1502,6 +1617,13 @@
           }
           h += "</div>";
           mainLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          h += "</section>";
+        }
+        if (benchLegs && benchLegs.length) {
+          h += '<section class="slip-section" aria-label="Builder bench">';
+          h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">🪑 THE BENCH</p></div>';
+          h += '<p class="slip-section-meta">NEXT BEST — PASSED EVERY SCREEN EXCEPT THE EDGE GATE · USED ONLY TO FILL A TARGET</p></div>';
+          benchLegs.forEach(function (leg) { h += builderLegHtml(leg); });
           h += "</section>";
         }
         if (builderPool.nhlRecordLine) {
@@ -1537,7 +1659,7 @@
           h += '<p class="empty-note">THE POOL IS EMPTY RIGHT NOW — THE HOGFATHER IS STILL SCREENING TODAY\'S PROPS.</p>';
         } else if (legs.length < 2) {
           h += '<p class="empty-note">The pool is thin right now — the Hogfather is still screening today\'s props.</p>';
-          h += builderPoolSectionsHtml(mainLegs, nhlLegs, false);
+          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, false);
         } else {
           var target = effectiveTarget();
           var customActive = state.builderCustom !== "" && parseFloat(state.builderCustom) === target && target !== state.builderPreset;
@@ -1553,7 +1675,7 @@
           h += '<button type="button" class="build-btn" data-action="build">🎩 BUILD IT, HOGFATHER</button>';
           h += "</div>";
           if (state.builderResult) h += builderResultHtml(state.builderResult);
-          h += builderPoolSectionsHtml(mainLegs, nhlLegs, true);
+          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, true);
         }
         h += '<p class="money-foot">*Powered by Kalshi Research*</p>';
         h += "</div>";
@@ -1561,7 +1683,16 @@
       }
 
       function tabsHtml() {
-        var keys = ["BUILDER", "ALL"].concat(LEAGUES.map(function (l) { return l.key; })).concat(["SLIP", "MONEY", "RECORDS"]);
+        // Dynamic league tabs (2026-12-16): a league earns a button only
+        // when it has games today; before any league load completes, all
+        // league tabs show (they prune once the data lands).
+        var anyLoaded = LEAGUES.some(function (l) { return state.boards[l.key] && state.boards[l.key].loaded; });
+        var leagueKeys = LEAGUES.filter(function (l) {
+          if (!anyLoaded) return true;
+          var b = state.boards[l.key];
+          return b && Array.isArray(b.games) && b.games.length > 0;
+        }).map(function (l) { return l.key; });
+        var keys = ["TODAY", "ALL"].concat(leagueKeys).concat(["SLIP", "BUILDER", "MONEY", "WEATHER"]);
         var h = '<nav class="tabs" aria-label="Scoreboards">';
         keys.forEach(function (k) {
           var active = state.board === k;
@@ -1574,16 +1705,14 @@
 
       function render() {
         if (!state.booted) { renderBoot(); return; }
-        // Preserve command-input focus + caret across data re-renders.
-        var prevInput = document.getElementById("cmd-input");
-        var keepFocus = document.activeElement === prevInput;
-        var caret = prevInput ? prevInput.selectionStart : null;
         var now = new Date();
         var main = "";
-        if (state.board === "ALL") main = allBoardsHtml();
+        if (state.board === "TODAY") main = todayBoardHtml();
+        else if (state.board === "ALL") main = allBoardsHtml();
         else if (state.board === "BUILDER") main = builderBoardHtml();
         else if (state.board === "SLIP") main = slipBoardHtml();
         else if (state.board === "MONEY") main = moneyBoardHtml();
+        else if (state.board === "WEATHER") main = weatherBoardHtml();
         else if (state.board === "RECORDS") main = recordsBoardHtml();
         else main = singleBoardHtml(state.board);
 
@@ -1604,23 +1733,10 @@
           state.log.forEach(function (line) { h += "<p>" + esc(line) + "</p>"; });
           h += "</div></section>";
         }
-        h += '<form class="prompt-form" id="cmd-form"><span class="gt phosphor" aria-hidden="true">&gt;</span>' +
-          '<input id="cmd-input" aria-label="Terminal command input" placeholder="TYPE A COMMAND — NFL, NBA, HELP…" ' +
-          'autocapitalize="characters" autocorrect="off" spellcheck="false" autocomplete="off" value="' + esc(state.cmdValue || "") + '" />' +
-          '<button type="submit" class="run" aria-label="Run command">RUN</button></form>';
         h += '<p class="src-line">SRC: ESPN · KALSHI · AUTO-REFRESH 30S</p>';
         h += "</footer></div>";
         appEl.innerHTML = h;
         wireUp();
-        if (keepFocus) {
-          var newInput = document.getElementById("cmd-input");
-          if (newInput) {
-            newInput.focus({ preventScroll: true });
-            if (caret != null) {
-              try { newInput.setSelectionRange(caret, caret); } catch (e) { /* noop */ }
-            }
-          }
-        }
         var logEl = document.getElementById("console-log");
         if (logEl) logEl.scrollTop = logEl.scrollHeight;
       }
@@ -1642,29 +1758,10 @@
         state.booted = true;
         render();
         refreshVisible(true);
-        focusInput();
       }
 
       /* ---------------- wiring ---------------- */
-      function focusInput() {
-        var input = document.getElementById("cmd-input");
-        if (input) input.focus({ preventScroll: true });
-      }
-
       function wireUp() {
-        var form = document.getElementById("cmd-form");
-        var input = document.getElementById("cmd-input");
-        if (input) {
-          input.addEventListener("input", function () { state.cmdValue = input.value; });
-        }
-        if (form) {
-          form.addEventListener("submit", function (e) {
-            e.preventDefault();
-            var v = input ? input.value : "";
-            state.cmdValue = "";
-            runCommand(v);
-          });
-        }
         appEl.querySelectorAll("[data-board]").forEach(function (btn) {
           btn.addEventListener("click", function (e) {
             e.stopPropagation();
@@ -1678,7 +1775,7 @@
           btn.addEventListener("click", function (e) { e.stopPropagation(); forceRefresh(); });
         });
         appEl.querySelectorAll('[data-action="clear-log"]').forEach(function (btn) {
-          btn.addEventListener("click", function (e) { e.stopPropagation(); state.log = []; render(); focusInput(); });
+          btn.addEventListener("click", function (e) { e.stopPropagation(); state.log = []; render(); });
         });
         appEl.querySelectorAll("[data-target]").forEach(function (btn) {
           btn.addEventListener("click", function (e) {
@@ -1710,93 +1807,39 @@
         });
       }
 
-      document.addEventListener("click", function (e) {
-        if (!state.booted) return;
-        var t = e.target;
-        if (t.closest && (t.closest("a") || t.closest("button") || t.closest("input") || t.closest("main") || t.closest("footer"))) return;
-        focusInput();
-      });
-
       function setBoard(b) {
         state.board = b;
-        if (b === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, false); });
+        if (b === "TODAY") { refreshSlip(false); refreshMoney(); refreshRecords(false); refreshHogfather(false); }
+        else if (b === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, false); });
         else if (b === "BUILDER") refreshBuilderPool(false);
         else if (b === "SLIP") refreshSlip(false);
         else if (b === "MONEY") { refreshMoney(); }
+        else if (b === "WEATHER") refreshRain(false);
         else if (b === "RECORDS") refreshRecords(false);
         else refreshLeague(b, false);
       }
 
       function forceRefresh() {
-        if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, true); });
+        if (state.board === "TODAY") { refreshSlip(true); refreshMoney(); refreshRecords(true); refreshHogfather(true); }
+        else if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, true); });
         else if (state.board === "BUILDER") refreshBuilderPool(true);
         else if (state.board === "SLIP") refreshSlip(true);
         else if (state.board === "MONEY") refreshMoney();
+        else if (state.board === "WEATHER") refreshRain(true);
         else if (state.board === "RECORDS") refreshRecords(true);
         else refreshLeague(state.board, true);
         render();
       }
 
       function refreshVisible(force) {
-        if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, force); });
+        if (state.board === "TODAY") { refreshSlip(force); refreshMoney(); refreshRecords(force); refreshHogfather(force); }
+        else if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, force); });
         else if (state.board === "BUILDER") refreshBuilderPool(force);
         else if (state.board === "SLIP") refreshSlip(force);
         else if (state.board === "MONEY") refreshMoney();
+        else if (state.board === "WEATHER") refreshRain(force);
         else if (state.board === "RECORDS") refreshRecords(force);
         else refreshLeague(state.board, force);
-      }
-
-      function runCommand(raw) {
-        var text = String(raw || "").trim().toUpperCase();
-        if (!text) { render(); return; }
-        var target = ALIASES[text];
-        if (target) {
-          setBoard(target);
-          pushLog(["> " + text, "BOARD SET: " + target]);
-          render();
-          focusInput();
-          return;
-        }
-        switch (text) {
-          case "HELP":
-          case "?":
-            pushLog(["> " + text].concat(HELP_LINES));
-            break;
-          case "CLEAR":
-          case "CLS":
-            state.log = [];
-            render();
-            focusInput();
-            return;
-          case "LIVE":
-            state.liveOnly = !state.liveOnly;
-            pushLog(["> LIVE", state.liveOnly ? "LIVE-ONLY FILTER: ON" : "LIVE-ONLY FILTER: OFF"]);
-            break;
-          case "REFRESH":
-          case "R":
-            pushLog(["> " + text, "FORCING SYNC…"]);
-            forceRefresh();
-            break;
-          case "AUTO ON":
-            state.auto = true;
-            pushLog(["> AUTO ON", "AUTO-REFRESH: ON (30S)"]);
-            break;
-          case "AUTO OFF":
-            state.auto = false;
-            pushLog(["> AUTO OFF", "AUTO-REFRESH: OFF — TYPE REFRESH TO SYNC"]);
-            break;
-          case "AUTO":
-            state.auto = !state.auto;
-            pushLog(["> AUTO", "AUTO-REFRESH TOGGLED"]);
-            break;
-          case "TIME":
-            pushLog(["> TIME", new Date().toLocaleString("en-US")]);
-            break;
-          default:
-            pushLog(["> " + text, 'ERR: UNKNOWN COMMAND "' + text + '" — TYPE HELP']);
-        }
-        render();
-        focusInput();
       }
 
       /* ---------------- boot + loops ---------------- */
@@ -1830,9 +1873,12 @@
       // Warm the MONEY feed at load so the board is ready on first open.
       refreshMoney();
 
-      // Warm the builder pool at load — BUILDER is the default board,
-      // so its pool should already be in hand when the boot finishes.
+      // Warm the builder pool at load.
       refreshBuilderPool(false);
+
+      // Warm the Hogfather feed at load — TODAY is the default board,
+      // so the Pick & Lean should already be in hand at boot.
+      refreshHogfather(false);
     </script>
   </body>
 </html>
