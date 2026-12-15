@@ -1,65 +1,65 @@
 {
- "generated_at": 1797310635,
+ "generated_at": 1797312248,
  "entries": [
   {
    "rank": 1,
    "title": "New Orleans vs Los Angeles L",
-   "money": 1447671.1703999997,
+   "money": 3837782.2594,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec14noplal"
   },
   {
    "rank": 2,
-   "title": "Minnesota vs Utah",
-   "money": 1411059.2035,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec14minuta"
-  },
-  {
-   "rank": 3,
-   "title": "Atlanta vs Phoenix",
-   "money": 1317535.6143999998,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec14atlphx"
-  },
-  {
-   "rank": 4,
    "title": "Arizona St. vs Oregon St.",
-   "money": 767116.0090000001,
+   "money": 1714444.2016,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec14asuorst"
   },
   {
-   "rank": 5,
-   "title": "New Mexico St. vs UC Irvine",
-   "money": 211386.5528,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec14nmsuuci"
+   "rank": 3,
+   "title": "Vancouver vs San Jose",
+   "money": 242491.8753,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec14vansj"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "New Zealand vs Bangladesh",
-   "money": 140976.42609999998,
+   "money": 181044.7028,
    "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec142200bannzl"
   },
   {
-   "rank": 7,
-   "title": "UTEP vs Cal State Bakersfield",
-   "money": 73854.2586,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec14utepcsb"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "title": "Uganda vs Italy",
-   "money": 38671.8742,
+   "money": 57721.3061,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215itauga"
   },
   {
+   "rank": 6,
+   "title": "United Arab Emirates vs Kuwait",
+   "money": 24056.832599999998,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec142215kuwuae"
+  },
+  {
+   "rank": 7,
+   "title": "Sri Lanka vs Australia",
+   "money": 19031.1047,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec142330aussri"
+  },
+  {
+   "rank": 8,
+   "title": "eBasketball: New Orleans Pelicans (Clyde) vs Indiana Pacers (Shaq)",
+   "money": 12413.0224,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec142354clydshaq"
+  },
+  {
    "rank": 9,
-   "title": "Northern Colorado vs Stanford",
-   "money": 32446.7084,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec14uncostan"
+   "title": "eBasketball: Denver Nuggets (Steph) vs Dallas Mavericks (Melo)",
+   "money": 7922.3679,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec142354stepmelo"
   },
   {
    "rank": 10,
-   "title": "Westside Falcons vs Melbourne Wolves",
-   "money": 21971.24,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec142100mlbwlvwstfal"
+   "title": "eSoccer: Spain (Adri) vs United States (Rose)",
+   "money": 5463.486800000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec150004adrirose"
   }
  ]
 }
