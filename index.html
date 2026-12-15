@@ -896,7 +896,7 @@
          section, always labeled BENCH with their real edge printed.
          Assembly works the screened pool first; only when the pool
          alone cannot reach the target does it fill from the bench,
-         best edge first (never a negative-edge leg), up to 8 legs
+         best edge first (never a negative-edge leg), up to 12 legs
          total — so any target populates when the data honestly can.
          ================================================================ */
       var builderPool = {
@@ -1224,20 +1224,21 @@
       }
 
       // The target the BUILD button works to: a valid custom entry
-      // (1.5–20) wins over the preset buttons.
+      // (1.5–50) wins over the preset buttons.
       function effectiveTarget() {
         var c = parseFloat(state.builderCustom);
-        if (isFinite(c) && c >= 1.5 && c <= 20) return c;
+        if (isFinite(c) && c >= 1.5 && c <= 50) return c;
         return state.builderPreset || 2;
       }
 
       // Game Day Slip assembly math: sort by edge, then hit rate;
       // add strongest-first until the prices multiply to the target
-      // (product of asks ≤ 1/target) or the pool runs out. Cap 6 from
+      // (product of asks ≤ 1/target) or the pool runs out. Cap 12 from
       // the screened pool. BENCH FILL (2026-12-16): if the pool alone
       // cannot reach the target, keep adding bench legs (best edge
       // first, never a negative edge) until the target is reached or
-      // the bench runs out — 8 legs total at most.
+      // the bench runs out — 12 legs total at most (cap raised from 8
+      // on 2026-12-16 at Robert's direction).
       function assembleParlay(target) {
         var byEdge = function (a, b) {
           if (b.edge_points !== a.edge_points) return b.edge_points - a.edge_points;
@@ -1247,7 +1248,7 @@
         var chosen = [];
         var product = 1;
         var hitProduct = 1;
-        for (var i = 0; i < sorted.length && chosen.length < 6; i++) {
+        for (var i = 0; i < sorted.length && chosen.length < 12; i++) {
           if (product <= 1 / target) break;
           chosen.push(sorted[i]);
           product *= sorted[i].ask_cents / 100;
@@ -1256,7 +1257,7 @@
         var usedBench = 0;
         if (product > 1 / target + 1e-9) {
           var bench = (builderPool.bench || []).slice().sort(byEdge);
-          for (var j = 0; j < bench.length && chosen.length < 8; j++) {
+          for (var j = 0; j < bench.length && chosen.length < 12; j++) {
             if (product <= 1 / target) break;
             if (bench[j].edge_points < 0) continue;
             chosen.push(bench[j]);
@@ -1670,7 +1671,7 @@
             h += '<button type="button" class="tgt-btn' + (active ? " active" : "") + '" data-target="' + t +
               '" aria-pressed="' + active + '">' + t + "x</button>";
           });
-          h += '<input id="builder-custom" class="builder-custom" type="number" min="1.5" max="20" step="0.5" ' +
+          h += '<input id="builder-custom" class="builder-custom" type="number" min="1.5" max="50" step="0.5" ' +
             'inputmode="decimal" placeholder="ANY X" aria-label="Custom target payout, 1.5 to 20" value="' + esc(state.builderCustom) + '" />';
           h += '<button type="button" class="build-btn" data-action="build">🎩 BUILD IT, HOGFATHER</button>';
           h += "</div>";
@@ -1790,7 +1791,7 @@
           builderCustom.addEventListener("input", function () {
             state.builderCustom = builderCustom.value;
             var c = parseFloat(state.builderCustom);
-            var customActive = isFinite(c) && c >= 1.5 && c <= 20;
+            var customActive = isFinite(c) && c >= 1.5 && c <= 50;
             appEl.querySelectorAll("[data-target]").forEach(function (b) {
               var on = !customActive && (parseFloat(b.getAttribute("data-target")) || 0) === (state.builderPreset || 2);
               b.classList.toggle("active", on);
