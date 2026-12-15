@@ -1,65 +1,65 @@
 {
- "generated_at": 1797369283,
+ "generated_at": 1797370708,
  "entries": [
   {
    "rank": 1,
    "title": "West Indies vs Pakistan",
-   "money": 310629.72109999997,
+   "money": 321545.00100000005,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
   },
   {
    "rank": 2,
-   "title": "Hapoel Tel-Aviv vs Fenerbahce Istanbul",
-   "money": 101069.1389,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151415htafen"
+   "title": "Spectre Esports vs. WRAITH PCIFIC",
+   "money": 162066.0989,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151300spewra"
   },
   {
    "rank": 3,
    "title": "BC Olympiakos Piraeus vs Paris Basketball",
-   "money": 92948.3442,
+   "money": 117725.1308,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151445opipar"
   },
   {
    "rank": 4,
-   "title": "Spectre Esports vs. WRAITH PCIFIC",
-   "money": 85796.8097,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151300spewra"
+   "title": "Bayern Munich vs Real Madrid",
+   "money": 112271.18359999999,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151445bayrma"
   },
   {
    "rank": 5,
-   "title": "Dubai Basketball vs Valencia Basket",
-   "money": 78095.5042,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151430dubval"
-  },
-  {
-   "rank": 6,
-   "title": "Spinelli Massagno vs BBC Lausanne",
-   "money": 54372.528099999996,
-   "link": "https://kalshi.com/markets/kxchsblgame/kxchsblgame-26dec151330maslau"
-  },
-  {
-   "rank": 7,
-   "title": "Le Mans Sarthe Basket vs Rostock Seawolves",
-   "money": 43974.148700000005,
-   "link": "https://kalshi.com/markets/kxeurocupgame/kxeurocupgame-26dec151400lmsros"
-  },
-  {
-   "rank": 8,
-   "title": "Sokerorg vs. BASEMENT BOYS",
-   "money": 37364.0185,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151300skrbmb"
-  },
-  {
-   "rank": 9,
    "title": "James Hurrell vs Charlie Manby",
-   "money": 33968.5756,
+   "money": 42813.424999999996,
    "link": "https://kalshi.com/markets/kxdartsmatch/kxdartsmatch-26dec151500jhurcman"
   },
   {
+   "rank": 6,
+   "title": "ASVEL Lyon-Villeurbanne vs Virtus Bologna: Total Points",
+   "money": 23815.0914,
+   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec151430asvvib"
+  },
+  {
+   "rank": 7,
+   "title": "Bayern Munich vs Real Madrid: Total Points",
+   "money": 12824.566600000002,
+   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec151445bayrma"
+  },
+  {
+   "rank": 8,
+   "title": "LEO vs. KOMANDA",
+   "money": 12183.866399999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151500leokom"
+  },
+  {
+   "rank": 9,
+   "title": "ASVEL Lyon-Villeurbanne vs Virtus Bologna",
+   "money": 8212.0888,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151430asvvib"
+  },
+  {
    "rank": 10,
-   "title": "Bayern Munich vs Real Madrid",
-   "money": 28206.063000000002,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151445bayrma"
+   "title": "Basket Zielona Gora vs BC Oostende",
+   "money": 7422.0123,
+   "link": "https://kalshi.com/markets/kxfibaecupgame/kxfibaecupgame-26dec151430zigoos"
   }
  ]
 }
