@@ -1,65 +1,65 @@
 {
- "generated_at": 1797332582,
+ "generated_at": 1797333852,
  "entries": [
   {
    "rank": 1,
    "title": "Brisbane Heat vs Sydney Sixers",
-   "money": 317849.3154,
+   "money": 455020.31669999997,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec150315ssbh"
   },
   {
    "rank": 2,
    "title": "Leong vs Sornlaksup",
-   "money": 151483.8003,
+   "money": 322756.07920000004,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15leosor"
   },
   {
    "rank": 3,
-   "title": "Sri Lanka vs Australia",
-   "money": 115372.5641,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec142330aussri"
-  },
-  {
-   "rank": 4,
-   "title": "Nidunjianzan vs Herrmann",
-   "money": 102875.668,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15nidher"
-  },
-  {
-   "rank": 5,
    "title": "Dugardin vs Pontjodikromo",
-   "money": 63971.8573,
+   "money": 154908.3749,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15dugpon"
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "title": "de Stefano vs Gorgodze",
+   "money": 98913.26899999999,
+   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec15degor"
+  },
+  {
+   "rank": 5,
    "title": "KT Sonicboom vs Seoul SK Knights",
-   "money": 42141.7785,
+   "money": 45324.417400000006,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec150500sonkni"
   },
   {
-   "rank": 7,
-   "title": "Heinrich vs Repakis",
-   "money": 35782.2691,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15heirep"
-  },
-  {
-   "rank": 8,
-   "title": "G2 Ares vs. GenOne",
-   "money": 33280.187300000005,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec150400g2ag1"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "title": "Tepmahc vs Lestir",
-   "money": 24462.237199999996,
+   "money": 34604.906500000005,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15teples"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Collignon vs Bazil",
+   "money": 30492.243300000002,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15colbaz"
+  },
+  {
+   "rank": 8,
    "title": "Milic vs Bouzige",
-   "money": 16163.923599999998,
+   "money": 28469.4527,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15milbou"
+  },
+  {
+   "rank": 9,
+   "title": "Mitsuki Wei Kang Leong vs Pawit Sornlaksup: Set 2 Winner",
+   "money": 18141.8351,
+   "link": "https://kalshi.com/markets/kxatpchallengersetwinner/kxatpchallengersetwinner-26dec15leosor-2"
+  },
+  {
+   "rank": 10,
+   "title": "Ambarzumjan vs Riu",
+   "money": 16952.7285,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15ambriu"
   }
  ]
 }
