@@ -1,65 +1,65 @@
 {
- "generated_at": 1797371976,
+ "generated_at": 1797373941,
  "entries": [
   {
    "rank": 1,
    "title": "West Indies vs Pakistan",
-   "money": 337009.3713,
+   "money": 421041.83520000003,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
   },
   {
    "rank": 2,
-   "title": "Bayern Munich vs Real Madrid",
-   "money": 294204.4735,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151445bayrma"
+   "title": "Siena vs Monmouth",
+   "money": 217756.8393,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15siemonm"
   },
   {
    "rank": 3,
-   "title": "BC Olympiakos Piraeus vs Paris Basketball",
-   "money": 137671.9535,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec151445opipar"
+   "title": "North Alabama vs Morehead St.",
+   "money": 131303.72090000001,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15unamore"
   },
   {
    "rank": 4,
-   "title": "Young27 vs. Fortress: Map 2 Winner",
-   "money": 26597.829999999998,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec151645youfor-2"
+   "title": "LEO vs. KOMANDA",
+   "money": 31993.922900000005,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec151500leokom"
   },
   {
    "rank": 5,
-   "title": "Bayern Munich vs Real Madrid: Total Points",
-   "money": 19135.3118,
-   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec151445bayrma"
+   "title": "Young27 vs. Fortress: Map 2 Winner",
+   "money": 27498.0003,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec151645youfor-2"
   },
   {
    "rank": 6,
    "title": "casinOK vs. Red John",
-   "money": 15174.868699999999,
+   "money": 25636.697399999997,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec151400cokred"
   },
   {
    "rank": 7,
-   "title": "BC Olympiakos Piraeus vs Paris Basketball: Spread",
-   "money": 14888.949099999998,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec151445opipar"
+   "title": "eSoccer: Spurs (Kitana) vs Everton (Moana)",
+   "money": 12667.6235,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec151709kitamoan"
   },
   {
    "rank": 8,
-   "title": "Bayern Munich vs Real Madrid: Spread",
-   "money": 13352.8388,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec151445bayrma"
-  },
-  {
-   "rank": 9,
    "title": "Young27 vs. Fortress: Map 1 Winner",
-   "money": 10718.6554,
+   "money": 8942.0517,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec151645youfor-1"
   },
   {
+   "rank": 9,
+   "title": "Eternal Fire vs. BBL Esports",
+   "money": 8815.356800000001,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec151330efbbl"
+  },
+  {
    "rank": 10,
-   "title": "eSoccer: Manchester Utd (Adri) vs Arsenal (Rose)",
-   "money": 5683.460099999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec151640adrirose"
+   "title": "eSoccer: Chelsea (Kate) vs Manchester Utd (Adri)",
+   "money": 8553.077000000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec151707kateadri"
   }
  ]
 }
