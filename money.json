@@ -1,65 +1,65 @@
 {
- "generated_at": 1797428837,
+ "generated_at": 1797430258,
  "entries": [
   {
    "rank": 1,
    "title": "India vs Sri Lanka",
-   "money": 605366.6115,
+   "money": 686787.8848,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec160330sriind"
   },
   {
    "rank": 2,
    "title": "South Africa vs India",
-   "money": 263721.7184,
+   "money": 280763.5588,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec160300indrsa"
   },
   {
    "rank": 3,
-   "title": "Beijing Ducks vs Liaoning Flying Leopards",
-   "money": 87221.2248,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec160635bedlia"
-  },
-  {
-   "rank": 4,
-   "title": "Tianjin Pioneers vs Shanxi Loongs",
-   "money": 60261.914300000004,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec160635tiashax"
-  },
-  {
-   "rank": 5,
-   "title": "Ningbo Rockets vs Shanghai Sharks",
-   "money": 47765.924000000006,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec160635ninshad"
-  },
-  {
-   "rank": 6,
    "title": "NEXT vs. Lazer Cats",
-   "money": 24697.940599999998,
+   "money": 24450.1709,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec160630nxtlc"
   },
   {
-   "rank": 7,
-   "title": "Jilin Northeast Tigers vs Nanjing Monkey Kings",
-   "money": 18549.499,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec160635jilnan"
-  },
-  {
-   "rank": 8,
+   "rank": 4,
    "title": "9INE vs. HOTU",
-   "money": 18371.6905,
+   "money": 18723.5328,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec1607009inehotu"
   },
   {
-   "rank": 9,
+   "rank": 5,
    "title": "Punjab vs Delhi",
    "money": 18357.5575,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152230delhipnjb"
   },
   {
-   "rank": 10,
+   "rank": 6,
+   "title": "Gujarat vs Saurashtra",
+   "money": 17451.1906,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152230sauguj"
+  },
+  {
+   "rank": 7,
    "title": "Ariyalur District vs Karur District",
    "money": 16143.458100000002,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec160230karariyal"
+  },
+  {
+   "rank": 8,
+   "title": "Tirunelveli District vs Thirupattur District",
+   "money": 14865.703400000002,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec152230thiruptnv"
+  },
+  {
+   "rank": 9,
+   "title": "OldMix vs. Fortress",
+   "money": 13473.734600000002,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec160630oldfor"
+  },
+  {
+   "rank": 10,
+   "title": "Assam vs Odisha",
+   "money": 12900.6407,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152215odshassam"
   }
  ]
 }
