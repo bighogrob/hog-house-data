@@ -1,65 +1,65 @@
 {
- "generated_at": 1797420630,
+ "generated_at": 1797423645,
  "entries": [
   {
    "rank": 1,
-   "title": "Sydney Thunder vs Adelaide Strikers",
-   "money": 836239.0604000001,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec160315adsst"
-  },
-  {
-   "rank": 2,
    "title": "India vs Sri Lanka",
-   "money": 325315.1493,
+   "money": 383195.4902,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec160330sriind"
   },
   {
+   "rank": 2,
+   "title": "Trifi vs Marques",
+   "money": 163157.875,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16trimar"
+  },
+  {
    "rank": 3,
-   "title": "Karnataka vs Bengal",
-   "money": 159299.3384,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152215bengkntka"
+   "title": "Debru vs Bobichon",
+   "money": 134494.7018,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16debbob"
   },
   {
    "rank": 4,
-   "title": "Smith vs Valdmannova",
-   "money": 129803.2772,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec16smival"
+   "title": "Trainauskas vs Jamji",
+   "money": 106419.34589999999,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16trajam"
   },
   {
    "rank": 5,
-   "title": "Pawelska vs Pascual Montalvo",
-   "money": 99372.185,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16pawpas"
-  },
-  {
-   "rank": 6,
    "title": "South Africa vs India",
-   "money": 67791.9007,
+   "money": 104159.68860000001,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec160300indrsa"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Nam Dinh vs Bac Ninh",
-   "money": 65065.5485,
+   "money": 74147.0436,
    "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec16dinbac"
   },
   {
+   "rank": 7,
+   "title": "sahnoun vs Gasparini",
+   "money": 64475.36000000001,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16sahgas"
+  },
+  {
    "rank": 8,
-   "title": "Gamba vs Kashiwa",
-   "money": 62159.4358,
-   "link": "https://kalshi.com/markets/kxjleaguegame/kxjleaguegame-26dec16gamrey"
+   "title": "Anyang Jungkwanjang Red Boosters vs KCC Egis",
+   "money": 53845.7345,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec160500anyegi"
   },
   {
    "rank": 9,
-   "title": "Travaglia vs Miyoshi",
-   "money": 44118.8181,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16tramiy"
+   "title": "Melbourne United vs Perth Wildcats",
+   "money": 48186.4404,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec160530melper"
   },
   {
    "rank": 10,
-   "title": "Kashima vs Machida Z",
-   "money": 42495.714400000004,
-   "link": "https://kalshi.com/markets/kxjleaguegame/kxjleaguegame-26dec16kasmac"
+   "title": "Nghe An vs Da Nang",
+   "money": 42682.6346,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec16nandan"
   }
  ]
 }
