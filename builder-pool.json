@@ -1,6 +1,6 @@
 {
- "generated_at": 1797421439,
- "generated_label": "Wednesday Dec 16 \u00b7 6:43 AM ET",
+ "generated_at": 1797423292,
+ "generated_label": "Wednesday Dec 16 \u00b7 7:14 AM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -78,12 +78,12 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 82,
+   "ask_cents": 81,
    "hits": 23,
    "sample": 25,
    "hit_pct": 92.0,
    "last5": "5/5",
-   "edge_points": 6.9,
+   "edge_points": 7.9,
    "game": "MIA @ MEM",
    "tip_label": "8:00 PM ET",
    "context": "clear",
