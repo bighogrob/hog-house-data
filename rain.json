@@ -1,5 +1,5 @@
 {
- "generated_at": 1797382186,
+ "generated_at": 1797383043,
  "et_date": "2026-12-15",
  "tally_line": "Rain Gauge all-time 31\u201364",
  "cities": [
@@ -35,10 +35,10 @@
    "side": "NO",
    "fair_pct": 9,
    "price_cents": 53,
-   "live_fair_pct": 44,
-   "live_price_cents": 40,
+   "live_fair_pct": 40,
+   "live_price_cents": 35,
    "edge_cents": 38,
-   "live_edge_cents": 16,
+   "live_edge_cents": 25,
    "peak": "9 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec15-sdf"
   },
