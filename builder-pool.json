@@ -1,6 +1,6 @@
 {
- "generated_at": 1797380064,
- "generated_label": "Tuesday Dec 15 \u00b7 7:14 PM ET",
+ "generated_at": 1797381767,
+ "generated_label": "Tuesday Dec 15 \u00b7 7:42 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -10,33 +10,16 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 91,
    "hits": 24,
    "sample": 24,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.2,
+   "edge_points": 5.2,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "24-for-24 at the strike and 5-for-5 lately \u2014 even priced up to 90\u00a2 the math still clears by +6.2."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
-   "player": "James Harden",
-   "team": "CLE",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 90,
-   "hits": 23,
-   "sample": 23,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 6.0,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "23-for-23, 5-for-5 form \u2014 priced at 90\u00a2 and still clearing by +6.0."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
@@ -54,6 +37,23 @@
    "tip_label": "11:00 PM ET",
    "context": "clear",
    "note": "18-for-22 with 4-for-5 form \u2014 steady, not flashy, +6.2 at 73\u00a2."
+  },
+  {
+   "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
+   "player": "James Harden",
+   "team": "CLE",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 91,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 5.0,
+   "game": "SA @ CLE",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "23-for-23, 5-for-5 form \u2014 priced at 90\u00a2 and still clearing by +6.0."
   },
   {
    "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
