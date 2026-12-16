@@ -1,65 +1,65 @@
 {
- "generated_at": 1797390666,
+ "generated_at": 1797392061,
  "entries": [
   {
    "rank": 1,
    "title": "San Antonio vs Cleveland",
-   "money": 4590453.4194,
+   "money": 6378703.2128,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec15sascle"
   },
   {
    "rank": 2,
    "title": "North Texas vs Buffalo",
-   "money": 1868677.0884,
+   "money": 2654862.3758,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15untbuff"
   },
   {
    "rank": 3,
    "title": "Clemson vs South Carolina",
-   "money": 501471.64469999995,
+   "money": 592960.4206,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15clemscar"
   },
   {
    "rank": 4,
-   "title": "Drake vs Evansville",
-   "money": 457462.7354,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15drkeevan"
+   "title": "Washington vs Dallas",
+   "money": 305695.70369999995,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15wshdal"
   },
   {
    "rank": 5,
-   "title": "Tarleton St. vs Texas A&M",
-   "money": 351992.2797,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec15tarltxam"
-  },
-  {
-   "rank": 6,
    "title": "Toronto vs Minnesota",
-   "money": 236282.40610000002,
+   "money": 259669.9108,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tormin"
   },
   {
+   "rank": 6,
+   "title": "Lee vs Mueller",
+   "money": 196540.61139999997,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15leemue"
+  },
+  {
    "rank": 7,
-   "title": "Washington vs Dallas",
-   "money": 185606.9124,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15wshdal"
+   "title": "Ng vs Jani",
+   "money": 175057.54390000002,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15ngxjan"
   },
   {
    "rank": 8,
    "title": "Pacific vs New Mexico St.",
-   "money": 160504.027,
+   "money": 166308.0536,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15pacnmsu"
   },
   {
    "rank": 9,
-   "title": "Mushika vs McKenzie",
-   "money": 157514.60150000002,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15musmck"
+   "title": "Winnipeg vs St. Louis",
+   "money": 162093.517,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15wpgstl"
   },
   {
    "rank": 10,
-   "title": "Lee vs Mueller",
-   "money": 155289.42919999998,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15leemue"
+   "title": "Los Angeles vs Detroit",
+   "money": 152948.329,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15ladet"
   }
  ]
 }
