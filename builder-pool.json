@@ -1,6 +1,6 @@
 {
- "generated_at": 1797412318,
- "generated_label": "Wednesday Dec 16 \u00b7 4:11 AM ET",
+ "generated_at": 1797414377,
+ "generated_label": "Wednesday Dec 16 \u00b7 4:46 AM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -203,12 +203,12 @@
    "team": "PHX",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 79,
+   "ask_cents": 80,
    "hits": 21,
    "sample": 25,
    "hit_pct": 84.0,
    "last5": "5/5",
-   "edge_points": 2.5,
+   "edge_points": 1.5,
    "game": "PHX @ DET",
    "tip_label": "7:00 PM ET",
    "context": "clear",
