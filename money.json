@@ -1,65 +1,65 @@
 {
- "generated_at": 1797379425,
+ "generated_at": 1797381716,
  "entries": [
   {
    "rank": 1,
    "title": "Kennesaw St. vs Tulsa",
-   "money": 2085555.5701000001,
+   "money": 2420976.2907,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15kenntlsa"
   },
   {
    "rank": 2,
-   "title": "Siena vs Monmouth",
-   "money": 635209.8936,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15siemonm"
-  },
-  {
-   "rank": 3,
    "title": "West Indies vs Pakistan",
-   "money": 619793.9499,
+   "money": 786147.3324,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
   },
   {
-   "rank": 4,
-   "title": "North Alabama vs Morehead St.",
-   "money": 583263.9127999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15unamore"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "Stony Brook vs Ohio St.",
-   "money": 168037.35599999997,
+   "money": 223253.2404,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15stonosu"
   },
   {
+   "rank": 4,
+   "title": "New York R vs New Jersey",
+   "money": 193433.9154,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15nyrnj"
+  },
+  {
+   "rank": 5,
+   "title": "Tampa Bay vs Pittsburgh",
+   "money": 186021.8348,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tbpit"
+  },
+  {
    "rank": 6,
-   "title": "Spinelli Massagno vs BBC Lausanne",
-   "money": 72097.629,
-   "link": "https://kalshi.com/markets/kxchsblgame/kxchsblgame-26dec151330maslau"
+   "title": "Florida vs Boston",
+   "money": 114878.2136,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15flabos"
   },
   {
    "rank": 7,
-   "title": "CS Larranaga vs Club Union Atletica",
-   "money": 7677.971600000001,
-   "link": "https://kalshi.com/markets/kxlubgame/kxlubgame-26dec151715laruna"
+   "title": "Delaware vs Duquesne",
+   "money": 114480.9107,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15delduq"
   },
   {
    "rank": 8,
-   "title": "eSoccer: RC Lens (Adri) vs OL Lyonnes (Rose)",
-   "money": 6374.659799999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec151844adrirose"
+   "title": "Calgary vs Buffalo",
+   "money": 82924.48259999999,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15cgybuf"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Golden State Warriors (Barry) vs Brooklyn Nets (Melo)",
-   "money": 5412.289200000001,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec151848barrmelo"
+   "title": "Carolina vs Columbus",
+   "money": 81448.8488,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15carcbj"
   },
   {
    "rank": 10,
-   "title": "Navegantes de Magallanes vs Leones de Caracas",
-   "money": 3809.3229,
-   "link": "https://kalshi.com/markets/kxlvbpgame/kxlvbpgame-26dec151800magcar"
+   "title": "Spinelli Massagno vs BBC Lausanne",
+   "money": 68538.0592,
+   "link": "https://kalshi.com/markets/kxchsblgame/kxchsblgame-26dec151330maslau"
   }
  ]
 }
