@@ -1,6 +1,6 @@
 {
- "generated_at": 1797419480,
- "generated_label": "Wednesday Dec 16 \u00b7 6:11 AM ET",
+ "generated_at": 1797421439,
+ "generated_label": "Wednesday Dec 16 \u00b7 6:43 AM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -27,12 +27,12 @@
    "team": "LAC",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 72,
+   "ask_cents": 73,
    "hits": 22,
    "sample": 24,
    "hit_pct": 91.7,
    "last5": "5/5",
-   "edge_points": 16.5,
+   "edge_points": 15.5,
    "game": "LAC @ CHA",
    "tip_label": "7:00 PM ET",
    "context": "clear",
