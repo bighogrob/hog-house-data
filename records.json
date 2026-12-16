@@ -1,20 +1,20 @@
 {
- "generated_at": 1797399240,
- "generated_label": "Wed Dec 16 \u00b7 12:34 AM ET",
+ "generated_at": 1797401966,
+ "generated_label": "Wed Dec 16 \u00b7 1:19 AM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 13\u201311 \u00b7 Legs 43\u201315",
-   "pnl": "+5.06u"
+   "line": "Slips 14\u201311 \u00b7 Legs 45\u201315",
+   "pnl": "+6.08u"
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1113\u2013401 \u00b7 74%",
-   "pnl": "hypo \u221212.12u"
+   "line": "1114\u2013403 \u00b7 73%",
+   "pnl": "hypo \u221214.12u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
-   "line": "169\u2013517"
+   "line": "170\u2013517"
   },
   {
    "name": "\ud83d\udd12 LOCK Alerts",
@@ -155,6 +155,28 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-15",
+   "date": "2026-12-15",
+   "sport": "NBA",
+   "result": "HIT",
+   "legs": [
+    {
+     "player": "Julian Strawther",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 68,
+     "result": "W"
+    },
+    {
+     "player": "Christian Braun",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 73,
+     "result": "W"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-14-nfl",
    "date": "2026-12-14",
    "sport": "NFL",
@@ -281,28 +303,6 @@
      "market": "PRA",
      "line": 19.5,
      "price": 79,
-     "result": "W"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-10-2",
-   "date": "2026-12-10",
-   "sport": "NBA",
-   "result": "MISS",
-   "legs": [
-    {
-     "player": "Kris Dunn",
-     "market": "PRA",
-     "line": 9.5,
-     "price": 59,
-     "result": "L"
-    },
-    {
-     "player": "Derrick Jones Jr.",
-     "market": "PRA",
-     "line": 9.5,
-     "price": 74,
      "result": "W"
     }
    ]
