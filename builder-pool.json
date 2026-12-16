@@ -1,26 +1,9 @@
 {
- "generated_at": 1797381767,
- "generated_label": "Tuesday Dec 15 \u00b7 7:42 PM ET",
- "record_line": "Era 5 legs 43\u201315",
- "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
+ "generated_at": 1797383513,
+ "generated_label": "Tuesday Dec 15 · 8:11 PM ET",
+ "record_line": "Era 5 legs 43–15",
+ "nhl_record_line": "NHL points shelf · legs 2–0",
  "legs": [
-  {
-   "id": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 91,
-   "hits": 24,
-   "sample": 24,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.2,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "24-for-24 at the strike and 5-for-5 lately \u2014 even priced up to 90\u00a2 the math still clears by +6.2."
-  },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-1",
    "player": "Christian Braun",
@@ -36,24 +19,7 @@
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "clear",
-   "note": "18-for-22 with 4-for-5 form \u2014 steady, not flashy, +6.2 at 73\u00a2."
-  },
-  {
-   "id": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
-   "player": "James Harden",
-   "team": "CLE",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 91,
-   "hits": 23,
-   "sample": 23,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.0,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "23-for-23, 5-for-5 form \u2014 priced at 90\u00a2 and still clearing by +6.0."
+   "note": "18-for-22 with 4-for-5 form — steady, not flashy, +6.2 at 73¢."
   },
   {
    "id": "KXNHLPTS-26DEC15CARCBJ-CARJBLAKE53-1",
@@ -69,9 +35,9 @@
    "edge_points": 21.4,
    "game": "CAR @ CBJ",
    "tip": "7:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
+   "context": "caution — goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Blake has a point in 27 of 32 and all of his last five, with a +21.4 edge at 61 cents \u2014 goalie unconfirmed, but the form is loud."
+   "note": "Blake has a point in 27 of 32 and all of his last five, with the fat +21.4 edge doing the talking while the goalie stays unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC15LADET-LAAPANARIN10-1",
@@ -87,9 +53,9 @@
    "edge_points": 6.4,
    "game": "LA @ DET",
    "tip": "7:30 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
+   "context": "caution — goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Panarin is 19 of 26 with a point in five straight, carrying a +6.4 edge at 65 cents \u2014 goalie unconfirmed."
+   "note": "Panarin is perfect in his last five with a point in 19 of 26, carrying a +6.4 edge and a goalie still unconfirmed."
   }
  ],
  "bench": [
@@ -109,7 +75,7 @@
    "tip_label": "11:00 PM ET",
    "context": "clear",
    "bench": true,
-   "note": "6-for-7 from deep on the thin sample \u2014 missed the big board on edge alone, +3.8 is next in line."
+   "note": "6-for-7 from deep on the thin sample — missed the big board on edge alone, +3.8 is next in line."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENCJOHNSON23-1",
@@ -127,11 +93,11 @@
    "tip_label": "11:00 PM ET",
    "context": "caution: minutes trending down (last-3 20.7 vs season 28.3)",
    "bench": true,
-   "note": "18-for-20 from three, 5-for-5 lately \u2014 but his minutes are sliding, so he rides the bench with a caution tag."
+   "note": "18-for-20 from three, 5-for-5 lately — but his minutes are sliding, so he rides the bench with a caution tag."
   },
   {
    "id": "KXNBA3PT-26DEC15DENPOR-DENNJOKIC15-1",
-   "player": "Nikola Joki\u0107",
+   "player": "Nikola Jokić",
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
@@ -145,7 +111,7 @@
    "tip_label": "11:00 PM ET",
    "context": "clear",
    "bench": true,
-   "note": "19-for-23 from deep \u2014 the big man clears the number, the +1.0 edge is why he's holding a clipboard."
+   "note": "19-for-23 from deep — the big man clears the number, the +1.0 edge is why he's holding a clipboard."
   },
   {
    "id": "KXNBAPRA-26DEC15DENPOR-DENAGORDON32-10",
@@ -163,7 +129,7 @@
    "tip_label": "11:00 PM ET",
    "context": "clear",
    "bench": true,
-   "note": "20-for-22 at 10+ PRA \u2014 steady as they come; at 87\u00a2 the edge is a coin flip, +0.5."
+   "note": "20-for-22 at 10+ PRA — steady as they come; at 87¢ the edge is a coin flip, +0.5."
   }
  ]
 }
