@@ -1,29 +1,47 @@
 {
- "generated_at": 1797462175,
+ "generated_at": 1797462963,
  "entries": [
   {
    "rank": 1,
-   "title": "eBasketball: Dallas Mavericks (Dirk) vs Denver Nuggets (Jalen)",
-   "money": 11296.4781,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec161752dirkjale"
+   "title": "Turma do Pagode vs. DENDELE CS",
+   "money": 13709.482300000001,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161700tdpden"
   },
   {
    "rank": 2,
-   "title": "eBasketball: Indiana Pacers (Tim) vs New Orleans Pelicans (Conor)",
-   "money": 10957.5144,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec161752timcono"
+   "title": "SemperFi Esports vs. ABT Esports",
+   "money": 7124.9805,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161600sfeabt"
   },
   {
    "rank": 3,
-   "title": "Haze vs. jouluposti2005: Map 2 Winner",
-   "money": 5009.8116,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec161645hazjou-2"
+   "title": "FC Famalicao Esports vs. Rebels Gaming",
+   "money": 5050.6312,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161600fcfrbls"
   },
   {
    "rank": 4,
-   "title": "Turma do Pagode vs. DENDELE CS: Map 2 Winner",
-   "money": 1631.0834000000002,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec161700tdpden-2"
+   "title": "Tigres de Aragua vs Aguilas del Zulia",
+   "money": 3943.102,
+   "link": "https://kalshi.com/markets/kxlvbpgame/kxlvbpgame-26dec161800arazul"
+  },
+  {
+   "rank": 5,
+   "title": "Haze vs. jouluposti2005",
+   "money": 3400.8818,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161645hazjou"
+  },
+  {
+   "rank": 6,
+   "title": "Cardenales de Lara vs Caribes de Anzoategui",
+   "money": 1042.5684999999999,
+   "link": "https://kalshi.com/markets/kxlvbpgame/kxlvbpgame-26dec161800laranz"
+  },
+  {
+   "rank": 7,
+   "title": "Leones del Escogido vs Gigantes del Cibao: Spread",
+   "money": 47.088,
+   "link": "https://kalshi.com/markets/kxlidomspread/kxlidomspread-26dec161800escgig"
   }
  ]
 }
