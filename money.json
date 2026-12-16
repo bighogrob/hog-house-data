@@ -1,65 +1,65 @@
 {
- "generated_at": 1797457175,
+ "generated_at": 1797458609,
  "entries": [
   {
    "rank": 1,
    "title": "Johnny Speeds vs. EYEBALLERS",
-   "money": 58087.3811,
+   "money": 86771.3028,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161400jseye"
   },
   {
    "rank": 2,
-   "title": "CB 1939 Canarias vs Maxima Roma",
-   "money": 34918.6696,
-   "link": "https://kalshi.com/markets/kxeurocupgame/kxeurocupgame-26dec161430canmax"
-  },
-  {
-   "rank": 3,
    "title": "PURE vs. Inner Circle Esports",
-   "money": 26039.2648,
+   "money": 33610.308000000005,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161400pureice"
   },
   {
-   "rank": 4,
-   "title": "FC Barcelona vs Baskonia Vitoria-Gasteiz: Spread",
-   "money": 24516.716700000008,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec161430fcbbvg"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "Leones vs. 9z Team",
-   "money": 22039.2213,
+   "money": 28035.432399999998,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec161500leo9z"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "Sokerorg vs. Team Nemesis",
-   "money": 10381.069,
+   "money": 24503.536,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161300skrnem"
   },
   {
-   "rank": 7,
-   "title": "FC Barcelona vs Baskonia Vitoria-Gasteiz: Total Points",
-   "money": 9893.998399999997,
-   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec161430fcbbvg"
-  },
-  {
-   "rank": 8,
-   "title": "Zero Tenacity vs. casinOK",
-   "money": 8770.2573,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec161150z10cok"
-  },
-  {
-   "rank": 9,
+   "rank": 5,
    "title": "SPARX vs. ryba67",
-   "money": 8552.2772,
+   "money": 13209.773,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161330spar67"
   },
   {
-   "rank": 10,
+   "rank": 6,
    "title": "9INE vs. BBL",
-   "money": 8248.3886,
+   "money": 9346.1215,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec1614009inebbl"
+  },
+  {
+   "rank": 7,
+   "title": "Lions de Geneve vs Benfica Lisboa",
+   "money": 8674.331,
+   "link": "https://kalshi.com/markets/kxfibaecupgame/kxfibaecupgame-26dec161500lgebli"
+  },
+  {
+   "rank": 8,
+   "title": "ABT Esports vs. Rebels Gaming",
+   "money": 6714.010200000001,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161330abtrbls"
+  },
+  {
+   "rank": 9,
+   "title": "9INE vs. BBL: Map 2 Winner",
+   "money": 6297.935400000001,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec1614009inebbl-2"
+  },
+  {
+   "rank": 10,
+   "title": "SemperFi Esports vs. BIG Academy",
+   "money": 2972.7837,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161445sfebiga"
   }
  ]
 }
