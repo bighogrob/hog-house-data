@@ -1,65 +1,65 @@
 {
- "generated_at": 1797393429,
+ "generated_at": 1797394929,
  "entries": [
   {
    "rank": 1,
-   "title": "San Antonio vs Cleveland",
-   "money": 7953285.926999999,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec15sascle"
-  },
-  {
-   "rank": 2,
    "title": "North Texas vs Buffalo",
-   "money": 3483997.6458,
+   "money": 3413112.7166000004,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15untbuff"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Clemson vs South Carolina",
-   "money": 796240.0829,
+   "money": 1226728.4593,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15clemscar"
   },
   {
+   "rank": 3,
+   "title": "Ng vs Jani",
+   "money": 519426.47239999997,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15ngxjan"
+  },
+  {
    "rank": 4,
-   "title": "Toronto vs Minnesota",
-   "money": 662860.0224,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tormin"
+   "title": "Pacific vs New Mexico St.",
+   "money": 488670.428,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15pacnmsu"
   },
   {
    "rank": 5,
    "title": "Washington vs Dallas",
-   "money": 326904.7286,
+   "money": 388844.0792,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15wshdal"
   },
   {
    "rank": 6,
-   "title": "Pacific vs New Mexico St.",
-   "money": 302315.0427,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15pacnmsu"
+   "title": "New York I vs Utah",
+   "money": 175057.9948,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15nyiuta"
   },
   {
    "rank": 7,
-   "title": "Ng vs Jani",
-   "money": 267464.3301,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15ngxjan"
+   "title": "Wensley vs Arcon",
+   "money": 106447.294,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15wenarc"
   },
   {
    "rank": 8,
-   "title": "Winnipeg vs St. Louis",
-   "money": 258718.0673,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15wpgstl"
+   "title": "Austin Peay vs Seattle",
+   "money": 77791.2297,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15peaysea"
   },
   {
    "rank": 9,
-   "title": "Sam Houston vs Omaha",
-   "money": 207527.9751,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15shsuneom"
+   "title": "Werner vs Bradshaw",
+   "money": 77273.3915,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15werbra"
   },
   {
    "rank": 10,
-   "title": "Seattle vs Nashville",
-   "money": 173090.95799999998,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15seansh"
+   "title": "Trotter vs Demin",
+   "money": 75218.8873,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15trodem"
   }
  ]
 }
