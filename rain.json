@@ -1,5 +1,5 @@
 {
- "generated_at": 1797409224,
+ "generated_at": 1797410958,
  "et_date": "2026-12-16",
  "tally_line": "Rain Gauge all-time 31\u201369",
  "cities": [
@@ -23,11 +23,24 @@
    "fair_pct": 32,
    "price_cents": 55,
    "live_fair_pct": 42,
-   "live_price_cents": 47,
+   "live_price_cents": 41,
    "edge_cents": 12,
-   "live_edge_cents": 11,
+   "live_edge_cents": 17,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-phil"
+  },
+  {
+   "code": "SDF",
+   "city": "Louisville",
+   "side": "NO",
+   "fair_pct": 5,
+   "price_cents": 82,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 13,
+   "live_edge_cents": null,
+   "peak": "3 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-sdf"
   },
   {
    "code": "STL",
@@ -35,10 +48,10 @@
    "side": "YES",
    "fair_pct": 17,
    "price_cents": 6,
-   "live_fair_pct": null,
-   "live_price_cents": null,
+   "live_fair_pct": 17,
+   "live_price_cents": 6,
    "edge_cents": 11,
-   "live_edge_cents": null,
+   "live_edge_cents": 11,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-stl"
   }
