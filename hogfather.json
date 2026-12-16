@@ -1,22 +1,8 @@
 {
- "generated_at": 1797396539,
- "et_date": "2026-12-15",
+ "generated_at": 1797397449,
+ "et_date": "2026-12-16",
  "pick_record": "14\u20132",
  "lean_record": "8\u20131",
- "pick": {
-  "headline": "Carolina Hurricanes moneyline at Columbus Blue Jackets",
-  "price_text": "DraftKings ML -265",
-  "status": "pending",
-  "result_note": "",
-  "note": "Carolina is 25-4-3 \u2014 the best damn team in hockey, and it isn't close.",
-  "et_date": "2026-12-15"
- },
- "lean": {
-  "headline": "San Antonio Spurs moneyline at Cleveland Cavaliers",
-  "price_text": "65\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "San Antonio is 21-5 and the books hang them -4.5 on the road \u2014 Cleveland is 10-15 and leaking.",
-  "et_date": "2026-12-15"
- }
+ "pick": null,
+ "lean": null
 }
