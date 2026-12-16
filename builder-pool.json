@@ -1,6 +1,6 @@
 {
- "generated_at": 1797417918,
- "generated_label": "Wednesday Dec 16 \u00b7 5:44 AM ET",
+ "generated_at": 1797419480,
+ "generated_label": "Wednesday Dec 16 \u00b7 6:11 AM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -126,24 +126,6 @@
  ],
  "bench": [
   {
-   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "PASS 175+",
-   "ask_cents": 89,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 3.9,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "12 of 12 over 175 passing yards, but the price eats most of the edge.",
-   "bench": true
-  },
-  {
    "id": "KXNBA3PT-26DEC16MIAMEM-MEMCSPENCER24-1",
    "player": "Cam Spencer",
    "team": "MEM",
@@ -159,6 +141,24 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "26 of 27 with a made three, but 90 cents eats the edge down to bench size.",
+   "bench": true
+  },
+  {
+   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "PASS 175+",
+   "ask_cents": 90,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 2.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "12 of 12 over 175 passing yards, but the price eats most of the edge.",
    "bench": true
   },
   {
