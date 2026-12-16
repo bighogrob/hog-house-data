@@ -1,64 +1,64 @@
 {
- "generated_at": 1797415169,
+ "generated_at": 1797416721,
  "entries": [
   {
    "rank": 1,
-   "title": "Vosloo vs Kujovic",
-   "money": 291968.2682,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16voskuj"
-  },
-  {
-   "rank": 2,
-   "title": "India vs Sri Lanka",
-   "money": 269538.0298,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec160330sriind"
-  },
-  {
-   "rank": 3,
    "title": "Sydney Thunder vs Adelaide Strikers",
-   "money": 261022.11459999997,
+   "money": 445512.30720000004,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec160315adsst"
   },
   {
+   "rank": 2,
+   "title": "Vosloo vs Kujovic",
+   "money": 335453.0148,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16voskuj"
+  },
+  {
+   "rank": 3,
+   "title": "India vs Sri Lanka",
+   "money": 283766.86,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec160330sriind"
+  },
+  {
    "rank": 4,
-   "title": "Rossi vs Ghibaudo",
-   "money": 209131.46740000002,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16rosghi"
-  },
-  {
-   "rank": 5,
-   "title": "Karnataka vs Bengal",
-   "money": 85457.17050000001,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152215bengkntka"
-  },
-  {
-   "rank": 6,
    "title": "Shah vs Manuel",
-   "money": 75853.8607,
+   "money": 144461.3013,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16shaman"
   },
   {
+   "rank": 5,
+   "title": "Wensley vs Arcon",
+   "money": 127370.1268,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15wenarc"
+  },
+  {
+   "rank": 6,
+   "title": "Rossi vs Ghibaudo",
+   "money": 116035.2457,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16rosghi"
+  },
+  {
    "rank": 7,
-   "title": "Persija vs Madura United",
-   "money": 50996.2672,
-   "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec16pejmau"
+   "title": "Werner vs Bradshaw",
+   "money": 90845.7194,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15werbra"
   },
   {
    "rank": 8,
-   "title": "South Africa vs India",
-   "money": 42862.6258,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec160300indrsa"
+   "title": "Karnataka vs Bengal",
+   "money": 90311.78400000001,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152215bengkntka"
   },
   {
    "rank": 9,
-   "title": "Uttar Pradesh vs Kerala",
-   "money": 42606.727999999996,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec152230kerup"
+   "title": "Persija vs Madura United",
+   "money": 76202.68980000001,
+   "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec16pejmau"
   },
   {
    "rank": 10,
    "title": "Martin Manzano vs Colombo",
-   "money": 40575.7126,
+   "money": 64961.4258,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16marcol"
   }
  ]
