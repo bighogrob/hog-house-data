@@ -1,6 +1,6 @@
 {
- "generated_at": 1797435789,
- "generated_label": "Wednesday Dec 16 \u00b7 11:03 AM ET",
+ "generated_at": 1797437738,
+ "generated_label": "Wednesday Dec 16 \u00b7 11:15 AM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -10,12 +10,12 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 71,
+   "ask_cents": 72,
    "hits": 24,
    "sample": 25,
    "hit_pct": 96.0,
    "last5": "4/5",
-   "edge_points": 21.6,
+   "edge_points": 20.6,
    "game": "MIA @ MEM",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -90,23 +90,6 @@
    "note": "23 of 25 with a made three \u2014 the same man, a second way to cash him."
   },
   {
-   "id": "KXNBAPRA-26DEC16LACCHA-CHAGALLEN8-15",
-   "player": "Grayson Allen",
-   "team": "CHA",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 75,
-   "hits": 17,
-   "sample": 20,
-   "hit_pct": 85.0,
-   "last5": "5/5",
-   "edge_points": 6.8,
-   "game": "LAC @ CHA",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "17 of 20 over 15 PRA with a season average of 20.4 \u2014 room to spare at this number."
-  },
-  {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
    "player": "Christian McCaffrey",
    "team": "SF",
@@ -122,6 +105,23 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "13 of 13 over 10 receiving yards this season, 5 of 5 in his last five \u2014 the cleanest receiving floor on the board."
+  },
+  {
+   "id": "KXNBAPRA-26DEC16LACCHA-CHAGALLEN8-15",
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "sport": "NBA",
+   "market": "PRA 15+",
+   "ask_cents": 76,
+   "hits": 17,
+   "sample": 20,
+   "hit_pct": 85.0,
+   "last5": "5/5",
+   "edge_points": 5.8,
+   "game": "LAC @ CHA",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "17 of 20 over 15 PRA with a season average of 20.4 \u2014 room to spare at this number."
   }
  ],
  "bench": [
