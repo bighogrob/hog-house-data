@@ -1,8 +1,21 @@
 {
- "generated_at": 1797420840,
+ "generated_at": 1797423549,
  "et_date": "2026-12-16",
  "tally_line": "Rain Gauge all-time 31\u201369",
  "cities": [
+  {
+   "code": "MIA",
+   "city": "Miami",
+   "side": "NO",
+   "fair_pct": 20,
+   "price_cents": 42,
+   "live_fair_pct": 13,
+   "live_price_cents": 47,
+   "edge_cents": 38,
+   "live_edge_cents": 40,
+   "peak": "6 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-mia"
+  },
   {
    "code": "LEX",
    "city": "Lexington",
@@ -23,24 +36,11 @@
    "fair_pct": 32,
    "price_cents": 55,
    "live_fair_pct": 38,
-   "live_price_cents": 34,
+   "live_price_cents": 35,
    "edge_cents": 12,
    "live_edge_cents": 28,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-phil"
-  },
-  {
-   "code": "STL",
-   "city": "St. Louis",
-   "side": "YES",
-   "fair_pct": 17,
-   "price_cents": 6,
-   "live_fair_pct": 17,
-   "live_price_cents": 8,
-   "edge_cents": 11,
-   "live_edge_cents": 9,
-   "peak": "11 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-stl"
   },
   {
    "code": "SDF",
@@ -49,11 +49,24 @@
    "fair_pct": 5,
    "price_cents": 82,
    "live_fair_pct": 0,
-   "live_price_cents": 97,
+   "live_price_cents": 98,
    "edge_cents": 13,
    "live_edge_cents": 2,
    "peak": "3 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-sdf"
+  },
+  {
+   "code": "STL",
+   "city": "St. Louis",
+   "side": "YES",
+   "fair_pct": 17,
+   "price_cents": 6,
+   "live_fair_pct": 14,
+   "live_price_cents": 16,
+   "edge_cents": 11,
+   "live_edge_cents": -2,
+   "peak": "11 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-stl"
   }
  ]
 }
