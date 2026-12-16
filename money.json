@@ -1,65 +1,65 @@
 {
- "generated_at": 1797400618,
+ "generated_at": 1797403556,
  "entries": [
   {
    "rank": 1,
-   "title": "North Texas vs Buffalo",
-   "money": 8126023.3921,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15untbuff"
-  },
-  {
-   "rank": 2,
    "title": "Denver vs Portland",
-   "money": 4499250.2669,
+   "money": 7622608.6668,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec15denpor"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Boogaard vs Castelnuovo",
-   "money": 360378.0464,
+   "money": 895473.6301,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec15boocas"
   },
   {
-   "rank": 4,
-   "title": "Wensley vs Arcon",
-   "money": 117195.93300000002,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15wenarc"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "Deng vs Arifullina",
-   "money": 91257.31090000001,
+   "money": 379486.63639999996,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15denari"
   },
   {
+   "rank": 4,
+   "title": "Bahrain vs Maldives",
+   "money": 169196.13040000002,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec152230mdvbah"
+  },
+  {
+   "rank": 5,
+   "title": "Wensley vs Arcon",
+   "money": 117617.64240000001,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15wenarc"
+  },
+  {
    "rank": 6,
-   "title": "Karthik vs Oh",
-   "money": 89424.699,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15karohx"
-  },
-  {
-   "rank": 7,
-   "title": "Car vs Funk",
-   "money": 88561.4931,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15carfun"
-  },
-  {
-   "rank": 8,
    "title": "Werner vs Bradshaw",
-   "money": 82708.0472,
+   "money": 82418.23640000001,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15werbra"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "title": "Hoedt vs Meshcheryakova",
+   "money": 75938.99279999999,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec15hoemes"
+  },
+  {
+   "rank": 8,
    "title": "South Australia Women vs Western Australia Women",
-   "money": 54376.9317,
+   "money": 69916.40939999999,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151900wawsoawm"
   },
   {
+   "rank": 9,
+   "title": "Visaya vs Satara",
+   "money": 30444.899500000003,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec15vissat"
+  },
+  {
    "rank": 10,
-   "title": "Bahrain vs Maldives",
-   "money": 42372.66900000001,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec152230mdvbah"
+   "title": "Denver vs Portland: 4th Quarter Winner",
+   "money": 24351.730000000003,
+   "link": "https://kalshi.com/markets/kxnba4q/kxnba4q-26dec15denpor"
   }
  ]
 }
