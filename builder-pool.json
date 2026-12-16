@@ -1,6 +1,6 @@
 {
- "generated_at": 1797378189,
- "generated_label": "Tuesday Dec 15 \u00b7 6:43 PM ET",
+ "generated_at": 1797380064,
+ "generated_label": "Tuesday Dec 15 \u00b7 7:14 PM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 2\u20130",
  "legs": [
@@ -10,12 +10,12 @@
    "team": "CLE",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 90,
+   "ask_cents": 89,
    "hits": 24,
    "sample": 24,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 6.2,
+   "edge_points": 7.2,
    "game": "SA @ CLE",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -117,12 +117,12 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 84,
+   "ask_cents": 85,
    "hits": 18,
    "sample": 20,
    "hit_pct": 90.0,
    "last5": "5/5",
-   "edge_points": 2.4,
+   "edge_points": 1.4,
    "game": "DEN @ POR",
    "tip_label": "11:00 PM ET",
    "context": "caution: minutes trending down (last-3 20.7 vs season 28.3)",
@@ -164,24 +164,6 @@
    "context": "clear",
    "bench": true,
    "note": "20-for-22 at 10+ PRA \u2014 steady as they come; at 87\u00a2 the edge is a coin flip, +0.5."
-  },
-  {
-   "id": "KXNBAPRA-26DEC15SASCLE-SASDHARPER2-20",
-   "player": "Dylan Harper",
-   "team": "SA",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 87,
-   "hits": 19,
-   "sample": 21,
-   "hit_pct": 90.5,
-   "last5": "5/5",
-   "edge_points": 0.0,
-   "game": "SA @ CLE",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "bench": true,
-   "note": "19-for-21 and perfect in his last five \u2014 +3.0 edge, first reserve if the target needs a push."
   }
  ]
 }
