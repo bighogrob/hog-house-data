@@ -1,8 +1,21 @@
 {
- "generated_at": 1797431661,
+ "generated_at": 1797434365,
  "et_date": "2026-12-16",
  "tally_line": "Rain Gauge all-time 31\u201369",
  "cities": [
+  {
+   "code": "MIA",
+   "city": "Miami",
+   "side": "NO",
+   "fair_pct": 13,
+   "price_cents": 38,
+   "live_fair_pct": 10,
+   "live_price_cents": 37,
+   "edge_cents": 49,
+   "live_edge_cents": 52,
+   "peak": "10 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-mia"
+  },
   {
    "code": "LEX",
    "city": "Lexington",
@@ -15,19 +28,6 @@
    "live_edge_cents": null,
    "peak": "",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-lex"
-  },
-  {
-   "code": "MIA",
-   "city": "Miami",
-   "side": "NO",
-   "fair_pct": 13,
-   "price_cents": 38,
-   "live_fair_pct": 11,
-   "live_price_cents": 59,
-   "edge_cents": 49,
-   "live_edge_cents": 30,
-   "peak": "10 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-mia"
   },
   {
    "code": "PHIL",
@@ -49,9 +49,9 @@
    "fair_pct": 17,
    "price_cents": 6,
    "live_fair_pct": 25,
-   "live_price_cents": 8,
+   "live_price_cents": 6,
    "edge_cents": 11,
-   "live_edge_cents": 17,
+   "live_edge_cents": 19,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-stl"
   },
