@@ -1,65 +1,65 @@
 {
- "generated_at": 1797444424,
+ "generated_at": 1797447932,
  "entries": [
   {
    "rank": 1,
-   "title": "Gulf Giants vs Abu Dhabi Knight Riders",
-   "money": 874543.5898,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec160930adkrgul"
-  },
-  {
-   "rank": 2,
-   "title": "Andrade Da Silva vs Ambrogi",
-   "money": 385177.9122,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16andamb"
-  },
-  {
-   "rank": 3,
-   "title": "Chepelev vs Fernandez",
-   "money": 346223.3853,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16chefer"
-  },
-  {
-   "rank": 4,
-   "title": "Popa vs Cirpanli",
-   "money": 318646.1349,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16popcir"
-  },
-  {
-   "rank": 5,
-   "title": "magic vs. Team Nemesis",
-   "money": 210793.5417,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec160900mgcnem"
-  },
-  {
-   "rank": 6,
    "title": "Appalachian St. vs Marshall",
-   "money": 191963.7352,
+   "money": 441768.2462,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec16appmrsh"
   },
   {
+   "rank": 2,
+   "title": "Popa vs Cirpanli",
+   "money": 340580.86069999996,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16popcir"
+  },
+  {
+   "rank": 3,
+   "title": "Davidov vs Mashtakov",
+   "money": 207687.9974,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16davmas"
+  },
+  {
+   "rank": 4,
+   "title": "Correa Beguerie vs de la Pena",
+   "money": 148977.052,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16cordel"
+  },
+  {
+   "rank": 5,
+   "title": "Northwestern vs Loyola Chicago: Spread",
+   "money": 141774.7722,
+   "link": "https://kalshi.com/markets/kxncaawbspread/kxncaawbspread-26dec16nwlchi"
+  },
+  {
+   "rank": 6,
+   "title": "Smith vs Bohrer Martins",
+   "money": 119448.08799999999,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16smiboh"
+  },
+  {
    "rank": 7,
-   "title": "PSG vs Mamelodi Sundowns: Regulation Time Moneyline",
-   "money": 168389.37639999998,
-   "link": "https://kalshi.com/markets/kxintercupgame/kxintercupgame-26dec16psgmam"
+   "title": "Olimpia Milano vs Besiktas JK",
+   "money": 100925.73929999999,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec161200olmbjk"
   },
   {
    "rank": 8,
-   "title": "Figl vs Angeloni",
-   "money": 118318.95649999999,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16figang"
+   "title": "Eigelsbach vs Pawlak",
+   "money": 73917.0312,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16eigpaw"
   },
   {
    "rank": 9,
-   "title": "PSG vs Mamelodi Sundowns",
-   "money": 104286.4922,
-   "link": "https://kalshi.com/markets/kxintercupadvance/kxintercupadvance-26dec16psgmam"
+   "title": "Girona vs Alaves",
+   "money": 63774.43260000001,
+   "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec16girala"
   },
   {
    "rank": 10,
-   "title": "Lizarazo vs Fernandez",
-   "money": 102191.018,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16lizfer"
+   "title": "Infinite vs. Monte",
+   "money": 58607.296,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec161030infmnte"
   }
  ]
 }
