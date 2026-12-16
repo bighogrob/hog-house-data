@@ -1,6 +1,6 @@
 {
- "generated_at": 1797416368,
- "generated_label": "Wed Dec 16 \u00b7 5:19 AM ET",
+ "generated_at": 1797417251,
+ "generated_label": "Wed Dec 16 \u00b7 5:34 AM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
@@ -9,8 +9,8 @@
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1127\u2013406 \u00b7 74%",
-   "pnl": "hypo \u221213.76u"
+   "line": "1128\u2013406 \u00b7 74%",
+   "pnl": "hypo \u221213.74u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -41,8 +41,8 @@
   },
   {
    "name": "Hog Hold",
-   "line": "11\u20139",
-   "pnl": "+4.60u"
+   "line": "11\u201310",
+   "pnl": "+3.60u"
   }
  ],
  "lock500": {
