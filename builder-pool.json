@@ -1,6 +1,6 @@
 {
- "generated_at": 1797459460,
- "generated_label": "Wednesday Dec 16 \u00b7 5:17 PM ET",
+ "generated_at": 1797461032,
+ "generated_label": "Wednesday Dec 16 \u00b7 5:43 PM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -78,12 +78,12 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 80,
+   "ask_cents": 81,
    "hits": 23,
    "sample": 25,
    "hit_pct": 92.0,
    "last5": "5/5",
-   "edge_points": 8.9,
+   "edge_points": 7.9,
    "game": "MIA @ MEM",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -144,24 +144,6 @@
  ],
  "bench": [
   {
-   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "PASS 175+",
-   "ask_cents": 89,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 3.9,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 89 cents leaves bench-size edge.",
-   "bench": true
-  },
-  {
    "id": "KXNBA3PT-26DEC16PHXDET-PHXMBRIDGES22-1",
    "player": "Miles Bridges",
    "team": "PHX",
@@ -177,6 +159,24 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "21 of 25 with a made three at 78 cents \u2014 honest bench filler.",
+   "bench": true
+  },
+  {
+   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "PASS 175+",
+   "ask_cents": 90,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 2.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 89 cents leaves bench-size edge.",
    "bench": true
   },
   {
