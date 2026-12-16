@@ -1,8 +1,81 @@
 {
- "generated_at": 1797397927,
- "generated_label": "Wednesday Dec 16 \u00b7 12:12 AM ET",
+ "generated_at": 1797399997,
+ "generated_label": "Wednesday Dec 16 \u00b7 12:46 AM ET",
  "record_line": "Era 5 legs 43\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
- "legs": [],
- "bench": []
+ "legs": [
+  {
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 87,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 6.3,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "13 of 13 over 10 receiving yards this season, 5 of 5 in his last five \u2014 the cleanest receiving floor on the board."
+  }
+ ],
+ "bench": [
+  {
+   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "PASS 175+",
+   "ask_cents": 89,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 3.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "12 of 12 over 175 passing yards, but the price eats most of the edge.",
+   "bench": true
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFKALLEN10-10",
+   "player": "Keenan Allen",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 83,
+   "hits": 12,
+   "sample": 13,
+   "hit_pct": 92.3,
+   "last5": "5/5",
+   "edge_points": 3.7,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "12 of 13 over 10 receiving yards with a thin edge at 83 cents.",
+   "bench": true
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 89,
+   "hits": 9,
+   "sample": 9,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "9 of 9 over 10 receiving yards, priced up at 89 cents so the edge is thin.",
+   "bench": true
+  }
+ ]
 }
