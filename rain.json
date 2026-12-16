@@ -1,5 +1,5 @@
 {
- "generated_at": 1797406441,
+ "generated_at": 1797409224,
  "et_date": "2026-12-16",
  "tally_line": "Rain Gauge all-time 31\u201369",
  "cities": [
@@ -22,12 +22,25 @@
    "side": "NO",
    "fair_pct": 32,
    "price_cents": 55,
-   "live_fair_pct": 32,
-   "live_price_cents": 56,
+   "live_fair_pct": 42,
+   "live_price_cents": 47,
    "edge_cents": 12,
-   "live_edge_cents": 12,
+   "live_edge_cents": 11,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-phil"
+  },
+  {
+   "code": "STL",
+   "city": "St. Louis",
+   "side": "YES",
+   "fair_pct": 17,
+   "price_cents": 6,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 11,
+   "live_edge_cents": null,
+   "peak": "11 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-stl"
   }
  ]
 }
