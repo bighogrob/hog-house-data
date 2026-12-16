@@ -1,6 +1,6 @@
 {
- "generated_at": 1797462525,
- "generated_label": "Wed Dec 16 \u00b7 6:08 PM ET",
+ "generated_at": 1797463161,
+ "generated_label": "Wed Dec 16 \u00b7 6:19 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
@@ -9,8 +9,8 @@
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1163\u2013421 \u00b7 73%",
-   "pnl": "hypo \u221216.52u"
+   "line": "1164\u2013421 \u00b7 73%",
+   "pnl": "hypo \u221216.17u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -48,9 +48,9 @@
  "lock500": {
   "stake": 500,
   "target": 50,
-  "count": 10,
-  "record": "8\u20132",
-  "running": -302.86,
+  "count": 11,
+  "record": "9\u20132",
+  "running": -213.22,
   "complete": false,
   "bets": [
    {
@@ -152,6 +152,16 @@
     "result": "W",
     "pnl": 76.5,
     "running": -302.86
+   },
+   {
+    "n": 11,
+    "date": "2026-12-17",
+    "time": "06:30",
+    "call": "UP",
+    "price": 84.0,
+    "result": "W",
+    "pnl": 89.64,
+    "running": -213.22
    }
   ]
  },
