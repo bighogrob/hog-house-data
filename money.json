@@ -1,65 +1,65 @@
 {
- "generated_at": 1797437175,
+ "generated_at": 1797438563,
  "entries": [
   {
    "rank": 1,
    "title": "India vs Sri Lanka",
-   "money": 1879158.9670000002,
+   "money": 2067187.7503,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec160330sriind"
   },
   {
    "rank": 2,
    "title": "Massard vs Tabacco",
-   "money": 445944.53530000005,
+   "money": 845077.9466,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16mastab"
   },
   {
    "rank": 3,
-   "title": "Popa vs Cirpanli",
-   "money": 315958.8935,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16popcir"
-  },
-  {
-   "rank": 4,
    "title": "Gulf Giants vs Abu Dhabi Knight Riders",
-   "money": 270794.10860000004,
+   "money": 506798.2474,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec160930adkrgul"
   },
   {
+   "rank": 4,
+   "title": "Popa vs Cirpanli",
+   "money": 319772.58259999997,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16popcir"
+  },
+  {
    "rank": 5,
-   "title": "Doig vs D'Agostino",
-   "money": 156630.9176,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16doidag"
+   "title": "Johnson vs Gatica",
+   "money": 190697.36700000003,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16johgat"
   },
   {
    "rank": 6,
-   "title": "Odisha vs SC Delhi",
-   "money": 139416.62219999998,
-   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec16odiscd"
+   "title": "Doig vs D'Agostino",
+   "money": 183678.06800000003,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16doidag"
   },
   {
    "rank": 7,
-   "title": "Johnson vs Gatica",
-   "money": 121098.88460000002,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16johgat"
+   "title": "Rodriguez vs Castro Zunino",
+   "money": 147782.7531,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16rodcas"
   },
   {
    "rank": 8,
    "title": "Maduzzi vs Rouvroy",
-   "money": 118908.8728,
+   "money": 142998.136,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16madrou"
   },
   {
    "rank": 9,
-   "title": "Rodriguez vs Castro Zunino",
-   "money": 113833.0115,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16rodcas"
+   "title": "Gay vs Torrealba",
+   "money": 134497.17090000003,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16gaytor"
   },
   {
    "rank": 10,
-   "title": "Gay vs Torrealba",
-   "money": 85529.33739999999,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16gaytor"
+   "title": "magic vs. Team Nemesis",
+   "money": 106029.10399999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec160900mgcnem"
   }
  ]
 }
