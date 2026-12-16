@@ -1,65 +1,65 @@
 {
- "generated_at": 1797383066,
+ "generated_at": 1797384393,
  "entries": [
   {
    "rank": 1,
-   "title": "West Indies vs Pakistan",
-   "money": 886044.8019,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
+   "title": "Kennesaw St. vs Tulsa",
+   "money": 3640631.8603999997,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15kenntlsa"
   },
   {
    "rank": 2,
    "title": "New York R vs New Jersey",
-   "money": 229128.3842,
+   "money": 238890.7595,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15nyrnj"
   },
   {
    "rank": 3,
-   "title": "Stony Brook vs Ohio St.",
-   "money": 219976.1456,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15stonosu"
-  },
-  {
-   "rank": 4,
-   "title": "UNC Greensboro vs Seton Hall",
-   "money": 175253.1825,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15uncghall"
-  },
-  {
-   "rank": 5,
-   "title": "Delaware vs Duquesne",
-   "money": 165546.7012,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15delduq"
-  },
-  {
-   "rank": 6,
-   "title": "Tampa Bay vs Pittsburgh",
-   "money": 162934.43570000003,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tbpit"
-  },
-  {
-   "rank": 7,
    "title": "Florida vs Boston",
-   "money": 152499.5333,
+   "money": 173600.9349,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15flabos"
   },
   {
-   "rank": 8,
-   "title": "UT Rio Grande Valley vs Dayton",
-   "money": 138064.0643,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15utrgvday"
+   "rank": 4,
+   "title": "Tampa Bay vs Pittsburgh",
+   "money": 133106.15399999998,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tbpit"
   },
   {
-   "rank": 9,
+   "rank": 5,
    "title": "Carolina vs Columbus",
-   "money": 112475.21220000001,
+   "money": 119190.15510000002,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15carcbj"
   },
   {
-   "rank": 10,
+   "rank": 6,
    "title": "Calgary vs Buffalo",
-   "money": 102960.29879999999,
+   "money": 104552.8952,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15cgybuf"
+  },
+  {
+   "rank": 7,
+   "title": "Los Angeles vs Detroit",
+   "money": 89712.2464,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15ladet"
+  },
+  {
+   "rank": 8,
+   "title": "Toronto vs Minnesota",
+   "money": 78715.7511,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tormin"
+  },
+  {
+   "rank": 9,
+   "title": "Winnipeg vs St. Louis",
+   "money": 63893.496,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15wpgstl"
+  },
+  {
+   "rank": 10,
+   "title": "Auscon Melbourne United vs Melbourne Pirates",
+   "money": 44790.0044,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec151730melpiramlbutd"
   }
  ]
 }
