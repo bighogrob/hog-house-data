@@ -1,65 +1,65 @@
 {
- "generated_at": 1797381716,
+ "generated_at": 1797383066,
  "entries": [
   {
    "rank": 1,
-   "title": "Kennesaw St. vs Tulsa",
-   "money": 2420976.2907,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec15kenntlsa"
+   "title": "West Indies vs Pakistan",
+   "money": 886044.8019,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
   },
   {
    "rank": 2,
-   "title": "West Indies vs Pakistan",
-   "money": 786147.3324,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec151300pakwin"
+   "title": "New York R vs New Jersey",
+   "money": 229128.3842,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15nyrnj"
   },
   {
    "rank": 3,
    "title": "Stony Brook vs Ohio St.",
-   "money": 223253.2404,
+   "money": 219976.1456,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15stonosu"
   },
   {
    "rank": 4,
-   "title": "New York R vs New Jersey",
-   "money": 193433.9154,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15nyrnj"
+   "title": "UNC Greensboro vs Seton Hall",
+   "money": 175253.1825,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15uncghall"
   },
   {
    "rank": 5,
-   "title": "Tampa Bay vs Pittsburgh",
-   "money": 186021.8348,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tbpit"
-  },
-  {
-   "rank": 6,
-   "title": "Florida vs Boston",
-   "money": 114878.2136,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15flabos"
-  },
-  {
-   "rank": 7,
    "title": "Delaware vs Duquesne",
-   "money": 114480.9107,
+   "money": 165546.7012,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15delduq"
   },
   {
+   "rank": 6,
+   "title": "Tampa Bay vs Pittsburgh",
+   "money": 162934.43570000003,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15tbpit"
+  },
+  {
+   "rank": 7,
+   "title": "Florida vs Boston",
+   "money": 152499.5333,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15flabos"
+  },
+  {
    "rank": 8,
-   "title": "Calgary vs Buffalo",
-   "money": 82924.48259999999,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15cgybuf"
+   "title": "UT Rio Grande Valley vs Dayton",
+   "money": 138064.0643,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec15utrgvday"
   },
   {
    "rank": 9,
    "title": "Carolina vs Columbus",
-   "money": 81448.8488,
+   "money": 112475.21220000001,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15carcbj"
   },
   {
    "rank": 10,
-   "title": "Spinelli Massagno vs BBC Lausanne",
-   "money": 68538.0592,
-   "link": "https://kalshi.com/markets/kxchsblgame/kxchsblgame-26dec151330maslau"
+   "title": "Calgary vs Buffalo",
+   "money": 102960.29879999999,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec15cgybuf"
   }
  ]
 }
