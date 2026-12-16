@@ -1,6 +1,6 @@
 {
- "generated_at": 1797448837,
- "generated_label": "Wednesday Dec 16 \u00b7 2:20 PM ET",
+ "generated_at": 1797450141,
+ "generated_label": "Wednesday Dec 16 \u00b7 2:40 PM ET",
  "record_line": "Era 5 legs 45\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -78,12 +78,12 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 81,
+   "ask_cents": 80,
    "hits": 23,
    "sample": 25,
    "hit_pct": 92.0,
    "last5": "5/5",
-   "edge_points": 7.9,
+   "edge_points": 8.9,
    "game": "MIA @ MEM",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -122,6 +122,24 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "13 of 13 over 10 receiving yards this season, 5 of 5 in his last five \u2014 the cleanest receiving floor on the board."
+  },
+  {
+   "id": "KXNHLPTS-26DEC16SJVGK-SJMCELEBRINI71-1",
+   "player": "Macklin Celebrini",
+   "team": "SJ",
+   "sport": "NHL",
+   "market": "1+ PTS",
+   "ask_cents": 68,
+   "hits": 26,
+   "sample": 35,
+   "hit_pct": 74.3,
+   "last5": "5/5",
+   "edge_points": 5.0,
+   "game": "SJ @ VGK",
+   "tip": "10:00 PM ET",
+   "context": "caution \u2014 goalie unconfirmed",
+   "shelf": "nhl",
+   "note": "Five straight games with a point and a 74.3% season clip at 68 cents \u2014 the kid is not cooling off, the price just has not caught up."
   }
  ],
  "bench": [
@@ -180,6 +198,24 @@
    "bench": true
   },
   {
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 89,
+   "hits": 9,
+   "sample": 9,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "9 of 9 over 10 receiving yards, but 90 cents leaves almost no edge \u2014 and he is Questionable.",
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC16PHXDET-DETDJENKINS24-1",
    "player": "Daniss Jenkins",
    "team": "DET",
@@ -213,24 +249,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "12 of 13 over 10 receiving yards \u2014 the edge is bench-thin at 84 cents.",
-   "bench": true
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
-   "player": "Deebo Samuel Sr.",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 90,
-   "hits": 9,
-   "sample": 9,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 0.9,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "9 of 9 over 10 receiving yards, but 90 cents leaves almost no edge \u2014 and he is Questionable.",
    "bench": true
   }
  ]
