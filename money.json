@@ -1,65 +1,65 @@
 {
- "generated_at": 1797450091,
+ "generated_at": 1797451469,
  "entries": [
   {
    "rank": 1,
-   "title": "Cox vs Dlimi",
-   "money": 876499.3879,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16coxdli"
-  },
-  {
-   "rank": 2,
-   "title": "Pigato vs Boulard",
-   "money": 444152.5088,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec16pigbou"
-  },
-  {
-   "rank": 3,
-   "title": "Brown vs Alvarez Valdes",
-   "money": 295230.8972,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec16broalva"
-  },
-  {
-   "rank": 4,
    "title": "Bocchi vs Alvarado Berrospi",
-   "money": 211482.79140000002,
+   "money": 511980.695,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16bocalv"
   },
   {
-   "rank": 5,
-   "title": "Herazo vs Efremova",
-   "money": 200522.4438,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16herefr"
-  },
-  {
-   "rank": 6,
-   "title": "Reus vs Real Sociedad",
-   "money": 178165.82309999998,
-   "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec16reurso"
-  },
-  {
-   "rank": 7,
+   "rank": 2,
    "title": "Reus vs Real Sociedad: Regulation Time Moneyline",
-   "money": 162262.53530000002,
+   "money": 288620.5977,
    "link": "https://kalshi.com/markets/kxcopadelreygame/kxcopadelreygame-26dec16reurso"
   },
   {
-   "rank": 8,
+   "rank": 3,
+   "title": "Al Masry vs El Mahallah",
+   "money": 237586.95560000004,
+   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec16masgha"
+  },
+  {
+   "rank": 4,
+   "title": "Enppi vs El Gaish",
+   "money": 214814.71229999998,
+   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec16enpgai"
+  },
+  {
+   "rank": 5,
+   "title": "Reus vs Real Sociedad",
+   "money": 207082.4057,
+   "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec16reurso"
+  },
+  {
+   "rank": 6,
    "title": "Castellon vs Albacete: Regulation Time Moneyline",
-   "money": 135914.8995,
+   "money": 165319.8302,
    "link": "https://kalshi.com/markets/kxcopadelreygame/kxcopadelreygame-26dec16casalb"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "title": "Castellon vs Albacete",
+   "money": 154818.34279999998,
+   "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec16casalb"
+  },
+  {
+   "rank": 8,
    "title": "Girona vs Alaves",
-   "money": 131390.4587,
+   "money": 133643.73709999997,
    "link": "https://kalshi.com/markets/kxcopadelreyadvance/kxcopadelreyadvance-26dec16girala"
   },
   {
+   "rank": 9,
+   "title": "Burgic vs Zantedeschi",
+   "money": 118431.0318,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16burzan"
+  },
+  {
    "rank": 10,
-   "title": "Al Masry vs El Mahallah",
-   "money": 114958.9352,
-   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec16masgha"
+   "title": "Echazu vs Kapasi",
+   "money": 106316.26759999999,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16echkap"
   }
  ]
 }
