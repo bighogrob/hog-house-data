@@ -1,6 +1,33 @@
 {
- "generated_at": 1797489240,
+ "generated_at": 1797490142,
  "et_date": "2026-12-17",
  "tally_line": "Rain Gauge all-time 32\u201369",
- "cities": []
+ "cities": [
+  {
+   "code": "ORL",
+   "city": "Orlando",
+   "side": "NO",
+   "fair_pct": 17,
+   "price_cents": 56,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 27,
+   "live_edge_cents": null,
+   "peak": "1 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-orl"
+  },
+  {
+   "code": "IND",
+   "city": "Indianapolis",
+   "side": "NO",
+   "fair_pct": 32,
+   "price_cents": 54,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 14,
+   "live_edge_cents": null,
+   "peak": "3 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-ind"
+  }
+ ]
 }
