@@ -1,45 +1,8 @@
 {
- "generated_at": 1797500519,
- "generated_label": "Thursday Dec 17 \u00b7 8:41 PM ET",
+ "generated_at": 1797502353,
+ "generated_label": "Thursday Dec 17 \u00b7 9:09 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [],
- "bench": [
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
-   "player": "Aaron Wiggins",
-   "team": "ATL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 92,
-   "hits": 25,
-   "sample": 25,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 4.3,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "25 of 25 with a made three this season, 5 of 5 in his last five \u2014 the 91 to 92 cent rise cut his edge to +4.3, bench band.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
-   "player": "Nikola Joki\u0107",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 77,
-   "hits": 20,
-   "sample": 24,
-   "hit_pct": 83.3,
-   "last5": "4/5",
-   "edge_points": 3.8,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "20 of 24 with a made three this season, 4 of 5 in his last five \u2014 the rise to 77 cents cut his edge to +3.8, bench band.",
-   "bench": true
-  }
- ]
+ "bench": []
 }
