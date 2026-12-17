@@ -1,9 +1,26 @@
 {
- "generated_at": 1797529303,
- "generated_label": "Thursday Dec 17 \u00b7 12:41 PM ET",
+ "generated_at": 1797531288,
+ "generated_label": "Thursday Dec 17 \u00b7 1:10 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
+  {
+   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 75,
+   "hits": 20,
+   "sample": 24,
+   "hit_pct": 83.3,
+   "last5": "4/5",
+   "edge_points": 5.8,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "Jokic has cashed a triple in 20 of 24 \u2014 back through the gate at 75 cents."
+  },
   {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
    "player": "Christian McCaffrey",
@@ -45,17 +62,17 @@
    "team": "EDM",
    "sport": "NHL",
    "market": "1+ PTS",
-   "ask_cents": 74,
+   "ask_cents": 76,
    "hits": 35,
    "sample": 36,
    "hit_pct": 97.2,
    "last5": "5/5",
-   "edge_points": 20.7,
+   "edge_points": 18.7,
    "game": "DAL @ EDM",
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Connor McDavid has a point in 35 of 36 and 5/5 of his last five \u2014 at 74 cents the edge is real, even with the goalie unconfirmed."
+   "note": "Connor McDavid has a point in 35 of 36 and 5/5 of his last five \u2014 at 76 cents the edge is real, even with the goalie unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMLDRAISAITL29-1",
@@ -81,38 +98,20 @@
    "team": "DAL",
    "sport": "NHL",
    "market": "1+ PTS",
-   "ask_cents": 65,
+   "ask_cents": 66,
    "hits": 25,
    "sample": 32,
    "hit_pct": 78.1,
    "last5": "5/5",
-   "edge_points": 11.5,
+   "edge_points": 10.5,
    "game": "DAL @ EDM",
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Mikko Rantanen has a point in 25 of 32 and 5/5 of his last five \u2014 at 65 cents the edge is real, even with the goalie unconfirmed."
+   "note": "Mikko Rantanen has a point in 25 of 32 and 5/5 of his last five \u2014 at 66 cents the edge is real, even with the goalie unconfirmed."
   }
  ],
  "bench": [
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 76,
-   "hits": 20,
-   "sample": 24,
-   "hit_pct": 83.3,
-   "last5": "4/5",
-   "edge_points": 4.8,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "Jokic has cashed a triple in 20 of 24 \u2014 bench at 76 cents after the rise.",
-   "bench": true
-  },
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
    "player": "Aaron Wiggins",
@@ -182,7 +181,7 @@
    "game": "SF @ LAC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Deebo is 9-for-9 at 10 receiving yards; at 88 cents only bench meat is left on the bone.",
+   "note": "Deebo is 9-for-9 at 10 receiving yards \u2014 bench at 87 cents.",
    "bench": true
   },
   {
@@ -201,6 +200,24 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "Morant is 10-for-11 on a triple a night \u2014 bench at 81 cents.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC17ATLDEN-DENCJOHNSON23-1",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 85,
+   "hits": 19,
+   "sample": 21,
+   "hit_pct": 90.5,
+   "last5": "5/5",
+   "edge_points": 2.0,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "Johnson has hit a triple in 19 of 21 \u2014 bench at 85 cents.",
    "bench": true
   }
  ]
