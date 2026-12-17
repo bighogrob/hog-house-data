@@ -1,65 +1,65 @@
 {
- "generated_at": 1797505202,
+ "generated_at": 1797506311,
  "entries": [
   {
    "rank": 1,
    "title": "Hobart Hurricanes vs Brisbane Heat",
-   "money": 383621.6951,
+   "money": 458269.7522,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170315bhhhu"
   },
   {
    "rank": 2,
-   "title": "Shaikh vs Boussaffir",
-   "money": 220804.8864,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17shabou"
-  },
-  {
-   "rank": 3,
    "title": "Livet Novkirichka vs Picard",
-   "money": 120911.12319999999,
+   "money": 242001.5382,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17livpic"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Pop vs Dinev",
-   "money": 26747.6348,
+   "money": 54077.2968,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17popdin"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Popa vs Garnevska",
-   "money": 24923.765,
+   "money": 44266.148,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17popgar"
+  },
+  {
+   "rank": 5,
+   "title": "Zhang vs Valdmannova",
+   "money": 32127.961,
+   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec17zhaval"
   },
   {
    "rank": 6,
    "title": "Wonju DB Promy vs Mobis Phoebus",
-   "money": 24155.9406,
+   "money": 28206.0173,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec170500wonpho"
   },
   {
    "rank": 7,
+   "title": "Donstu Esports vs. Phantom",
+   "money": 23647.419899999997,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170400donpha"
+  },
+  {
+   "rank": 8,
    "title": "Kerala Tigers vs Auscon Melbourne United",
    "money": 22197.9909,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
   },
   {
-   "rank": 8,
-   "title": "Donstu Esports vs. Phantom",
-   "money": 14690.075200000001,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170400donpha"
-  },
-  {
    "rank": 9,
    "title": "NEXVOID vs. TYLOO: Map 1 Winner",
-   "money": 13750.0164,
+   "money": 20177.615700000002,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec170500nextyloo-1"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Indiana Pacers (Cade) vs New Orleans Pelicans (Kyle)",
-   "money": 9935.152900000001,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec170544cadekyle"
+   "title": "Martin Manzano vs Deckers",
+   "money": 17811.2782,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17mardec"
   }
  ]
 }
