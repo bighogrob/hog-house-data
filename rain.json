@@ -1,5 +1,5 @@
 {
- "generated_at": 1797469442,
+ "generated_at": 1797470341,
  "et_date": "2026-12-16",
  "tally_line": "Rain Gauge all-time 31\u201369",
  "cities": [
@@ -36,9 +36,9 @@
    "fair_pct": 13,
    "price_cents": 38,
    "live_fair_pct": 8,
-   "live_price_cents": 70,
+   "live_price_cents": 66,
    "edge_cents": 49,
-   "live_edge_cents": 22,
+   "live_edge_cents": 26,
    "peak": "10 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec16-mia"
   },
