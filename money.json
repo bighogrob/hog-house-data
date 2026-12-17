@@ -1,65 +1,65 @@
 {
- "generated_at": 1797518853,
+ "generated_at": 1797519874,
  "entries": [
   {
    "rank": 1,
    "title": "Travaglia vs Bonding",
-   "money": 613712.3166,
+   "money": 810541.2096000001,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17trabon"
   },
   {
    "rank": 2,
    "title": "Zapp vs Fernandez Flores",
-   "money": 250407.91340000002,
+   "money": 327518.3776,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17zapfer"
   },
   {
    "rank": 3,
    "title": "Ponchet vs Friedsam",
-   "money": 240193.12,
+   "money": 288457.7848,
    "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec17ponfri"
   },
   {
    "rank": 4,
    "title": "Mi Emirates vs Dubai Capitals",
-   "money": 143042.1232,
+   "money": 237655.73960000003,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170930dubemi"
   },
   {
    "rank": 5,
-   "title": "Fullana vs Rouvroy",
-   "money": 119616.4191,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17fulrou"
-  },
-  {
-   "rank": 6,
-   "title": "Bengaluru vs East Bengal",
-   "money": 115291.0814,
-   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec17bfceb"
-  },
-  {
-   "rank": 7,
-   "title": "Rocha vs Branchetti",
-   "money": 115210.2832,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17rocbra"
-  },
-  {
-   "rank": 8,
    "title": "Eternal Fire vs. Envy",
-   "money": 102989.73180000001,
+   "money": 158903.8524,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170700efenvy"
   },
   {
-   "rank": 9,
+   "rank": 6,
+   "title": "Rocha vs Branchetti",
+   "money": 157631.4646,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17rocbra"
+  },
+  {
+   "rank": 7,
+   "title": "Bengaluru vs East Bengal",
+   "money": 144101.0502,
+   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec17bfceb"
+  },
+  {
+   "rank": 8,
    "title": "Rus vs Efremova",
-   "money": 96690.39060000001,
+   "money": 120929.5979,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17rusefr"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "title": "Rodriguez Taverna vs Aguilar Cardozo",
-   "money": 79174.4696,
+   "money": 104921.5703,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17rodagu"
+  },
+  {
+   "rank": 10,
+   "title": "Fullana vs Rouvroy",
+   "money": 103975.8061,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17fulrou"
   }
  ]
 }
