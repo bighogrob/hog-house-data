@@ -1,65 +1,65 @@
 {
- "generated_at": 1797527942,
+ "generated_at": 1797528652,
  "entries": [
   {
    "rank": 1,
    "title": "Mi Emirates vs Dubai Capitals",
-   "money": 956229.7766,
+   "money": 889346.0719000001,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170930dubemi"
   },
   {
    "rank": 2,
-   "title": "Sokerorg vs. Inner Circle Academy",
-   "money": 60774.049,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170900skrinn"
+   "title": "Eternal Fire vs. FUT Esports",
+   "money": 69843.4816,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec170930effut"
   },
   {
    "rank": 3,
-   "title": "Gambia vs Mali",
-   "money": 52191.7252,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170800malgambi"
+   "title": "Sokerorg vs. Inner Circle Academy",
+   "money": 60939.0922,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170900skrinn"
   },
   {
    "rank": 4,
-   "title": "Eternal Fire vs. FUT Esports",
-   "money": 38194.252,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec170930effut"
+   "title": "Gambia vs Mali",
+   "money": 51642.755399999995,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170800malgambi"
   },
   {
    "rank": 5,
    "title": "Monte vs. Eternal Fire",
-   "money": 15137.1842,
+   "money": 23992.5916,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171130mnteef"
   },
   {
    "rank": 6,
    "title": "BC Lokomotiv Kuban vs Zenit Saint Petersburg",
-   "money": 12411.860799999999,
+   "money": 19132.536799999998,
    "link": "https://kalshi.com/markets/kxvtbgame/kxvtbgame-26dec171100lokzsp"
   },
   {
    "rank": 7,
-   "title": "Muscat Thunderers vs Royal Oman Stallions",
-   "money": 10319.051199999998,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
-  },
-  {
-   "rank": 8,
    "title": "PURE vs. HOTU",
-   "money": 8566.5705,
+   "money": 14745.5694,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171030purehotu"
   },
   {
+   "rank": 8,
+   "title": "Sluneta Usti nad Labem vs BK Olomoucko",
+   "money": 13390.6162,
+   "link": "https://kalshi.com/markets/kxczenblgame/kxczenblgame-26dec171100ustolo"
+  },
+  {
    "rank": 9,
-   "title": "PURE vs. HOTU: Map 1 Winner",
-   "money": 7741.0962,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171030purehotu-1"
+   "title": "eBasketball: Golden State Warriors (Rodzilla) vs Brooklyn Nets (Lonzo)",
+   "money": 13086.1233,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171216rodzlonz"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Sunderland (Danny) vs Crystal Palace (Rooney)",
-   "money": 7708.6253,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec171206dannroon"
+   "title": "eBasketball: Los Angeles Lakers (Donovan) vs New York Knicks (Davis)",
+   "money": 12776.0308,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171216donodavi"
   }
  ]
 }
