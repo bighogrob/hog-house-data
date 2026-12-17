@@ -1,65 +1,65 @@
 {
- "generated_at": 1797511570,
+ "generated_at": 1797512649,
  "entries": [
   {
    "rank": 1,
-   "title": "Martin Manzano vs Deckers",
-   "money": 214929.001,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17mardec"
-  },
-  {
-   "rank": 2,
-   "title": "Luciano vs Andrienko",
-   "money": 143342.9821,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17lucand"
-  },
-  {
-   "rank": 3,
    "title": "Zhejiang Golden Bulls vs Guangdong Southern Tigers",
-   "money": 123926.73240000001,
+   "money": 163209.4273,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec170635zgbgst"
   },
   {
-   "rank": 4,
+   "rank": 2,
    "title": "Eigelsbach vs Prisacariu",
-   "money": 73038.2513,
+   "money": 131774.0589,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17eigpri"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "title": "Mumbai vs Mohun Bagan",
-   "money": 60914.3134,
+   "money": 97933.06229999999,
    "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec17mummoh"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "RuoXi vs Lukosiute",
-   "money": 41165.0606,
+   "money": 94808.75690000001,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17ruoluk"
+  },
+  {
+   "rank": 5,
+   "title": "Snigireva vs Kartseva",
+   "money": 64634.356700000004,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17snikar"
+  },
+  {
+   "rank": 6,
+   "title": "Kucmova vs Lim",
+   "money": 52874.0508,
+   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec17kuclim"
   },
   {
    "rank": 7,
    "title": "Eternal Fire vs. Envy",
-   "money": 36130.405000000006,
+   "money": 47739.0866,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170700efenvy"
   },
   {
    "rank": 8,
-   "title": "Snigireva vs Kartseva",
-   "money": 28260.2375,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17snikar"
+   "title": "Majees Titans vs IAS Invincibles",
+   "money": 27017.1996,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170530iasinvmajtit"
   },
   {
    "rank": 9,
-   "title": "Kerala Tigers vs Auscon Melbourne United",
-   "money": 23898.503999999997,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
+   "title": "Beijing Royal Fighters vs Fujian Sturgeons",
+   "money": 24970.283799999997,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec170635brffst"
   },
   {
    "rank": 10,
-   "title": "Majees Titans vs IAS Invincibles",
-   "money": 22414.8462,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170530iasinvmajtit"
+   "title": "Kerala Tigers vs Auscon Melbourne United",
+   "money": 23898.503999999997,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
   }
  ]
 }
