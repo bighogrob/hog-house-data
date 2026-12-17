@@ -1,6 +1,6 @@
 {
- "generated_at": 1797488043,
- "generated_label": "Thursday Dec 17 \u00b7 1:14 AM ET",
+ "generated_at": 1797489729,
+ "generated_label": "Thursday Dec 17 \u00b7 1:42 AM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -10,16 +10,16 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 74,
+   "ask_cents": 73,
    "hits": 20,
    "sample": 24,
    "hit_pct": 83.3,
    "last5": "4/5",
-   "edge_points": 6.8,
+   "edge_points": 7.8,
    "game": "ATL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "20 of 24 with a made three this season, 4 of 5 in his last five \u2014 the ask slid to 74 cents and the edge climbed to +6.8."
+   "note": "20 of 24 with a made three this season, 4 of 5 in his last five \u2014 the ask slid to 73 cents and the edge climbed to +7.8."
   },
   {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
@@ -58,21 +58,21 @@
  ],
  "bench": [
   {
-   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
-   "player": "Brock Purdy",
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
+   "player": "Deebo Samuel Sr.",
    "team": "SF",
    "sport": "NFL",
-   "market": "PASS 175+",
-   "ask_cents": 89,
-   "hits": 12,
-   "sample": 12,
+   "market": "REC 10+",
+   "ask_cents": 87,
+   "hits": 9,
+   "sample": 9,
    "hit_pct": 100.0,
    "last5": "5/5",
    "edge_points": 3.9,
    "game": "SF @ LAC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 89 cents leaves bench-size edge.",
+   "note": "9 of 9 over 10 receiving yards \u2014 perfect record, thin edge at 87 cents, and he is questionable tonight.",
    "bench": true
   },
   {
@@ -90,7 +90,7 @@
    "game": "POR @ IND",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "10 of 11 with a made three this season, 4 of 5 in his last five \u2014 the ask eased to 81 cents and the edge turned bench-positive.",
+   "note": "10 of 11 with a made three this season, 4 of 5 in his last five \u2014 81 cents leaves bench-size edge at +3.6.",
    "bench": true
   },
   {
@@ -126,43 +126,25 @@
    "game": "ATL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "19 of 23 with a made three this season, 4 of 5 in his last five at 33 minutes a night \u2014 the ask dipped to 77 cents and the edge went positive.",
+   "note": "19 of 23 with a made three this season, 4 of 5 in his last five at 33 minutes a night \u2014 77 cents, edge +3.0, bench band.",
    "bench": true
   },
   {
-   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
-   "player": "Deebo Samuel Sr.",
+   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
+   "player": "Brock Purdy",
    "team": "SF",
    "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 88,
-   "hits": 9,
-   "sample": 9,
+   "market": "PASS 175+",
+   "ask_cents": 90,
+   "hits": 12,
+   "sample": 12,
    "hit_pct": 100.0,
    "last5": "5/5",
    "edge_points": 2.9,
    "game": "SF @ LAC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "9 of 9 over 10 receiving yards \u2014 perfect record, thin edge at 88 cents, and he is questionable tonight.",
-   "bench": true
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC17SFLAC-SFKALLEN10-10",
-   "player": "Keenan Allen",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 86,
-   "hits": 12,
-   "sample": 13,
-   "hit_pct": 92.3,
-   "last5": "5/5",
-   "edge_points": 0.7,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "12 of 13 over 10 receiving yards this season \u2014 steady floor, almost no edge left at 86 cents.",
+   "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 90 cents leaves bench-size edge.",
    "bench": true
   }
  ]
