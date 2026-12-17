@@ -1,5 +1,5 @@
 {
- "generated_at": 1797546857,
+ "generated_at": 1797547741,
  "et_date": "2026-12-17",
  "tally_line": "Rain Gauge all-time 34\u201371",
  "cities": [
@@ -17,6 +17,19 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-atl"
   },
   {
+   "code": "CLE",
+   "city": "Cleveland",
+   "side": "NO",
+   "fair_pct": 25,
+   "price_cents": 54,
+   "live_fair_pct": 28,
+   "live_price_cents": 39,
+   "edge_cents": 21,
+   "live_edge_cents": 32,
+   "peak": "8 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cle"
+  },
+  {
    "code": "IND",
    "city": "Indianapolis",
    "side": "NO",
@@ -28,19 +41,6 @@
    "live_edge_cents": 30,
    "peak": "3 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-ind"
-  },
-  {
-   "code": "CLE",
-   "city": "Cleveland",
-   "side": "NO",
-   "fair_pct": 25,
-   "price_cents": 54,
-   "live_fair_pct": 28,
-   "live_price_cents": 44,
-   "edge_cents": 21,
-   "live_edge_cents": 28,
-   "peak": "8 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cle"
   },
   {
    "code": "CMH",
@@ -75,9 +75,9 @@
    "fair_pct": 44,
    "price_cents": 42,
    "live_fair_pct": 8,
-   "live_price_cents": 99,
+   "live_price_cents": 98,
    "edge_cents": 14,
-   "live_edge_cents": -7,
+   "live_edge_cents": -6,
    "peak": "8 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-tpa"
   },
@@ -101,7 +101,7 @@
    "fair_pct": 17,
    "price_cents": 56,
    "live_fair_pct": 2,
-   "live_price_cents": 98,
+   "live_price_cents": 99,
    "edge_cents": 27,
    "live_edge_cents": 0,
    "peak": "1 PM",
