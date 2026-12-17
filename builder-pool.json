@@ -1,6 +1,6 @@
 {
- "generated_at": 1797522332,
- "generated_label": "Thursday Dec 17 \u00b7 10:45 AM ET",
+ "generated_at": 1797523852,
+ "generated_label": "Thursday Dec 17 \u00b7 11:10 AM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -10,16 +10,16 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 74,
+   "ask_cents": 73,
    "hits": 20,
    "sample": 24,
    "hit_pct": 83.3,
    "last5": "4/5",
-   "edge_points": 6.8,
+   "edge_points": 7.8,
    "game": "ATL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "Jokic has cashed a triple in 20 of 24 \u2014 back through the gate at 74 cents."
+   "note": "Jokic has cashed a triple in 20 of 24 \u2014 the gate widens at 73 cents."
   },
   {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
@@ -37,23 +37,26 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "13-for-13 clearing 10 receiving yards \u2014 the surest hands on the board."
-  },
+  }
+ ],
+ "bench": [
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
    "player": "Aaron Wiggins",
    "team": "ATL",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 91,
+   "ask_cents": 92,
    "hits": 25,
    "sample": 25,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 5.3,
+   "edge_points": 4.3,
    "game": "ATL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "Perfect 25-for-25 on one triple a night."
+   "note": "Perfect 25-for-25 on one triple a night \u2014 bench at 92 cents.",
+   "bench": true
   },
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-DENCBRAUN0-1",
@@ -61,53 +64,16 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 75,
+   "ask_cents": 76,
    "hits": 19,
    "sample": 23,
    "hit_pct": 82.6,
    "last5": "4/5",
-   "edge_points": 5.0,
+   "edge_points": 4.0,
    "game": "ATL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "Braun clears one triple in 19 of 23 \u2014 back through the gate at 75 cents."
-  }
- ],
- "bench": [
-  {
-   "id": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-1",
-   "player": "Ja Morant",
-   "team": "POR",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 80,
-   "hits": 10,
-   "sample": 11,
-   "hit_pct": 90.9,
-   "last5": "4/5",
-   "edge_points": 4.6,
-   "game": "POR @ IND",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "Morant is 10-for-11 on a triple a night \u2014 a whisker short of the paying gate.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENCJOHNSON23-1",
-   "player": "Cameron Johnson",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 84,
-   "hits": 19,
-   "sample": 21,
-   "hit_pct": 90.5,
-   "last5": "5/5",
-   "edge_points": 3.0,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "Johnson has cashed a triple in 19 of 21 \u2014 bench at 84 cents.",
+   "note": "Braun clears one triple in 19 of 23 \u2014 bench at 76 cents.",
    "bench": true
   },
   {
@@ -129,6 +95,24 @@
    "bench": true
   },
   {
+   "id": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-1",
+   "player": "Ja Morant",
+   "team": "POR",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 82,
+   "hits": 10,
+   "sample": 11,
+   "hit_pct": 90.9,
+   "last5": "4/5",
+   "edge_points": 2.6,
+   "game": "POR @ IND",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "Morant is 10-for-11 on a triple a night \u2014 bench at 82 cents.",
+   "bench": true
+  },
+  {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
    "player": "Deebo Samuel Sr.",
    "team": "SF",
@@ -144,6 +128,24 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "Deebo is 9-for-9 at 10 receiving yards; at 89 cents only bench meat is left on the bone.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC17ATLDEN-DENCJOHNSON23-1",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 86,
+   "hits": 19,
+   "sample": 21,
+   "hit_pct": 90.5,
+   "last5": "5/5",
+   "edge_points": 1.0,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "Johnson has cashed a triple in 19 of 21 \u2014 bench at 86 cents.",
    "bench": true
   }
  ]
