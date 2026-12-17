@@ -1,5 +1,5 @@
 {
- "generated_at": 1797492839,
+ "generated_at": 1797493743,
  "et_date": "2026-12-17",
  "tally_line": "Rain Gauge all-time 34\u201371",
  "cities": [
@@ -7,12 +7,12 @@
    "code": "IND",
    "city": "Indianapolis",
    "side": "NO",
-   "fair_pct": 32,
-   "price_cents": 54,
+   "fair_pct": 28,
+   "price_cents": 42,
    "live_fair_pct": 28,
-   "live_price_cents": 52,
-   "edge_cents": 14,
-   "live_edge_cents": 20,
+   "live_price_cents": 42,
+   "edge_cents": 30,
+   "live_edge_cents": 30,
    "peak": "3 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-ind"
   },
@@ -22,10 +22,10 @@
    "side": "NO",
    "fair_pct": 1,
    "price_cents": 88,
-   "live_fair_pct": null,
-   "live_price_cents": null,
+   "live_fair_pct": 1,
+   "live_price_cents": 86,
    "edge_cents": 11,
-   "live_edge_cents": null,
+   "live_edge_cents": 13,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-min"
   },
@@ -36,9 +36,9 @@
    "fair_pct": 17,
    "price_cents": 56,
    "live_fair_pct": 42,
-   "live_price_cents": 62,
+   "live_price_cents": 66,
    "edge_cents": 27,
-   "live_edge_cents": -4,
+   "live_edge_cents": -8,
    "peak": "1 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-orl"
   }
