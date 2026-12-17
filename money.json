@@ -1,65 +1,65 @@
 {
- "generated_at": 1797468622,
+ "generated_at": 1797469441,
  "entries": [
   {
    "rank": 1,
    "title": "Cleveland vs Orlando",
-   "money": 1859490.2093,
+   "money": 1892203.0000000002,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16cleorl"
   },
   {
    "rank": 2,
-   "title": "Golden State vs Indiana",
-   "money": 1168600.9151,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16gswind"
-  },
-  {
-   "rank": 3,
    "title": "San Antonio vs Toronto",
-   "money": 1126479.0646,
+   "money": 1284086.8016,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16sastor"
   },
   {
+   "rank": 3,
+   "title": "Golden State vs Indiana",
+   "money": 1240380.3696,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16gswind"
+  },
+  {
    "rank": 4,
-   "title": "Das vs Ito",
-   "money": 1072458.0462999998,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16dasito"
+   "title": "South Alabama vs Fresno St.",
+   "money": 1083372.0550000002,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec16usafres"
   },
   {
    "rank": 5,
-   "title": "South Alabama vs Fresno St.",
-   "money": 994779.2271,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec16usafres"
+   "title": "Das vs Ito",
+   "money": 1015205.9107,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16dasito"
   },
   {
    "rank": 6,
    "title": "Washington vs Boston",
-   "money": 886160.2568000001,
+   "money": 908961.8137,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16wasbos"
   },
   {
    "rank": 7,
    "title": "Los Angeles C vs Charlotte",
-   "money": 588031.2211,
+   "money": 682319.7113,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16laccha"
   },
   {
    "rank": 8,
    "title": "Naito vs Lahey",
-   "money": 497944.6762,
+   "money": 541267.7916,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec16nailah"
   },
   {
    "rank": 9,
    "title": "Phoenix vs Detroit",
-   "money": 254546.84949999998,
+   "money": 351179.74159999995,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16phxdet"
   },
   {
    "rank": 10,
-   "title": "Norfolk St. vs Columbia",
-   "money": 236801.663,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec16norfclmb"
+   "title": "Dallas vs Brooklyn",
+   "money": 255356.37129999997,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16dalbkn"
   }
  ]
 }
