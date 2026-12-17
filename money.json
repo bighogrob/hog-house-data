@@ -1,65 +1,65 @@
 {
- "generated_at": 1797547500,
+ "generated_at": 1797548358,
  "entries": [
   {
    "rank": 1,
-   "title": "Van Sambeek vs Brown",
-   "money": 407185.2231,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17vanbro"
-  },
-  {
-   "rank": 2,
    "title": "West Indies vs Pakistan",
-   "money": 406294.61730000004,
+   "money": 413606.23600000003,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Jacksonville vs Georgia",
-   "money": 320117.1832,
+   "money": 321187.17949999997,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17jacuga"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Boscardin Dias vs Schenekenberg",
-   "money": 156867.85109999997,
+   "money": 186798.45179999998,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17bossch"
   },
   {
+   "rank": 4,
+   "title": "Lu vs Yang",
+   "money": 133483.9348,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17luxyan"
+  },
+  {
    "rank": 5,
-   "title": "Pedro Boscardin Dias vs Gabriel Schenekenberg: Set 1 Winner",
-   "money": 86267.0907,
-   "link": "https://kalshi.com/markets/kxatpchallengersetwinner/kxatpchallengersetwinner-26dec17bossch-1"
+   "title": "Dickerson / Osorio J vs Matta / Urrea",
+   "money": 76456.5711,
+   "link": "https://kalshi.com/markets/kxatpchallengerdoubles/kxatpchallengerdoubles-26dec17dicosomaturr"
   },
   {
    "rank": 6,
    "title": "Jackson St. vs Auburn",
-   "money": 48873.4829,
+   "money": 50023.9358,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17jkstaub"
   },
   {
    "rank": 7,
    "title": "Ricky Evans vs Darryl Pilgrim",
-   "money": 42120.17740000001,
+   "money": 49219.6403,
    "link": "https://kalshi.com/markets/kxdartsmatch/kxdartsmatch-26dec171700revadpil"
   },
   {
    "rank": 8,
-   "title": "YFP Gaming vs. Leones",
-   "money": 34571.3872,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171600yfpleo"
+   "title": "Gomez J / Perez vs Ambrogi L / Ganesan",
+   "money": 47121.07719999999,
+   "link": "https://kalshi.com/markets/kxatpchallengerdoubles/kxatpchallengerdoubles-26dec17gomperambgan"
   },
   {
    "rank": 9,
    "title": "Imperial vs. BARCA: Map 1 Winner",
-   "money": 34297.478,
+   "money": 42899.4881,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171700impbar-1"
   },
   {
    "rank": 10,
-   "title": "New Zealand vs Bangladesh",
-   "money": 29252.6944,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171700bannzl"
+   "title": "YFP Gaming vs. Leones",
+   "money": 36396.961899999995,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171600yfpleo"
   }
  ]
 }
