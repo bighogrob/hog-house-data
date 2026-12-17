@@ -1,16 +1,16 @@
 {
- "generated_at": 1797476639,
- "generated_label": "Wed Dec 16 \u00b7 10:03 PM ET",
+ "generated_at": 1797477544,
+ "generated_label": "Wed Dec 16 \u00b7 10:19 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 14\u201311 \u00b7 Legs 45\u201315",
-   "pnl": "+6.08u"
+   "line": "Slips 15\u201311 \u00b7 Legs 48\u201315",
+   "pnl": "+7.26u"
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1175\u2013425 \u00b7 73%",
-   "pnl": "hypo \u221218.35u"
+   "line": "1176\u2013425 \u00b7 73%",
+   "pnl": "hypo \u221218.24u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -167,6 +167,35 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-16",
+   "date": "2026-12-16",
+   "sport": "NBA",
+   "result": "HIT",
+   "legs": [
+    {
+     "player": "Keaton Wagler",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 73,
+     "result": "W"
+    },
+    {
+     "player": "Darius Garland",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 87,
+     "result": "W"
+    },
+    {
+     "player": "Davion Mitchell",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 72,
+     "result": "W"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-15",
    "date": "2026-12-15",
    "sport": "NBA",
@@ -287,35 +316,6 @@
      "line": 0.5,
      "price": 83,
      "result": "L"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-11",
-   "date": "2026-12-11",
-   "sport": "NBA",
-   "result": "HIT",
-   "legs": [
-    {
-     "player": "Derrick White",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 85,
-     "result": "W"
-    },
-    {
-     "player": "Neemias Queta",
-     "market": "PRA",
-     "line": 14.5,
-     "price": 72,
-     "result": "W"
-    },
-    {
-     "player": "Dylan Harper",
-     "market": "PRA",
-     "line": 19.5,
-     "price": 79,
-     "result": "W"
     }
    ]
   }
