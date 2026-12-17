@@ -1,26 +1,9 @@
 {
- "generated_at": 1797509574,
- "generated_label": "Thursday Dec 17 \u00b7 7:13 AM ET",
+ "generated_at": 1797511331,
+ "generated_label": "Thursday Dec 17 \u00b7 7:42 AM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 74,
-   "hits": 20,
-   "sample": 24,
-   "hit_pct": 83.3,
-   "last5": "4/5",
-   "edge_points": 6.8,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "Jokic has cashed a triple in 20 of 24 \u2014 at 74 cents the math finally smiles."
-  },
   {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
    "player": "Christian McCaffrey",
@@ -37,6 +20,23 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "13-for-13 clearing 10 receiving yards \u2014 the surest hands on the board."
+  },
+  {
+   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 75,
+   "hits": 20,
+   "sample": 24,
+   "hit_pct": 83.3,
+   "last5": "4/5",
+   "edge_points": 5.8,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "Jokic has cashed a triple in 20 of 24 \u2014 at 74 cents the math finally smiles."
   },
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
