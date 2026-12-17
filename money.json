@@ -1,65 +1,65 @@
 {
- "generated_at": 1797531439,
+ "generated_at": 1797532293,
  "entries": [
   {
    "rank": 1,
    "title": "Mi Emirates vs Dubai Capitals",
-   "money": 1939826.2633999996,
+   "money": 1787896.6143000002,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170930dubemi"
   },
   {
    "rank": 2,
-   "title": "Monte vs. Eternal Fire",
-   "money": 67057.81280000001,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171130mnteef"
+   "title": "BC Zalgiris Kaunas vs Hapoel Tel-Aviv",
+   "money": 87888.7503,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171300zalhta"
   },
   {
    "rank": 3,
-   "title": "PURE vs. HOTU",
-   "money": 29065.7152,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171030purehotu"
+   "title": "Monte vs. Eternal Fire",
+   "money": 73022.9442,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171130mnteef"
   },
   {
    "rank": 4,
-   "title": "Monte vs. Eternal Fire: Map 2 Winner",
-   "money": 24994.449500000002,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171130mnteef-2"
-  },
-  {
-   "rank": 5,
    "title": "West Indies vs Pakistan",
-   "money": 23283.8648,
+   "money": 41875.73759999999,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
+   "rank": 5,
+   "title": "Monte vs. Eternal Fire: Map 2 Winner",
+   "money": 38925.689,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171130mnteef-2"
+  },
+  {
    "rank": 6,
-   "title": "Sluneta Usti nad Labem vs BK Olomoucko",
-   "money": 23259.42,
-   "link": "https://kalshi.com/markets/kxczenblgame/kxczenblgame-26dec171100ustolo"
+   "title": "PURE vs. HOTU",
+   "money": 32637.4683,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171030purehotu"
   },
   {
    "rank": 7,
-   "title": "Muscat Thunderers vs Royal Oman Stallions",
-   "money": 19032.931,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
+   "title": "Sluneta Usti nad Labem vs BK Olomoucko",
+   "money": 24244.5294,
+   "link": "https://kalshi.com/markets/kxczenblgame/kxczenblgame-26dec171100ustolo"
   },
   {
    "rank": 8,
-   "title": "Elevate vs. YFP Gaming",
-   "money": 12058.5086,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
+   "title": "BC Zalgiris Kaunas vs Hapoel Tel-Aviv: Spread",
+   "money": 24071.8521,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171300zalhta"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Los Angeles Lakers (Donovan) vs New York Knicks (Davis)",
-   "money": 7905.490599999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171312donodavi"
+   "title": "Muscat Thunderers vs Royal Oman Stallions",
+   "money": 23845.287,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
   },
   {
    "rank": 10,
-   "title": "PURE vs. HOTU: Map 2 Winner",
-   "money": 5760.979299999999,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171030purehotu-2"
+   "title": "eBasketball: Los Angeles Lakers (Donovan) vs New York Knicks (Davis)",
+   "money": 22080.3437,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171312donodavi"
   }
  ]
 }
