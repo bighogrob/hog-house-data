@@ -1,0 +1,5207 @@
+{
+ "classified": {
+  "1796106600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 69.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796108400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796111100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 74.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796112000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 29.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796114700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 29.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796116500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796121900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 46.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796126400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 32.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796127300": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 47.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796128200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796129100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 64.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796132700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 81.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796133600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 46.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796134500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 72.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796135400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 73.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796138100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 38.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796139000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 39.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796139900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 72.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796140800": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 63.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796144400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 37.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796146200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 52.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796150700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 81.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796156100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 34.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796157900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 68.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796160600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 34.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796161500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796165100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 56.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796168700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 26.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796171400": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 75.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796175900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 44.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796177700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 86.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796182200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-01",
+   "call": "DOWN",
+   "price": 89.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796186700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-01",
+   "call": "UP",
+   "price": 27.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796187600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 27.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796188500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796191200": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 55.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796193000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 83.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796196600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 48.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796204700": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 52.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796206500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796208300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 49.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cheap_agreement"
+  },
+  "1796213700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 85.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796215500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 65.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796217300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 47.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cheap_agreement"
+  },
+  "1796218200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 63.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796219100": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 41.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796225400": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 43.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796227200": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 72.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796229900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 96.4,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796231700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 47.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796235300": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 93.9,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796236200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 81.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796238900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 40.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796240700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 31.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796242500": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 65.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796244300": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796246100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 51.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796247900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 54.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796254200": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 83.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796258700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 37.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796259600": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796262300": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796263200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 75.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796267700": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796268600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-02",
+   "call": "DOWN",
+   "price": 39.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796270400": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-02",
+   "call": "UP",
+   "price": 45.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796275800": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 71.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796279400": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796285700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": null,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796286600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": null,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796292900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 39.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796294700": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 53.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796295600": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 63.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "genuine split confirmed"
+  },
+  "1796297400": {
+   "class": "split_settlement",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 89.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "genuine split confirmed"
+  },
+  "1796304600": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796308200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 96.1,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796309100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 77.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796310000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796313600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 55.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796315400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796324400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 66.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796326200": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 47.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796328000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 81.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796333400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 53.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796334300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 48.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796335200": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796341500": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 75.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796354100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796355000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "UP",
+   "price": 61.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796357700": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-03",
+   "call": "DOWN",
+   "price": 57.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796362200": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 73.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796363100": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 83.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796364900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 50.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796368500": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 44.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796371200": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 49.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796373900": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 78.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796374800": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 38.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796375700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 42.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cheap_agreement"
+  },
+  "1796376600": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 57.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796382000": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 75.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796382900": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796387400": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 90.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796390100": {
+   "class": "unmeasured",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 60.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed unmeasured"
+  },
+  "1796397300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 41.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796402700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 38.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796408100": {
+   "class": "unmeasured",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796418900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 39.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796431500": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 58.0,
+   "fav": 0.34150458151012764,
+   "adv": 1.007936725721646,
+   "doom_minute": null
+  },
+  "1796433300": {
+   "class": "ground_out",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 77.0,
+   "fav": 0.18087691884935234,
+   "adv": 0.44131087491810017,
+   "doom_minute": null
+  },
+  "1796434200": {
+   "class": "never_led",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 73.0,
+   "fav": 0.06525808869690797,
+   "adv": 0.3618279263265382,
+   "doom_minute": null
+  },
+  "1796435100": {
+   "class": "ground_out",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "UP",
+   "price": 64.0,
+   "fav": 0.13148830245524906,
+   "adv": 0.36169616695294815,
+   "doom_minute": null
+  },
+  "1796439600": {
+   "class": "cruised_then_died_full",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 87.0,
+   "fav": 0.786422268840187,
+   "adv": 0.31004257256863066,
+   "doom_minute": null
+  },
+  "1796444100": {
+   "class": "cruised_then_died_full",
+   "tags": [],
+   "et_date": "2026-12-04",
+   "call": "DOWN",
+   "price": 93.9,
+   "fav": 0.7587270740793797,
+   "adv": 0.23201300329561153,
+   "doom_minute": null
+  },
+  "1796457600": {
+   "class": "cruised_then_died_full",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 90.0,
+   "fav": 0.3932010666061766,
+   "adv": 0.1555969696881794,
+   "doom_minute": null
+  },
+  "1796463000": {
+   "class": "ground_out",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": 0.1236095054159255,
+   "adv": 0.18057189338708377,
+   "doom_minute": null
+  },
+  "1796468400": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 83.0,
+   "fav": 0.9233331016824614,
+   "adv": 0.4394098989411811,
+   "doom_minute": null,
+   "regrade_20261207": "genuine split confirmed"
+  },
+  "1796470200": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "UP",
+   "price": 77.0,
+   "fav": 0.49531644280647635,
+   "adv": 0.3635540224784406,
+   "doom_minute": null
+  },
+  "1796473800": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 32.0,
+   "fav": null,
+   "adv": null,
+   "doom_minute": null
+  },
+  "1796476500": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 60.0,
+   "fav": 0.5282936319569556,
+   "adv": 0.5839413607260807,
+   "doom_minute": null
+  },
+  "1796477400": {
+   "class": "never_led",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 60.0,
+   "fav": 0.08443372968484691,
+   "adv": 0.9023720354339564,
+   "doom_minute": null
+  },
+  "1796478300": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 75.0,
+   "fav": 0.5305282653485852,
+   "adv": 0.6325967230877643,
+   "doom_minute": null
+  },
+  "1796488200": {
+   "class": "never_led",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 56.0,
+   "fav": 0.0,
+   "adv": 1.588654691692803,
+   "doom_minute": null
+  },
+  "1796491800": {
+   "class": "cruised_then_died_shallow",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 82.0,
+   "fav": 0.22237762237762634,
+   "adv": 1.2601173020527874,
+   "doom_minute": null
+  },
+  "1796493600": {
+   "class": "cruised_then_died_full",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "UP",
+   "price": 77.0,
+   "fav": 0.4821886898885846,
+   "adv": 0.19565082498942127,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_full"
+  },
+  "1796499900": {
+   "class": "never_led",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": 0.054753828047801004,
+   "adv": 0.8191629540587652,
+   "doom_minute": null
+  },
+  "1796504400": {
+   "class": "never_led",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 46.0,
+   "fav": 0.06742680542224083,
+   "adv": 0.5528071215682002,
+   "doom_minute": null
+  },
+  "1796508900": {
+   "class": "cruised_then_died_shallow",
+   "tags": [],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 73.0,
+   "fav": 0.2903838176268833,
+   "adv": 0.13170751362404415,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_shallow"
+  },
+  "1796516100": {
+   "class": "ground_out",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 66.0,
+   "fav": 0.16181608488497282,
+   "adv": 0.4143307457744935,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed ground_out"
+  },
+  "1796518800": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": 0.39346855665338837,
+   "adv": 0.4918647246602479,
+   "doom_minute": null,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_full"
+  },
+  "1796521500": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-05",
+   "call": "DOWN",
+   "price": 74.0,
+   "fav": 0.356155519247611,
+   "adv": 0.17305759259963238,
+   "doom_minute": 12.8,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_full"
+  },
+  "1796525100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-05",
+   "call": "UP",
+   "price": 71.0,
+   "fav": 0.1664156624782825,
+   "adv": 0.16513413372431301,
+   "doom_minute": 12.0
+  },
+  "1796529600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-05",
+   "call": "UP",
+   "price": 67.0,
+   "fav": 0.30517670876843317,
+   "adv": 0.12116343205060434,
+   "doom_minute": 13.3
+  },
+  "1796532300": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-05",
+   "call": "UP",
+   "price": 90.3,
+   "fav": 0.3432945795628505,
+   "adv": 0.2273804658394823,
+   "doom_minute": 12.8,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_shallow"
+  },
+  "1796535000": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 84.0,
+   "fav": 0.28241976215056214,
+   "adv": 0.10824157590999801,
+   "doom_minute": 12.9,
+   "regrade_20261207": "genuine split confirmed"
+  },
+  "1796539500": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 45.0,
+   "fav": 0.0,
+   "adv": 0.35052697978213343,
+   "doom_minute": 12.0
+  },
+  "1796540400": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 79.0,
+   "fav": 0.5254476659995857,
+   "adv": 0.2161328097586302,
+   "doom_minute": 13.7,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_full"
+  },
+  "1796544900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.17975834843855618,
+   "adv": 0.24088575943287419,
+   "doom_minute": 12.0,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed ground_out"
+  },
+  "1796545800": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 65.0,
+   "fav": 0.2473940274258185,
+   "adv": 0.07654343424267795,
+   "doom_minute": 14.2
+  },
+  "1796547600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 81.0,
+   "fav": 0.28131870333409387,
+   "adv": 0.1517349807980724,
+   "doom_minute": 12.3,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_shallow"
+  },
+  "1796548500": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": 0.07562116164022838,
+   "adv": 0.22790998715759822,
+   "doom_minute": 12.1
+  },
+  "1796555700": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": 0.33333303725442603,
+   "adv": 0.1353672770037269,
+   "doom_minute": 13.3,
+   "regrade_20261207": "genuine split confirmed"
+  },
+  "1796556600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 61.0,
+   "fav": 0.3051456051817633,
+   "adv": 0.1079165359613387,
+   "doom_minute": 12.1
+  },
+  "1796557500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 68.0,
+   "fav": 0.15840643261882256,
+   "adv": 0.29993185484371676,
+   "doom_minute": 11.6
+  },
+  "1796562900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 49.0,
+   "fav": 0.0,
+   "adv": 0.41930496071440104,
+   "doom_minute": 9.3
+  },
+  "1796565600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": 0.21749375493081494,
+   "adv": 0.2809602142867649,
+   "doom_minute": 12.8,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed cruised_then_died_shallow"
+  },
+  "1796569200": {
+   "class": "never_led",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-06",
+   "call": "DOWN",
+   "price": 60.0,
+   "fav": 0.0,
+   "adv": 0.43112041684260394,
+   "doom_minute": 9.3
+  },
+  "1796574600": {
+   "class": "ground_out",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 66.0,
+   "fav": 0.1893730441572519,
+   "adv": 0.3638434111351554,
+   "doom_minute": 10.3
+  },
+  "1796580000": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 84.0,
+   "fav": 0.20523212628370874,
+   "adv": 0.27884331311540056,
+   "doom_minute": 12.1
+  },
+  "1796592600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 78.0,
+   "fav": 0.22386741692580958,
+   "adv": 0.08201890984379531,
+   "doom_minute": 12.7
+  },
+  "1796602500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 59.0,
+   "fav": 0.18526082734795574,
+   "adv": 0.23109257691107526,
+   "doom_minute": 14.1,
+   "regrade_20261207": "was split_settlement; re-grade: not a genuine split (close-vs-strike agrees with Kalshi); re-classed ground_out"
+  },
+  "1796613300": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 78.0,
+   "fav": 0.23524275876064107,
+   "adv": 0.39735051341582084,
+   "doom_minute": 12.2
+  },
+  "1796616000": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-06",
+   "call": "UP",
+   "price": 67.0,
+   "fav": 0.17856226524078322,
+   "adv": 0.12480910737525834,
+   "doom_minute": 12.1
+  },
+  "1796625000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 65.0,
+   "fav": 0.02563185218092501,
+   "adv": 0.41389308752809484,
+   "doom_minute": 12.1
+  },
+  "1796634000": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 65.0,
+   "fav": 0.22248308165110509,
+   "adv": 0.2336823780717668,
+   "doom_minute": 14.1
+  },
+  "1796634900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 13.0,
+   "fav": 0.0,
+   "adv": 0.6441976076418279,
+   "doom_minute": 10.9
+  },
+  "1796636700": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 67.0,
+   "fav": 0.016444380309512004,
+   "adv": 0.22793738262356142,
+   "doom_minute": 12.1
+  },
+  "1796638500": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 65.0,
+   "fav": 0.1159868306358617,
+   "adv": 0.2422961138364288,
+   "doom_minute": 12.3
+  },
+  "1796642100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": 0.11834113353509688,
+   "adv": 0.22681700762332188,
+   "doom_minute": 12.1
+  },
+  "1796643000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": 0.07176925680880004,
+   "adv": 0.19176896335975124,
+   "doom_minute": 12.0
+  },
+  "1796648400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 75.0,
+   "fav": 0.06604627342986517,
+   "adv": 0.7716513150048088,
+   "doom_minute": 12.1
+  },
+  "1796650200": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 80.0,
+   "fav": 0.24266111563185228,
+   "adv": 0.26881299433003164,
+   "doom_minute": 12.1
+  },
+  "1796653800": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": 0.3476546508370829,
+   "adv": 0.5784189093102865,
+   "doom_minute": 12.1
+  },
+  "1796656500": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 61.0,
+   "fav": 0.15310922914055242,
+   "adv": 0.5182419163938925,
+   "doom_minute": 12.1
+  },
+  "1796661000": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 57.0,
+   "fav": 0.22440701469084787,
+   "adv": 0.2177224606918703,
+   "doom_minute": 14.3
+  },
+  "1796665500": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 41.0,
+   "fav": 0.0,
+   "adv": 0.33068451441667157,
+   "doom_minute": 12.1
+  },
+  "1796670000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 39.0,
+   "fav": 0.0,
+   "adv": 0.36037902759992796,
+   "doom_minute": 12.1
+  },
+  "1796671800": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": 0.07725523516099443,
+   "adv": 0.47456187016077017,
+   "doom_minute": 12.1
+  },
+  "1796672700": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 75.0,
+   "fav": 0.11706065920019605,
+   "adv": 0.29549963541571467,
+   "doom_minute": 12.0
+  },
+  "1796673600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 80.0,
+   "fav": 0.23835328703639824,
+   "adv": 0.24341034682826873,
+   "doom_minute": 12.0
+  },
+  "1796674500": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": 0.1065276380505529,
+   "adv": 0.21900032078032597,
+   "doom_minute": 12.0
+  },
+  "1796676300": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": 0.3109575052030899,
+   "adv": 0.06651980113329743,
+   "doom_minute": 14.3
+  },
+  "1796677200": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 57.0,
+   "fav": 0.09892197293306675,
+   "adv": 0.27869807435809346,
+   "doom_minute": 12.0
+  },
+  "1796678100": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 93.1,
+   "fav": 0.33233872252083696,
+   "adv": 0.22397151610791766,
+   "doom_minute": 12.1
+  },
+  "1796680800": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 52.0,
+   "fav": 0.0090800313544214,
+   "adv": 0.07196920925718572,
+   "doom_minute": 12.7
+  },
+  "1796681700": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.0679183620029866,
+   "adv": 0.3665325504572268,
+   "doom_minute": 12.1
+  },
+  "1796682600": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 73.0,
+   "fav": 0.10615655738990831,
+   "adv": 0.2558006976002361,
+   "doom_minute": 12.1
+  },
+  "1796683500": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 53.0,
+   "fav": 0.08120159998463945,
+   "adv": 0.5154736015477198,
+   "doom_minute": 11.9
+  },
+  "1796688000": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 45.0,
+   "fav": 0.19476045286072255,
+   "adv": 0.16606157405553437,
+   "doom_minute": 12.0
+  },
+  "1796691600": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 65.0,
+   "fav": 0.2444178001206056,
+   "adv": 0.12730670230090246,
+   "doom_minute": 13.7
+  },
+  "1796693400": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 77.0,
+   "fav": 0.3001746362030105,
+   "adv": 0.0846094061259988,
+   "doom_minute": 14.0
+  },
+  "1796697000": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 91.8,
+   "fav": 0.3924476580865841,
+   "adv": 0.2053364564503374,
+   "doom_minute": 14.2
+  },
+  "1796701500": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "UP",
+   "price": 36.0,
+   "fav": 0.008693449007934598,
+   "adv": 0.11460899034410385,
+   "doom_minute": 12.9
+  },
+  "1796702400": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-07",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": 0.1656563662960211,
+   "adv": 0.05682806659943394,
+   "doom_minute": 14.2
+  },
+  "1796706000": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 25.0,
+   "fav": 0.05433376236569702,
+   "adv": 0.28333894288907796,
+   "doom_minute": 12.1
+  },
+  "1796706900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.19554653755972218,
+   "adv": 0.04383304199407551,
+   "doom_minute": 13.4
+  },
+  "1796707800": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 88.0,
+   "fav": 0.18488213182505916,
+   "adv": 0.18991552777271997,
+   "doom_minute": 12.1
+  },
+  "1796709600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 51.0,
+   "fav": 0.020366268830120472,
+   "adv": 0.24715140490435988,
+   "doom_minute": 12.0
+  },
+  "1796712300": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 55.0,
+   "fav": 0.05440520407833479,
+   "adv": 0.1317068067842178,
+   "doom_minute": 12.1
+  },
+  "1796713200": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 45.0,
+   "fav": 0.0,
+   "adv": 0.2593251743444673,
+   "doom_minute": 12.1
+  },
+  "1796716800": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 39.0,
+   "fav": 0.028571962795099624,
+   "adv": 0.2976526241772174,
+   "doom_minute": 12.1
+  },
+  "1796725800": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 54.0,
+   "fav": 0.0476212020618416,
+   "adv": 0.4676263156067309,
+   "doom_minute": 12.1
+  },
+  "1796731200": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 76.0,
+   "fav": 0.1743293317096868,
+   "adv": 0.21883672434788579,
+   "doom_minute": 12.2
+  },
+  "1796732100": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 56.0,
+   "fav": 0.012189338836896017,
+   "adv": 0.27843455493885594,
+   "doom_minute": 12.2
+  },
+  "1796733000": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 65.0,
+   "fav": 0.04821881052181634,
+   "adv": 0.2527200971234752,
+   "doom_minute": 12.2
+  },
+  "1796742900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 49.0,
+   "fav": 0.0,
+   "adv": 0.5417192901747804,
+   "doom_minute": 10.8
+  },
+  "1796745600": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": 0.14833336316678325,
+   "adv": 0.14145369715193426,
+   "doom_minute": 12.8
+  },
+  "1796746500": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 50.0,
+   "fav": 0.07176021909291641,
+   "adv": 0.13407603435089302,
+   "doom_minute": 12.2
+  },
+  "1796747400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": 0.05028642335602156,
+   "adv": 0.22629969155071905,
+   "doom_minute": 12.2
+  },
+  "1796749200": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 40.0,
+   "fav": 0.0,
+   "adv": 0.43623975302598367,
+   "doom_minute": 12.2
+  },
+  "1796755500": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": 0.0,
+   "adv": 0.13452205661240185,
+   "doom_minute": 12.1
+  },
+  "1796757300": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 73.0,
+   "fav": 0.13303423248735916,
+   "adv": 0.226387528319493,
+   "doom_minute": 12.1
+  },
+  "1796758200": {
+   "class": "never_led",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 20.0,
+   "fav": 0.0,
+   "adv": 0.6921405645209509,
+   "doom_minute": 7.9
+  },
+  "1796761800": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 52.0,
+   "fav": 0.1345246031461269,
+   "adv": 0.13895210139348932,
+   "doom_minute": 13.6
+  },
+  "1796763600": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 50.0,
+   "fav": 0.09327868683167125,
+   "adv": 0.0697166507092568,
+   "doom_minute": 14.3
+  },
+  "1796764500": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 70.0,
+   "fav": 0.10740744721135997,
+   "adv": 0.0850282616240557,
+   "doom_minute": 12.1
+  },
+  "1796765400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.09577534166620738,
+   "adv": 0.23142544579183139,
+   "doom_minute": 13.3
+  },
+  "1796772600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 39.0,
+   "fav": 0.0,
+   "adv": 0.31016963958287885,
+   "doom_minute": 12.1
+  },
+  "1796776200": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 63.0,
+   "fav": 0.03853723050831767,
+   "adv": 0.24759168675792556,
+   "doom_minute": 12.0
+  },
+  "1796778000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": 0.08690370646948245,
+   "adv": 0.16890786010762104,
+   "doom_minute": 12.1
+  },
+  "1796778900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 56.0,
+   "fav": 0.12770063746942786,
+   "adv": 0.07795371806535616,
+   "doom_minute": 13.3
+  },
+  "1796784300": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 73.0,
+   "fav": 0.3032237336425019,
+   "adv": 0.13809748037438668,
+   "doom_minute": 13.0
+  },
+  "1796785200": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-08",
+   "call": "DOWN",
+   "price": 61.0,
+   "fav": 0.10903849573672406,
+   "adv": 0.17068374752079993,
+   "doom_minute": 12.6
+  },
+  "1796786100": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-08",
+   "call": "UP",
+   "price": 49.0,
+   "fav": 0.0,
+   "adv": 0.5711611620606015,
+   "doom_minute": 12.0
+  },
+  "1796793300": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 60.0,
+   "fav": 0.1127932798951173,
+   "adv": 0.2165555189027587,
+   "doom_minute": 12.1
+  },
+  "1796794200": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 45.0,
+   "fav": 0.02401064373754948,
+   "adv": 0.09528567199526286,
+   "doom_minute": 12.1
+  },
+  "1796796000": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 80.0,
+   "fav": 0.1738005458877041,
+   "adv": 0.06756806504373437,
+   "doom_minute": 12.6
+  },
+  "1796802300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 45.0,
+   "fav": 0.050394999026487405,
+   "adv": 0.13919210581913538,
+   "doom_minute": 12.3
+  },
+  "1796804100": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 41.0,
+   "fav": 0.0,
+   "adv": 0.27153741452465563,
+   "doom_minute": 12.0
+  },
+  "1796812200": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.27162608991612025,
+   "adv": 0.26706336352680315,
+   "doom_minute": 13.1
+  },
+  "1796813100": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 42.0,
+   "fav": 0.019609099198759847,
+   "adv": 0.0926076785689624,
+   "doom_minute": 12.1
+  },
+  "1796814900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 72.0,
+   "fav": 0.10754813541666512,
+   "adv": 0.345254660092865,
+   "doom_minute": 12.0
+  },
+  "1796815800": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 89.0,
+   "fav": 0.18313233192477646,
+   "adv": 0.19775248552892313,
+   "doom_minute": 12.5
+  },
+  "1796817600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": 0.0,
+   "adv": 0.21271650214353197,
+   "doom_minute": 12.0
+  },
+  "1796821200": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 81.0,
+   "fav": 0.49444704292012454,
+   "adv": 0.24103688785326147,
+   "doom_minute": 12.1
+  },
+  "1796822100": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 44.0,
+   "fav": 0.0,
+   "adv": 0.31661994491829454,
+   "doom_minute": 12.1
+  },
+  "1796823000": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 44.0,
+   "fav": 0.0,
+   "adv": 0.4036716672281877,
+   "doom_minute": 12.1
+  },
+  "1796824800": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 77.0,
+   "fav": 0.267949123737223,
+   "adv": 0.11963058462542667,
+   "doom_minute": 12.0
+  },
+  "1796828400": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 52.0,
+   "fav": 0.33466533367706974,
+   "adv": 0.2028766379854965,
+   "doom_minute": 13.4
+  },
+  "1796837400": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": 0.13635694789242886,
+   "adv": 0.251904322513274,
+   "doom_minute": 12.2
+  },
+  "1796841000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 65.0,
+   "fav": 0.0844287372812752,
+   "adv": 0.15637139585104037,
+   "doom_minute": 12.1
+  },
+  "1796843700": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 62.0,
+   "fav": 0.07072053234005149,
+   "adv": 0.44368379509641287,
+   "doom_minute": 12.1
+  },
+  "1796844600": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 81.0,
+   "fav": 0.0,
+   "adv": 0.9612280410067995,
+   "doom_minute": 8.7
+  },
+  "1796845500": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 73.0,
+   "fav": 0.17464816541170458,
+   "adv": 0.355837610915839,
+   "doom_minute": 12.1
+  },
+  "1796846400": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 90.0,
+   "fav": 0.8590239695559532,
+   "adv": 0.1349119075137131,
+   "doom_minute": 13.3
+  },
+  "1796848200": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 57.0,
+   "fav": 0.04994463797992248,
+   "adv": 0.8930624883949144,
+   "doom_minute": 12.1
+  },
+  "1796849100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.18427071566589753,
+   "adv": 0.23909225287537741,
+   "doom_minute": 12.7
+  },
+  "1796850000": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 59.0,
+   "fav": 0.30977824719718144,
+   "adv": 0.13922371362154298,
+   "doom_minute": 14.4
+  },
+  "1796850900": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 68.0,
+   "fav": 0.15071807980738663,
+   "adv": 0.08809339136022269,
+   "doom_minute": 13.5
+  },
+  "1796851800": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.2099305259856102,
+   "adv": 1.1652231656669332,
+   "doom_minute": 10.3
+  },
+  "1796854500": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 57.0,
+   "fav": 0.3077043381224829,
+   "adv": 0.04205126384196095,
+   "doom_minute": 13.9
+  },
+  "1796871600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.23362217789988085,
+   "adv": 0.21921367160827754,
+   "doom_minute": 12.1
+  },
+  "1796876100": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-09",
+   "call": "UP",
+   "price": 87.0,
+   "fav": 0.17592421625289822,
+   "adv": 0.08790069636839998,
+   "doom_minute": 14.3
+  },
+  "1796878800": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 49.0,
+   "fav": 0.08018825381468687,
+   "adv": 0.14494149865122852,
+   "doom_minute": 12.0
+  },
+  "1796879700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 44.0,
+   "fav": 0.16083328050863005,
+   "adv": 0.24568104175653485,
+   "doom_minute": 12.1
+  },
+  "1796884200": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 82.0,
+   "fav": 0.2821766977788765,
+   "adv": 0.08782208018797137,
+   "doom_minute": 13.9
+  },
+  "1796886000": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 61.0,
+   "fav": 0.10255262585137918,
+   "adv": 0.39746315462862447,
+   "doom_minute": 12.1
+  },
+  "1796888700": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 41.0,
+   "fav": 0.10713711839105858,
+   "adv": 0.19808196917775836,
+   "doom_minute": 12.0
+  },
+  "1796893200": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": null,
+   "fav": 0.25119621747820203,
+   "adv": 0.052537359082875504,
+   "doom_minute": 13.0
+  },
+  "1796895000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": null,
+   "fav": 0.029006669436601018,
+   "adv": 0.5661439104136465,
+   "doom_minute": 13.0
+  },
+  "1796899500": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 57.0,
+   "fav": 0.0,
+   "adv": 0.18408468481093065,
+   "doom_minute": 12.0
+  },
+  "1796901300": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 71.0,
+   "fav": 0.2020389872562337,
+   "adv": 0.09317372239502632,
+   "doom_minute": 13.1
+  },
+  "1796903100": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 56.0,
+   "fav": 0.10259652437928438,
+   "adv": 0.1534070223927417,
+   "doom_minute": 12.1
+  },
+  "1796910300": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 71.0,
+   "fav": 0.17087169106398556,
+   "adv": 0.2504107472573677,
+   "doom_minute": 12.6
+  },
+  "1796913900": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 64.0,
+   "fav": 0.2605896479484934,
+   "adv": 0.7457109469669202,
+   "doom_minute": 13.3
+  },
+  "1796914800": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 94.9,
+   "fav": 0.987237829250742,
+   "adv": 0.2582305504580503,
+   "doom_minute": 13.5
+  },
+  "1796922000": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 70.0,
+   "fav": 0.190824798639857,
+   "adv": 0.22354062685209986,
+   "doom_minute": 12.5
+  },
+  "1796925600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 48.0,
+   "fav": 0.31025091779930986,
+   "adv": 0.02359002226307738,
+   "doom_minute": null
+  },
+  "1796929200": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 38.0,
+   "fav": 0.0,
+   "adv": 0.38804438254986595,
+   "doom_minute": 12.1
+  },
+  "1796933700": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 56.0,
+   "fav": 0.0784946553692831,
+   "adv": 0.15663117624009032,
+   "doom_minute": 12.1
+  },
+  "1796934600": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 74.0,
+   "fav": 0.15322337559280597,
+   "adv": 0.1043074879276567,
+   "doom_minute": 12.8
+  },
+  "1796940900": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 39.0,
+   "fav": 0.11051195359004622,
+   "adv": 0.08068892256965182,
+   "doom_minute": 12.9
+  },
+  "1796947200": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 74.0,
+   "fav": 0.2586552019726577,
+   "adv": 0.14900348321770013,
+   "doom_minute": 14.4
+  },
+  "1796951700": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "UP",
+   "price": 60.0,
+   "fav": 0.0,
+   "adv": 0.3708300129094776,
+   "doom_minute": 12.1
+  },
+  "1796953500": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-10",
+   "call": "DOWN",
+   "price": 81.0,
+   "fav": 0.095444816101742,
+   "adv": 0.16442548412639021,
+   "doom_minute": 12.1
+  },
+  "1796967000": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 43.0,
+   "fav": 0.013752420865203471,
+   "adv": 0.27329187756747036,
+   "doom_minute": 12.0
+  },
+  "1796968800": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 40.0,
+   "fav": 0.009918945895161506,
+   "adv": 0.2440017751048659,
+   "doom_minute": 12.1
+  },
+  "1796971500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 69.0,
+   "fav": 0.07290349093509979,
+   "adv": 0.06743839761755342,
+   "doom_minute": 13.6
+  },
+  "1796976900": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 72.0,
+   "fav": 0.2085700221075942,
+   "adv": 0.42975386236189256,
+   "doom_minute": 12.9
+  },
+  "1796979600": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 77.0,
+   "fav": 0.19408546130105547,
+   "adv": 0.1791938836072497,
+   "doom_minute": 13.2
+  },
+  "1796985000": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 46.0,
+   "fav": 0.0,
+   "adv": 0.19058194542439844,
+   "doom_minute": 12.1
+  },
+  "1796989500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.1511532958073851,
+   "adv": 0.08573032682047854,
+   "doom_minute": 13.1
+  },
+  "1796994000": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 68.0,
+   "fav": 0.18462123321846505,
+   "adv": 0.04328163867452264,
+   "doom_minute": 13.9
+  },
+  "1796994900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 60.0,
+   "fav": 0.111483960884526,
+   "adv": 0.07638438402704364,
+   "doom_minute": 12.1
+  },
+  "1797007500": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 79.0,
+   "fav": 0.32809452694875035,
+   "adv": 0.38193964366040617,
+   "doom_minute": 12.2
+  },
+  "1797024600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 73.0,
+   "fav": 0.04766808785410694,
+   "adv": 0.1362129000343462,
+   "doom_minute": 12.0
+  },
+  "1797029100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 68.0,
+   "fav": 0.19151203443326906,
+   "adv": 0.06271864148087072,
+   "doom_minute": 14.4
+  },
+  "1797030000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 74.0,
+   "fav": 0.01864458566150362,
+   "adv": 0.21569561944176438,
+   "doom_minute": 12.1
+  },
+  "1797030900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 76.0,
+   "fav": 0.09788297915927464,
+   "adv": 0.07091021141186206,
+   "doom_minute": 12.4
+  },
+  "1797039900": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 75.0,
+   "fav": 0.06371648843003344,
+   "adv": 0.07243292093140402,
+   "doom_minute": 12.9
+  },
+  "1797043500": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-11",
+   "call": "UP",
+   "price": 20.0,
+   "fav": 0.0,
+   "adv": 0.19850802749512472,
+   "doom_minute": 12.1
+  },
+  "1797048900": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 66.0,
+   "fav": 0.09726729042985126,
+   "adv": 0.12879806863979015,
+   "doom_minute": 12.1
+  },
+  "1797049800": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-11",
+   "call": "DOWN",
+   "price": 50.0,
+   "fav": 0.026916433208524854,
+   "adv": 0.07717166581364285,
+   "doom_minute": 13.7
+  },
+  "1797053400": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 37.0,
+   "fav": 0.0,
+   "adv": 0.08704986127741295,
+   "doom_minute": 12.1
+  },
+  "1797054300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 36.0,
+   "fav": 0.0,
+   "adv": 0.2246643551560793,
+   "doom_minute": 12.1
+  },
+  "1797057000": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 39.0,
+   "fav": 0.0,
+   "adv": 0.11515105770988382,
+   "doom_minute": 12.1
+  },
+  "1797059700": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 68.0,
+   "fav": 0.1028925691898448,
+   "adv": 0.06532427968373675,
+   "doom_minute": 12.0
+  },
+  "1797062400": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 72.0,
+   "fav": 0.0979755099151216,
+   "adv": 0.13274101343339056,
+   "doom_minute": 13.5
+  },
+  "1797067800": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 71.0,
+   "fav": 0.0765707075670994,
+   "adv": 0.03866337702442679,
+   "doom_minute": 13.3
+  },
+  "1797075000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 52.0,
+   "fav": 0.008760887708475155,
+   "adv": 0.10881944732631176,
+   "doom_minute": 12.1
+  },
+  "1797075900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 70.0,
+   "fav": 0.08419816719493665,
+   "adv": 0.0324791335205077,
+   "doom_minute": 14.3
+  },
+  "1797077700": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 61.0,
+   "fav": 0.0380110727177888,
+   "adv": 0.11787208476889252,
+   "doom_minute": 12.1
+  },
+  "1797080400": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 39.0,
+   "fav": 0.046524381520036226,
+   "adv": 0.10842422275899434,
+   "doom_minute": 13.4
+  },
+  "1797083100": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 41.0,
+   "fav": 0.0,
+   "adv": 0.21814362243388633,
+   "doom_minute": 12.1
+  },
+  "1797086700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 40.0,
+   "fav": 0.0,
+   "adv": 0.20271319658751566,
+   "doom_minute": 12.2
+  },
+  "1797093000": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 38.0,
+   "fav": 0.0,
+   "adv": 0.2652212203537784,
+   "doom_minute": 12.1
+  },
+  "1797098400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 27.0,
+   "fav": 0.0,
+   "adv": 0.25627003382062,
+   "doom_minute": 12.1
+  },
+  "1797100200": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 49.0,
+   "fav": 0.044977140116802795,
+   "adv": 0.05957792813977606,
+   "doom_minute": 14.6
+  },
+  "1797101100": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 74.0,
+   "fav": 0.06084941249169018,
+   "adv": 0.055752408963430464,
+   "doom_minute": 14.6
+  },
+  "1797102000": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 39.0,
+   "fav": 0.0,
+   "adv": 0.1720356113715539,
+   "doom_minute": 12.1
+  },
+  "1797103800": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 50.0,
+   "fav": 0.12198126743188402,
+   "adv": 0.05388798004720261,
+   "doom_minute": 13.6
+  },
+  "1797107400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 29.0,
+   "fav": 0.031044602768192226,
+   "adv": 0.1841756622447651,
+   "doom_minute": 12.1
+  },
+  "1797111900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-12",
+   "call": "UP",
+   "price": 22.0,
+   "fav": 0.036262513117070114,
+   "adv": 0.09302937492544026,
+   "doom_minute": 12.1
+  },
+  "1797117300": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 60.0,
+   "fav": 0.08998959455834137,
+   "adv": 0.12266714503905946,
+   "doom_minute": 12.8
+  },
+  "1797121800": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 57.0,
+   "fav": 0.0824329545652274,
+   "adv": 0.12237058896164739,
+   "doom_minute": 12.4
+  },
+  "1797123600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 44.0,
+   "fav": 0.022637366368802755,
+   "adv": 0.12609851488395565,
+   "doom_minute": 12.1
+  },
+  "1797126300": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 50.0,
+   "fav": 0.0,
+   "adv": 0.22673412484560274,
+   "doom_minute": 12.8
+  },
+  "1797127200": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": 0.02193985512591283,
+   "adv": 0.06431511816910203,
+   "doom_minute": 12.0
+  },
+  "1797128100": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.04925040384078323,
+   "adv": 0.12483870388310418,
+   "doom_minute": 12.0
+  },
+  "1797129900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-12",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.03719197655110518,
+   "adv": 0.06332236636143043,
+   "doom_minute": 12.4
+  },
+  "1797138900": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 58.0,
+   "fav": 0.04964126750427883,
+   "adv": 0.11553364878802641,
+   "doom_minute": 12.7
+  },
+  "1797139800": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 45.0,
+   "fav": 0.029886962427112914,
+   "adv": 0.14755525886611104,
+   "doom_minute": 12.2
+  },
+  "1797141600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 59.0,
+   "fav": 0.061681381580321167,
+   "adv": 0.1960129369777805,
+   "doom_minute": 12.2
+  },
+  "1797147900": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 76.0,
+   "fav": 0.02114816428585002,
+   "adv": 0.09477586854564343,
+   "doom_minute": 12.1
+  },
+  "1797151500": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 29.0,
+   "fav": 0.0,
+   "adv": 0.4599666042303734,
+   "doom_minute": 12.1
+  },
+  "1797152400": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 45.0,
+   "fav": 0.04146340098156309,
+   "adv": 0.06484875913516226,
+   "doom_minute": 12.3
+  },
+  "1797154200": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 39.0,
+   "fav": 0.0,
+   "adv": 0.10676420546131923,
+   "doom_minute": 12.1
+  },
+  "1797155100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 52.0,
+   "fav": 0.057006737744324805,
+   "adv": 0.060075852762942104,
+   "doom_minute": 12.1
+  },
+  "1797158700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 44.0,
+   "fav": 0.0,
+   "adv": 0.1842901031449411,
+   "doom_minute": 12.1
+  },
+  "1797165900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": 0.12443512862975828,
+   "adv": 0.044753903814307716,
+   "doom_minute": 14.2
+  },
+  "1797170400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": 0.07018334170491777,
+   "adv": 0.11470870674604507,
+   "doom_minute": 12.3
+  },
+  "1797171300": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": null,
+   "fav": 0.14729447700018064,
+   "adv": 0.12676264618746053,
+   "doom_minute": 14.1
+  },
+  "1797174900": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 54.0,
+   "fav": 0.04384160900165613,
+   "adv": 0.38258735539616995,
+   "doom_minute": 12.1
+  },
+  "1797177600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 73.0,
+   "fav": 0.08520242582222842,
+   "adv": 0.1412929771367168,
+   "doom_minute": 12.3
+  },
+  "1797181200": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 64.0,
+   "fav": 0.0630108741525127,
+   "adv": 0.06739916895356139,
+   "doom_minute": 12.1
+  },
+  "1797183900": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 40.0,
+   "fav": 0.028176186172527158,
+   "adv": 0.22382209860997518,
+   "doom_minute": 12.1
+  },
+  "1797186600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 40.0,
+   "fav": 0.0,
+   "adv": 0.11107082228021643,
+   "doom_minute": 12.0
+  },
+  "1797190200": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 43.0,
+   "fav": 0.00941044893682743,
+   "adv": 0.06818923974631494,
+   "doom_minute": 12.0
+  },
+  "1797193800": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 28.0,
+   "fav": 0.03685748266312051,
+   "adv": 0.06904523901598572,
+   "doom_minute": 13.9
+  },
+  "1797196500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 57.0,
+   "fav": 0.04324350033293783,
+   "adv": 0.07098776248574995,
+   "doom_minute": 12.1
+  },
+  "1797197400": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 54.0,
+   "fav": 0.002608378110490897,
+   "adv": 0.07040534195836604,
+   "doom_minute": 12.1
+  },
+  "1797201900": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-13",
+   "call": "DOWN",
+   "price": 43.0,
+   "fav": 0.0,
+   "adv": 0.09194613387851419,
+   "doom_minute": 12.0
+  },
+  "1797202800": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 66.0,
+   "fav": 0.14789771276218405,
+   "adv": 0.15549025550474305,
+   "doom_minute": 12.0
+  },
+  "1797204600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 46.0,
+   "fav": 0.0501049458673866,
+   "adv": 0.18438871546928484,
+   "doom_minute": 12.0
+  },
+  "1797216300": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 54.0,
+   "fav": 0.04868307776636113,
+   "adv": 0.3410325959042924,
+   "doom_minute": 12.0
+  },
+  "1797219900": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 83.0,
+   "fav": 0.20241492336786734,
+   "adv": 0.112276862925366,
+   "doom_minute": 13.7
+  },
+  "1797220800": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-13",
+   "call": "UP",
+   "price": 58.0,
+   "fav": 0.0,
+   "adv": 0.16641637334373557,
+   "doom_minute": 12.0
+  },
+  "1797239700": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.07752639870810517,
+   "adv": 0.1457428121907465,
+   "doom_minute": 12.2
+  },
+  "1797241500": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 46.0,
+   "fav": 0.04732600588594808,
+   "adv": 0.07320040458926531,
+   "doom_minute": 12.1
+  },
+  "1797244200": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 28.0,
+   "fav": 0.0,
+   "adv": 0.27604028448880163,
+   "doom_minute": 12.1
+  },
+  "1797246000": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 86.0,
+   "fav": 0.2834582547372119,
+   "adv": 0.05384874457509846,
+   "doom_minute": 12.8
+  },
+  "1797246900": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 57.0,
+   "fav": 0.0,
+   "adv": 0.19228695721796188,
+   "doom_minute": 12.1
+  },
+  "1797254100": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 43.0,
+   "fav": 0.0,
+   "adv": 0.31498682957309965,
+   "doom_minute": 12.1
+  },
+  "1797255900": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.29223962753998645,
+   "adv": 0.09839395061626052,
+   "doom_minute": 13.0
+  },
+  "1797256800": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 47.0,
+   "fav": 0.14227837407114782,
+   "adv": 0.01764345709355315,
+   "doom_minute": 14.7
+  },
+  "1797258600": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 78.0,
+   "fav": 0.4060019727301718,
+   "adv": 0.19761498419998982,
+   "doom_minute": 14.2
+  },
+  "1797259500": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 49.0,
+   "fav": 0.0006419953558118243,
+   "adv": 0.2874641204845406,
+   "doom_minute": 12.0
+  },
+  "1797264900": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 65.0,
+   "fav": 0.0,
+   "adv": 0.4173699450747542,
+   "doom_minute": 12.0
+  },
+  "1797266700": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 93.7,
+   "fav": 0.36697008251426194,
+   "adv": 0.2550798282409631,
+   "doom_minute": 12.3
+  },
+  "1797268500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 65.0,
+   "fav": 0.17854831007131566,
+   "adv": 0.14054517036466663,
+   "doom_minute": 12.1
+  },
+  "1797276600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 38.0,
+   "fav": 0.0,
+   "adv": 0.3195837803248799,
+   "doom_minute": 12.1
+  },
+  "1797280200": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 39.0,
+   "fav": 0.0,
+   "adv": 0.1293456939406116,
+   "doom_minute": 12.1
+  },
+  "1797281100": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 44.0,
+   "fav": 0.05260332773506747,
+   "adv": 0.2169216034284696,
+   "doom_minute": 12.1
+  },
+  "1797283800": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 80.0,
+   "fav": 0.11123048263072431,
+   "adv": 0.16771926176779905,
+   "doom_minute": 12.8
+  },
+  "1797285600": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 65.0,
+   "fav": 0.1510641833922164,
+   "adv": 0.1604962519937938,
+   "doom_minute": 13.3
+  },
+  "1797286500": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 82.0,
+   "fav": 0.1509079005754249,
+   "adv": 0.10895541776004913,
+   "doom_minute": 12.0
+  },
+  "1797291900": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 75.0,
+   "fav": 0.2595986047942696,
+   "adv": 0.06442912599177375,
+   "doom_minute": 13.7
+  },
+  "1797299100": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 73.0,
+   "fav": 0.06365667089435766,
+   "adv": 0.1464915321925939,
+   "doom_minute": 12.0
+  },
+  "1797300000": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 93.8,
+   "fav": 0.3393201252989115,
+   "adv": 0.09376991292731553,
+   "doom_minute": 13.4
+  },
+  "1797300900": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-14",
+   "call": "DOWN",
+   "price": 53.0,
+   "fav": 0.10752532154269315,
+   "adv": 0.34379083587911213,
+   "doom_minute": 12.0
+  },
+  "1797302700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-14",
+   "call": "UP",
+   "price": 31.0,
+   "fav": 0.0,
+   "adv": 0.44287248920689226,
+   "doom_minute": 12.0
+  },
+  "1797316200": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 71.0,
+   "fav": 0.18780127780297545,
+   "adv": 0.7460250130581654,
+   "doom_minute": 11.0
+  },
+  "1797330600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 38.0,
+   "fav": 0.0,
+   "adv": 0.3272765315278777,
+   "doom_minute": 12.1
+  },
+  "1797334200": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 51.0,
+   "fav": 0.053489324394783384,
+   "adv": 0.1598949519918501,
+   "doom_minute": 12.1
+  },
+  "1797339600": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 46.0,
+   "fav": 0.0,
+   "adv": 0.1479068206666364,
+   "doom_minute": 12.1
+  },
+  "1797341400": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": 0.25874665262219765,
+   "adv": 0.2648412339714104,
+   "doom_minute": 12.1
+  },
+  "1797342300": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 53.0,
+   "fav": 0.14199633894214972,
+   "adv": 0.16581873902277558,
+   "doom_minute": 12.2
+  },
+  "1797345900": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 93.8,
+   "fav": 0.5729333262252557,
+   "adv": 0.20435725201691726,
+   "doom_minute": 12.0
+  },
+  "1797351300": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 80.0,
+   "fav": 0.4825281556335844,
+   "adv": 0.2477384273782634,
+   "doom_minute": 12.1
+  },
+  "1797354000": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 62.0,
+   "fav": 0.24075007597131193,
+   "adv": 0.09677165315793712,
+   "doom_minute": 12.9
+  },
+  "1797355800": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": 0.045404504652908795,
+   "adv": 0.4594391997573135,
+   "doom_minute": 12.2
+  },
+  "1797358500": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 56.0,
+   "fav": 0.1882430110803239,
+   "adv": 0.3356323494352258,
+   "doom_minute": 12.2
+  },
+  "1797360300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 45.0,
+   "fav": 0.12363659988079861,
+   "adv": 0.13201162603896233,
+   "doom_minute": 14.7
+  },
+  "1797366600": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 44.0,
+   "fav": 0.0,
+   "adv": 0.3099265363404931,
+   "doom_minute": 12.0
+  },
+  "1797377400": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 85.0,
+   "fav": 0.4394196143929459,
+   "adv": 0.07552876902084955,
+   "doom_minute": 14.2
+  },
+  "1797379200": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 62.0,
+   "fav": 0.0,
+   "adv": 0.3320003274102567,
+   "doom_minute": 12.0
+  },
+  "1797384600": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 83.0,
+   "fav": 0.18043610672308769,
+   "adv": 0.30131099828955415,
+   "doom_minute": 12.2
+  },
+  "1797387300": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 71.0,
+   "fav": 0.24885297138930876,
+   "adv": 0.09648439069287634,
+   "doom_minute": 13.5
+  },
+  "1797390900": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-15",
+   "call": "UP",
+   "price": 50.0,
+   "fav": 0.0,
+   "adv": 0.38250443224384556,
+   "doom_minute": 12.0
+  },
+  "1797396300": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-15",
+   "call": "DOWN",
+   "price": 47.0,
+   "fav": 0.004255225294120095,
+   "adv": 0.24675850972653615,
+   "doom_minute": 12.0
+  },
+  "1797399000": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 67.0,
+   "fav": 0.16742229334700562,
+   "adv": 0.13627551297567106,
+   "doom_minute": 12.4
+  },
+  "1797400800": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 62.0,
+   "fav": 0.08786082380258611,
+   "adv": 0.11297989333678553,
+   "doom_minute": 12.4
+  },
+  "1797407100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 69.0,
+   "fav": 0.1270463301159654,
+   "adv": 0.08495970537116773,
+   "doom_minute": 13.5
+  },
+  "1797414300": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 52.0,
+   "fav": 0.1372627202531427,
+   "adv": 0.13662365205110213,
+   "doom_minute": 12.1
+  },
+  "1797415200": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 53.0,
+   "fav": 0.0,
+   "adv": 0.6466450859360218,
+   "doom_minute": 11.1
+  },
+  "1797423300": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 86.0,
+   "fav": 0.17400460665896525,
+   "adv": 0.5279192106218905,
+   "doom_minute": 13.5
+  },
+  "1797424200": {
+   "class": "split_settlement",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 71.0,
+   "fav": 0.10547338992380237,
+   "adv": 0.04203091954688928,
+   "doom_minute": 12.1
+  },
+  "1797427800": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 43.0,
+   "fav": 0.0,
+   "adv": 0.4035203808222143,
+   "doom_minute": 12.1
+  },
+  "1797435900": {
+   "class": "split_settlement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 88.0,
+   "fav": 0.2578153189786842,
+   "adv": 0.12745873365752083,
+   "doom_minute": 13.6
+  },
+  "1797437700": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 79.0,
+   "fav": 0.2203933335345851,
+   "adv": 0.3306368028785477,
+   "doom_minute": 12.1
+  },
+  "1797438600": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 79.0,
+   "fav": 0.24761999504478668,
+   "adv": 0.2834702274143529,
+   "doom_minute": 13.8
+  },
+  "1797440400": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 54.0,
+   "fav": 0.0,
+   "adv": 0.45868794641063604,
+   "doom_minute": 12.2
+  },
+  "1797441300": {
+   "class": "never_led",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 71.0,
+   "fav": 0.08985548786101516,
+   "adv": 0.14722691190503723,
+   "doom_minute": 12.0
+  },
+  "1797442200": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 75.0,
+   "fav": 0.29574582971567964,
+   "adv": 0.1590056412030814,
+   "doom_minute": null
+  },
+  "1797449400": {
+   "class": "cruised_then_died_shallow",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": 0.2527630310986372,
+   "adv": 0.16563029077622857,
+   "doom_minute": 12.2
+  },
+  "1797451200": {
+   "class": "ground_out",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 74.0,
+   "fav": 0.14939767414516136,
+   "adv": 0.03877339728619243,
+   "doom_minute": 13.4
+  },
+  "1797452100": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 65.0,
+   "fav": 0.10633483852341723,
+   "adv": 0.1602114617425618,
+   "doom_minute": 12.1
+  },
+  "1797453000": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 94.5,
+   "fav": 0.3678632775580368,
+   "adv": 0.09771439738788273,
+   "doom_minute": 13.9
+  },
+  "1797454800": {
+   "class": "never_led",
+   "tags": [
+    "doomed",
+    "late_doom"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": 0.004981604625123491,
+   "adv": 0.3072370375448392,
+   "doom_minute": 12.2
+  },
+  "1797455700": {
+   "class": "never_led",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 67.0,
+   "fav": 0.03900472005040375,
+   "adv": 0.5906396431741417,
+   "doom_minute": null
+  },
+  "1797464700": {
+   "class": "cheap_agreement",
+   "tags": [
+    "agreement",
+    "doomed",
+    "cheap_agreement"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 36.0,
+   "fav": 0.010342934340577786,
+   "adv": 0.26893907464911004,
+   "doom_minute": null
+  },
+  "1797466500": {
+   "class": "cruised_then_died_full",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 82.0,
+   "fav": 0.3656639275411896,
+   "adv": 0.4205328447202875,
+   "doom_minute": null
+  },
+  "1797470100": {
+   "class": "never_led",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "DOWN",
+   "price": 70.0,
+   "fav": 0.02747321193495125,
+   "adv": 0.2667639900710343,
+   "doom_minute": null
+  },
+  "1797473700": {
+   "class": "never_led",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 48.0,
+   "fav": 0.04254423920437077,
+   "adv": 0.2161791703672602,
+   "doom_minute": null
+  },
+  "1797479100": {
+   "class": "ground_out",
+   "tags": [
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 39.0,
+   "fav": 0.08364962793897637,
+   "adv": 0.0655344218884898,
+   "doom_minute": null
+  },
+  "1797480000": {
+   "class": "ground_out",
+   "tags": [
+    "agreement",
+    "doomed"
+   ],
+   "et_date": "2026-12-16",
+   "call": "UP",
+   "price": 81.0,
+   "fav": 0.136716356409183,
+   "adv": 0.3532912275965554,
+   "doom_minute": null
+  }
+ },
+ "milestones_seen": [
+  "split_settlement:25",
+  "cheap_agreement:25",
+  "never_led:10",
+  "ground_out:25",
+  "never_led:25",
+  "cruised_then_died_shallow:25",
+  "split_settlement:10",
+  "ground_out:50",
+  "never_led:50",
+  "cheap_agreement:50"
+ ]
+}
