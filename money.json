@@ -1,5 +1,5 @@
 {
- "generated_at": 1797499920,
+ "generated_at": 1797500762,
  "entries": [
   {
    "rank": 1,
@@ -27,39 +27,39 @@
   },
   {
    "rank": 5,
-   "title": "Marigliano vs Spinolo",
-   "money": 126361.78570000001,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17marspi"
-  },
-  {
-   "rank": 6,
    "title": "Hobart Hurricanes vs Brisbane Heat",
    "money": 85943.95,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170315bhhhu"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Rossi vs Rincon",
    "money": 43334.638,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17rosrin"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Makassar vs Garuda Yaksa",
    "money": 34194.0343,
    "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec17makgar"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "title": "Kerala Tigers vs Auscon Melbourne United",
    "money": 22197.9909,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "title": "ACT Meteors vs New South Wales Women",
    "money": 16427.2301,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec161800nswwmacm"
+  },
+  {
+   "rank": 10,
+   "title": "Pennaforti vs Gschiel",
+   "money": 13891.943499999998,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17pengsc"
   }
  ]
 }
