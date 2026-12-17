@@ -1,8 +1,21 @@
 {
- "generated_at": 1797530680,
+ "generated_at": 1797531581,
  "et_date": "2026-12-17",
  "tally_line": "Rain Gauge all-time 34\u201371",
  "cities": [
+  {
+   "code": "CMH",
+   "city": "Columbus",
+   "side": "NO",
+   "fair_pct": 32,
+   "price_cents": 21,
+   "live_fair_pct": 32,
+   "live_price_cents": 21,
+   "edge_cents": 47,
+   "live_edge_cents": 47,
+   "peak": "4 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cmh"
+  },
   {
    "code": "ORL",
    "city": "Orlando",
@@ -10,9 +23,9 @@
    "fair_pct": 17,
    "price_cents": 56,
    "live_fair_pct": 48,
-   "live_price_cents": 87,
+   "live_price_cents": 93,
    "edge_cents": 27,
-   "live_edge_cents": -35,
+   "live_edge_cents": -41,
    "peak": "1 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-orl"
   },
@@ -30,41 +43,15 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-ind"
   },
   {
-   "code": "CMH",
-   "city": "Columbus",
-   "side": "NO",
-   "fair_pct": 34,
-   "price_cents": 46,
-   "live_fair_pct": 38,
-   "live_price_cents": 36,
-   "edge_cents": 20,
-   "live_edge_cents": 26,
-   "peak": "3\u20135 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cmh"
-  },
-  {
-   "code": "TPA",
-   "city": "Tampa",
-   "side": "NO",
-   "fair_pct": 44,
-   "price_cents": 42,
-   "live_fair_pct": 36,
-   "live_price_cents": 89,
-   "edge_cents": 14,
-   "live_edge_cents": -25,
-   "peak": "8 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-tpa"
-  },
-  {
    "code": "CLE",
    "city": "Cleveland",
    "side": "NO",
    "fair_pct": 25,
    "price_cents": 54,
    "live_fair_pct": 25,
-   "live_price_cents": 54,
+   "live_price_cents": 55,
    "edge_cents": 21,
-   "live_edge_cents": 21,
+   "live_edge_cents": 20,
    "peak": "8 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cle"
   },
@@ -80,6 +67,19 @@
    "live_edge_cents": -11,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-min"
+  },
+  {
+   "code": "TPA",
+   "city": "Tampa",
+   "side": "NO",
+   "fair_pct": 44,
+   "price_cents": 42,
+   "live_fair_pct": 23,
+   "live_price_cents": 81,
+   "edge_cents": 14,
+   "live_edge_cents": -4,
+   "peak": "8 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-tpa"
   },
   {
    "code": "ATL",
@@ -100,8 +100,8 @@
    "side": "YES",
    "fair_pct": 97,
    "price_cents": 65,
-   "live_fair_pct": 97,
-   "live_price_cents": 99,
+   "live_fair_pct": 98,
+   "live_price_cents": 100,
    "edge_cents": 32,
    "live_edge_cents": -2,
    "peak": "3 PM",
