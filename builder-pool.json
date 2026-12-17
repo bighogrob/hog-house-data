@@ -1,6 +1,6 @@
 {
- "generated_at": 1797507816,
- "generated_label": "Thursday Dec 17 \u00b7 6:43 AM ET",
+ "generated_at": 1797509574,
+ "generated_label": "Thursday Dec 17 \u00b7 7:13 AM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -94,6 +94,24 @@
    "bench": true
   },
   {
+   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "PASS YDS 175+",
+   "ask_cents": 89,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 3.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "Purdy is 12-for-12 over 175 passing yards \u2014 perfect record, thin price edge.",
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC17ATLDEN-DENCJOHNSON23-1",
    "player": "Cameron Johnson",
    "team": "DEN",
@@ -127,24 +145,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "Deebo is 9-for-9 at 10 receiving yards; the price leaves only bench meat on the bone.",
-   "bench": true
-  },
-  {
-   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "PASS YDS 175+",
-   "ask_cents": 90,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 2.9,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "Purdy is 12-for-12 over 175 passing yards \u2014 perfect record, thin price edge.",
    "bench": true
   }
  ]
