@@ -1,65 +1,65 @@
 {
- "generated_at": 1797538631,
+ "generated_at": 1797539455,
  "entries": [
   {
    "rank": 1,
    "title": "West Indies vs Pakistan",
-   "money": 193025.0603,
+   "money": 206202.5979,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 2,
-   "title": "Elevate vs. YFP Gaming",
-   "money": 47824.918300000005,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
-  },
-  {
-   "rank": 3,
    "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul",
-   "money": 44355.695999999996,
+   "money": 54119.929599999996,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171400mtafen"
   },
   {
-   "rank": 4,
-   "title": "B8 vs. Envy",
-   "money": 44126.6844,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400b8envy"
+   "rank": 3,
+   "title": "Elevate vs. YFP Gaming",
+   "money": 53206.53080000001,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Valencia Basket vs Real Madrid",
-   "money": 42059.931300000004,
+   "money": 47811.875199999995,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171445valrma"
   },
   {
-   "rank": 6,
-   "title": "BBL vs. Heroic",
-   "money": 36256.1686,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400bblhero"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Dubai Basketball vs ASVEL Lyon-Villeurbanne",
-   "money": 30103.4421,
+   "money": 31940.785399999997,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171400dubasv"
   },
   {
+   "rank": 6,
+   "title": "KR Reykjavik vs Stjarnan",
+   "money": 16418.6867,
+   "link": "https://kalshi.com/markets/kxibplgame/kxibplgame-26dec171415krrstj"
+  },
+  {
+   "rank": 7,
+   "title": "BBL vs. Heroic: Map 2 Winner",
+   "money": 12696.46,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171400bblhero-2"
+  },
+  {
    "rank": 8,
-   "title": "Vasteras vs. KUUSAMO.gg",
-   "money": 26180.9735,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171200vstersksm"
+   "title": "Valencia Basket vs Real Madrid: Spread",
+   "money": 11875.0763,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171445valrma"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Dallas Mavericks (Dirk) vs Denver Nuggets (Bryce)",
-   "money": 23612.875200000002,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171456dirkbryc"
+   "title": "eFootball: Seattle (Walter) vs Denver (Joey)",
+   "money": 9717.3715,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec171510waltjoey"
   },
   {
    "rank": 10,
-   "title": "Sokerorg vs. fnatic",
-   "money": 19588.7874,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171300skrfnc"
+   "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul: Spread",
+   "money": 9504.671799999998,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171400mtafen"
   }
  ]
 }
