@@ -1,65 +1,65 @@
 {
- "generated_at": 1797525116,
+ "generated_at": 1797526113,
  "entries": [
   {
    "rank": 1,
-   "title": "Mi Emirates vs Dubai Capitals",
-   "money": 684955.8740000001,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170930dubemi"
-  },
-  {
-   "rank": 2,
-   "title": "magic vs. fnatic",
-   "money": 148120.69100000002,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170900mgcfnc"
-  },
-  {
-   "rank": 3,
-   "title": "Gambia vs Mali",
-   "money": 44528.7401,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170800malgambi"
-  },
-  {
-   "rank": 4,
    "title": "CyberHero vs. Zero Tenacity",
-   "money": 43504.1118,
+   "money": 43655.932,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec170800chz10"
   },
   {
-   "rank": 5,
-   "title": "BIG Academy vs. WBT Academy",
-   "money": 38159.344900000004,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170900bigawbta"
-  },
-  {
-   "rank": 6,
+   "rank": 2,
    "title": "Eternal Fire vs. FUT Esports",
-   "money": 29752.8606,
+   "money": 31190.592,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec170930effut"
   },
   {
-   "rank": 7,
-   "title": "Sokerorg vs. Inner Circle Academy",
-   "money": 16476.310400000002,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170900skrinn"
-  },
-  {
-   "rank": 8,
-   "title": "eBasketball: Indiana Pacers (Donovan) vs New Orleans Pelicans (Davis)",
-   "money": 12014.968200000001,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171120donodavi"
-  },
-  {
-   "rank": 9,
+   "rank": 3,
    "title": "magic vs. fnatic: Total Maps",
    "money": 10766.9826,
    "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec170900mgcfnc"
   },
   {
+   "rank": 4,
+   "title": "Sluneta Usti nad Labem vs BK Olomoucko",
+   "money": 8692.4556,
+   "link": "https://kalshi.com/markets/kxczenblgame/kxczenblgame-26dec171100ustolo"
+  },
+  {
+   "rank": 5,
+   "title": "BC Lokomotiv Kuban vs Zenit Saint Petersburg",
+   "money": 4742.2207,
+   "link": "https://kalshi.com/markets/kxvtbgame/kxvtbgame-26dec171100lokzsp"
+  },
+  {
+   "rank": 6,
+   "title": "Traktor Chelyabinsk vs HC Barys",
+   "money": 3197.8959999999997,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec170930trahcb"
+  },
+  {
+   "rank": 7,
+   "title": "Sokerorg vs. Inner Circle Academy: Total Maps",
+   "money": 2425.6385999999998,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec170900skrinn"
+  },
+  {
+   "rank": 8,
+   "title": "HC Rytiri Kladno vs HC Vitkovice",
+   "money": 1144.3670000000002,
+   "link": "https://kalshi.com/markets/kxelhgame/kxelhgame-26dec171130hcrhcv"
+  },
+  {
+   "rank": 9,
+   "title": "CSKA Moscow vs Torpedo Nizhny Novgorod",
+   "money": 985.5908,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec171130csktor"
+  },
+  {
    "rank": 10,
-   "title": "9INE vs. ILLYRIANS",
-   "money": 9646.273000000001,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec1710309ineill"
+   "title": "9INE vs. ILLYRIANS: Map 2 Winner",
+   "money": 942.2504,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec1710309ineill-2"
   }
  ]
 }
