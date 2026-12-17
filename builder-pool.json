@@ -1,6 +1,6 @@
 {
- "generated_at": 1797546024,
- "generated_label": "Thursday Dec 17 \u00b7 5:20 PM ET",
+ "generated_at": 1797547419,
+ "generated_label": "Thursday Dec 17 \u00b7 5:43 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -54,7 +54,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Bouchard's hit in 31 of 36 and carries a +20.2 edge \u2014 goalie unconfirmed or not, that rate doesn't blink."
+   "note": "Evan Bouchard has a point in 31 of 36 (86.1%) with a +20.2 edge \u2014 goalie's not confirmed yet, but the numbers don't care."
   },
   {
    "id": "KXNHLPTS-26DEC17CARUTA-CARJBLAKE53-1",
@@ -72,10 +72,28 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Blake's cashed a point in 28 of 33 with a +19.9 edge and a perfect 5-for-5 run \u2014 unconfirmed goalie, confirmed heater."
+   "note": "Jackson Blake has a point in 28 of 33 (84.8%) with a +19.9 edge \u2014 goalie's not confirmed yet, but the numbers don't care."
   }
  ],
  "bench": [
+  {
+   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 76,
+   "hits": 20,
+   "sample": 24,
+   "hit_pct": 83.3,
+   "last5": "4/5",
+   "edge_points": 4.8,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "20-for-24 clearing 1 at the strike \u2014 edge +4.8 at 76 cents.",
+   "bench": true
+  },
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-DENCBRAUN0-1",
    "player": "Christian Braun",
@@ -113,24 +131,6 @@
    "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC17DALPHI-PHIVEDGECOMBE77-1",
-   "player": "VJ Edgecombe",
-   "team": "PHI",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 79,
-   "hits": 22,
-   "sample": 26,
-   "hit_pct": 84.6,
-   "last5": "4/5",
-   "edge_points": 3.1,
-   "game": "DAL @ PHI",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "22-for-26 clearing 1 at the strike \u2014 edge +3.1 at 79 cents.",
-   "bench": true
-  },
-  {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
    "player": "Deebo Samuel Sr.",
    "team": "SF",
@@ -149,39 +149,39 @@
    "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENCJOHNSON23-1",
-   "player": "Cameron Johnson",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 85,
-   "hits": 19,
-   "sample": 21,
-   "hit_pct": 90.5,
-   "last5": "5/5",
-   "edge_points": 2.0,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "19-for-21 clearing 1 at the strike \u2014 edge +2.0 at 85 cents.",
-   "bench": true
-  },
-  {
    "id": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-1",
    "player": "Ja Morant",
    "team": "POR",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 83,
+   "ask_cents": 82,
    "hits": 10,
    "sample": 11,
    "hit_pct": 90.9,
    "last5": "4/5",
-   "edge_points": 1.6,
+   "edge_points": 2.6,
    "game": "POR @ IND",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "10-for-11 clearing 1 at the strike \u2014 edge +1.6 at 83 cents.",
+   "note": "10-for-11 clearing 1 at the strike \u2014 edge +2.6 at 82 cents.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC17DALPHI-PHIVEDGECOMBE77-1",
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 81,
+   "hits": 22,
+   "sample": 26,
+   "hit_pct": 84.6,
+   "last5": "4/5",
+   "edge_points": 1.1,
+   "game": "DAL @ PHI",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "22-for-26 clearing 1 at the strike \u2014 edge +1.1 at 81 cents.",
    "bench": true
   }
  ]
