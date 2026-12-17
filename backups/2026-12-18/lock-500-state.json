@@ -1,0 +1,180 @@
+{
+  "start_ts": 1797293100,
+  "stake": 500,
+  "per_day": 5,
+  "target_bets": 50,
+  "bets": [
+    {
+      "n": 1,
+      "candle": 1797303600,
+      "manila_date": "2026-12-15",
+      "manila_time": "11:00",
+      "call": "UP",
+      "price": 88.0,
+      "correct": true,
+      "pnl": 63.98,
+      "running": 63.98
+    },
+    {
+      "n": 2,
+      "candle": 1797308100,
+      "manila_date": "2026-12-15",
+      "manila_time": "12:15",
+      "call": "UP",
+      "price": 85.0,
+      "correct": true,
+      "pnl": 82.99,
+      "running": 146.97
+    },
+    {
+      "n": 3,
+      "candle": 1797311700,
+      "manila_date": "2026-12-15",
+      "manila_time": "13:15",
+      "call": "DOWN",
+      "price": 81.0,
+      "correct": true,
+      "pnl": 110.63,
+      "running": 257.6
+    },
+    {
+      "n": 4,
+      "candle": 1797318900,
+      "manila_date": "2026-12-15",
+      "manila_time": "15:15",
+      "call": "DOWN",
+      "price": 86.0,
+      "correct": true,
+      "pnl": 76.5,
+      "running": 334.1
+    },
+    {
+      "n": 5,
+      "candle": 1797337800,
+      "manila_date": "2026-12-15",
+      "manila_time": "20:30",
+      "call": "UP",
+      "price": 87.0,
+      "correct": true,
+      "pnl": 70.16,
+      "running": 404.26
+    },
+    {
+      "n": 6,
+      "candle": 1797351300,
+      "manila_date": "2026-12-16",
+      "manila_time": "00:15",
+      "call": "UP",
+      "price": 80.0,
+      "correct": false,
+      "pnl": -507.0,
+      "running": -102.74
+    },
+    {
+      "n": 7,
+      "candle": 1797353100,
+      "manila_date": "2026-12-16",
+      "manila_time": "00:45",
+      "call": "UP",
+      "price": 81.0,
+      "correct": true,
+      "pnl": 110.63,
+      "running": 7.89
+    },
+    {
+      "n": 8,
+      "candle": 1797377400,
+      "manila_date": "2026-12-16",
+      "manila_time": "07:30",
+      "call": "DOWN",
+      "price": 85.0,
+      "correct": false,
+      "pnl": -505.25,
+      "running": -497.36
+    },
+    {
+      "n": 9,
+      "candle": 1797378300,
+      "manila_date": "2026-12-16",
+      "manila_time": "07:45",
+      "call": "DOWN",
+      "price": 80.0,
+      "correct": true,
+      "pnl": 118.0,
+      "running": -379.36
+    },
+    {
+      "n": 10,
+      "candle": 1797388200,
+      "manila_date": "2026-12-16",
+      "manila_time": "10:30",
+      "call": "UP",
+      "price": 86.0,
+      "correct": true,
+      "pnl": 76.5,
+      "running": -302.86
+    },
+    {
+      "n": 11,
+      "candle": 1797460200,
+      "manila_date": "2026-12-17",
+      "manila_time": "06:30",
+      "call": "UP",
+      "price": 84.0,
+      "correct": true,
+      "pnl": 89.64,
+      "running": -213.22
+    },
+    {
+      "n": 12,
+      "candle": 1797489000,
+      "manila_date": "2026-12-17",
+      "manila_time": "14:30",
+      "call": "UP",
+      "price": 88.0,
+      "correct": true,
+      "pnl": 63.98,
+      "running": -149.24
+    },
+    {
+      "n": 13,
+      "candle": 1797489900,
+      "manila_date": "2026-12-17",
+      "manila_time": "14:45",
+      "call": "UP",
+      "price": 90.8,
+      "correct": false,
+      "pnl": -503.22,
+      "running": -652.46
+    },
+    {
+      "n": 14,
+      "candle": 1797491700,
+      "manila_date": "2026-12-17",
+      "manila_time": "15:15",
+      "call": "UP",
+      "price": 90.0,
+      "correct": true,
+      "pnl": 52.06,
+      "running": -600.4
+    },
+    {
+      "n": 15,
+      "candle": 1797516000,
+      "manila_date": "2026-12-17",
+      "manila_time": "22:00",
+      "call": "DOWN",
+      "price": 90.3,
+      "correct": true,
+      "pnl": 50.31,
+      "running": -550.09
+    }
+  ],
+  "days": {
+    "2026-12-15": 5,
+    "2026-12-16": 5,
+    "2026-12-17": 5
+  },
+  "complete": false,
+  "reported": false
+}
