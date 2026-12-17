@@ -1,65 +1,65 @@
 {
- "generated_at": 1797474645,
+ "generated_at": 1797475565,
  "entries": [
   {
    "rank": 1,
-   "title": "San Antonio vs Toronto",
-   "money": 3010496.9965000004,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16sastor"
-  },
-  {
-   "rank": 2,
    "title": "Washington vs Boston",
-   "money": 2881526.3841000004,
+   "money": 3643750.9587999997,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16wasbos"
   },
   {
-   "rank": 3,
-   "title": "Cleveland vs Orlando",
-   "money": 2804357.7022,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16cleorl"
+   "rank": 2,
+   "title": "San Antonio vs Toronto",
+   "money": 3409285.4524000003,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16sastor"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "South Alabama vs Fresno St.",
-   "money": 2172784.6663999995,
+   "money": 2878623.7948000003,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec16usafres"
   },
   {
-   "rank": 5,
-   "title": "Utah vs Chicago",
-   "money": 1224383.5380000002,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16utachi"
-  },
-  {
-   "rank": 6,
-   "title": "Miami vs Memphis",
-   "money": 1148391.8048,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16miamem"
-  },
-  {
-   "rank": 7,
+   "rank": 4,
    "title": "Dallas vs Brooklyn",
-   "money": 1098614.8056,
+   "money": 1540504.706,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16dalbkn"
   },
   {
-   "rank": 8,
+   "rank": 5,
    "title": "Bucaramanga vs Independ. Santa Fe",
-   "money": 689369.2175,
+   "money": 1476787.5643999998,
    "link": "https://kalshi.com/markets/kxdimayoradvance/kxdimayoradvance-26dec16bucsfe"
   },
   {
-   "rank": 9,
+   "rank": 6,
+   "title": "Utah vs Chicago",
+   "money": 1417484.2995000002,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16utachi"
+  },
+  {
+   "rank": 7,
+   "title": "Miami vs Memphis",
+   "money": 1224451.5511999999,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16miamem"
+  },
+  {
+   "rank": 8,
    "title": "Sacramento vs Oklahoma City",
-   "money": 479153.174,
+   "money": 479467.5318,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16sacokc"
   },
   {
+   "rank": 9,
+   "title": "New York vs New Orleans",
+   "money": 386822.2707,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16nyknop"
+  },
+  {
    "rank": 10,
-   "title": "Bucaramanga vs Independ. Santa Fe: Regulation Time Moneyline",
-   "money": 420040.6908,
-   "link": "https://kalshi.com/markets/kxdimayorgame/kxdimayorgame-26dec16bucsfe"
+   "title": "Milwaukee vs Houston",
+   "money": 349972.8554,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec16milhou"
   }
  ]
 }
