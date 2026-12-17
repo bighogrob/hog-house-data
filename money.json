@@ -1,65 +1,65 @@
 {
- "generated_at": 1797530646,
+ "generated_at": 1797531439,
  "entries": [
   {
    "rank": 1,
    "title": "Mi Emirates vs Dubai Capitals",
-   "money": 1384643.609,
+   "money": 1939826.2633999996,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170930dubemi"
   },
   {
    "rank": 2,
-   "title": "Gambia vs Mali",
-   "money": 64581.6234,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170800malgambi"
-  },
-  {
-   "rank": 3,
    "title": "Monte vs. Eternal Fire",
-   "money": 52197.2274,
+   "money": 67057.81280000001,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171130mnteef"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "PURE vs. HOTU",
-   "money": 22987.667400000002,
+   "money": 29065.7152,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171030purehotu"
   },
   {
+   "rank": 4,
+   "title": "Monte vs. Eternal Fire: Map 2 Winner",
+   "money": 24994.449500000002,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171130mnteef-2"
+  },
+  {
    "rank": 5,
-   "title": "eBasketball: Los Angeles Lakers (Donovan) vs New York Knicks (Davis)",
-   "money": 22263.2715,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171244donodavi"
+   "title": "West Indies vs Pakistan",
+   "money": 23283.8648,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 6,
    "title": "Sluneta Usti nad Labem vs BK Olomoucko",
-   "money": 20634.024,
+   "money": 23259.42,
    "link": "https://kalshi.com/markets/kxczenblgame/kxczenblgame-26dec171100ustolo"
   },
   {
    "rank": 7,
-   "title": "Monte vs. Eternal Fire: Map 2 Winner",
-   "money": 20458.5664,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171130mnteef-2"
-  },
-  {
-   "rank": 8,
    "title": "Muscat Thunderers vs Royal Oman Stallions",
-   "money": 15032.415500000001,
+   "money": 19032.931,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
   },
   {
+   "rank": 8,
+   "title": "Elevate vs. YFP Gaming",
+   "money": 12058.5086,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
+  },
+  {
    "rank": 9,
-   "title": "Vilkaviskio Perlas Go vs Kauno r. Omega-Tauras-LSU",
-   "money": 12556.1581,
-   "link": "https://kalshi.com/markets/kxnklgame/kxnklgame-26dec171100vilome"
+   "title": "eBasketball: Los Angeles Lakers (Donovan) vs New York Knicks (Davis)",
+   "money": 7905.490599999999,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171312donodavi"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Indiana Pacers (Rodzilla) vs New Orleans Pelicans (Kyle)",
-   "money": 11483.791799999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171244rodzkyle"
+   "title": "PURE vs. HOTU: Map 2 Winner",
+   "money": 5760.979299999999,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171030purehotu-2"
   }
  ]
 }
