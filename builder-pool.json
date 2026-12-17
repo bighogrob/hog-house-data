@@ -1,9 +1,26 @@
 {
- "generated_at": 1797538418,
- "generated_label": "Thursday Dec 17 \u00b7 3:11 PM ET",
+ "generated_at": 1797540212,
+ "generated_label": "Thursday Dec 17 \u00b7 3:41 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
+  {
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 87,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 6.3,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "13-for-13 clearing 10 receiving yards \u2014 price eased to 87 cents, edge up to +6.3."
+  },
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
    "player": "Nikola Jokic",
@@ -20,23 +37,6 @@
    "tip_label": "9:00 PM ET",
    "context": "clear",
    "note": "Jokic has cashed a triple in 20 of 24 \u2014 back through the gate at 75 cents."
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC17SFLAC-SFCMCCAFFREY23-10",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 88,
-   "hits": 13,
-   "sample": 13,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.3,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "13-for-13 clearing 10 receiving yards \u2014 the surest hands on the board."
   },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
