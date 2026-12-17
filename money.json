@@ -1,65 +1,65 @@
 {
- "generated_at": 1797544007,
+ "generated_at": 1797544836,
  "entries": [
   {
    "rank": 1,
    "title": "Sam Houston vs Texas A&M",
-   "money": 965863.9108000001,
+   "money": 1024350.7988999999,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17shsutxam"
   },
   {
    "rank": 2,
    "title": "West Indies vs Pakistan",
-   "money": 329320.28430000006,
+   "money": 345355.4512,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 3,
-   "title": "BBL vs. Heroic",
-   "money": 169833.7647,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400bblhero"
+   "title": "Valencia Basket vs Real Madrid",
+   "money": 204666.6339,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171445valrma"
   },
   {
    "rank": 4,
-   "title": "Valencia Basket vs Real Madrid",
-   "money": 163103.64,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171445valrma"
+   "title": "BBL vs. Heroic",
+   "money": 201334.9094,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400bblhero"
   },
   {
    "rank": 5,
    "title": "B8 vs. Envy",
-   "money": 111796.3095,
+   "money": 127017.87070000001,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400b8envy"
   },
   {
    "rank": 6,
-   "title": "Jacksonville vs Georgia",
-   "money": 47980.4354,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17jacuga"
+   "title": "Boscardin Dias vs Schenekenberg",
+   "money": 79156.3419,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17bossch"
   },
   {
    "rank": 7,
-   "title": "jouluposti2005 vs. 1wing Lab",
-   "money": 24716.869199999997,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400jouwin"
+   "title": "Jacksonville vs Georgia",
+   "money": 61773.5112,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17jacuga"
   },
   {
    "rank": 8,
-   "title": "Valencia Basket vs Real Madrid: Total Points",
-   "money": 18968.1691,
-   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec171445valrma"
-  },
-  {
-   "rank": 9,
    "title": "Valencia Basket vs Real Madrid: Spread",
-   "money": 15686.1023,
+   "money": 28092.830699999995,
    "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171445valrma"
   },
   {
+   "rank": 9,
+   "title": "jouluposti2005 vs. 1wing Lab",
+   "money": 27916.2585,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400jouwin"
+  },
+  {
    "rank": 10,
-   "title": "Boscardin Dias vs Schenekenberg",
-   "money": 14217.462900000002,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17bossch"
+   "title": "Valencia Basket vs Real Madrid: Total Points",
+   "money": 20405.8026,
+   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec171445valrma"
   }
  ]
 }
