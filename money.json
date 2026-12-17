@@ -1,65 +1,65 @@
 {
- "generated_at": 1797523253,
+ "generated_at": 1797524347,
  "entries": [
   {
    "rank": 1,
    "title": "Mi Emirates vs Dubai Capitals",
-   "money": 479671.3042,
+   "money": 617440.1368000001,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170930dubemi"
   },
   {
    "rank": 2,
-   "title": "Gambia vs Mali",
-   "money": 24203.064599999998,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170800malgambi"
+   "title": "eBasketball: Dallas Mavericks (Lonzo) vs Denver Nuggets (Kyle)",
+   "money": 36442.238000000005,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171052lonzkyle"
   },
   {
    "rank": 3,
    "title": "CyberHero vs. Zero Tenacity",
-   "money": 18105.8442,
+   "money": 31413.320999999996,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec170800chz10"
   },
   {
    "rank": 4,
-   "title": "SKA St. Petersburg vs HK Avangard Omsk",
-   "money": 9677.9821,
-   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec170830skahka"
+   "title": "Gambia vs Mali",
+   "money": 28515.853300000002,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170800malgambi"
   },
   {
    "rank": 5,
-   "title": "magic vs. fnatic: Total Maps",
-   "money": 9492.4863,
-   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec170900mgcfnc"
+   "title": "Eternal Fire vs. FUT Esports",
+   "money": 27944.966800000002,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec170930effut"
   },
   {
    "rank": 6,
-   "title": "Thiruvallur District vs Kallakurichi District",
-   "money": 8123.893999999999,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170230kldthv"
+   "title": "eBasketball: Indiana Pacers (Donovan) vs New Orleans Pelicans (Davis)",
+   "money": 24008.5198,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171052donodavi"
   },
   {
    "rank": 7,
-   "title": "Muscat Thunderers vs Royal Oman Stallions",
-   "money": 4666.8817,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
+   "title": "magic vs. fnatic: Total Maps",
+   "money": 10616.472899999999,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec170900mgcfnc"
   },
   {
    "rank": 8,
-   "title": "Sokerorg vs. Inner Circle Academy: Map 2 Winner",
-   "money": 3113.1800000000003,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec170900skrinn-2"
+   "title": "Muscat Thunderers vs Royal Oman Stallions",
+   "money": 6159.4201,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
   },
   {
    "rank": 9,
-   "title": "9INE vs. ILLYRIANS: Map 1 Winner",
-   "money": 3010.1724000000004,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec1710309ineill-1"
+   "title": "Sokerorg vs. Inner Circle Academy: Total Maps",
+   "money": 2425.6385999999998,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec170900skrinn"
   },
   {
    "rank": 10,
-   "title": "Traktor Chelyabinsk vs HC Barys",
-   "money": 1805.3967,
-   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec170930trahcb"
+   "title": "Stephen Bunting vs Motomu Sakai",
+   "money": 2101.3343999999997,
+   "link": "https://kalshi.com/markets/kxdartsmatch/kxdartsmatch-26dec171030sbunmsak"
   }
  ]
 }
