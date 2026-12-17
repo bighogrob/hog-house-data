@@ -1,6 +1,6 @@
 {
- "generated_at": 1797534701,
- "generated_label": "Thursday Dec 17 \u00b7 2:11 PM ET",
+ "generated_at": 1797536541,
+ "generated_label": "Thursday Dec 17 \u00b7 2:39 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -39,23 +39,6 @@
    "note": "13-for-13 clearing 10 receiving yards \u2014 the surest hands on the board."
   },
   {
-   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
-   "player": "Aaron Wiggins",
-   "team": "ATL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 91,
-   "hits": 25,
-   "sample": 25,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.3,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "Perfect 25-for-25 on one triple a night \u2014 through the gate at 91 cents."
-  },
-  {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
    "player": "Evan Bouchard",
    "team": "EDM",
@@ -71,7 +54,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Evan Bouchard has a point in 31 of 36 with a +20.2 edge, goalie still unconfirmed so Hogfather keeps the caution flag up."
+   "note": "Bouchard is cashing points in 31 of 36, 4 of his last 5, and that +20.2 edge at 64 cents is the fattest number on the board \u2014 goalie unconfirmed or not, this leg earns its keep."
   },
   {
    "id": "KXNHLPTS-26DEC17CARUTA-CARJBLAKE53-1",
@@ -89,10 +72,28 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Jackson Blake has a point in 28 of 33 with a +19.9 edge, goalie still unconfirmed so Hogfather keeps the caution flag up."
+   "note": "Blake has a point in 28 of 33 with a perfect 5-for-5 run coming in, and +19.9 of edge at 63 cents says the price is still asleep \u2014 caution on the goalie, none on the form."
   }
  ],
  "bench": [
+  {
+   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 92,
+   "hits": 25,
+   "sample": 25,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 4.3,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "Perfect 25-for-25 on one triple a night \u2014 price up to 92 cents trimmed the edge to +4.3, so he sits on the bench.",
+   "bench": true
+  },
   {
    "id": "KXNBA3PT-26DEC17ATLDEN-DENCBRAUN0-1",
    "player": "Christian Braun",
@@ -162,7 +163,7 @@
    "game": "SF @ LAC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Deebo is 9-for-9 at 10 receiving yards \u2014 bench at 87 cents.",
+   "note": "Deebo is 9-for-9 at 10 receiving yards \u2014 bench at 88 cents.",
    "bench": true
   },
   {
@@ -171,16 +172,16 @@
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 85,
+   "ask_cents": 86,
    "hits": 19,
    "sample": 21,
    "hit_pct": 90.5,
    "last5": "5/5",
-   "edge_points": 2.0,
+   "edge_points": 1.0,
    "game": "ATL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "Johnson has hit a triple in 19 of 21 \u2014 bench at 85 cents.",
+   "note": "Johnson has hit a triple in 19 of 21 \u2014 bench at 86 cents.",
    "bench": true
   }
  ]
