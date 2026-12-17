@@ -1,65 +1,65 @@
 {
- "generated_at": 1797541350,
+ "generated_at": 1797542179,
  "entries": [
   {
    "rank": 1,
-   "title": "West Indies vs Pakistan",
-   "money": 231742.3602,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
-  },
-  {
-   "rank": 2,
    "title": "BBL vs. Heroic",
-   "money": 85750.5929,
+   "money": 98900.6367,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400bblhero"
   },
   {
-   "rank": 3,
-   "title": "Elevate vs. YFP Gaming",
-   "money": 82371.29789999999,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
+   "rank": 2,
+   "title": "Valencia Basket vs Real Madrid",
+   "money": 91035.652,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171445valrma"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "B8 vs. Envy",
-   "money": 65556.85220000001,
+   "money": 75232.68599999999,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400b8envy"
   },
   {
+   "rank": 4,
+   "title": "Luminosity vs. STATE",
+   "money": 31118.1811,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400lgsta"
+  },
+  {
    "rank": 5,
-   "title": "BBL vs. Heroic: Map 2 Winner",
-   "money": 45098.4729,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171400bblhero-2"
+   "title": "eBasketball: Los Angeles Lakers (Tim) vs New York Knicks (Tatum)",
+   "money": 27625.066099999996,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171552timtatu"
   },
   {
    "rank": 6,
-   "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul: Total Points",
-   "money": 34774.90870000001,
-   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec171400mtafen"
-  },
-  {
-   "rank": 7,
-   "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul: Spread",
-   "money": 30388.6656,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171400mtafen"
-  },
-  {
-   "rank": 8,
-   "title": "KR Reykjavik vs Stjarnan",
-   "money": 23515.2361,
-   "link": "https://kalshi.com/markets/kxibplgame/kxibplgame-26dec171415krrstj"
-  },
-  {
-   "rank": 9,
    "title": "jouluposti2005 vs. 1wing Lab",
-   "money": 22410.2216,
+   "money": 22057.791200000003,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400jouwin"
   },
   {
+   "rank": 7,
+   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Jalen)",
+   "money": 16919.956700000002,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec171552dirkjale"
+  },
+  {
+   "rank": 8,
+   "title": "Valencia Basket vs Real Madrid: Total Points",
+   "money": 16729.219699999998,
+   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec171445valrma"
+  },
+  {
+   "rank": 9,
+   "title": "eFootball: San Francisco (Lamar) vs Cincinnati (Joey)",
+   "money": 15570.586200000002,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec171558lamajoey"
+  },
+  {
    "rank": 10,
-   "title": "B8 vs. Envy: Map 2 Winner",
-   "money": 18675.290800000002,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171400b8envy-2"
+   "title": "B8 vs. Envy: Total Maps",
+   "money": 4486.0266,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec171400b8envy"
   }
  ]
 }
