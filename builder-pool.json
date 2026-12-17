@@ -1,7 +1,7 @@
 {
- "generated_at": 1797475342,
- "generated_label": "Wednesday Dec 16 \u00b7 9:42 PM ET",
- "record_line": "Era 5 legs 45\u201315",
+ "generated_at": 1797477183,
+ "generated_label": "Wednesday Dec 16 \u00b7 10:13 PM ET",
+ "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
   {
@@ -29,16 +29,16 @@
    "team": "SF",
    "sport": "NFL",
    "market": "PASS 175+",
-   "ask_cents": 90,
+   "ask_cents": 89,
    "hits": 12,
    "sample": 12,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 2.9,
+   "edge_points": 3.9,
    "game": "SF @ LAC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 90 cents leaves bench-size edge.",
+   "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 89 cents leaves bench-size edge.",
    "bench": true
   },
   {
