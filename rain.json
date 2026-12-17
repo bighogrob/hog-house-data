@@ -1,21 +1,8 @@
 {
- "generated_at": 1797512654,
+ "generated_at": 1797513564,
  "et_date": "2026-12-17",
  "tally_line": "Rain Gauge all-time 34\u201371",
  "cities": [
-  {
-   "code": "MIA",
-   "city": "Miami",
-   "side": "YES",
-   "fair_pct": 92,
-   "price_cents": 70,
-   "live_fair_pct": 97,
-   "live_price_cents": 67,
-   "edge_cents": 22,
-   "live_edge_cents": 30,
-   "peak": "3 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-mia"
-  },
   {
    "code": "IND",
    "city": "Indianapolis",
@@ -23,9 +10,9 @@
    "fair_pct": 28,
    "price_cents": 42,
    "live_fair_pct": 24,
-   "live_price_cents": 49,
+   "live_price_cents": 50,
    "edge_cents": 30,
-   "live_edge_cents": 27,
+   "live_edge_cents": 26,
    "peak": "3 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-ind"
   },
@@ -43,15 +30,28 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cmh"
   },
   {
+   "code": "MIA",
+   "city": "Miami",
+   "side": "YES",
+   "fair_pct": 92,
+   "price_cents": 70,
+   "live_fair_pct": 97,
+   "live_price_cents": 85,
+   "edge_cents": 22,
+   "live_edge_cents": 12,
+   "peak": "3 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-mia"
+  },
+  {
    "code": "TPA",
    "city": "Tampa",
    "side": "NO",
    "fair_pct": 44,
    "price_cents": 42,
    "live_fair_pct": 44,
-   "live_price_cents": 41,
+   "live_price_cents": 43,
    "edge_cents": 14,
-   "live_edge_cents": 14,
+   "live_edge_cents": 12,
    "peak": "8 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-tpa"
   },
@@ -62,9 +62,9 @@
    "fair_pct": 5,
    "price_cents": 82,
    "live_fair_pct": 5,
-   "live_price_cents": 85,
+   "live_price_cents": 86,
    "edge_cents": 13,
-   "live_edge_cents": 10,
+   "live_edge_cents": 9,
    "peak": "12\u20132 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-atl"
   },
@@ -75,9 +75,9 @@
    "fair_pct": 17,
    "price_cents": 56,
    "live_fair_pct": 38,
-   "live_price_cents": 70,
+   "live_price_cents": 69,
    "edge_cents": 27,
-   "live_edge_cents": -8,
+   "live_edge_cents": -6,
    "peak": "1 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-orl"
   },
@@ -88,9 +88,9 @@
    "fair_pct": 22,
    "price_cents": 67,
    "live_fair_pct": 26,
-   "live_price_cents": 71,
+   "live_price_cents": 75,
    "edge_cents": 11,
-   "live_edge_cents": 2,
+   "live_edge_cents": -2,
    "peak": "8 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-cle"
   },
