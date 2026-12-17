@@ -1,6 +1,6 @@
 {
- "generated_at": 1797547419,
- "generated_label": "Thursday Dec 17 \u00b7 5:43 PM ET",
+ "generated_at": 1797549181,
+ "generated_label": "Thursday Dec 17 \u00b7 6:09 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -20,23 +20,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "13-for-13 clearing 10 at the strike \u2014 edge +6.3 at 87 cents."
-  },
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
-   "player": "Aaron Wiggins",
-   "team": "ATL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 91,
-   "hits": 25,
-   "sample": 25,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.3,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "25-for-25 clearing 1 at the strike \u2014 edge +5.3 at 91 cents."
   },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
@@ -77,6 +60,24 @@
  ],
  "bench": [
   {
+   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "PASS YDS 175+",
+   "ask_cents": 88,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 4.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "12-for-12 clearing 175 at the strike \u2014 edge +4.9 at 88 cents.",
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
    "player": "Nikola Jokic",
    "team": "DEN",
@@ -113,21 +114,21 @@
    "bench": true
   },
   {
-   "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "PASS YDS 175+",
-   "ask_cents": 89,
-   "hits": 12,
-   "sample": 12,
+   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 93,
+   "hits": 25,
+   "sample": 25,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 3.9,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
+   "edge_points": 3.3,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "12-for-12 clearing 175 at the strike \u2014 edge +3.9 at 89 cents.",
+   "note": "25-for-25 clearing 1 at the strike \u2014 edge +3.3 at 93 cents.",
    "bench": true
   },
   {
@@ -164,24 +165,6 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "10-for-11 clearing 1 at the strike \u2014 edge +2.6 at 82 cents.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC17DALPHI-PHIVEDGECOMBE77-1",
-   "player": "VJ Edgecombe",
-   "team": "PHI",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 81,
-   "hits": 22,
-   "sample": 26,
-   "hit_pct": 84.6,
-   "last5": "4/5",
-   "edge_points": 1.1,
-   "game": "DAL @ PHI",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "22-for-26 clearing 1 at the strike \u2014 edge +1.1 at 81 cents.",
    "bench": true
   }
  ]
