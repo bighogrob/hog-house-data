@@ -1,65 +1,65 @@
 {
- "generated_at": 1797533194,
+ "generated_at": 1797534016,
  "entries": [
   {
    "rank": 1,
    "title": "BC Zalgiris Kaunas vs Hapoel Tel-Aviv",
-   "money": 102292.95240000001,
+   "money": 116816.97690000001,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171300zalhta"
   },
   {
    "rank": 2,
    "title": "West Indies vs Pakistan",
-   "money": 63568.0584,
+   "money": 89706.5207,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 3,
-   "title": "BC Zalgiris Kaunas vs Hapoel Tel-Aviv: Spread",
-   "money": 27547.756799999996,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171300zalhta"
+   "title": "Muscat Thunderers vs Royal Oman Stallions",
+   "money": 24070.792299999997,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec171000romstamusthu"
   },
   {
    "rank": 4,
-   "title": "Sluneta Usti nad Labem vs BK Olomoucko",
-   "money": 24392.6694,
-   "link": "https://kalshi.com/markets/kxczenblgame/kxczenblgame-26dec171100ustolo"
-  },
-  {
-   "rank": 5,
    "title": "Elevate vs. YFP Gaming",
-   "money": 17347.923199999997,
+   "money": 20780.9226,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
   },
   {
-   "rank": 6,
-   "title": "eFootball: Baltimore (Lamar) vs Buffalo (Joey)",
-   "money": 11174.6666,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec171334lamajoey"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Vasteras vs. KUUSAMO.gg",
-   "money": 9060.1072,
+   "money": 12413.191600000002,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171200vstersksm"
   },
   {
-   "rank": 8,
-   "title": "eSoccer: Manchester Utd (Lotta) vs Arsenal (Demi)",
-   "money": 6731.2935,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec171338lottdemi"
+   "rank": 6,
+   "title": "eSoccer: Chelsea (Millie) vs Arsenal (Demi)",
+   "money": 10133.930300000002,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec171352milldemi"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "title": "Elevate vs. YFP Gaming: Map 1 Winner",
+   "money": 8637.0367,
+   "link": "https://kalshi.com/markets/kxvalorantmap/kxvalorantmap-26dec171300eleyfp-1"
+  },
+  {
+   "rank": 8,
    "title": "Lazer Cats vs. SAW",
-   "money": 6290.592,
+   "money": 7415.074,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171200lcsaw"
   },
   {
+   "rank": 9,
+   "title": "Sokerorg vs. fnatic",
+   "money": 6500.5849,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171300skrfnc"
+  },
+  {
    "rank": 10,
-   "title": "Elevate vs. YFP Gaming: Map 1 Winner",
-   "money": 6183.466799999999,
-   "link": "https://kalshi.com/markets/kxvalorantmap/kxvalorantmap-26dec171300eleyfp-1"
+   "title": "Zero Tenacity vs. HULIGANI",
+   "money": 6252.0741,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec171100z10hul"
   }
  ]
 }
