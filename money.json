@@ -1,65 +1,65 @@
 {
- "generated_at": 1797509980,
+ "generated_at": 1797510719,
  "entries": [
   {
    "rank": 1,
    "title": "Martin Manzano vs Deckers",
-   "money": 165962.2716,
+   "money": 225704.50799999997,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17mardec"
   },
   {
    "rank": 2,
    "title": "Zhejiang Golden Bulls vs Guangdong Southern Tigers",
-   "money": 68652.2728,
+   "money": 100891.2702,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec170635zgbgst"
   },
   {
    "rank": 3,
    "title": "Luciano vs Andrienko",
-   "money": 59611.114799999996,
+   "money": 92897.92,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17lucand"
   },
   {
    "rank": 4,
-   "title": "Donstu Esports vs. Phantom",
-   "money": 46329.0369,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170400donpha"
+   "title": "Eigelsbach vs Prisacariu",
+   "money": 53144.509999999995,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17eigpri"
   },
   {
    "rank": 5,
    "title": "Mumbai vs Mohun Bagan",
-   "money": 39055.0202,
+   "money": 47904.4609,
    "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec17mummoh"
   },
   {
    "rank": 6,
-   "title": "Eigelsbach vs Prisacariu",
-   "money": 36336.8942,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17eigpri"
-  },
-  {
-   "rank": 7,
-   "title": "Eternal Fire vs. Envy",
-   "money": 26959.549600000002,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170700efenvy"
-  },
-  {
-   "rank": 8,
    "title": "RuoXi vs Lukosiute",
-   "money": 26766.897100000002,
+   "money": 35479.60800000001,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17ruoluk"
   },
   {
+   "rank": 7,
+   "title": "eBasketball: Golden State Warriors (Donovan) vs Brooklyn Nets (Davis)",
+   "money": 30725.7402,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec170708donodavi"
+  },
+  {
+   "rank": 8,
+   "title": "Eternal Fire vs. Envy",
+   "money": 29130.856,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170700efenvy"
+  },
+  {
    "rank": 9,
-   "title": "Ha Tinh FC vs Ninh Binh",
-   "money": 23702.552,
-   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec17honnin"
+   "title": "Kerala Tigers vs Auscon Melbourne United",
+   "money": 23898.503999999997,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
   },
   {
    "rank": 10,
-   "title": "Kerala Tigers vs Auscon Melbourne United",
-   "money": 22197.9909,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
+   "title": "Ha Tinh FC vs Ninh Binh",
+   "money": 23083.188899999997,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec17honnin"
   }
  ]
 }
