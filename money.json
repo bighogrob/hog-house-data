@@ -1,65 +1,65 @@
 {
- "generated_at": 1797508062,
+ "generated_at": 1797508850,
  "entries": [
   {
    "rank": 1,
-   "title": "Livet Novkirichka vs Picard",
-   "money": 441428.9262,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17livpic"
-  },
-  {
-   "rank": 2,
    "title": "Pop vs Dinev",
-   "money": 112561.1041,
+   "money": 133030.494,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17popdin"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Martin Manzano vs Deckers",
-   "money": 86885.6034,
+   "money": 126273.65899999999,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17mardec"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Zhang vs Valdmannova",
-   "money": 77832.332,
+   "money": 94313.4196,
    "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec17zhaval"
+  },
+  {
+   "rank": 4,
+   "title": "Wonju DB Promy vs Mobis Phoebus",
+   "money": 82717.74309999999,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec170500wonpho"
   },
   {
    "rank": 5,
    "title": "Zhejiang Golden Bulls vs Guangdong Southern Tigers",
-   "money": 57449.36710000001,
+   "money": 79610.7478,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec170635zgbgst"
   },
   {
    "rank": 6,
-   "title": "Popa vs Garnevska",
-   "money": 55189.108,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17popgar"
-  },
-  {
-   "rank": 7,
-   "title": "Wonju DB Promy vs Mobis Phoebus",
-   "money": 55022.1462,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec170500wonpho"
-  },
-  {
-   "rank": 8,
    "title": "Donstu Esports vs. Phantom",
-   "money": 36184.0447,
+   "money": 39830.7756,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170400donpha"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "title": "Marques vs Ovcharenko",
+   "money": 35336.8798,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17marovc"
+  },
+  {
+   "rank": 8,
    "title": "Mumbai vs Mohun Bagan",
-   "money": 26175.6792,
+   "money": 31158.696,
    "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec17mummoh"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "title": "Luciano vs Andrienko",
-   "money": 22375.551800000005,
+   "money": 30057.022599999997,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17lucand"
+  },
+  {
+   "rank": 10,
+   "title": "Kujovic vs Mansouri",
+   "money": 25893.9937,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17kujman"
   }
  ]
 }
