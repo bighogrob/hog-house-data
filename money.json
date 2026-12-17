@@ -1,5 +1,5 @@
 {
- "generated_at": 1797490814,
+ "generated_at": 1797491822,
  "entries": [
   {
    "rank": 1,
@@ -10,56 +10,56 @@
   {
    "rank": 2,
    "title": "Italy vs Kuwait",
-   "money": 105632.9774,
+   "money": 112545.64199999999,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec162215kuwita"
   },
   {
    "rank": 3,
    "title": "Jersey vs Canada",
-   "money": 80545.03659999999,
+   "money": 94256.79179999999,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec162215canjer"
   },
   {
    "rank": 4,
-   "title": "Armed Police Force Club Women vs Tribhuwan Army Club Women",
-   "money": 36196.5513,
-   "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec162315trbupwapfcw"
-  },
-  {
-   "rank": 5,
-   "title": "Kazakhstan vs. Lithuania",
-   "money": 33842.262899999994,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec170100kazltu"
-  },
-  {
-   "rank": 6,
    "title": "Kerala Tigers vs Auscon Melbourne United",
    "money": 22197.9909,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
   },
   {
-   "rank": 7,
-   "title": "ACT Meteors vs New South Wales Women",
-   "money": 8390.0523,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec161800nswwmacm"
+   "rank": 5,
+   "title": "eBasketball: Indiana Pacers (Donovan) vs New Orleans Pelicans (Davis)",
+   "money": 15809.537099999998,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec170200donodavi"
   },
   {
-   "rank": 8,
-   "title": "eSoccer: Chelsea (Olive) vs Arsenal (Mia)",
-   "money": 6608.605800000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec170152olivmia"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "title": "eFootball: Philadelphia (Speed) vs Buffalo (Cooper)",
-   "money": 4493.3124,
+   "money": 15093.7767,
    "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec170158speecoop"
   },
   {
+   "rank": 7,
+   "title": "eBasketball: Dallas Mavericks (Lonzo) vs Denver Nuggets (Kyle)",
+   "money": 14457.685,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec170200lonzkyle"
+  },
+  {
+   "rank": 8,
+   "title": "ACT Meteors vs New South Wales Women",
+   "money": 8145.6651,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec161800nswwmacm"
+  },
+  {
+   "rank": 9,
+   "title": "eSoccer: Chelsea (Olive) vs Manchester Utd (Florie)",
+   "money": 4380.3108,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec170206olivflor"
+  },
+  {
    "rank": 10,
-   "title": "eSoccer: Spurs (Rachel) vs Manchester City (Maddy)",
-   "money": 4181.9437,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec170154rachmadd"
+   "title": "Belarus vs. Greece",
+   "money": 4035.1801000000005,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec170100blrgre"
   }
  ]
 }
