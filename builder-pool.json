@@ -1,6 +1,6 @@
 {
- "generated_at": 1797549181,
- "generated_label": "Thursday Dec 17 \u00b7 6:09 PM ET",
+ "generated_at": 1797550986,
+ "generated_label": "Thursday Dec 17 \u00b7 6:39 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -37,7 +37,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Evan Bouchard has a point in 31 of 36 (86.1%) with a +20.2 edge \u2014 goalie's not confirmed yet, but the numbers don't care."
+   "note": "Evan Bouchard is pointin' in 31 of 36 \u2014 86.1% raw, +20.2 edge, 4/5 last five \u2014 goalie unconfirmed, so I respect it but I don't fear it."
   },
   {
    "id": "KXNHLPTS-26DEC17CARUTA-CARJBLAKE53-1",
@@ -55,7 +55,7 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Jackson Blake has a point in 28 of 33 (84.8%) with a +19.9 edge \u2014 goalie's not confirmed yet, but the numbers don't care."
+   "note": "Jackson Blake is pointin' in 28 of 33 \u2014 84.8% raw, +19.9 edge, 5/5 last five \u2014 goalie unconfirmed, so I respect it but I don't fear it."
   }
  ],
  "bench": [
@@ -114,24 +114,6 @@
    "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
-   "player": "Aaron Wiggins",
-   "team": "ATL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 93,
-   "hits": 25,
-   "sample": 25,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 3.3,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "25-for-25 clearing 1 at the strike \u2014 edge +3.3 at 93 cents.",
-   "bench": true
-  },
-  {
    "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
    "player": "Deebo Samuel Sr.",
    "team": "SF",
@@ -150,21 +132,21 @@
    "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-1",
-   "player": "Ja Morant",
-   "team": "POR",
+   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 82,
-   "hits": 10,
-   "sample": 11,
-   "hit_pct": 90.9,
-   "last5": "4/5",
-   "edge_points": 2.6,
-   "game": "POR @ IND",
-   "tip_label": "7:00 PM ET",
+   "ask_cents": 95,
+   "hits": 25,
+   "sample": 25,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.3,
+   "game": "ATL @ DEN",
+   "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "10-for-11 clearing 1 at the strike \u2014 edge +2.6 at 82 cents.",
+   "note": "25-for-25 clearing 1 at the strike \u2014 edge +1.3 at 95 cents.",
    "bench": true
   }
  ]
