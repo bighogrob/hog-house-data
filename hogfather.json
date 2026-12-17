@@ -1,24 +1,10 @@
 {
- "generated_at": 1797482947,
- "et_date": "2026-12-16",
+ "generated_at": 1797484891,
+ "et_date": "2026-12-17",
  "pick_record": "15\u20132",
  "lean_record": "9\u20131",
  "pick_pnl_flat1u": "+3.31u",
  "lean_pnl_flat1u": "+3.03u",
- "pick": {
-  "headline": "Anaheim Ducks moneyline vs Vancouver Canucks",
-  "price_text": "71\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Vancouver is 7\u201327\u20132 \u2014 the worst damn team in hockey, and this room has cashed fading them all month.",
-  "et_date": "2026-12-16"
- },
- "lean": {
-  "headline": "New York Knicks moneyline at New Orleans Pelicans",
-  "price_text": "70\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "New Orleans is 8\u201319, and the books hang New York -6.5 on the road \u2014 the Knicks are the clear side in somebody else's building.",
-  "et_date": "2026-12-16"
- }
+ "pick": null,
+ "lean": null
 }
