@@ -1,65 +1,65 @@
 {
- "generated_at": 1797540543,
+ "generated_at": 1797541350,
  "entries": [
   {
    "rank": 1,
    "title": "West Indies vs Pakistan",
-   "money": 221074.23740000004,
+   "money": 231742.3602,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 2,
    "title": "BBL vs. Heroic",
-   "money": 75849.9364,
+   "money": 85750.5929,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400bblhero"
   },
   {
    "rank": 3,
-   "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul",
-   "money": 70478.3831,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171400mtafen"
+   "title": "Elevate vs. YFP Gaming",
+   "money": 82371.29789999999,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec171300eleyfp"
   },
   {
    "rank": 4,
    "title": "B8 vs. Envy",
-   "money": 57654.28,
+   "money": 65556.85220000001,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400b8envy"
   },
   {
    "rank": 5,
-   "title": "Valencia Basket vs Real Madrid",
-   "money": 53191.833600000005,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171445valrma"
-  },
-  {
-   "rank": 6,
-   "title": "Dubai Basketball vs ASVEL Lyon-Villeurbanne",
-   "money": 34950.8158,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec171400dubasv"
-  },
-  {
-   "rank": 7,
    "title": "BBL vs. Heroic: Map 2 Winner",
-   "money": 33151.8465,
+   "money": 45098.4729,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171400bblhero-2"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul: Total Points",
-   "money": 30789.2188,
+   "money": 34774.90870000001,
    "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec171400mtafen"
   },
   {
+   "rank": 7,
+   "title": "Maccabi Tel-Aviv vs Fenerbahce Istanbul: Spread",
+   "money": 30388.6656,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec171400mtafen"
+  },
+  {
+   "rank": 8,
+   "title": "KR Reykjavik vs Stjarnan",
+   "money": 23515.2361,
+   "link": "https://kalshi.com/markets/kxibplgame/kxibplgame-26dec171415krrstj"
+  },
+  {
    "rank": 9,
-   "title": "Dubai Basketball vs ASVEL Lyon-Villeurbanne: Total Points",
-   "money": 28320.9392,
-   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec171400dubasv"
+   "title": "jouluposti2005 vs. 1wing Lab",
+   "money": 22410.2216,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec171400jouwin"
   },
   {
    "rank": 10,
-   "title": "KR Reykjavik vs Stjarnan",
-   "money": 23038.0066,
-   "link": "https://kalshi.com/markets/kxibplgame/kxibplgame-26dec171415krrstj"
+   "title": "B8 vs. Envy: Map 2 Winner",
+   "money": 18675.290800000002,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec171400b8envy-2"
   }
  ]
 }
