@@ -1,65 +1,65 @@
 {
- "generated_at": 1797496224,
+ "generated_at": 1797497329,
  "entries": [
   {
    "rank": 1,
-   "title": "Matsuoka vs Mukund",
-   "money": 938538.7428,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec16matmuk"
-  },
-  {
-   "rank": 2,
    "title": "Italy vs Kuwait",
    "money": 144318.9886,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec162215kuwita"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Sornlaksup vs Cui",
    "money": 134352.9601,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec17sorcui"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Jersey vs Canada",
    "money": 133169.2727,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec162215canjer"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Melbourne Wolves vs Victorian Royals",
    "money": 131705.8357,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec161730vicrylmlbwlv"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Marigliano vs Spinolo",
    "money": 126361.78570000001,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17marspi"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Belozertsev vs Macchione",
    "money": 104901.5843,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17belmac"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Hobart Hurricanes vs Brisbane Heat",
    "money": 85943.95,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec170315bhhhu"
   },
   {
-   "rank": 9,
-   "title": "Shu Matsuoka vs Sasikumar Mukund: Set 2 Winner",
-   "money": 27837.9444,
-   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec16matmuk-2"
-  },
-  {
-   "rank": 10,
+   "rank": 8,
    "title": "Kerala Tigers vs Auscon Melbourne United",
    "money": 22197.9909,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec162100amlbutdkertgr"
+  },
+  {
+   "rank": 9,
+   "title": "ACT Meteors vs New South Wales Women",
+   "money": 16427.2301,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec161800nswwmacm"
+  },
+  {
+   "rank": 10,
+   "title": "Pennaforti vs Gschiel",
+   "money": 13891.943499999998,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17pengsc"
   }
  ]
 }
