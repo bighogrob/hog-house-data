@@ -1,6 +1,6 @@
 {
- "generated_at": 1797477183,
- "generated_label": "Wednesday Dec 16 \u00b7 10:13 PM ET",
+ "generated_at": 1797481028,
+ "generated_label": "Wednesday Dec 16 \u00b7 11:17 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
@@ -24,6 +24,24 @@
  ],
  "bench": [
   {
+   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 87,
+   "hits": 9,
+   "sample": 9,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 3.9,
+   "game": "SF @ LAC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "9 of 9 over 10 receiving yards \u2014 perfect record, thin edge at 87 cents, and he is questionable tonight.",
+   "bench": true
+  },
+  {
    "id": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-175",
    "player": "Brock Purdy",
    "team": "SF",
@@ -39,24 +57,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "12 of 12 over 175 pass yards this season \u2014 real floor, but 89 cents leaves bench-size edge.",
-   "bench": true
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC17SFLAC-SFDSAMUEL19-10",
-   "player": "Deebo Samuel Sr.",
-   "team": "SF",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 88,
-   "hits": 9,
-   "sample": 9,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 2.9,
-   "game": "SF @ LAC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "9 of 9 over 10 receiving yards \u2014 perfect record, thin edge at 88 cents, and he is questionable tonight.",
    "bench": true
   },
   {
