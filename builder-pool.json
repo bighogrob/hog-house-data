@@ -1,6 +1,6 @@
 {
- "generated_at": 1797558992,
- "generated_label": "Thursday Dec 17 \u00b7 8:56 PM ET",
+ "generated_at": 1797559992,
+ "generated_label": "Thursday Dec 17 \u00b7 9:13 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
@@ -72,7 +72,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Evan Bouchard is hitting at 86.1% with a +20.2 edge and 4/5 form \u2014 goalie unconfirmed, so I want that net confirmed before I call it clean."
+   "note": "Evan Bouchard is hitting at 86.1% with a +20.2 edge, 4/5 in his last five \u2014 the only question is who's actually in the other net."
   },
   {
    "id": "KXNHLPTS-26DEC17CARUTA-CARJBLAKE53-1",
@@ -90,7 +90,7 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Jackson Blake is hitting at 84.8% with a +19.9 edge and 5/5 form \u2014 goalie unconfirmed, so I want that net confirmed before I call it clean."
+   "note": "Jackson Blake is hitting at 84.8% with a +19.9 edge, 5/5 in his last five \u2014 the only question is who's actually in the other net."
   }
  ],
  "bench": [
@@ -136,16 +136,16 @@
    "team": "ORL",
    "sport": "NBA",
    "market": "3PM 2+",
-   "ask_cents": 87,
+   "ask_cents": 86,
    "hits": 22,
    "sample": 24,
    "hit_pct": 91.7,
    "last5": "5/5",
-   "edge_points": 1.5,
+   "edge_points": 2.5,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "22-for-24 with 2+ threes \u2014 91.7% raw, 5-for-5 lately, +1.5 edge at 87 cents.",
+   "note": "22-for-24 with 2+ threes \u2014 91.7% raw, 5-for-5 lately, +2.5 edge at 86 cents.",
    "bench": true
   }
  ],
