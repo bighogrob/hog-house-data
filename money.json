@@ -1,65 +1,65 @@
 {
- "generated_at": 1797609322,
+ "generated_at": 1797611150,
  "entries": [
   {
    "rank": 1,
-   "title": "Branchetti vs Zapp",
-   "money": 671525.3359,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18brazap"
+   "title": "UConn vs Florida Atlantic",
+   "money": 1155860.8657,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18connfau"
   },
   {
    "rank": 2,
    "title": "Gulf Giants vs Dubai Capitals",
-   "money": 365662.6415,
+   "money": 570962.1394,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180930dubgul"
   },
   {
    "rank": 3,
    "title": "Ferrari vs Gay",
-   "money": 279153.81240000005,
+   "money": 448308.6032,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18fergay"
   },
   {
    "rank": 4,
-   "title": "TYLOO vs. Alter Ego",
-   "money": 239856.5963,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180500tylooalt"
-  },
-  {
-   "rank": 5,
    "title": "Gallego vs Plunger",
-   "money": 200549.478,
+   "money": 410299.1773,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18galplu"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Boscardin Dias vs Kicker",
-   "money": 106722.5648,
+   "money": 270390.9696,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18boskic"
   },
   {
-   "rank": 7,
-   "title": "Rodriguez vs Ce",
-   "money": 98254.13849999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18rodcex"
-  },
-  {
-   "rank": 8,
-   "title": "Ekaterina Alexandrova vs Alice Tubello: Set 1 Winner",
-   "money": 91627.01909999999,
-   "link": "https://kalshi.com/markets/kxwtachallengersetwinner/kxwtachallengersetwinner-26dec18aletub-1"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "title": "Alexandrova vs Tubello",
-   "money": 68961.8969,
+   "money": 242790.59459999998,
    "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec18aletub"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Tavarez vs Johns",
+   "money": 164457.069,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18tavjoh"
+  },
+  {
+   "rank": 8,
+   "title": "Rodriguez vs Ce",
+   "money": 141076.9654,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18rodcex"
+  },
+  {
+   "rank": 9,
    "title": "Barreiros Reyes vs Lopez",
-   "money": 56475.8842,
+   "money": 92212.17559999999,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18barlop"
+  },
+  {
+   "rank": 10,
+   "title": "Farul Constanta vs Champions FC Arges",
+   "money": 88357.89990000002,
+   "link": "https://kalshi.com/markets/kxroml1game/kxroml1game-26dec18fararg"
   }
  ]
 }
