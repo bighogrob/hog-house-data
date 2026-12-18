@@ -1,64 +1,64 @@
 {
- "generated_at": 1797565636,
+ "generated_at": 1797566594,
  "entries": [
   {
    "rank": 1,
    "title": "San Francisco vs Los Angeles C",
-   "money": 12386709.121,
+   "money": 12430846.9452,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec17sflac"
   },
   {
    "rank": 2,
    "title": "Atlanta vs Denver",
-   "money": 3265077.0664,
+   "money": 4603840.5754,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17atlden"
   },
   {
    "rank": 3,
-   "title": "Dallas vs Edmonton",
-   "money": 587097.0029000001,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
-  },
-  {
-   "rank": 4,
    "title": "West Indies vs Pakistan",
-   "money": 575886.2551999999,
+   "money": 576210.2201,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Carolina vs Utah",
-   "money": 408568.33739999996,
+   "money": 463175.63820000004,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17caruta"
+  },
+  {
+   "rank": 5,
+   "title": "Naito vs Sharma",
+   "money": 216348.7947,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17naisha"
   },
   {
    "rank": 6,
    "title": "Idaho St. vs UC Davis",
-   "money": 145108.10359999997,
+   "money": 145155.13859999998,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17idstucd"
   },
   {
    "rank": 7,
-   "title": "Naito vs Sharma",
-   "money": 143256.3528,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17naisha"
+   "title": "Yodpetch vs Wang",
+   "money": 141256.6931,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17yodwan"
   },
   {
    "rank": 8,
    "title": "New Zealand vs Bangladesh",
-   "money": 111438.6437,
+   "money": 114918.98929999999,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171700bannzl"
   },
   {
    "rank": 9,
-   "title": "Yodpetch vs Wang",
-   "money": 102911.0864,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17yodwan"
+   "title": "Arizona St. vs Stanford",
+   "money": 103166.07160000001,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17asustan"
   },
   {
    "rank": 10,
    "title": "Wisconsin vs Pittsburgh",
-   "money": 101191.23329999999,
+   "money": 99524.7419,
    "link": "https://kalshi.com/markets/kxncaawvmatch/kxncaawvmatch-26dec172100wispitt"
   }
  ]
