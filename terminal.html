@@ -1,0 +1,1915 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <script>
+      /* Never serve a stale shell (Robert, 2026-12-18): GitHub Pages lets
+         browsers keep this page, and in-app browsers (Discord's) hold it far
+         past the limit — members kept opening an old version. If this copy
+         was not itself fetched fresh within the last 10 minutes, reload once
+         under a unique ?v= URL, which no cache can have stored. The page's
+         data files are already fetched with cache:"no-store". */
+      (function () {
+        try {
+          var m = /[?&]v=(\d+)/.exec(location.search);
+          var now = Date.now();
+          if (!m || now - +m[1] > 600000) {
+            var u = new URL(location.href);
+            u.searchParams.set("v", String(now));
+            location.replace(u.toString());
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the artifact's routes and 404s. -->
+    <link rel="icon" href="data:," />
+    <title>Live Scores Terminal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        /* Hybrid design: a dark terminal shell, clean off-white score rows,
+           Hog House gold as the only accent. Same palette as the sidebar app. */
+        --bg: #0b0a08;
+        --surface: #14120d;
+        --surface2: #1b1811;
+        --text: #ede7d8;
+        --text-bright: #faf6ea;
+        --dim: #a39a85;
+        --faint: #6f675a;
+        --border: #2c2820;
+        --accent: #dfa832;
+        --on-accent: #1a1206;
+        --amber: #dfa832;
+        --red: #ff5347;
+        --bottom-pad: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      * { box-sizing: border-box; }
+      html, body { background: var(--bg); margin: 0; }
+      body {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+      }
+      .sans { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      button { font-family: inherit; cursor: pointer; background: none; }
+      a { color: inherit; }
+
+      /* Terminal chrome keeps a whisper of gold glow; score rows never use
+         it — they stay flat off-white so scores scan at a glance. */
+      .phosphor { text-shadow: 0 0 8px rgba(223, 168, 50, 0.22); }
+
+      @keyframes term-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .term-cursor { animation: term-blink 1.06s step-end infinite; display: inline-block; }
+
+      @keyframes live-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      .live-dot { animation: live-pulse 1.4s ease-in-out infinite; display: inline-block; border-radius: 9999px; background: var(--red); }
+
+      @keyframes flicker-in { 0% { opacity: 0.2; } 30% { opacity: 0.9; } 55% { opacity: 0.4; } 100% { opacity: 1; } }
+      .flicker-in { animation: flicker-in 0.35s linear both; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .term-cursor, .live-dot, .flicker-in { animation: none; }
+      }
+
+      .term-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+      .term-scroll::-webkit-scrollbar-track { background: #0b0a08; }
+      .term-scroll::-webkit-scrollbar-thumb { background: #2c2820; border-radius: 4px; }
+
+      .wrap { margin: 0 auto; width: 100%; max-width: 48rem; padding: 0 0.75rem; display: flex; flex-direction: column; min-height: 100vh; }
+      @media (min-width: 640px) { .wrap { padding: 0 1.25rem; } }
+
+      .statusbar {
+        display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+        border-bottom: 1px solid var(--border); padding: 0.5rem 0;
+        font-size: 11px; letter-spacing: 0.05em; color: var(--dim);
+        padding-top: calc(0.5rem + env(safe-area-inset-top, 0px));
+      }
+      .statusbar .brand { font-weight: 700; color: var(--accent); }
+      .statusbar .auto-on { font-weight: 700; color: var(--accent); }
+
+      .tabs { display: flex; flex-wrap: wrap; gap: 0.375rem; padding: 0.625rem 0; }
+      .tab {
+        border: 1px solid var(--border); color: var(--dim);
+        padding: 0.25rem 0.625rem; font-size: 12px; font-weight: 700; letter-spacing: 0.05em;
+        display: inline-flex; align-items: center;
+      }
+      .tab.active { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+
+      main { flex: 1; padding-bottom: 1rem; }
+
+      .board-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem; padding-top: 0.25rem; }
+      .board-title { font-size: 16px; font-weight: 800; letter-spacing: 0.02em; margin: 0; }
+      @media (min-width: 640px) { .board-title { font-size: 18px; } }
+      .board-title .live-word { color: var(--red); }
+      .board-title .hit-word { color: var(--accent); }
+      .refresh-btn { border: 1px solid var(--border); padding: 0.125rem 0.5rem; font-size: 11px; color: var(--text); display: inline-flex; align-items: center; }
+      .refresh-btn:disabled { opacity: 0.6; }
+      .board-meta { margin: 0.25rem 0 0; font-size: 11px; letter-spacing: 0.05em; color: var(--dim); }
+      .board-meta .live-count { font-weight: 700; color: var(--red); }
+      .board-meta .warn { color: var(--amber); }
+
+      .section-head {
+        border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+        background: var(--surface); padding: 0.375rem 0.5rem; margin: 1.25rem 0 0;
+        font-size: 14px; font-weight: 700; letter-spacing: 0.1em;
+      }
+      .section-head .live-word { margin-left: 0.5rem; color: var(--red); }
+
+      .group-head { margin: 1rem 0 0.25rem; display: flex; align-items: center; gap: 0.5rem; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: var(--dim); }
+      .group-head.live { color: var(--red); }
+      .group-head .dot { width: 8px; height: 8px; }
+      .group-head-compact { margin-top: 0.5rem; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--red); }
+
+      .game { border-bottom: 1px solid var(--border); padding: 0.625rem 0; }
+      .game-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+      .game-teams { min-width: 0; flex: 1; }
+      .game-status { flex-shrink: 0; padding-top: 0.125rem; text-align: right; }
+      .game-status .st { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; margin: 0; }
+      .game-status .st.live { color: var(--red); }
+      .game-status .st.final { color: var(--dim); }
+      .game-status .st.pre { color: var(--text-bright); }
+      .game-status .dot { width: 6px; height: 6px; margin-right: 0.25rem; vertical-align: middle; }
+      .game-status .tag, .game-status .bcast { margin: 0.25rem 0 0; font-size: 10px; letter-spacing: 0.1em; color: var(--faint); }
+      .game-status .bcast { max-width: 110px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-left: auto; }
+      .game-venue { margin: 0.125rem 0 0; font-size: 10px; letter-spacing: 0.05em; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+      .team-line { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; padding: 1px 0; }
+      .team-line.dimmed { color: var(--dim); }
+      .team-line .tname { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 16px; margin: 0; }
+      .team-line .winner-mark { margin-right: 0.25rem; color: var(--accent); }
+      .team-line .rank { margin-right: 0.25rem; font-size: 11px; color: var(--dim); }
+      .team-line .abbr { font-weight: 500; color: var(--text); }
+      .team-line .abbr.winner { font-weight: 700; color: var(--text-bright); }
+      .team-line .fullname { margin-left: 0.5rem; font-size: 12px; color: var(--dim); display: none; }
+      @media (min-width: 420px) { .team-line .fullname { display: inline; } }
+      .team-line .record { margin-left: 0.5rem; font-size: 11px; color: var(--faint); }
+      .team-line .score { flex-shrink: 0; font-size: 18px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; margin: 0; }
+      .team-line .score.winner { font-weight: 800; color: var(--text-bright); }
+
+      .empty-note { padding: 2rem 0; font-size: 14px; color: var(--dim); margin: 0; }
+      .error-note { padding: 2rem 0; font-size: 14px; margin: 0; }
+      .error-note .warn { color: var(--amber); margin: 0; }
+      .error-note .sub { margin: 0.25rem 0 0; color: var(--dim); }
+
+      /* SLIP */
+      .slip-section { border: 1px solid var(--border); background: var(--surface); margin-top: 1rem; padding: 0 0.75rem; }
+      .slip-section:first-of-type { margin-top: 0.75rem; }
+      .slip-section-head { border-bottom: 1px solid var(--border); padding: 0.625rem 0 0.5rem; }
+      .slip-section-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.375rem 0.75rem; }
+      .slip-section-title { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; color: var(--text-bright); margin: 0; }
+      .slip-section-title .payout { color: var(--accent); }
+      .slip-section-status { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; flex-shrink: 0; }
+      .slip-section-status .dot { width: 6px; height: 6px; margin-right: 0.25rem; vertical-align: middle; }
+      .slip-section-meta { margin: 0.25rem 0 0; font-size: 11px; letter-spacing: 0.05em; color: var(--dim); }
+      .slip-section-meta .warn { color: var(--amber); }
+      .slip-section .leg:last-child { border-bottom: 0; }
+      .leg { border-bottom: 1px solid var(--border); padding: 0.75rem 0; }
+      .leg.dimmed { color: var(--dim); }
+      .leg-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+      .leg .player { font-size: 16px; font-weight: 500; color: var(--text); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .leg.dimmed .player { color: var(--dim); }
+      .leg .leg-sub { margin: 0.125rem 0 0; font-size: 11px; letter-spacing: 0.05em; color: var(--faint); }
+      .leg .value-box { flex-shrink: 0; text-align: right; }
+      .leg .value { font-size: 18px; font-variant-numeric: tabular-nums; margin: 0; }
+      .leg .value .cur { font-weight: 800; color: var(--text-bright); }
+      .leg .value .cur.hit { color: var(--accent); }
+      .leg .value .tgt { color: var(--dim); }
+      .leg .stat-label { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; color: var(--dim); margin: 0; }
+      .leg .bar { margin-top: 0.5rem; height: 6px; width: 100%; background: var(--surface2); }
+      .leg .bar > div { height: 100%; background: var(--accent); }
+      .leg .bar > div.missed { background: var(--red); opacity: 0.5; }
+      .leg .leg-foot { margin-top: 0.375rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; font-size: 11px; letter-spacing: 0.05em; }
+      .leg .leg-foot .gs { color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .leg .leg-foot .ls { flex-shrink: 0; font-weight: 700; }
+      .leg .leg-foot .ls .dot { width: 6px; height: 6px; margin-right: 0.25rem; vertical-align: middle; }
+      .ls-live { color: var(--red); } .ls-hit { color: var(--accent); } .ls-missed { color: var(--red); }
+      .ls-upcoming { color: var(--dim); } .ls-unknown { color: var(--amber); }
+
+      /* MONEY */
+      .money-row { border-bottom: 1px solid var(--border); padding: 0.625rem 0; }
+      .money-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; }
+      .money-row .mtitle { min-width: 0; font-size: 16px; margin: 0; }
+      .money-row .rank { margin-right: 0.5rem; font-size: 14px; font-weight: 700; color: var(--accent); }
+      .money-row .mtitle a { font-weight: 500; color: var(--text); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 4px; }
+      .money-row .dollars { flex-shrink: 0; font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--text-bright); margin: 0; }
+      .money-row .mseries { margin: 0.125rem 0 0; font-size: 10px; letter-spacing: 0.1em; color: var(--faint); }
+      .money-foot { padding-top: 0.75rem; font-size: 10px; letter-spacing: 0.1em; color: var(--faint); margin: 0; }
+
+      /* BUILDER */
+      .builder-frame { margin: 0.375rem 0 0; font-size: 12px; line-height: 1.5; color: var(--dim); }
+      .builder-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.375rem; margin-top: 1rem; }
+      .builder-controls .lbl { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; color: var(--dim); margin-right: 0.25rem; }
+      .tgt-btn {
+        border: 1px solid var(--border); color: var(--dim);
+        padding: 0.25rem 0.75rem; font-size: 13px; font-weight: 700; letter-spacing: 0.05em;
+        display: inline-flex; align-items: center;
+      }
+      .tgt-btn.active { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+      .builder-custom {
+        width: 5.5rem; background: var(--surface2); border: 1px solid var(--border);
+        color: var(--text-bright); font-family: inherit; font-size: 13px; padding: 0.25rem 0.5rem; outline: none;
+      }
+      .builder-custom:focus { border-color: var(--accent); }
+      .build-btn {
+        border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent);
+        font-weight: 800; letter-spacing: 0.05em; padding: 0.375rem 1rem; font-size: 13px;
+        display: inline-flex; align-items: center;
+      }
+      .builder-figs { margin: 0.375rem 0 0; font-size: 11px; letter-spacing: 0.05em; color: var(--faint); }
+      .builder-figs .edge { color: var(--accent); font-weight: 700; }
+      .builder-note { margin: 0.375rem 0 0; font-size: 12px; line-height: 1.5; color: var(--dim); }
+      .builder-result-foot { border-top: 1px solid var(--border); padding: 0.625rem 0 0.75rem; font-size: 12px; letter-spacing: 0.05em; }
+      .builder-result-foot .mult { font-size: 16px; font-weight: 800; color: var(--accent); }
+      .builder-warn { margin: 0.5rem 0 0.75rem; font-size: 12px; line-height: 1.5; color: var(--amber); }
+
+      /* RECORDS */
+      .rec-book { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; padding: 0.45rem 0; border-bottom: 1px solid var(--border); }
+      .rec-book .rec-name { font-size: 13px; font-weight: 700; color: var(--text-bright); }
+      .rec-book .rec-line { font-size: 12px; color: var(--dim); text-align: right; font-variant-numeric: tabular-nums; }
+      .rec-book .rec-pnl { color: var(--accent); font-weight: 700; }
+      .rec-sec { margin: 1rem 0 0.25rem; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--dim); }
+      .rec-bet { font-size: 12px; color: var(--dim); padding: 0.2rem 0; font-variant-numeric: tabular-nums; }
+      .rec-bet .w { color: var(--accent); font-weight: 700; }
+      .rec-bet .l { color: var(--amber); font-weight: 700; }
+      .rec-slip { font-size: 12px; color: var(--dim); padding: 0.3rem 0; border-bottom: 1px solid var(--border); }
+      .rec-slip .hit { color: var(--accent); font-weight: 700; }
+      .rec-slip .miss { color: var(--amber); font-weight: 700; }
+
+      /* Console + prompt */
+      footer { position: sticky; bottom: 0; background: var(--bg); padding-bottom: var(--bottom-pad); }
+      .console-box { margin-bottom: 0.5rem; border: 1px solid var(--border); background: var(--surface); padding: 0.5rem 0.75rem; }
+      .console-head { display: flex; align-items: center; justify-content: space-between; }
+      .console-head .lbl { font-size: 10px; letter-spacing: 0.1em; color: var(--dim); }
+      .console-head button { padding: 0 0.5rem; font-size: 11px; color: var(--dim); text-decoration: underline; display: inline-flex; align-items: center; }
+      .console-log { margin-top: 0.25rem; max-height: 11rem; overflow-y: auto; font-size: 12px; line-height: 1.45; color: var(--text-bright); }
+      .console-log p { margin: 0; white-space: pre-wrap; word-break: break-word; }
+      .prompt-form { display: flex; align-items: center; gap: 0.5rem; border-top: 2px solid var(--accent); padding: 0.5rem 0; }
+      .prompt-form .gt { font-size: 16px; font-weight: 700; color: var(--accent); }
+      .prompt-form input {
+        min-width: 0; flex: 1; background: transparent; border: 0; outline: none;
+        font-family: inherit; font-size: 16px; text-transform: uppercase; color: var(--text-bright);
+        caret-color: var(--accent);
+      }
+      .prompt-form input::placeholder { color: var(--faint); }
+      .prompt-form .run { flex-shrink: 0; border: 1px solid var(--border); padding: 0 0.75rem; font-size: 14px; color: var(--text); display: inline-flex; align-items: center; }
+      .src-line { padding-bottom: 0.5rem; text-align: center; font-size: 10px; letter-spacing: 0.1em; color: var(--faint); margin: 0; }
+
+      /* Boot screen */
+      .boot { min-height: 100vh; padding: 2.5rem 1.25rem 1rem; }
+      .boot-lines { font-size: 14px; line-height: 1.9; }
+      .boot-lines p { margin: 0; }
+      .boot .cursor-block { display: inline-block; height: 16px; width: 9px; transform: translateY(3px); background: var(--accent); }
+      .boot .skip { margin-top: 2rem; font-size: 12px; color: var(--dim); }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      "use strict";
+      /* ================================================================
+         LIVE SCORES TERMINAL — Discord Activity copy.
+         Fully client-side: ESPN scoreboards + box scores are fetched
+         straight from the browser; the MONEY board reads a money.json
+         feed published alongside the page. Scores refresh every 30s;
+         a failed fetch keeps the last good board.
+         ================================================================ */
+
+      /* ────────────────────────────────────────────────────────────
+         GAME DAY SLIPS — EDIT THIS BLOCK TO LOAD NEW SLIPS.
+         SLIPS is a LIST, newest first. One section renders per slip.
+         Each slip: id, chain (sport), etDate (ET slate date),
+         combinedMultiple (combined payout, e.g. 2.16 = 2.16x), legs.
+         One entry per leg: player, team, statKind + statLabel,
+         target, game label, priceCents (when priced), and the ESPN
+         league path + event id for the box score.
+         Stat kinds (self-describing per leg — add new kinds in
+         statValue below):
+           "PRA"     = points + rebounds + assists (statLabel "PRA")
+           "REC_YDS" = receiving yards from the NFL box score
+                       (statLabel "REC YDS")
+         ──────────────────────────────────────────────────────────── */
+      var SLIPS = [
+        ];
+        // end of slips block ─────────────────── */
+
+      /* ── Host routing ──────────────────────────────────────────
+         Inside a Discord Activity the page runs on *.discordsays.com
+         and Discord only allows requests to registered URL mappings.
+         Direct calls to outside APIs are blocked there, so when on
+         discordsays.com every API call uses a relative prefix:
+           /espn   -> https://site.api.espn.com
+           /kalshi -> https://api.elections.kalshi.com
+           /sofa   -> https://www.sofascore.com
+         Everywhere else (Litehost, normal browser) the absolute
+         URLs are used exactly as before. Only fetch() calls are
+         routed — outbound links a user taps stay absolute. */
+      var IN_DISCORD = (function () {
+        try { return /(^|\.)discordsays\.com$/.test(location.hostname || ""); }
+        catch (e) { return false; }
+      })();
+      var ESPN_BASE = IN_DISCORD ? "/espn" : "https://site.api.espn.com";
+      var SOFA_BASE = IN_DISCORD ? "/sofa" : "https://www.sofascore.com";
+
+      function routeUrl(url) {
+        if (!IN_DISCORD) return url;
+        var s = String(url || "");
+        if (s.indexOf("https://site.api.espn.com") === 0) return "/espn" + s.slice("https://site.api.espn.com".length);
+        if (s.indexOf("https://api.elections.kalshi.com") === 0) return "/kalshi" + s.slice("https://api.elections.kalshi.com".length);
+        if (s.indexOf("https://www.sofascore.com") === 0) return "/sofa" + s.slice("https://www.sofascore.com".length);
+        return s;
+      }
+      function apiFetch(url, opts) { return fetch(routeUrl(url), opts); }
+
+      var ESPN_HEADERS = { accept: "application/json" };
+
+      var LEAGUES = [
+        { key: "NFL", label: "NFL", hint: "National Football League" },
+        { key: "NBA", label: "NBA", hint: "National Basketball Association" },
+        { key: "NHL", label: "NHL", hint: "National Hockey League" },
+        { key: "MLB", label: "MLB", hint: "Major League Baseball" },
+        { key: "CBB", label: "CBB", hint: "NCAA Men's Basketball" },
+        { key: "CFB", label: "CFB", hint: "NCAA Football" },
+        { key: "SOCCER", label: "SOCCER", hint: "EPL · La Liga · Bundesliga · Serie A · Ligue 1 · UCL · MLS" },
+      ];
+      var ALL_SUB = ["NFL", "NBA", "NHL", "MLB"];
+
+      var BOARDS = {
+        NFL: { leagueName: "National Football League", sources: [{ path: "football/nfl", tag: "NFL" }] },
+        NBA: { leagueName: "National Basketball Association", sources: [{ path: "basketball/nba", tag: "NBA" }] },
+        NHL: { leagueName: "National Hockey League", sources: [{ path: "hockey/nhl", tag: "NHL" }] },
+        MLB: { leagueName: "Major League Baseball", sources: [{ path: "baseball/mlb", tag: "MLB" }] },
+        CBB: { leagueName: "NCAA Men's Basketball", sources: [{ path: "basketball/mens-college-basketball?limit=100", tag: "CBB" }] },
+        CFB: { leagueName: "NCAA Football", sources: [{ path: "football/college-football?limit=100", tag: "CFB" }] },
+        SOCCER: {
+          leagueName: "Soccer — Top Leagues",
+          sources: [
+            { path: "soccer/eng.1", tag: "EPL" },
+            { path: "soccer/esp.1", tag: "LALIGA" },
+            { path: "soccer/ger.1", tag: "BUNDES" },
+            { path: "soccer/ita.1", tag: "SERIE A" },
+            { path: "soccer/fra.1", tag: "LIGUE 1" },
+            { path: "soccer/uefa.champions", tag: "UCL" },
+            { path: "soccer/usa.1", tag: "MLS" },
+          ],
+        },
+      };
+
+      var BOOT_LINES = [
+        "LST BIOS v2.6 ......... DISPLAY OK",
+        "MEM 640K OK ........... KEYBOARD OK",
+        "MODEM ................. 56K HANDSHAKE OK",
+        "ESPN FEED ............. CONNECTED",
+        "KALSHI FEED ........... CONNECTED",
+        "SLIP + MONEY BOARDS ... LOADED",
+        "HOGFATHER BUILDER ..... LOADED",
+        "ACCENT ................ HOG HOUSE GOLD",
+        "TAP A BOARD ABOVE TO NAVIGATE. AUTO-REFRESH: 30S",
+      ];
+
+      /* ---------------- small helpers ---------------- */
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+      function fmtTime(d) { return d.toLocaleTimeString("en-US", { hour12: false }); }
+      function fmtAsOf(iso) {
+        if (!iso) return "NEVER";
+        var d = new Date(iso);
+        return isNaN(d.getTime()) ? "NEVER" : d.toLocaleTimeString("en-US", { hour12: false });
+      }
+      function fmtStart(iso) {
+        var d = new Date(iso);
+        if (isNaN(d.getTime())) return "";
+        var today = new Date();
+        var time = d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+        if (d.toDateString() === today.toDateString()) return "TODAY " + time;
+        return (d.toLocaleDateString("en-US", { weekday: "short", month: "numeric", day: "numeric" }).toUpperCase() + " " + time);
+      }
+      // Same format as the Discord channel: $1.23M / $456K / $123.
+      function fmtMoney(v) {
+        if (v >= 1000000) return "$" + (v / 1000000).toFixed(2) + "M";
+        if (v >= 1000) return "$" + (v / 1000).toFixed(0) + "K";
+        return "$" + v.toFixed(0);
+      }
+      function fmtEtDate(etDate) {
+        var d = new Date(etDate + "T12:00:00Z");
+        if (isNaN(d.getTime())) return String(etDate).toUpperCase();
+        return d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).toUpperCase();
+      }
+      /* ---------------- app state ---------------- */
+      var state = {
+        booted: false,
+        bootCount: 0,
+        board: "TODAY",
+        auto: true,
+        liveOnly: false,
+        log: [],
+        // Hogfather parlay builder UI state (kept across re-renders)
+        builderPreset: 2,
+        builderCustom: "",
+        builderResult: null,
+        // league -> { leagueName, games, fetchedAt, error, loading, everLoaded }
+        boards: {},
+        // slip id -> { legs, overallStatus, fetchedAt, error, loading, everLoaded }
+        slips: {},
+      };
+
+      function pushLog(lines) {
+        state.log = state.log.concat(lines).slice(-40);
+      }
+
+      /* ================================================================
+         ESPN scoreboards — fetch + normalize (same mapping as the
+         sidebar app). A failed fetch keeps the last good board.
+         ================================================================ */
+      function scoreboardUrl(path) {
+        var q = path.indexOf("?");
+        if (q >= 0) return ESPN_BASE + "/apis/site/v2/sports/" + path.slice(0, q) + "/scoreboard" + path.slice(q);
+        return ESPN_BASE + "/apis/site/v2/sports/" + path + "/scoreboard";
+      }
+
+      function normalizeTeam(c) {
+        var team = (c && c.team) || {};
+        var rankRaw = c && c.curatedRank ? c.curatedRank.current : undefined;
+        var record = "";
+        var recs = (c && c.records) || [];
+        for (var i = 0; i < recs.length; i++) {
+          if (recs[i].type === "total") { record = recs[i].summary || ""; break; }
+        }
+        return {
+          abbr: team.abbreviation || "—",
+          name: team.shortDisplayName || team.name || team.displayName || "—",
+          displayName: team.displayName || team.name || "—",
+          score: (c && c.score) || "",
+          winner: !!(c && c.winner),
+          record: record,
+          rank: typeof rankRaw === "number" && rankRaw > 0 && rankRaw < 99 ? rankRaw : null,
+        };
+      }
+
+      function normalizeEvent(event, tag) {
+        var comp = event.competitions && event.competitions[0];
+        if (!comp || !event.id) return null;
+        var competitors = comp.competitors || [];
+        var home = null, away = null;
+        for (var i = 0; i < competitors.length; i++) {
+          if (competitors[i].homeAway === "home") home = competitors[i];
+          if (competitors[i].homeAway === "away") away = competitors[i];
+        }
+        if (!home) home = competitors[0];
+        if (!away) away = competitors[1];
+        if (!home || !away) return null;
+        var status = event.status || comp.status || {};
+        var stateRaw = status.type ? status.type.state : undefined;
+        var st = stateRaw === "in" ? "in" : stateRaw === "post" ? "post" : "pre";
+        var broadcasts = comp.broadcasts || [];
+        var national = null;
+        for (var j = 0; j < broadcasts.length; j++) {
+          if (broadcasts[j].market === "national") { national = broadcasts[j]; break; }
+        }
+        var names = (national && national.names) || (broadcasts[0] && broadcasts[0].names) || [];
+        return {
+          id: tag + "-" + event.id,
+          name: event.name || "",
+          shortName: event.shortName || "",
+          dateISO: event.date || "",
+          state: st,
+          detail: (status.type && status.type.detail) || "",
+          shortDetail: (status.type && status.type.shortDetail) || "",
+          clock: status.displayClock || "",
+          period: status.period || 0,
+          venue: (comp.venue && comp.venue.fullName) || "",
+          broadcast: names.join(", "),
+          leagueTag: tag,
+          home: normalizeTeam(home),
+          away: normalizeTeam(away),
+        };
+      }
+
+      function sortGames(games) {
+        function rank(g) { return g.state === "in" ? 0 : g.state === "pre" ? 1 : 2; }
+        return games.slice().sort(function (a, b) {
+          var r = rank(a) - rank(b);
+          if (r !== 0) return r;
+          if (a.state === "post") return b.dateISO < a.dateISO ? -1 : b.dateISO > a.dateISO ? 1 : 0;
+          return a.dateISO < b.dateISO ? -1 : a.dateISO > b.dateISO ? 1 : 0;
+        });
+      }
+
+      function fetchBoard(league) {
+        var def = BOARDS[league];
+        var jobs = def.sources.map(function (src) {
+          return apiFetch(scoreboardUrl(src.path), { headers: ESPN_HEADERS })
+            .then(function (res) {
+              if (!res.ok) throw new Error("ESPN " + src.path + " returned " + res.status);
+              return res.json();
+            })
+            .then(function (json) { return { json: json, tag: src.tag }; });
+        });
+        return Promise.allSettled(jobs).then(function (results) {
+          var ok = [];
+          var firstErr = null;
+          results.forEach(function (r) {
+            if (r.status === "fulfilled") ok.push(r.value);
+            else if (!firstErr) firstErr = r.reason;
+          });
+          if (ok.length === 0) throw firstErr || new Error("ESPN unreachable for " + league);
+          var seen = {};
+          var games = [];
+          var leagueName = def.leagueName;
+          ok.forEach(function (item) {
+            if (item.json.leagues && item.json.leagues[0] && item.json.leagues[0].name && def.sources.length === 1) {
+              leagueName = item.json.leagues[0].name;
+            }
+            (item.json.events || []).forEach(function (event) {
+              var game = normalizeEvent(event, item.tag);
+              if (game && !seen[game.id]) { seen[game.id] = true; games.push(game); }
+            });
+          });
+          return { leagueName: leagueName, games: sortGames(games) };
+        });
+      }
+
+      function boardSlot(league) {
+        if (!state.boards[league]) {
+          state.boards[league] = { leagueName: BOARDS[league].leagueName, games: [], fetchedAt: null, error: false, loading: false, everLoaded: false };
+        }
+        return state.boards[league];
+      }
+
+      function refreshLeague(league, force) {
+        var slot = boardSlot(league);
+        var age = slot.fetchedAt ? Date.now() - new Date(slot.fetchedAt).getTime() : Infinity;
+        if (!force && slot.everLoaded && age < 25000) return Promise.resolve();
+        if (slot.loading) return Promise.resolve();
+        slot.loading = true;
+        return fetchBoard(league)
+          .then(function (data) {
+            slot.leagueName = data.leagueName;
+            slot.games = data.games;
+            slot.fetchedAt = new Date().toISOString();
+            slot.error = false;
+            slot.everLoaded = true;
+          })
+          .catch(function () {
+            slot.error = true; // keep the last good board on screen
+          })
+          .then(function () {
+            slot.loading = false;
+            if (isLeagueVisible(league)) render();
+          });
+      }
+
+      function isLeagueVisible(league) {
+        if (state.board === league) return true;
+        if (state.board === "ALL" && ALL_SUB.indexOf(league) >= 0) return true;
+        return false;
+      }
+
+      /* ================================================================
+         SLIP board — per-leg progress from ESPN game summaries (box
+         scores), the same feed the slip grades from.
+         ================================================================ */
+      var STAT_COMPONENTS = {
+        PRA: ["PTS", "REB", "AST"],
+        PR: ["PTS", "REB"],
+        PA: ["PTS", "AST"],
+        RA: ["REB", "AST"],
+      };
+
+      // Normalise a leg's stat kind: "REC YDS" / "receiving-yards"
+      // and "REC_YDS" all mean the same kind.
+      function normalizeStatKind(kind) {
+        return String(kind || "").toUpperCase().replace(/[\s-]+/g, "_");
+      }
+
+      function normalizeName(name) {
+        return String(name || "")
+          .normalize("NFKD")
+          .replace(/\p{M}/gu, "")
+          .toLowerCase()
+          .replace(/[^a-z0-9 ]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      // "3-5" (made-attempted) counts as 3; anything unparseable is 0.
+      function parseStatValue(raw) {
+        if (raw == null || raw === "") return 0;
+        var head = String(raw).split("-")[0];
+        var n = parseFloat(head);
+        return isFinite(n) ? n : 0;
+      }
+
+      // Current value for one leg from its box-score record.
+      // `leg` may be a leg object ({ statKind, statLabel }) or a bare
+      // label string (legacy). Kinds:
+      //   PRA / PR / PA / RA — summed components (STAT_COMPONENTS).
+      //   REC_YDS — receiving yards only: the YDS column of the
+      //   receiving stat set, stored prefixed as RECEIVING_YDS by
+      //   fetchSummary so it never mixes with passing/rushing yards.
+      function statValue(rec, leg) {
+        if (!rec) return 0;
+        var kind = "";
+        var label = "";
+        if (leg && typeof leg === "object") {
+          kind = normalizeStatKind(leg.statKind || leg.statLabel || "");
+          label = String(leg.statLabel || leg.statKind || "").toUpperCase();
+        } else {
+          label = String(leg || "").toUpperCase();
+          kind = normalizeStatKind(label);
+        }
+        if (kind === "REC_YDS" || kind === "RECEIVING_YARDS" || kind === "RECEIVING_YDS" || label === "REC YDS") {
+          if (rec.RECEIVING_YDS != null) return rec.RECEIVING_YDS || 0;
+          if (rec.REC_YDS != null) return rec.REC_YDS || 0;
+          if (rec.RECEIVING_YDS === undefined && rec.REC != null && rec.YDS != null) return rec.YDS || 0;
+          return 0;
+        }
+        var components = STAT_COMPONENTS[kind] || STAT_COMPONENTS[label] || [label || kind];
+        var sum = 0;
+        components.forEach(function (c) { sum += rec[c] || 0; });
+        return sum;
+      }
+
+      function fetchSummary(league, eventId) {
+        var url = ESPN_BASE + "/apis/site/v2/sports/" + league + "/summary?event=" + encodeURIComponent(eventId);
+        return apiFetch(url, { headers: ESPN_HEADERS })
+          .then(function (res) {
+            if (!res.ok) throw new Error("ESPN summary " + league + "/" + eventId + " returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            var status = json.header && json.header.competitions && json.header.competitions[0]
+              ? json.header.competitions[0].status : null;
+            var stateRaw = status && status.type ? status.type.state : undefined;
+            var st = stateRaw === "in" ? "in" : stateRaw === "post" ? "post" : "pre";
+            var statusText;
+            if (st === "post") {
+              statusText = "FINAL";
+            } else if (st === "in") {
+              var detail = ((status.type.detail || status.type.shortDetail || "LIVE")).toUpperCase();
+              var clock = status.displayClock || "";
+              statusText = clock && clock !== "0.0" && clock !== "0:00" && detail.indexOf(clock.toUpperCase()) < 0
+                ? detail + " · " + clock
+                : detail;
+            } else {
+              statusText = ((status && status.type && (status.type.shortDetail || status.type.detail)) || "SCHEDULED").toUpperCase();
+            }
+            var athletes = {};
+            var groups = (json.boxscore && json.boxscore.players) || [];
+            groups.forEach(function (group) {
+              (group.statistics || []).forEach(function (statSet) {
+                var labels = statSet.labels || [];
+                // NFL summaries split one player across stat sets
+                // (passing / rushing / receiving / …). Merge them into
+                // one record instead of overwriting, and keep a
+                // set-prefixed copy of each column (RECEIVING_YDS,
+                // PASSING_YDS, …) so same-named columns never mix.
+                var setName = String(statSet.name || statSet.type || "")
+                  .toUpperCase().replace(/[^A-Z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+                (statSet.athletes || []).forEach(function (a) {
+                  var name = a.athlete && a.athlete.displayName;
+                  if (!name) return;
+                  var key = normalizeName(name);
+                  var rec = athletes[key] || {};
+                  labels.forEach(function (lab, i) {
+                    var labU = String(lab).toUpperCase();
+                    var val = parseStatValue(a.stats ? a.stats[i] : undefined);
+                    if (rec[labU] == null) rec[labU] = val;
+                    if (setName) rec[setName + "_" + labU] = val;
+                  });
+                  athletes[key] = rec;
+                });
+              });
+            });
+            return { state: st, statusText: statusText, athletes: athletes };
+          });
+      }
+
+      function fetchSlipProgress(slipDef) {
+        var eventKeys = {};
+        slipDef.legs.forEach(function (leg) {
+          eventKeys[leg.espnLeague + "|" + leg.espnEventId] = { league: leg.espnLeague, eventId: leg.espnEventId };
+        });
+        var keys = Object.keys(eventKeys);
+        var summaries = {};
+        return Promise.all(keys.map(function (key) {
+          var e = eventKeys[key];
+          return fetchSummary(e.league, e.eventId)
+            .then(function (s) { summaries[key] = s; })
+            .catch(function () { summaries[key] = null; });
+        })).then(function () {
+          if (keys.length > 0 && keys.every(function (k) { return summaries[k] === null; })) {
+            throw new Error("ESPN summary feed unreachable for every slip game");
+          }
+          var legs = slipDef.legs.map(function (leg, i) {
+            var sum = summaries[leg.espnLeague + "|" + leg.espnEventId] || null;
+            var value = null;
+            var gameState = "unknown";
+            var gameStatus = "FEED ERROR";
+            if (sum) {
+              gameState = sum.state;
+              gameStatus = sum.statusText;
+              value = statValue(sum.athletes[normalizeName(leg.playerName)], leg);
+            }
+            var legStatus;
+            if (value !== null && value >= leg.target) legStatus = "HIT";
+            else if (gameState === "post") legStatus = value === null ? "UNKNOWN" : "MISSED";
+            else if (gameState === "in") legStatus = "LIVE";
+            else if (gameState === "pre") legStatus = "UPCOMING";
+            else legStatus = "UNKNOWN";
+            return {
+              position: i + 1,
+              playerName: leg.playerName,
+              playerTeam: leg.playerTeam || "",
+              statKind: leg.statKind || leg.statLabel,
+              statLabel: leg.statLabel,
+              statDetail: leg.statDetail || "",
+              target: leg.target,
+              priceCents: leg.priceCents != null ? leg.priceCents : null,
+              gameLabel: leg.gameLabel,
+              value: value,
+              gameState: gameState,
+              gameStatus: gameStatus,
+              legStatus: legStatus,
+            };
+          });
+          var overallStatus = "UPCOMING";
+          if (legs.some(function (l) { return l.legStatus === "MISSED"; })) overallStatus = "MISSED";
+          else if (legs.length > 0 && legs.every(function (l) { return l.legStatus === "HIT"; })) overallStatus = "HIT";
+          else if (legs.some(function (l) { return l.gameState === "in"; })) overallStatus = "LIVE";
+          return { legs: legs, overallStatus: overallStatus };
+        });
+      }
+
+      function slipSlot(slipDef) {
+        if (!state.slips[slipDef.id]) {
+          state.slips[slipDef.id] = { legs: [], overallStatus: "NONE", fetchedAt: null, error: false, loading: false, everLoaded: false };
+        }
+        return state.slips[slipDef.id];
+      }
+
+      function refreshOneSlip(slipDef, force) {
+        var slot = slipSlot(slipDef);
+        var age = slot.fetchedAt ? Date.now() - new Date(slot.fetchedAt).getTime() : Infinity;
+        if (!force && slot.everLoaded && age < 25000) return Promise.resolve();
+        if (slot.loading) return Promise.resolve();
+        slot.loading = true;
+        return fetchSlipProgress(slipDef)
+          .then(function (data) {
+            slot.legs = data.legs;
+            slot.overallStatus = data.overallStatus;
+            slot.fetchedAt = new Date().toISOString();
+            slot.error = false;
+            slot.everLoaded = true;
+          })
+          .catch(function () { slot.error = true; })
+          .then(function () {
+            slot.loading = false;
+            if (state.board === "SLIP" || state.board === "TODAY") render();
+          });
+      }
+
+      function refreshSlip(force) {
+        return Promise.all(SLIPS.map(function (slipDef) { return refreshOneSlip(slipDef, force); }));
+      }
+      // Plural alias — the board refreshes every seeded slip.
+      var refreshSlips = refreshSlip;
+
+      /* ================================================================
+         MONEY board — Follow the Money. The board no longer scans
+         Kalshi from the browser: Kalshi refuses every call that
+         arrives through Discord's proxy, so the client-side scan
+         could never run there. Instead the board loads "money.json",
+         a small feed the Follow the Money engine publishes alongside
+         this page every few minutes:
+           { "generated_at": <unix seconds>,
+             "entries": [ { "rank": 1, "title": "<event title>",
+                            "money": <total-volume dollars>,
+                            "link": "<kalshi event url>" }, ... ] }
+         The fetch is relative — same origin as the page — so inside
+         Discord it resolves through the app's root URL mapping to the
+         page's own host, which Discord does serve. A failed fetch
+         keeps the last good board, like every other board here.
+         ================================================================ */
+      var MONEY_STALE_MS = 20 * 60 * 1000; // flag the feed stale past 20 min
+
+      var moneyFeed = {
+        entries: [],       // [{ rank, title, dollars, url }] from the feed
+        generatedAt: null, // ms epoch from the feed's generated_at
+        error: false,
+        loading: false,
+        everLoaded: false,
+      };
+
+      function refreshMoney() {
+        if (moneyFeed.loading) return Promise.resolve();
+        moneyFeed.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/money.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("money.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            var entries = [];
+            ((json && json.entries) || []).forEach(function (e) {
+              if (!e) return;
+              entries.push({
+                rank: typeof e.rank === "number" ? e.rank : entries.length + 1,
+                title: e.title || "?",
+                dollars: Number(e.money) || 0,
+                url: e.link || "",
+              });
+            });
+            entries.sort(function (a, b) { return a.rank - b.rank; });
+            moneyFeed.entries = entries.slice(0, 10);
+            moneyFeed.generatedAt = json && typeof json.generated_at === "number"
+              ? json.generated_at * 1000
+              : null;
+            moneyFeed.error = false;
+            moneyFeed.everLoaded = true;
+          })
+          .catch(function () {
+            moneyFeed.error = true; // keep the last good board on screen
+          })
+          .then(function () {
+            moneyFeed.loading = false;
+            if (state.board === "MONEY" || state.board === "TODAY") render();
+          });
+      }
+
+      /* ================================================================
+         BUILDER board — the Hogfather's Parlay Builder. Like the
+         MONEY board, the pool is a small JSON feed published
+         alongside this page ("builder-pool.json"): the Game Day Slip
+         engine's screened player-prop legs for today, each with its
+         Kalshi price, record at the strike, and a Hogfather note.
+         The fetch is relative — same origin as the page — so inside
+         Discord it resolves through the app's root URL mapping. A
+         failed fetch leaves the builder standing with an empty pool;
+         it never breaks the other boards. Assembly is client-side
+         and mirrors the slip's own math: strongest legs first until
+         the prices multiply to the target payout.
+           { "generated_at": <unix seconds>,
+             "generated_label": "Mon Dec 14 · 10:45 AM ET",
+             "record_line": "Era 5 legs 41–12",
+             "risk_record_line": "Risk tier · legs 0–0",
+             "nhl_record_line": "NHL points shelf · legs 2–0" | null,
+             "legs": [ { "id": "<ticker>", "player": "", "team": "",
+                         "sport": "NFL", "market": "REC 10+",
+                         "ask_cents": 73, "hits": 11, "sample": 12,
+                         "hit_pct": 91.7, "last5": "4/5",
+                         "edge_points": 12.7, "game": "PIT @ JAX",
+                         "tip_label": "8:15 PM ET", "context": "clear",
+                         "note": "Hogfather one-liner" }, ... ] }
+         NHL points legs ride in the same "legs" array with
+         "shelf": "nhl" (and "tip" instead of "tip_label"); they
+         render under their own 🏒 NHL POINTS SHELF section, while
+         assembly mixes all legs together.
+         BENCH (added 2026-12-16 at Robert's direction): the feed may
+         also carry a "bench" array — screened legs that passed every
+         gate except the edge gate (edge in [0, +5)), each marked
+         "bench": true. They render under their own 🪑 THE BENCH
+         section, always labeled BENCH with their real edge printed.
+         Assembly works the screened pool first; only when the pool
+         alone cannot reach the target does it fill from the bench,
+         best edge first (never a negative-edge leg), up to 12 legs
+         total — so any target populates when the data honestly can.
+         RISK TIER (added 2026-12-18 at Robert's direction): the feed
+         may also carry a "risk" array — cheaper player-prop legs
+         (55–79¢) that passed every quality gate except the 80¢ price
+         floor, with smoothed edge ≥ +3, each marked "risk": true.
+         They render under their own 🎲 RISK TIER — HIGHER PAYOUT
+         section, labeled RISK with their real edge and hit rate, and
+         the feed's "risk_record_line" (their own separately tracked
+         record) shows in that section's header. Assembly NEVER
+         touches the risk tier — no auto-fill from risk, ever; a risk
+         leg only rides when a member picks it by hand.
+         ================================================================ */
+      var builderPool = {
+        legs: [],          // normalized pool legs from the feed
+        bench: [],         // normalized bench legs (missed only the edge gate)
+        risk: [],          // normalized risk-tier legs (passed every gate but the price floor)
+        riskRecordLine: null, // feed's risk_record_line (string) or null
+        generatedAt: null, // ms epoch from the feed's generated_at
+        generatedLabel: "",
+        recordLine: "",
+        nhlRecordLine: null, // feed's nhl_record_line (string) or null
+        error: false,
+        loading: false,
+        everLoaded: false,
+        changed: false,    // did the last fetch bring a new pool?
+      };
+
+      function normalizePoolLeg(e) {
+        if (!e) return null;
+        var ask = Number(e.ask_cents);
+        if (!isFinite(ask) || ask <= 0 || ask >= 100) return null;
+        return {
+          id: String(e.id || ""),
+          player: String(e.player || "?"),
+          team: String(e.team || ""),
+          sport: String(e.sport || ""),
+          market: String(e.market || ""),
+          ask_cents: ask,
+          hits: Number(e.hits) || 0,
+          sample: Number(e.sample) || 0,
+          hit_pct: Number(e.hit_pct) || 0,
+          last5: String(e.last5 || ""),
+          edge_points: Number(e.edge_points) || 0,
+          game: String(e.game || ""),
+          tip_label: String(e.tip_label || e.tip || ""),
+          shelf: e.shelf === "nhl" ? "nhl" : "main",
+          bench: e.bench === true,
+          risk: e.risk === true,
+          context: String(e.context || ""),
+          note: String(e.note || ""),
+        };
+      }
+
+      function refreshBuilderPool(force) {
+        if (builderPool.loading) return Promise.resolve();
+        builderPool.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/builder-pool.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("builder-pool.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            var legs = [];
+            ((json && json.legs) || []).forEach(function (e) {
+              var leg = normalizePoolLeg(e);
+              if (leg) legs.push(leg);
+            });
+            var bench = [];
+            ((json && json.bench) || []).forEach(function (e) {
+              var leg = normalizePoolLeg(e);
+              if (leg) { leg.bench = true; bench.push(leg); }
+            });
+            var risk = [];
+            ((json && json.risk) || []).forEach(function (e) {
+              var leg = normalizePoolLeg(e);
+              if (leg) { leg.risk = true; risk.push(leg); }
+            });
+            var gen = json && typeof json.generated_at === "number"
+              ? json.generated_at * 1000
+              : null;
+            var changed = gen !== builderPool.generatedAt || !builderPool.everLoaded;
+            builderPool.legs = legs;
+            builderPool.bench = bench;
+            builderPool.risk = risk;
+            builderPool.generatedAt = gen;
+            builderPool.generatedLabel = (json && json.generated_label) || "";
+            builderPool.recordLine = (json && json.record_line) || "";
+            builderPool.riskRecordLine = (json && typeof json.risk_record_line === "string" && json.risk_record_line)
+              ? json.risk_record_line
+              : null;
+            builderPool.nhlRecordLine = (json && typeof json.nhl_record_line === "string" && json.nhl_record_line)
+              ? json.nhl_record_line
+              : null;
+            builderPool.error = false;
+            builderPool.everLoaded = true;
+            builderPool.changed = changed;
+            // A fresh pool retires any parlay built from the old one.
+            if (changed) state.builderResult = null;
+          })
+          .catch(function () {
+            builderPool.error = true; // builder stands with an empty pool
+            builderPool.changed = !builderPool.everLoaded;
+          })
+          .then(function () {
+            builderPool.loading = false;
+            if (state.board === "BUILDER" && (builderPool.changed || force)) render();
+          });
+      }
+
+      /* ================================================================
+         RECORDS board — the books, posted openly. A small JSON feed
+         ("records.json") published alongside this page carries every
+         desk's current record, the LOCK $500 paper-test sequence and
+         the latest graded slips, rebuilt from the books' own ledgers.
+         A failed fetch leaves the last good board standing.
+         ================================================================ */
+      var recordsFeed = {
+        data: null,
+        generatedAt: null,
+        error: false,
+        loading: false,
+        everLoaded: false,
+      };
+
+      function refreshRecords(force) {
+        if (recordsFeed.loading) return Promise.resolve();
+        recordsFeed.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/records.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("records.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            recordsFeed.data = json;
+            recordsFeed.generatedAt = json && typeof json.generated_at === "number"
+              ? json.generated_at * 1000
+              : null;
+            recordsFeed.error = false;
+            recordsFeed.everLoaded = true;
+          })
+          .catch(function () {
+            recordsFeed.error = true;
+          })
+          .then(function () {
+            recordsFeed.loading = false;
+            if (state.board === "RECORDS" || state.board === "TODAY") render();
+          });
+      }
+
+      function recordsBoardHtml() {
+        var d = recordsFeed.data;
+        var h = '<div class="flicker-in"><div class="board-head"><h1 class="board-title phosphor">RECORDS — THE BOOKS</h1>';
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh records board">' + (recordsFeed.loading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        if (!d) {
+          if (!recordsFeed.everLoaded && recordsFeed.error) {
+            h += '<p class="empty-note">RECORDS FEED UNAVAILABLE — RETRYING</p>';
+          } else {
+            h += '<p class="empty-note">LOADING RECORDS<span class="term-cursor">_</span></p>';
+          }
+          h += "</div>";
+          return h;
+        }
+        h += '<p class="board-meta">EVERY RESULT POSTED OPENLY · UPDATED ' + esc(d.generated_label || "") + "</p>";
+        (d.books || []).forEach(function (b) {
+          h += '<div class="rec-book"><span class="rec-name">' + esc(b.name) + '</span><span class="rec-line">' +
+            esc(b.line) + (b.pnl ? ' · <span class="rec-pnl">' + esc(b.pnl) + "</span>" : "") + "</span></div>";
+        });
+        var lk = d.lock500;
+        if (lk) {
+          h += '<p class="rec-sec">🔒 LOCK $500 PAPER TEST — FIRST 5 A DAY · BET ' + lk.count + " OF " + lk.target +
+            " · RECORD " + esc(lk.record) + " · RUNNING " + (lk.running >= 0 ? "+$" : "−$") + Math.abs(lk.running).toFixed(2) + "</p>";
+          if (!lk.bets || lk.bets.length === 0) {
+            h += '<p class="rec-bet">No bets yet — the sequence starts with the first LOCK of the test.</p>';
+          } else {
+            lk.bets.forEach(function (b) {
+              h += '<p class="rec-bet">#' + b.n + " · " + esc(b.date) + " " + esc(b.time) + " · " + esc(b.call) + " @ " + b.price + "¢ · " +
+                (b.result === "W" ? '<span class="w">W</span>' : '<span class="l">L</span>') + " · " +
+                (b.pnl >= 0 ? "+$" : "−$") + Math.abs(b.pnl).toFixed(2) + " · running " +
+                (b.running >= 0 ? "+$" : "−$") + Math.abs(b.running).toFixed(2) + "</p>";
+            });
+          }
+        }
+        var slips = d.recent_slips || [];
+        if (slips.length) {
+          h += '<p class="rec-sec">LATEST GRADED SLIPS — GAME DAY SLIP ERA 5</p>';
+          slips.forEach(function (s) {
+            h += '<div class="rec-slip">' + esc(s.date) + " · " + esc(s.sport) + " · " +
+              (s.result === "HIT" ? '<span class="hit">✓ HIT</span>' : '<span class="miss">✗ MISS</span>') + "<br>";
+            h += s.legs.map(function (leg) {
+              return (leg.result === "W" ? "✓ " : "✗ ") + esc(leg.player) + " " + esc(leg.market) +
+                (leg.line != null ? " " + leg.line + "+" : "") + (leg.price ? " @" + leg.price + "¢" : "");
+            }).join(" · ");
+            h += "</div>";
+          });
+        }
+        h += '<p class="money-foot">RECORDS ARE WRITTEN TO A PUBLIC, TIMESTAMPED LEDGER — NOTHING HERE GETS EDITED AFTER THE FACT</p>';
+        h += "</div>";
+        return h;
+      }
+
+      /* ================================================================
+         TODAY + WEATHER boards (added 2026-12-16, Robert's direction).
+         Two small JSON feeds published alongside this page: hogfather.json
+         (today's Daily Pick & Lean) and rain.json (the Rain Gauge's live
+         reads). TODAY is the landing board: the slip, the Pick & Lean,
+         the money top 5, and the records, folded into one screen.
+         A failed fetch leaves the last good data standing.
+         ================================================================ */
+      var hogfatherFeed = { data: null, error: false, loading: false, everLoaded: false };
+      var rainFeed = { data: null, error: false, loading: false, everLoaded: false };
+
+      function refreshHogfather(force) {
+        if (hogfatherFeed.loading) return Promise.resolve();
+        hogfatherFeed.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/hogfather.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("hogfather.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            hogfatherFeed.data = json;
+            hogfatherFeed.error = false;
+            hogfatherFeed.everLoaded = true;
+          })
+          .catch(function () { hogfatherFeed.error = true; })
+          .then(function () {
+            hogfatherFeed.loading = false;
+            if (state.board === "TODAY") render();
+          });
+      }
+
+      function refreshRain(force) {
+        if (rainFeed.loading) return Promise.resolve();
+        rainFeed.loading = true;
+        return fetch("https://raw.githubusercontent.com/bighogrob/hog-house-data/main/rain.json", { headers: { accept: "application/json" }, cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("rain.json returned " + res.status);
+            return res.json();
+          })
+          .then(function (json) {
+            rainFeed.data = json;
+            rainFeed.error = false;
+            rainFeed.everLoaded = true;
+          })
+          .catch(function () { rainFeed.error = true; })
+          .then(function () {
+            rainFeed.loading = false;
+            if (state.board === "WEATHER" || state.board === "TODAY") render();
+          });
+      }
+
+      function hogfatherSideHtml(label, side, record) {
+        var h = '<article class="money-row sans"><div class="money-top"><p class="mtitle">' +
+          esc(label) + (record ? ' <span class="rank">(' + esc(record) + ")</span>" : "") + "</p>";
+        if (!side) {
+          h += '<p class="dollars">—</p></div><p class="empty-note">NO ' + esc(label) + " YET TODAY</p></article>";
+          return h;
+        }
+        h += '<p class="dollars">' + esc(side.price_text || "") + "</p></div>";
+        h += '<p class="mtitle">' + esc(side.headline || "") + "</p>";
+        if (side.status) h += '<p class="board-meta">' + esc(String(side.status).toUpperCase()) + "</p>";
+        if (side.note) h += '<p class="board-meta">' + esc(side.note) + "</p>";
+        h += "</article>";
+        return h;
+      }
+
+      function hogfatherSectionHtml() {
+        var h = '<div class="board-head"><h1 class="board-title phosphor">THE HOGFATHER — DAILY PICK &amp; LEAN</h1></div>';
+        var d = hogfatherFeed.data;
+        if (!d) {
+          h += hogfatherFeed.error && !hogfatherFeed.everLoaded
+            ? '<p class="empty-note">PICK FEED UNAVAILABLE — RETRYING</p>'
+            : '<p class="empty-note">LOADING PICKS<span class="term-cursor">_</span></p>';
+          return h;
+        }
+        h += hogfatherSideHtml("PICK", d.pick, d.pick_record);
+        h += hogfatherSideHtml("LEAN", d.lean, d.lean_record);
+        return h;
+      }
+
+      function moneyTopHtml() {
+        var entries = (moneyFeed.entries || []).slice(0, 5);
+        var h = '<div class="board-head"><h1 class="board-title phosphor">FOLLOW THE MONEY — TOP 5</h1></div>';
+        if (entries.length === 0) {
+          h += '<p class="empty-note">NOTHING LIVE RIGHT NOW.</p>';
+          return h;
+        }
+        entries.forEach(function (e) {
+          h += '<article class="money-row sans" aria-label="' + esc(e.title) + '"><div class="money-top">';
+          h += '<p class="mtitle"><span class="rank">#' + e.rank + "</span>";
+          if (e.url) {
+            h += '<a href="' + esc(e.url) + '" target="_blank" rel="noreferrer">' + esc(e.title) + "</a>";
+          } else {
+            h += esc(e.title);
+          }
+          h += "</p>";
+          h += '<p class="dollars">' + esc(fmtMoney(e.dollars)) + "</p></div></article>";
+        });
+        return h;
+      }
+
+      function todayBoardHtml() {
+        // Records section (books + LOCK $500 paper test) removed from
+        // TODAY on 2026-12-16 at Robert's direction. recordsBoardHtml
+        // stays in the file but is no longer rendered anywhere.
+        var h = '<div class="flicker-in">';
+        h += slipBoardHtml();
+        h += hogfatherSectionHtml();
+        h += moneyTopHtml();
+        h += "</div>";
+        return h;
+      }
+
+      function weatherBoardHtml() {
+        var d = rainFeed.data;
+        var h = '<div class="flicker-in"><div class="board-head"><h1 class="board-title phosphor">WEATHER — THE RAIN GAUGE</h1>';
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh weather board">' + (rainFeed.loading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        if (!d) {
+          h += rainFeed.error && !rainFeed.everLoaded
+            ? '<p class="empty-note">RAIN FEED UNAVAILABLE — RETRYING</p>'
+            : '<p class="empty-note">LOADING RAIN FEED<span class="term-cursor">_</span></p>';
+          h += "</div>";
+          return h;
+        }
+        if (d.tally_line) h += '<p class="board-meta">' + esc(d.tally_line).toUpperCase() + "</p>";
+        var cities = d.cities || [];
+        if (cities.length === 0) {
+          h += '<p class="empty-note">NO LIVE READS RIGHT NOW.</p>';
+        } else {
+          cities.forEach(function (c) {
+            h += '<article class="money-row sans"><div class="money-top"><p class="mtitle">';
+            if (c.url) {
+              h += '<a href="' + esc(c.url) + '" target="_blank" rel="noreferrer">' + esc(c.city) + "</a>";
+            } else {
+              h += esc(c.city);
+            }
+            h += " — " + esc(c.side) + "</p>";
+            h += '<p class="dollars">FAIR ' + esc(String(c.fair_pct)) + "% · " + esc(String(c.price_cents)) + "¢</p></div>";
+            var meta = [];
+            if (c.live_fair_pct !== null && c.live_fair_pct !== undefined) meta.push("LIVE FAIR " + c.live_fair_pct + "%");
+            if (c.live_price_cents !== null && c.live_price_cents !== undefined) meta.push("LIVE " + c.live_price_cents + "¢");
+            if (c.peak) meta.push("PEAK " + String(c.peak).toUpperCase());
+            if (meta.length) h += '<p class="board-meta">' + esc(meta.join(" · ")) + "</p>";
+            h += "</article>";
+          });
+        }
+        h += "</div>";
+        return h;
+      }
+
+      // The target the BUILD button works to: a valid custom entry
+      // (1.5–50) wins over the preset buttons.
+      function effectiveTarget() {
+        var c = parseFloat(state.builderCustom);
+        if (isFinite(c) && c >= 1.5 && c <= 50) return c;
+        return state.builderPreset || 2;
+      }
+
+      // Game Day Slip assembly math: sort by edge, then hit rate;
+      // add strongest-first until the prices multiply to the target
+      // (product of asks ≤ 1/target) or the pool runs out. Cap 12 from
+      // the screened pool. BENCH FILL (2026-12-16): if the pool alone
+      // cannot reach the target, keep adding bench legs (best edge
+      // first, never a negative edge) until the target is reached or
+      // the bench runs out — 12 legs total at most (cap raised from 8
+      // on 2026-12-16 at Robert's direction).
+      function assembleParlay(target) {
+        var byEdge = function (a, b) {
+          if (b.edge_points !== a.edge_points) return b.edge_points - a.edge_points;
+          return b.hit_pct - a.hit_pct;
+        };
+        var sorted = builderPool.legs.slice().sort(byEdge);
+        var chosen = [];
+        var product = 1;
+        var hitProduct = 1;
+        for (var i = 0; i < sorted.length && chosen.length < 12; i++) {
+          if (product <= 1 / target) break;
+          chosen.push(sorted[i]);
+          product *= sorted[i].ask_cents / 100;
+          hitProduct *= sorted[i].hit_pct / 100;
+        }
+        var usedBench = 0;
+        if (product > 1 / target + 1e-9) {
+          var bench = (builderPool.bench || []).slice().sort(byEdge);
+          for (var j = 0; j < bench.length && chosen.length < 12; j++) {
+            if (product <= 1 / target) break;
+            if (bench[j].edge_points < 0) continue;
+            chosen.push(bench[j]);
+            usedBench++;
+            product *= bench[j].ask_cents / 100;
+            hitProduct *= bench[j].hit_pct / 100;
+          }
+        }
+        return {
+          target: target,
+          legs: chosen,
+          product: product,
+          multiple: product > 0 ? 1 / product : 0,
+          hitEst: hitProduct * 100,
+          reachable: chosen.length > 0 && product <= 1 / target + 1e-9,
+          usedBench: usedBench,
+        };
+      }
+
+      function fmtTarget(t) {
+        var r = Math.round(t * 100) / 100;
+        return r % 1 === 0 ? String(r.toFixed(0)) : String(r);
+      }
+      function fmtPct(v) {
+        var r = Math.round(v * 10) / 10;
+        return (r % 1 === 0 ? r.toFixed(0) : r.toFixed(1)) + "%";
+      }
+      function fmtEdge(v) {
+        var r = Math.round(v * 10) / 10;
+        return (v < 0 ? "−" : "+") + (Math.abs(r) % 1 === 0 ? Math.abs(r).toFixed(0) : Math.abs(r).toFixed(1));
+      }
+
+      /* ================================================================
+         Rendering — terminal chrome outside, clean score rows inside.
+         ================================================================ */
+      var appEl = document.getElementById("app");
+
+      function liveStatus(game) {
+        var detail = (game.detail || game.shortDetail || "").toUpperCase();
+        if (game.clock && game.clock !== "0.0" && game.clock !== "0:00") {
+          if (detail.indexOf(game.clock.toUpperCase()) >= 0) return detail;
+          return (detail + " · " + game.clock).trim();
+        }
+        return detail || "LIVE";
+      }
+
+      function teamLineHtml(team, gameState) {
+        var showScore = gameState !== "pre";
+        var dimmed = gameState === "post" && !team.winner;
+        var winner = gameState === "post" && team.winner;
+        var h = '<div class="team-line' + (dimmed ? " dimmed" : "") + '"><p class="tname">';
+        if (winner) h += '<span class="winner-mark" aria-hidden="true">▸</span>';
+        if (team.rank) h += '<span class="rank">#' + team.rank + "</span>";
+        h += '<span class="abbr' + (winner ? " winner" : "") + '">' + esc(team.abbr) + "</span>";
+        h += '<span class="fullname">' + esc(team.name) + "</span>";
+        if (team.record) h += '<span class="record">(' + esc(team.record) + ")</span>";
+        h += '</p><p class="score' + (winner ? " winner" : "") + '">' + (showScore ? esc(team.score || "—") : "—") + "</p></div>";
+        return h;
+      }
+
+      function gameRowHtml(game, showTag) {
+        var isLive = game.state === "in";
+        var isFinal = game.state === "post";
+        var statusText = isLive
+          ? liveStatus(game)
+          : isFinal
+            ? (game.detail || game.shortDetail || "FINAL").toUpperCase()
+            : fmtStart(game.dateISO);
+        var stClass = isLive ? "live" : isFinal ? "final" : "pre";
+        var h = '<article class="game sans" aria-label="' + esc(game.name) + '">';
+        h += '<div class="game-top"><div class="game-teams">';
+        h += teamLineHtml(game.away, game.state);
+        h += teamLineHtml(game.home, game.state);
+        h += '</div><div class="game-status"><p class="st ' + stClass + '">';
+        if (isLive) h += '<span class="live-dot dot" aria-hidden="true"></span>';
+        h += esc(statusText) + "</p>";
+        if (showTag) h += '<p class="tag">[' + esc(game.leagueTag) + "]</p>";
+        if (game.broadcast) h += '<p class="bcast">' + esc(game.broadcast.toUpperCase()) + "</p>";
+        h += "</div></div>";
+        if (game.venue) h += '<p class="game-venue">' + esc(game.venue.toUpperCase()) + "</p>";
+        h += "</article>";
+        return h;
+      }
+
+      function gameListHtml(slot, liveOnly, showTag, compact) {
+        if (!slot.everLoaded && slot.loading) {
+          return '<p class="empty-note">TUNING FEED<span class="term-cursor">_</span></p>';
+        }
+        if (!slot.everLoaded && slot.error) {
+          return '<div class="error-note"><p class="warn">[!] FEED DOWN — ESPN DID NOT ANSWER.</p>' +
+            '<p class="sub">TYPE REFRESH OR TAP [REFRESH] TO RETRY.</p></div>';
+        }
+        var games = slot.games || [];
+        var visible = liveOnly ? games.filter(function (g) { return g.state === "in"; }) : games;
+        if (visible.length === 0) {
+          return '<p class="empty-note">' + (liveOnly
+            ? "NO LIVE GAMES RIGHT NOW. TYPE LIVE TO SHOW ALL GAMES."
+            : "NO GAMES ON THIS BOARD TODAY.") + "</p>";
+        }
+        var groups = [
+          { key: "in", label: "LIVE NOW", games: visible.filter(function (g) { return g.state === "in"; }) },
+          { key: "pre", label: "UPCOMING", games: visible.filter(function (g) { return g.state === "pre"; }) },
+          { key: "post", label: "FINAL", games: visible.filter(function (g) { return g.state === "post"; }) },
+        ];
+        var h = "";
+        groups.forEach(function (group) {
+          if (group.games.length === 0) return;
+          if (!compact) {
+            h += '<h2 class="group-head' + (group.key === "in" ? " live" : "") + '">';
+            if (group.key === "in") h += '<span class="live-dot dot" aria-hidden="true"></span>';
+            h += "── " + group.label + " (" + group.games.length + ") ─────────────</h2>";
+          } else if (group.key === "in") {
+            h += '<p class="group-head-compact">── LIVE ──</p>';
+          }
+          h += "<div>";
+          group.games.forEach(function (g) { h += gameRowHtml(g, showTag); });
+          h += "</div>";
+        });
+        return h;
+      }
+
+      function boardHeaderHtml(title, liveCount, fetchedAt, hasError, hasGames, refreshLabel) {
+        var h = '<div class="board-head"><h1 class="board-title phosphor">' + title + "</h1>";
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh this board">' + refreshLabel + "</button></div>";
+        h += '<p class="board-meta">';
+        h += liveCount > 0 ? '<span class="live-count">● ' + liveCount + " LIVE</span>" : "NO LIVE GAMES";
+        h += " · LAST SYNC " + fmtAsOf(fetchedAt);
+        if (hasError && hasGames) h += ' <span class="warn">· [!] FEED ERROR — SHOWING LAST GOOD BOARD</span>';
+        h += "</p>";
+        return h;
+      }
+
+      function singleBoardHtml(league) {
+        var slot = boardSlot(league);
+        var def = null;
+        LEAGUES.forEach(function (l) { if (l.key === league) def = l; });
+        var liveCount = slot.games.filter(function (g) { return g.state === "in"; }).length;
+        var title = esc(league + " — " + (slot.leagueName || (def && def.hint) || "").toUpperCase());
+        var h = '<div class="flicker-in">';
+        h += boardHeaderHtml(title, liveCount, slot.fetchedAt, slot.error, slot.games.length > 0, slot.loading ? "SYNCING…" : "[REFRESH]");
+        h += gameListHtml(slot, state.liveOnly, league === "SOCCER", false);
+        h += "</div>";
+        return h;
+      }
+
+      function allBoardsHtml() {
+        var totalLive = 0;
+        var oldest = null;
+        ALL_SUB.forEach(function (league) {
+          var slot = boardSlot(league);
+          totalLive += slot.games.filter(function (g) { return g.state === "in"; }).length;
+          if (slot.fetchedAt && (!oldest || slot.fetchedAt < oldest)) oldest = slot.fetchedAt;
+        });
+        var anyLoading = ALL_SUB.some(function (league) { return boardSlot(league).loading; });
+        var h = '<div class="flicker-in">';
+        h += '<div class="board-head"><h1 class="board-title phosphor">ALL BOARDS';
+        if (totalLive > 0) h += ' <span class="live-word">· ' + totalLive + " LIVE</span>";
+        h += '</h1><div style="display:flex;align-items:center;gap:0.75rem;font-size:11px;color:var(--dim)">';
+        h += "<span>SYNC " + fmtAsOf(oldest) + "</span>";
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh all boards">' + (anyLoading ? "SYNCING…" : "[REFRESH]") + "</button>";
+        h += "</div></div>";
+        ALL_SUB.forEach(function (league) {
+          var slot = boardSlot(league);
+          h += '<section aria-label="' + league + ' scores">';
+          h += '<h2 class="section-head phosphor">══ ' + league + " — " + esc((slot.leagueName || "").toUpperCase());
+          if (slot.games.some(function (g) { return g.state === "in"; })) h += '<span class="live-word">● LIVE</span>';
+          h += "</h2>";
+          h += gameListHtml(slot, state.liveOnly, false, true);
+          h += "</section>";
+        });
+        h += "</div>";
+        return h;
+      }
+
+      function slipStatusHtml(status) {
+        if (status === "LIVE") return '<span class="ls-live"><span class="live-dot dot" aria-hidden="true"></span>LIVE</span>';
+        if (status === "HIT") return '<span class="ls-hit">✓ HIT</span>';
+        if (status === "MISSED") return '<span class="ls-missed">✗ MISSED</span>';
+        if (status === "UPCOMING") return '<span class="ls-upcoming">UPCOMING</span>';
+        return '<span class="ls-unknown">—</span>';
+      }
+
+      function slipSectionHtml(slipDef) {
+        var slot = slipSlot(slipDef);
+        var overall = slot.overallStatus;
+        var payout = slipDef.combinedMultiple != null
+          ? Number(slipDef.combinedMultiple).toFixed(2) + "x" : "";
+        var h = '<section class="slip-section" aria-label="' + esc(slipDef.chain + " slip " + slipDef.id) + '">';
+        h += '<div class="slip-section-head"><div class="slip-section-top">';
+        h += '<p class="slip-section-title">' + esc(slipDef.chain) + " — GAME DAY SLIP";
+        if (payout) h += ' <span class="payout">· ' + esc(payout) + "</span>";
+        h += '</p><span class="slip-section-status">' + slipStatusHtml(overall) + "</span></div>";
+        h += '<p class="slip-section-meta">' + esc(slipDef.chain) + " · ET " + esc(fmtEtDate(slipDef.etDate)) + " · " + esc(slipDef.id.toUpperCase());
+        if (payout) h += " · COMBINED " + esc(payout);
+        h += " · LAST SYNC " + fmtAsOf(slot.fetchedAt);
+        if (slot.error && slot.everLoaded) h += ' <span class="warn">· [!] FEED ERROR — SHOWING LAST GOOD SLIP</span>';
+        h += "</p></div>";
+        if (!slot.everLoaded && slot.loading) {
+          h += '<p class="empty-note">LOADING SLIP<span class="term-cursor">_</span></p>';
+        } else if (!slot.everLoaded && slot.error) {
+          h += '<div class="error-note"><p class="warn">[!] FEED DOWN — ESPN DID NOT ANSWER.</p><p class="sub">TYPE REFRESH OR TAP [REFRESH] TO RETRY.</p></div>';
+        } else if (slot.legs.length === 0 && !slot.everLoaded) {
+          h += '<p class="empty-note">LOADING SLIP<span class="term-cursor">_</span></p>';
+        } else {
+          slot.legs.forEach(function (leg) { h += slipLegHtml(leg); });
+        }
+        h += "</section>";
+        return h;
+      }
+
+      function slipBoardHtml() {
+        var slots = SLIPS.map(function (s) { return slipSlot(s); });
+        var anyLoading = slots.some(function (s) { return s.loading; });
+        var anyLive = slots.some(function (s) { return s.overallStatus === "LIVE"; });
+        var oldest = null;
+        slots.forEach(function (s) {
+          if (s.fetchedAt && (!oldest || s.fetchedAt < oldest)) oldest = s.fetchedAt;
+        });
+        var title = "SLIP — GAME DAY SLIPS";
+        if (anyLive) title += ' <span class="live-word">· LIVE</span>';
+        var h = '<div class="flicker-in"><div class="board-head"><h1 class="board-title phosphor">' + title + "</h1>";
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh slip board">' + (anyLoading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        h += '<p class="board-meta">' + SLIPS.length + (SLIPS.length === 1 ? " SLIP" : " SLIPS") + " · LAST SYNC " + fmtAsOf(oldest) + "</p>";
+        SLIPS.forEach(function (slipDef) { h += slipSectionHtml(slipDef); });
+        h += "</div>";
+        return h;
+      }
+
+      function slipLegHtml(leg) {
+        var pct = leg.value !== null && leg.target > 0
+          ? Math.min(100, Math.max(0, (leg.value / leg.target) * 100)) : 0;
+        var dimmed = leg.legStatus === "MISSED";
+        var h = '<article class="leg sans' + (dimmed ? " dimmed" : "") + '" aria-label="' +
+          esc(leg.playerName + " " + leg.statLabel + " " + leg.target + "+") + '">';
+        h += '<div class="leg-top"><div style="min-width:0">';
+        h += '<p class="player">' + esc(leg.playerName) + "</p>";
+        h += '<p class="leg-sub">' + (leg.playerTeam ? esc(leg.playerTeam.toUpperCase()) + " · " : "") + esc(leg.gameLabel.toUpperCase()) + "</p>";
+        h += '</div><div class="value-box"><p class="value"><span class="cur' + (leg.legStatus === "HIT" ? " hit" : "") + '">' +
+          (leg.value === null ? "—" : leg.value) + '</span><span class="tgt"> / ' + leg.target + "</span></p>";
+        h += '<p class="stat-label">' + esc(leg.statLabel) + " " + leg.target + "+" +
+          (leg.priceCents != null ? " · " + leg.priceCents + "¢" : "") + "</p></div></div>";
+        h += '<div class="bar" role="progressbar" aria-valuenow="' + (leg.value == null ? 0 : leg.value) +
+          '" aria-valuemin="0" aria-valuemax="' + leg.target + '" aria-label="' + esc(leg.playerName) + " progress toward " + leg.target + '">';
+        h += '<div class="' + (leg.legStatus === "MISSED" ? "missed" : "") + '" style="width:' + pct + '%"></div></div>';
+        h += '<div class="leg-foot"><span class="gs">' + esc(leg.gameStatus) +
+          (leg.statDetail ? " · " + esc(leg.statDetail.toUpperCase()) : "") + '</span><span class="ls">';
+        if (leg.legStatus === "LIVE") h += '<span class="ls-live"><span class="live-dot dot" aria-hidden="true"></span>LIVE</span>';
+        else if (leg.legStatus === "HIT") h += '<span class="ls-hit">✓ HIT</span>';
+        else if (leg.legStatus === "MISSED") h += '<span class="ls-missed">✗ MISSED</span>';
+        else if (leg.legStatus === "UPCOMING") h += '<span class="ls-upcoming">UPCOMING</span>';
+        else h += '<span class="ls-unknown">FEED ERROR</span>';
+        h += "</span></div></article>";
+        return h;
+      }
+
+      function moneyBoardHtml() {
+        var entries = moneyFeed.entries;
+        var title = "MONEY — FOLLOW THE MONEY";
+        if (entries.length > 0) title += ' <span class="live-word">· LIVE</span>';
+        var updatedLabel = moneyFeed.generatedAt !== null
+          ? new Date(moneyFeed.generatedAt).toLocaleTimeString("en-US", { hour12: false })
+          : "NEVER";
+        var stale = moneyFeed.generatedAt !== null && Date.now() - moneyFeed.generatedAt > MONEY_STALE_MS;
+        var h = '<div class="flicker-in"><div class="board-head"><h1 class="board-title phosphor">' + title + "</h1>";
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh money board">' + (moneyFeed.loading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        h += '<p class="board-meta">KALSHI SPORTS · LIVE ONLY · TOP 10 BY TOTAL VOLUME';
+        if (stale) {
+          h += ' <span class="warn">· STALE — LAST UPDATED ' + updatedLabel + "</span>";
+        } else {
+          h += " · UPDATED " + updatedLabel;
+        }
+        if (moneyFeed.error && moneyFeed.everLoaded) {
+          h += ' <span class="warn">· [!] FEED ERROR — SHOWING LAST GOOD BOARD</span>';
+        }
+        h += "</p>";
+        if (entries.length === 0) {
+          if (!moneyFeed.everLoaded && moneyFeed.error) {
+            h += '<p class="empty-note">MONEY FEED UNAVAILABLE — RETRYING</p>';
+          } else if (!moneyFeed.everLoaded) {
+            h += '<p class="empty-note">LOADING MONEY FEED<span class="term-cursor">_</span></p>';
+          } else {
+            h += '<p class="empty-note">NOTHING LIVE RIGHT NOW.</p>';
+          }
+        } else {
+          entries.forEach(function (e) {
+            h += '<article class="money-row sans" aria-label="' + esc(e.title) + '"><div class="money-top">';
+            h += '<p class="mtitle"><span class="rank">#' + e.rank + "</span>";
+            if (e.url) {
+              h += '<a href="' + esc(e.url) + '" target="_blank" rel="noreferrer">' + esc(e.title) + "</a>";
+            } else {
+              h += esc(e.title);
+            }
+            h += "</p>";
+            h += '<p class="dollars">' + esc(fmtMoney(e.dollars)) + "</p></div></article>";
+          });
+          h += '<p class="money-foot">VIA THE FOLLOW THE MONEY BOARD · KALSHI $ = TOTAL VOL EST · POWERED BY KALSHI RESEARCH</p>';
+        }
+        h += "</div>";
+        return h;
+      }
+
+      function builderLegHtml(leg, inResult) {
+        var caution = String(leg.context || "").toLowerCase().indexOf("caution") === 0;
+        var sub = [leg.team, leg.game, leg.tip_label].filter(function (s) { return !!s; }).join(" · ");
+        var h = '<article class="leg sans" aria-label="' + esc(leg.player + " " + leg.market) + '">';
+        h += '<div class="leg-top"><div style="min-width:0">';
+        h += '<p class="player">' + (inResult && leg.shelf === "nhl" ? "🏒 " : "") + esc(leg.player) + "</p>";
+        h += '<p class="leg-sub">' + esc(sub.toUpperCase()) + "</p>";
+        h += '</div><div class="value-box"><p class="value"><span class="cur">' + leg.ask_cents + "¢</span></p>";
+        h += '<p class="stat-label">' + esc(leg.market) + (leg.sport ? " · " + esc(leg.sport.toUpperCase()) : "") + "</p></div></div>";
+        h += '<p class="builder-figs">';
+        if (leg.bench) h += '<span class="edge">🪑 BENCH</span> · ';
+        if (leg.risk) h += '<span class="edge">🎲 RISK</span> · ';
+        if (caution) h += "⚠️ ";
+        h += esc(leg.hits + "/" + leg.sample + " (" + fmtPct(leg.hit_pct) + ")") + " AT THE NUMBER";
+        if (leg.last5) h += " · LAST 5 " + esc(leg.last5);
+        h += ' · EDGE <span class="edge">' + esc(fmtEdge(leg.edge_points)) + "</span></p>";
+        if (leg.note) h += '<p class="builder-note"><em>' + esc(leg.note) + "</em></p>";
+        h += "</article>";
+        return h;
+      }
+
+      function builderResultHtml(result) {
+        var mult = result.multiple.toFixed(2) + "x";
+        var h = '<section class="slip-section" aria-label="Your built parlay">';
+        h += '<div class="slip-section-head"><div class="slip-section-top">';
+        h += '<p class="slip-section-title">🎩 YOUR PARLAY <span class="payout">· ' + esc(mult) + "</span></p></div>";
+        h += '<p class="slip-section-meta">TARGET ' + esc(fmtTarget(result.target)) + "X · " + result.legs.length +
+          (result.legs.length === 1 ? " LEG" : " LEGS") + " · COMBINED HISTORICAL HIT EST " + esc(fmtPct(result.hitEst));
+        if (builderPool.recordLine) h += " · " + esc(builderPool.recordLine.toUpperCase());
+        h += "</p></div>";
+        result.legs.forEach(function (leg) { h += builderLegHtml(leg, true); });
+        if (result.usedBench) {
+          h += '<p class="builder-note">🪑 Filled to target with ' + result.usedBench + (result.usedBench === 1 ? " bench leg" : " bench legs") + " — bench legs passed every screen except the edge gate; their real edge is printed on each leg.</p>";
+        }
+        if (!result.reachable) {
+          h += '<p class="builder-warn">The pool won\'t honestly make ' + esc(fmtTarget(result.target)) + "x right now — this is as far as it goes.</p>";
+        }
+        h += '<div class="builder-result-foot">COMBINED <span class="mult">' + esc(mult) + "</span>" +
+          " · HISTORICAL HIT EST " + esc(fmtPct(result.hitEst));
+        if (builderPool.recordLine) h += " · " + esc(builderPool.recordLine.toUpperCase());
+        h += "</div>";
+        h += "</section>";
+        return h;
+      }
+
+      // The pool sections: main legs under THE SCREENED POOL, the
+      // bench under 🪑 THE BENCH, the risk tier under 🎲 RISK TIER —
+      // HIGHER PAYOUT, and — when the feed carries an
+      // nhl_record_line — the NHL points legs under their own
+      // 🏒 NHL POINTS SHELF section.
+      function builderPoolSectionsHtml(mainLegs, nhlLegs, benchLegs, riskLegs, withMeta) {
+        var h = "";
+        if (mainLegs.length) {
+          h += '<section class="slip-section" aria-label="Builder pool">';
+          h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">THE SCREENED POOL</p></div>';
+          if (withMeta) {
+            h += '<p class="slip-section-meta">' + mainLegs.length + (mainLegs.length === 1 ? " LEG" : " LEGS") + " · STRONGEST FIRST BY EDGE" +
+              (builderPool.generatedLabel ? " · POOL AS OF " + esc(builderPool.generatedLabel.toUpperCase()) : "") + "</p>";
+          }
+          h += "</div>";
+          mainLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          h += "</section>";
+        }
+        if (benchLegs && benchLegs.length) {
+          h += '<section class="slip-section" aria-label="Builder bench">';
+          h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">🪑 THE BENCH</p></div>';
+          h += '<p class="slip-section-meta">NEXT BEST — PASSED EVERY SCREEN EXCEPT THE EDGE GATE · USED ONLY TO FILL A TARGET</p></div>';
+          benchLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          h += "</section>";
+        }
+        if ((riskLegs && riskLegs.length) || builderPool.riskRecordLine) {
+          h += '<section class="slip-section" aria-label="Builder risk tier">';
+          h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">🎲 RISK TIER — HIGHER PAYOUT</p></div>';
+          h += '<p class="slip-section-meta">' +
+            (builderPool.riskRecordLine ? esc(builderPool.riskRecordLine.toUpperCase()) + " · " : "") +
+            "CHEAPER LEGS (55–79¢) THAT PASSED EVERY QUALITY GATE EXCEPT THE PRICE FLOOR — LOWER HIT RATES, BIGGER PAYOUTS · THE AUTO-BUILDER NEVER PICKS FROM HERE</p></div>";
+          if (riskLegs && riskLegs.length) {
+            riskLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          } else {
+            h += '<p class="empty-note">No risk legs on the board right now — the next screen runs every half hour.</p>';
+          }
+          h += "</section>";
+        }
+        if (builderPool.nhlRecordLine) {
+          h += '<section class="slip-section" aria-label="NHL points shelf">';
+          h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">🏒 NHL POINTS SHELF</p></div>';
+          h += '<p class="slip-section-meta">' + esc(builderPool.nhlRecordLine.toUpperCase()) + "</p></div>";
+          if (nhlLegs.length) {
+            nhlLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          } else {
+            h += '<p class="empty-note">The shelf is empty right now — the next NHL screen runs every half hour.</p>';
+          }
+          h += "</section>";
+        }
+        return h;
+      }
+
+      function builderBoardHtml() {
+        var legs = builderPool.legs;
+        var mainLegs = legs.filter(function (leg) { return leg.shelf !== "nhl"; });
+        var nhlLegs = legs.filter(function (leg) { return leg.shelf === "nhl"; });
+        var h = '<div class="flicker-in"><div class="board-head"><h1 class="board-title phosphor">🎩 THE HOGFATHER\'S PARLAY BUILDER</h1>';
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh builder pool">' + (builderPool.loading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        h += '<p class="board-meta">POOL AS OF ' + esc((builderPool.generatedLabel || "—").toUpperCase());
+        if (builderPool.recordLine) h += " · " + esc(builderPool.recordLine.toUpperCase());
+        if (builderPool.error && builderPool.everLoaded) h += ' <span class="warn">· [!] FEED ERROR — SHOWING LAST GOOD POOL</span>';
+        h += "</p>";
+        if (builderPool.nhlRecordLine) h += '<p class="board-meta">' + esc(builderPool.nhlRecordLine.toUpperCase()) + "</p>";
+        h += '<p class="builder-frame">Build your own prediction parlay from the Hogfather\'s screened pool. Pick a target payout, and he builds it from today\'s strongest screened legs — prices shown as prices, the record at every strike in plain sight.</p>';
+
+        if (!builderPool.everLoaded && builderPool.loading) {
+          h += '<p class="empty-note">SCREENING THE POOL<span class="term-cursor">_</span></p>';
+        } else if (!builderPool.everLoaded && builderPool.error) {
+          h += '<p class="empty-note">THE POOL IS EMPTY RIGHT NOW — THE HOGFATHER IS STILL SCREENING TODAY\'S PROPS.</p>';
+        } else if (legs.length < 2) {
+          h += '<p class="empty-note">The pool is thin right now — the Hogfather is still screening today\'s props.</p>';
+          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, builderPool.risk, false);
+        } else {
+          var target = effectiveTarget();
+          var customActive = state.builderCustom !== "" && parseFloat(state.builderCustom) === target && target !== state.builderPreset;
+          h += '<div class="builder-controls" role="group" aria-label="Target payout">';
+          h += '<span class="lbl">TARGET</span>';
+          [2, 3, 4, 5].forEach(function (t) {
+            var active = !customActive && (state.builderPreset || 2) === t;
+            h += '<button type="button" class="tgt-btn' + (active ? " active" : "") + '" data-target="' + t +
+              '" aria-pressed="' + active + '">' + t + "x</button>";
+          });
+          h += '<input id="builder-custom" class="builder-custom" type="number" min="1.5" max="50" step="0.5" ' +
+            'inputmode="decimal" placeholder="ANY X" aria-label="Custom target payout, 1.5 to 20" value="' + esc(state.builderCustom) + '" />';
+          h += '<button type="button" class="build-btn" data-action="build">🎩 BUILD IT, HOGFATHER</button>';
+          h += "</div>";
+          if (state.builderResult) h += builderResultHtml(state.builderResult);
+          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, builderPool.risk, true);
+        }
+        h += '<p class="money-foot">*Powered by Kalshi Research*</p>';
+        h += "</div>";
+        return h;
+      }
+
+      function tabsHtml() {
+        // Dynamic league tabs (2026-12-16): a league earns a button only
+        // when it has games today; before any league load completes, all
+        // league tabs show (they prune once the data lands).
+        var anyLoaded = LEAGUES.some(function (l) { return state.boards[l.key] && state.boards[l.key].loaded; });
+        var leagueKeys = LEAGUES.filter(function (l) {
+          if (!anyLoaded) return true;
+          var b = state.boards[l.key];
+          return b && Array.isArray(b.games) && b.games.length > 0;
+        }).map(function (l) { return l.key; });
+        var keys = ["TODAY", "ALL"].concat(leagueKeys).concat(["SLIP", "BUILDER", "MONEY", "WEATHER"]);
+        var h = '<nav class="tabs" aria-label="Scoreboards">';
+        keys.forEach(function (k) {
+          var active = state.board === k;
+          h += '<button type="button" class="tab' + (active ? " active" : "") + '" data-board="' + k +
+            '" aria-label="Show ' + k + ' scores" aria-pressed="' + active + '">[' + k + "]</button>";
+        });
+        h += "</nav>";
+        return h;
+      }
+
+      function render() {
+        if (!state.booted) { renderBoot(); return; }
+        var now = new Date();
+        var main = "";
+        if (state.board === "TODAY") main = todayBoardHtml();
+        else if (state.board === "ALL") main = allBoardsHtml();
+        else if (state.board === "BUILDER") main = builderBoardHtml();
+        else if (state.board === "SLIP") main = slipBoardHtml();
+        else if (state.board === "MONEY") main = moneyBoardHtml();
+        else if (state.board === "WEATHER") main = weatherBoardHtml();
+        else if (state.board === "RECORDS") main = recordsBoardHtml();
+        else main = singleBoardHtml(state.board);
+
+        var h = '<div class="wrap">';
+        h += "<header>";
+        h += '<div class="statusbar"><span class="brand phosphor">&gt;_ LST-3000</span>';
+        h += '<span aria-label="Current time">' + fmtTime(now) + " LOCAL</span>";
+        h += '<span class="' + (state.auto ? "auto-on" : "") + '">AUTO ' + (state.auto ? "ON" : "OFF") + "</span></div>";
+        h += tabsHtml();
+        h += "</header>";
+        h += "<main>" + main + "</main>";
+        h += "<footer>";
+        if (state.log.length > 0) {
+          h += '<section class="console-box" aria-label="Console log"><div class="console-head">' +
+            '<span class="lbl">CONSOLE</span>' +
+            '<button type="button" data-action="clear-log" aria-label="Clear console log">CLEAR</button></div>';
+          h += '<div class="console-log term-scroll" id="console-log">';
+          state.log.forEach(function (line) { h += "<p>" + esc(line) + "</p>"; });
+          h += "</div></section>";
+        }
+        h += '<p class="src-line">SRC: ESPN · KALSHI · AUTO-REFRESH 30S</p>';
+        h += "</footer></div>";
+        appEl.innerHTML = h;
+        wireUp();
+        var logEl = document.getElementById("console-log");
+        if (logEl) logEl.scrollTop = logEl.scrollHeight;
+      }
+
+      function renderBoot() {
+        var h = '<div class="boot" id="boot-screen" role="button" aria-label="Skip boot sequence" tabindex="0">';
+        h += '<div class="boot-lines phosphor">';
+        BOOT_LINES.slice(0, state.bootCount).forEach(function (line) { h += "<p>" + esc(line) + "</p>"; });
+        h += '<p><span class="term-cursor cursor-block"></span></p></div>';
+        h += '<p class="skip">TAP TO SKIP</p></div>';
+        appEl.innerHTML = h;
+        var boot = document.getElementById("boot-screen");
+        boot.addEventListener("click", finishBoot);
+        boot.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") finishBoot(); });
+      }
+
+      function finishBoot() {
+        if (state.booted) return;
+        state.booted = true;
+        render();
+        refreshVisible(true);
+      }
+
+      /* ---------------- wiring ---------------- */
+      function wireUp() {
+        appEl.querySelectorAll("[data-board]").forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            var b = btn.getAttribute("data-board");
+            setBoard(b);
+            pushLog(["> " + b, "BOARD SET: " + b]);
+            render();
+          });
+        });
+        appEl.querySelectorAll('[data-action="refresh"]').forEach(function (btn) {
+          btn.addEventListener("click", function (e) { e.stopPropagation(); forceRefresh(); });
+        });
+        appEl.querySelectorAll('[data-action="clear-log"]').forEach(function (btn) {
+          btn.addEventListener("click", function (e) { e.stopPropagation(); state.log = []; render(); });
+        });
+        appEl.querySelectorAll("[data-target]").forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            state.builderPreset = parseFloat(btn.getAttribute("data-target")) || 2;
+            state.builderCustom = "";
+            render();
+          });
+        });
+        var builderCustom = document.getElementById("builder-custom");
+        if (builderCustom) {
+          builderCustom.addEventListener("input", function () {
+            state.builderCustom = builderCustom.value;
+            var c = parseFloat(state.builderCustom);
+            var customActive = isFinite(c) && c >= 1.5 && c <= 50;
+            appEl.querySelectorAll("[data-target]").forEach(function (b) {
+              var on = !customActive && (parseFloat(b.getAttribute("data-target")) || 0) === (state.builderPreset || 2);
+              b.classList.toggle("active", on);
+              b.setAttribute("aria-pressed", on ? "true" : "false");
+            });
+          });
+        }
+        appEl.querySelectorAll('[data-action="build"]').forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            state.builderResult = assembleParlay(effectiveTarget());
+            render();
+          });
+        });
+      }
+
+      function setBoard(b) {
+        state.board = b;
+        if (b === "TODAY") { refreshSlip(false); refreshMoney(); refreshRecords(false); refreshHogfather(false); }
+        else if (b === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, false); });
+        else if (b === "BUILDER") refreshBuilderPool(false);
+        else if (b === "SLIP") refreshSlip(false);
+        else if (b === "MONEY") { refreshMoney(); }
+        else if (b === "WEATHER") refreshRain(false);
+        else if (b === "RECORDS") refreshRecords(false);
+        else refreshLeague(b, false);
+      }
+
+      function forceRefresh() {
+        if (state.board === "TODAY") { refreshSlip(true); refreshMoney(); refreshRecords(true); refreshHogfather(true); }
+        else if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, true); });
+        else if (state.board === "BUILDER") refreshBuilderPool(true);
+        else if (state.board === "SLIP") refreshSlip(true);
+        else if (state.board === "MONEY") refreshMoney();
+        else if (state.board === "WEATHER") refreshRain(true);
+        else if (state.board === "RECORDS") refreshRecords(true);
+        else refreshLeague(state.board, true);
+        render();
+      }
+
+      function refreshVisible(force) {
+        if (state.board === "TODAY") { refreshSlip(force); refreshMoney(); refreshRecords(force); refreshHogfather(force); }
+        else if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, force); });
+        else if (state.board === "BUILDER") refreshBuilderPool(force);
+        else if (state.board === "SLIP") refreshSlip(force);
+        else if (state.board === "MONEY") refreshMoney();
+        else if (state.board === "WEATHER") refreshRain(force);
+        else if (state.board === "RECORDS") refreshRecords(force);
+        else refreshLeague(state.board, force);
+      }
+
+      /* ---------------- boot + loops ---------------- */
+      renderBoot();
+      var bootTimer = setInterval(function () {
+        if (state.booted) { clearInterval(bootTimer); return; }
+        if (state.bootCount >= BOOT_LINES.length) {
+          clearInterval(bootTimer);
+          setTimeout(finishBoot, 350);
+          return;
+        }
+        state.bootCount++;
+        renderBoot();
+      }, 170);
+
+      // Status-bar clock ticks every second (chrome only — the board
+      // content re-renders on data changes, not on the clock).
+      setInterval(function () {
+        if (!state.booted) return;
+        var bar = appEl.querySelector(".statusbar span:nth-child(2)");
+        if (bar) bar.textContent = fmtTime(new Date()) + " LOCAL";
+      }, 1000);
+
+      // 30s auto-refresh of the visible board; paused while hidden.
+      // On the MONEY board this is what refetches money.json.
+      setInterval(function () {
+        if (!state.booted || !state.auto || document.hidden) return;
+        refreshVisible(false);
+      }, 30000);
+
+      // Warm the MONEY feed at load so the board is ready on first open.
+      refreshMoney();
+
+      // Warm the builder pool at load.
+      refreshBuilderPool(false);
+
+      // Warm the Hogfather feed at load — TODAY is the default board,
+      // so the Pick & Lean should already be in hand at boot.
+      refreshHogfather(false);
+    </script>
+  </body>
+</html>
