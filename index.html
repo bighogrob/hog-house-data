@@ -107,6 +107,8 @@
         display: inline-flex; align-items: center;
       }
       .tab.active { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+      .tab .live-badge { color: var(--red); font-weight: 700; }
+      .tabs-leagues { padding-top: 0; margin-top: -0.25rem; }
 
       main { flex: 1; padding-bottom: 1rem; }
 
@@ -415,6 +417,7 @@
         booted: false,
         bootCount: 0,
         board: "TODAY",
+        sportsOpen: false,
         auto: true,
         liveOnly: false,
         log: [],
@@ -576,6 +579,7 @@
 
       function isLeagueVisible(league) {
         if (state.board === league) return true;
+        if (state.board === "LIVE") return true;
         if (state.board === "ALL" && ALL_SUB.indexOf(league) >= 0) return true;
         return false;
       }
@@ -1447,6 +1451,48 @@
         return h;
       }
 
+      function liveCountFor(league) {
+        return boardSlot(league).games.filter(function (g) { return g.state === "in"; }).length;
+      }
+
+      function totalLiveCount() {
+        var t = 0;
+        LEAGUES.forEach(function (l) { t += liveCountFor(l.key); });
+        return t;
+      }
+
+      // LIVE board (ported from the in-app terminal, 2026-12-18): only
+      // in-progress games, from every league, grouped by league in
+      // LEAGUES order. A league section shows only when it has a live
+      // game; a league whose feed is down is named, never silently cut.
+      function liveBoardHtml() {
+        var totalLive = totalLiveCount();
+        var anyLoading = LEAGUES.some(function (l) { return boardSlot(l.key).loading; });
+        var down = [];
+        var h = '<div class="flicker-in">';
+        h += '<div class="board-head"><h1 class="board-title phosphor">LIVE — ALL LEAGUES · ' + totalLive + ' IN PROGRESS</h1>';
+        h += '<button type="button" class="refresh-btn" data-action="refresh" aria-label="Refresh live board">' + (anyLoading ? "SYNCING…" : "[REFRESH]") + "</button></div>";
+        LEAGUES.forEach(function (l) {
+          var slot = boardSlot(l.key);
+          if (slot.error && slot.games.length === 0) down.push(l.key);
+          var live = slot.games.filter(function (g) { return g.state === "in"; });
+          if (live.length === 0) return;
+          h += '<section aria-label="' + l.key + ' live scores">';
+          h += '<h2 class="section-head phosphor">══ ' + l.key + " — " + esc((slot.leagueName || l.hint).toUpperCase());
+          h += '<span class="live-word">● ' + live.length + " LIVE</span></h2>";
+          h += gameListHtml({ leagueName: slot.leagueName, games: live, fetchedAt: slot.fetchedAt, error: false, loading: false, everLoaded: true }, false, l.key === "SOCCER", true);
+          h += "</section>";
+        });
+        if (totalLive === 0 && down.length === 0) {
+          h += '<p class="empty-note">NO LIVE MATCHES RIGHT NOW — NOTHING IS IN PROGRESS IN ANY LEAGUE.</p>';
+        }
+        down.forEach(function (k) {
+          h += '<p class="board-meta"><span class="warn">[!] ' + k + " FEED DOWN — MATCHES LIVE THERE ARE NOT SHOWN ABOVE.</span></p>";
+        });
+        h += "</div>";
+        return h;
+      }
+
       function slipStatusHtml(status) {
         if (status === "LIVE") return '<span class="ls-live"><span class="live-dot dot" aria-hidden="true"></span>LIVE</span>';
         if (status === "HIT") return '<span class="ls-hit">✓ HIT</span>';
@@ -1713,24 +1759,52 @@
         return h;
       }
 
+      function isLeagueBoard(b) {
+        return LEAGUES.some(function (l) { return l.key === b; });
+      }
+
+      function tabBtnHtml(k, labelHtml) {
+        var active = state.board === k;
+        return '<button type="button" class="tab' + (active ? " active" : "") + '" data-board="' + k +
+          '" aria-label="Show ' + k + ' board" aria-pressed="' + active + '">' + labelHtml + "</button>";
+      }
+
       function tabsHtml() {
-        // Dynamic league tabs (2026-12-16): a league earns a button only
-        // when it has games today; before any league load completes, all
-        // league tabs show (they prune once the data lands).
-        var anyLoaded = LEAGUES.some(function (l) { return state.boards[l.key] && state.boards[l.key].loaded; });
+        // Tab layout ported from the in-app terminal (Robert approved
+        // 2026-12-18): top row [TODAY] [LIVE · N] [ALL] [SPORTS ▸]
+        // [SLIP] [BUILDER] [MONEY] [WEATHER]; the leagues live behind
+        // the SPORTS toggle in a second row. A league button shows
+        // when the league has games today or its board has not answered
+        // yet; SOCCER always keeps its button (same rule as the app).
         var leagueKeys = LEAGUES.filter(function (l) {
-          if (!anyLoaded) return true;
+          if (l.key === "SOCCER") return true;
           var b = state.boards[l.key];
-          return b && Array.isArray(b.games) && b.games.length > 0;
+          if (!b || !b.everLoaded) return true;
+          return Array.isArray(b.games) && b.games.length > 0;
         }).map(function (l) { return l.key; });
-        var keys = ["TODAY", "ALL"].concat(leagueKeys).concat(["SLIP", "BUILDER", "MONEY", "WEATHER"]);
+        var onLeague = isLeagueBoard(state.board);
+        var sportsOpen = state.sportsOpen || onLeague;
+        var totalLive = totalLiveCount();
         var h = '<nav class="tabs" aria-label="Scoreboards">';
-        keys.forEach(function (k) {
-          var active = state.board === k;
-          h += '<button type="button" class="tab' + (active ? " active" : "") + '" data-board="' + k +
-            '" aria-label="Show ' + k + ' scores" aria-pressed="' + active + '">[' + k + "]</button>";
-        });
+        h += tabBtnHtml("TODAY", "[TODAY]");
+        h += tabBtnHtml("LIVE", "[LIVE" + (totalLive > 0 ? ' <span class="live-badge">· ' + totalLive + "</span>" : "") + "]");
+        h += tabBtnHtml("ALL", "[ALL]");
+        var sportsLabel = onLeague ? "[SPORTS: " + state.board + " ▾]" : (sportsOpen ? "[SPORTS ▾]" : "[SPORTS ▸]");
+        h += '<button type="button" class="tab' + (onLeague ? " active" : "") + '" data-action="sports" aria-expanded="' + sportsOpen +
+          '" aria-label="Toggle league scoreboards">' + sportsLabel + "</button>";
+        h += tabBtnHtml("SLIP", "[SLIP]");
+        h += tabBtnHtml("BUILDER", "[BUILDER]");
+        h += tabBtnHtml("MONEY", "[MONEY]");
+        h += tabBtnHtml("WEATHER", "[WEATHER]");
         h += "</nav>";
+        if (sportsOpen) {
+          h += '<nav class="tabs tabs-leagues" aria-label="League scoreboards">';
+          leagueKeys.forEach(function (k) {
+            var n = liveCountFor(k);
+            h += tabBtnHtml(k, "[" + k + "]" + (n > 0 ? ' <span class="live-badge">· ' + n + "</span>" : ""));
+          });
+          h += "</nav>";
+        }
         return h;
       }
 
@@ -1739,6 +1813,7 @@
         var now = new Date();
         var main = "";
         if (state.board === "TODAY") main = todayBoardHtml();
+        else if (state.board === "LIVE") main = liveBoardHtml();
         else if (state.board === "ALL") main = allBoardsHtml();
         else if (state.board === "BUILDER") main = builderBoardHtml();
         else if (state.board === "SLIP") main = slipBoardHtml();
@@ -1802,6 +1877,13 @@
             render();
           });
         });
+        appEl.querySelectorAll('[data-action="sports"]').forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            state.sportsOpen = !state.sportsOpen;
+            render();
+          });
+        });
         appEl.querySelectorAll('[data-action="refresh"]').forEach(function (btn) {
           btn.addEventListener("click", function (e) { e.stopPropagation(); forceRefresh(); });
         });
@@ -1841,6 +1923,7 @@
       function setBoard(b) {
         state.board = b;
         if (b === "TODAY") { refreshSlip(false); refreshMoney(); refreshRecords(false); refreshHogfather(false); }
+        else if (b === "LIVE") LEAGUES.forEach(function (l) { refreshLeague(l.key, false); });
         else if (b === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, false); });
         else if (b === "BUILDER") refreshBuilderPool(false);
         else if (b === "SLIP") refreshSlip(false);
@@ -1852,6 +1935,7 @@
 
       function forceRefresh() {
         if (state.board === "TODAY") { refreshSlip(true); refreshMoney(); refreshRecords(true); refreshHogfather(true); }
+        else if (state.board === "LIVE") LEAGUES.forEach(function (l) { refreshLeague(l.key, true); });
         else if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, true); });
         else if (state.board === "BUILDER") refreshBuilderPool(true);
         else if (state.board === "SLIP") refreshSlip(true);
@@ -1864,6 +1948,7 @@
 
       function refreshVisible(force) {
         if (state.board === "TODAY") { refreshSlip(force); refreshMoney(); refreshRecords(force); refreshHogfather(force); }
+        else if (state.board === "LIVE") LEAGUES.forEach(function (l) { refreshLeague(l.key, force); });
         else if (state.board === "ALL") ALL_SUB.forEach(function (l) { refreshLeague(l, force); });
         else if (state.board === "BUILDER") refreshBuilderPool(force);
         else if (state.board === "SLIP") refreshSlip(force);
