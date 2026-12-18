@@ -1,65 +1,65 @@
 {
- "generated_at": 1797556653,
+ "generated_at": 1797557680,
  "entries": [
   {
    "rank": 1,
-   "title": "Lu vs Yang",
-   "money": 1802639.0874,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17luxyan"
+   "title": "San Francisco vs Los Angeles C",
+   "money": 7529490.3737,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec17sflac"
   },
   {
    "rank": 2,
    "title": "Dallas vs Philadelphia",
-   "money": 1693888.2312,
+   "money": 2324423.3942,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17dalphi"
   },
   {
    "rank": 3,
    "title": "Portland vs Indiana",
-   "money": 1669570.0413000002,
+   "money": 1723148.5662999998,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17porind"
   },
   {
    "rank": 4,
-   "title": "North Carolina St. vs Florida St.",
-   "money": 646174.5374,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec17ncstfsu"
-  },
-  {
-   "rank": 5,
    "title": "West Indies vs Pakistan",
-   "money": 535081.0599,
+   "money": 552222.0314000001,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
-   "rank": 6,
-   "title": "St. Louis vs Boston",
-   "money": 246406.6604,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17stlbos"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Manhattan vs Wagner",
-   "money": 243574.97440000004,
+   "money": 353167.705,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17manwag"
   },
   {
-   "rank": 8,
+   "rank": 6,
+   "title": "Holy Cross vs Texas A&M",
+   "money": 300404.96699999995,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17hctxam"
+  },
+  {
+   "rank": 7,
    "title": "Dallas vs Edmonton",
-   "money": 237601.14150000003,
+   "money": 290534.7871,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
   },
   {
+   "rank": 8,
+   "title": "St. Louis vs Boston",
+   "money": 276278.52999999997,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17stlbos"
+  },
+  {
    "rank": 9,
-   "title": "Calgary vs Tampa Bay",
-   "money": 216318.6028,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17cgytb"
+   "title": "Dong vs Bradshaw",
+   "money": 224254.9445,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17donbra"
   },
   {
    "rank": 10,
-   "title": "Holy Cross vs Texas A&M",
-   "money": 179485.799,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17hctxam"
+   "title": "Calgary vs Tampa Bay",
+   "money": 188353.94040000002,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17cgytb"
   }
  ]
 }
