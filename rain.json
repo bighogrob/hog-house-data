@@ -1,5 +1,5 @@
 {
- "generated_at": 1797559463,
+ "generated_at": 1797560350,
  "et_date": "2026-12-17",
  "tally_line": "Rain Gauge all-time 34\u201371",
  "cities": [
@@ -74,10 +74,10 @@
    "side": "NO",
    "fair_pct": 1,
    "price_cents": 88,
-   "live_fair_pct": 1,
+   "live_fair_pct": 0,
    "live_price_cents": 100,
    "edge_cents": 11,
-   "live_edge_cents": -1,
+   "live_edge_cents": 0,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-min"
   },
@@ -87,10 +87,10 @@
    "side": "NO",
    "fair_pct": 17,
    "price_cents": 56,
-   "live_fair_pct": 1,
+   "live_fair_pct": 0,
    "live_price_cents": 100,
    "edge_cents": 27,
-   "live_edge_cents": -1,
+   "live_edge_cents": 0,
    "peak": "1 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec17-orl"
   },
