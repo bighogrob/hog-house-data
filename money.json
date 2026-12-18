@@ -1,65 +1,65 @@
 {
- "generated_at": 1797580398,
+ "generated_at": 1797582302,
  "entries": [
   {
    "rank": 1,
    "title": "Nepal vs Namibia",
-   "money": 311753.87279999995,
+   "money": 358198.13749999995,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215namnep"
   },
   {
    "rank": 2,
-   "title": "eBasketball: Dallas Mavericks (Ray) vs Denver Nuggets (Miles)",
-   "money": 80597.826,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180228raymile"
+   "title": "Sri Lanka vs Australia",
+   "money": 123347.3613,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
   },
   {
    "rank": 3,
-   "title": "Tasmania JackJumpers vs New Zealand Breakers",
-   "money": 49906.7092,
-   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
+   "title": "Melbourne Stars vs Adelaide Strikers",
+   "money": 80508.41260000001,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180315adsms"
   },
   {
    "rank": 4,
+   "title": "Tasmania JackJumpers vs New Zealand Breakers",
+   "money": 50786.744099999996,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
+  },
+  {
+   "rank": 5,
    "title": "Thailand vs Uzbekistan",
    "money": 35533.4525,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
   },
   {
-   "rank": 5,
-   "title": "eBasketball: Indiana Pacers (IceKimi) vs New Orleans Pelicans (Jason)",
-   "money": 16174.1242,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180228icekjaso"
-  },
-  {
    "rank": 6,
-   "title": "eFootball: Detroit (Shade) vs Seattle (Dexy)",
-   "money": 14082.7099,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec180222shaddexy"
-  },
-  {
-   "rank": 7,
    "title": "Philippines vs Thailand",
-   "money": 11677.4935,
+   "money": 16268.184599999999,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180130thaphi"
   },
   {
+   "rank": 7,
+   "title": "eFootball: Detroit (Shade) vs Denver (Ghost)",
+   "money": 13474.7016,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec180246shadghos"
+  },
+  {
    "rank": 8,
-   "title": "eSoccer: Spurs (Kitana) vs Manchester City (Maddy)",
-   "money": 6616.3285000000005,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec180236kitamadd"
+   "title": "Victorian Royals vs Kerala Tigers",
+   "money": 8127.4293,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180000kertgrvicryl"
   },
   {
    "rank": 9,
-   "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
-   "money": 6565.7309000000005,
-   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
+   "title": "MeatZn vs. Sharper Esport",
+   "money": 6635.947999999999,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec180300measpe"
   },
   {
    "rank": 10,
-   "title": "Tasmania JackJumpers vs New Zealand Breakers: Spread",
-   "money": 4711.8715,
-   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec180130tasnzb"
+   "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
+   "money": 5993.0794000000005,
+   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
   }
  ]
 }
