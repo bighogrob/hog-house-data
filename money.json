@@ -1,65 +1,65 @@
 {
- "generated_at": 1797562048,
+ "generated_at": 1797562913,
  "entries": [
   {
    "rank": 1,
    "title": "San Francisco vs Los Angeles C",
-   "money": 10932868.2297,
+   "money": 11045084.365,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec17sflac"
   },
   {
    "rank": 2,
    "title": "Atlanta vs Denver",
-   "money": 1396094.3196,
+   "money": 1822799.0233,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17atlden"
   },
   {
    "rank": 3,
    "title": "West Indies vs Pakistan",
-   "money": 567546.7048,
+   "money": 569270.5745,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 4,
-   "title": "Dallas vs Edmonton",
-   "money": 448785.03,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
-  },
-  {
-   "rank": 5,
-   "title": "Los Angeles vs Pittsburgh",
-   "money": 354527.0658,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17lapit"
-  },
-  {
-   "rank": 6,
-   "title": "Calgary vs Tampa Bay",
-   "money": 352359.4025,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17cgytb"
-  },
-  {
-   "rank": 7,
    "title": "Green Bay vs North Dakota",
-   "money": 328088.9679,
+   "money": 513909.5334,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17gbund"
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "title": "Dallas vs Edmonton",
+   "money": 468201.4924,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
+  },
+  {
+   "rank": 6,
    "title": "Shek vs Yang",
-   "money": 254898.93099999998,
+   "money": 361314.4638,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17sheyan"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "title": "Kokkinis vs Ivanov",
+   "money": 242080.9253,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17kokiva"
+  },
+  {
+   "rank": 8,
    "title": "Toronto vs New Jersey",
-   "money": 214351.6214,
+   "money": 234715.3836,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17tornj"
   },
   {
+   "rank": 9,
+   "title": "Carolina vs Utah",
+   "money": 203278.6358,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17caruta"
+  },
+  {
    "rank": 10,
-   "title": "Kokkinis vs Ivanov",
-   "money": 161498.842,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17kokiva"
+   "title": "San Francisco vs Los Angeles C: 1st Half Winner",
+   "money": 142699.62089999998,
+   "link": "https://kalshi.com/markets/kxnfl1h/kxnfl1h-26dec17sflac"
   }
  ]
 }
