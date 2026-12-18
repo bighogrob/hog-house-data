@@ -1,65 +1,65 @@
 {
- "generated_at": 1797634647,
+ "generated_at": 1797636306,
  "entries": [
   {
    "rank": 1,
-   "title": "Cincinnati vs Alabama",
-   "money": 6860638.989800001,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18cinala"
-  },
-  {
-   "rank": 2,
    "title": "Colorado St. vs Nevada",
-   "money": 594593.5527,
+   "money": 618710.8619,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18csunev"
   },
   {
-   "rank": 3,
-   "title": "Garcia Vidal vs Candiotto",
-   "money": 377184.4682,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18garcan"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "title": "Missouri vs Indiana",
-   "money": 351636.9238,
+   "money": 532511.1376,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18mizzind"
   },
   {
+   "rank": 3,
+   "title": "Grand Canyon vs Florida",
+   "money": 400609.87000000005,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18gcfla"
+  },
+  {
+   "rank": 4,
+   "title": "Baylor vs Tennessee",
+   "money": 198201.4412,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec18baytenn"
+  },
+  {
    "rank": 5,
-   "title": "Leones vs. YFP Gaming",
-   "money": 38260.580799999996,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec181300leoyfp"
+   "title": "Naito vs Lu",
+   "money": 138045.9814,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18nailux"
   },
   {
    "rank": 6,
-   "title": "Missouri vs Indiana: 1st Half Winner",
-   "money": 20587.191300000002,
-   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec18mizzind"
+   "title": "Grand Canyon vs Florida: 1st Half Winner",
+   "money": 74650.01640000001,
+   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec18gcfla"
   },
   {
    "rank": 7,
-   "title": "Mogi das Cruzes vs Minas Tenis Clube MG",
-   "money": 17912.117,
-   "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec181700mogmit"
+   "title": "Leones vs. YFP Gaming",
+   "money": 51503.0748,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec181300leoyfp"
   },
   {
    "rank": 8,
-   "title": "DNK vs. Fortress",
-   "money": 16804.7647,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181645dnkfor"
+   "title": "Mogi das Cruzes vs Minas Tenis Clube MG",
+   "money": 36225.060300000005,
+   "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec181700mogmit"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Indiana Pacers (Josh) vs New Orleans Pelicans (Devin)",
-   "money": 16590.2077,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec181744joshdevi"
+   "title": "Murray St. vs Indiana St.",
+   "money": 28524.9861,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec18murrinst"
   },
   {
    "rank": 10,
-   "title": "Zero Tenacity vs. Team Lynx",
-   "money": 15083.099699999999,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec181400z10lynx"
+   "title": "Missouri vs Indiana: 1st Half Winner",
+   "money": 24194.4391,
+   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec18mizzind"
   }
  ]
 }
