@@ -1,5 +1,5 @@
 {
- "generated_at": 1797618380,
+ "generated_at": 1797620179,
  "et_date": "2026-12-18",
  "tally_line": "Rain Gauge all-time 38\u201375",
  "cities": [
@@ -43,17 +43,17 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-orl"
   },
   {
-   "code": "DTW",
-   "city": "Detroit",
+   "code": "TPA",
+   "city": "Tampa",
    "side": "NO",
-   "fair_pct": 4,
-   "price_cents": 79,
-   "live_fair_pct": 12,
-   "live_price_cents": 94,
-   "edge_cents": 18,
-   "live_edge_cents": -6,
-   "peak": "12 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-dtw"
+   "fair_pct": 3,
+   "price_cents": 85,
+   "live_fair_pct": 3,
+   "live_price_cents": 86,
+   "edge_cents": 12,
+   "live_edge_cents": 11,
+   "peak": "7 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-tpa"
   },
   {
    "code": "MIA",
@@ -69,30 +69,30 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-mia"
   },
   {
-   "code": "TPA",
-   "city": "Tampa",
-   "side": "NO",
-   "fair_pct": 3,
-   "price_cents": 85,
-   "live_fair_pct": 3,
-   "live_price_cents": 92,
-   "edge_cents": 12,
-   "live_edge_cents": 5,
-   "peak": "7 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-tpa"
-  },
-  {
    "code": "CMH",
    "city": "Columbus",
    "side": "NO",
    "fair_pct": 14,
    "price_cents": 74,
-   "live_fair_pct": 2,
+   "live_fair_pct": 1,
    "live_price_cents": 97,
    "edge_cents": 12,
-   "live_edge_cents": 1,
+   "live_edge_cents": 2,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-cmh"
+  },
+  {
+   "code": "DTW",
+   "city": "Detroit",
+   "side": "NO",
+   "fair_pct": 4,
+   "price_cents": 79,
+   "live_fair_pct": 8,
+   "live_price_cents": 93,
+   "edge_cents": 18,
+   "live_edge_cents": -1,
+   "peak": "12 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-dtw"
   }
  ]
 }
