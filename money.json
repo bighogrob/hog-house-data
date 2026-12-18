@@ -1,65 +1,65 @@
 {
- "generated_at": 1797584083,
+ "generated_at": 1797585846,
  "entries": [
   {
    "rank": 1,
    "title": "Nepal vs Namibia",
-   "money": 397229.1069,
+   "money": 414522.49600000004,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215namnep"
   },
   {
    "rank": 2,
-   "title": "Sri Lanka vs Australia",
-   "money": 149475.88520000002,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
+   "title": "Melbourne Stars vs Adelaide Strikers",
+   "money": 156057.1398,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180315adsms"
   },
   {
    "rank": 3,
-   "title": "Melbourne Stars vs Adelaide Strikers",
-   "money": 121152.6636,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180315adsms"
+   "title": "Sri Lanka vs Australia",
+   "money": 146547.7945,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
   },
   {
    "rank": 4,
    "title": "Tasmania JackJumpers vs New Zealand Breakers",
-   "money": 50042.83,
+   "money": 46493.1891,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
   },
   {
    "rank": 5,
+   "title": "Philippines vs Thailand",
+   "money": 41254.4554,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180130thaphi"
+  },
+  {
+   "rank": 6,
    "title": "Thailand vs Uzbekistan",
    "money": 36382.544799999996,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
   },
   {
-   "rank": 6,
-   "title": "Philippines vs Thailand",
-   "money": 27079.551,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180130thaphi"
-  },
-  {
    "rank": 7,
-   "title": "eSoccer: RC Lens (Florie) vs OL Lyonnes (Mia)",
-   "money": 19574.0152,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec180342flormia"
-  },
-  {
-   "rank": 8,
    "title": "MeatZn vs. Sharper Esport",
-   "money": 13813.969000000001,
+   "money": 22923.2768,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec180300measpe"
   },
   {
+   "rank": 8,
+   "title": "NAVI Junior vs. Acend",
+   "money": 21141.450600000004,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180400navijace"
+  },
+  {
    "rank": 9,
-   "title": "Sydney Flames vs Bendigo Spirit",
-   "money": 12036.3805,
-   "link": "https://kalshi.com/markets/kxwnblgame/kxwnblgame-26dec180300sydben"
+   "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
+   "money": 16287.3557,
+   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Nantes (Moana) vs Olympique de Marseille (Maddy)",
-   "money": 9271.958499999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec180344moanmadd"
+   "title": "Sydney Flames vs Bendigo Spirit",
+   "money": 12484.8138,
+   "link": "https://kalshi.com/markets/kxwnblgame/kxwnblgame-26dec180300sydben"
   }
  ]
 }
