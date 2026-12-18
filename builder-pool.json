@@ -1,6 +1,6 @@
 {
- "generated_at": 1797558296,
- "generated_label": "Thursday Dec 17 \u00b7 8:44 PM ET",
+ "generated_at": 1797558992,
+ "generated_label": "Thursday Dec 17 \u00b7 8:56 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
@@ -111,6 +111,42 @@
    "context": "clear",
    "bench": true,
    "note": "20-for-21 hittin' a three \u2014 95.2% raw, 5-for-5 lately, +4.3 edge at 87 cents \u2014 just under the +5 gate."
+  },
+  {
+   "id": "KXNBA3PT-26DEC18ORLBKN-ORLTDASILVA23-1",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 94,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 2.0,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "clear",
+   "note": "23-for-23 hittin' a three \u2014 100.0% raw, 5-for-5 lately, +2.0 edge at 94 cents.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC18ORLBKN-ORLDBANE3-2",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "3PM 2+",
+   "ask_cents": 87,
+   "hits": 22,
+   "sample": 24,
+   "hit_pct": 91.7,
+   "last5": "5/5",
+   "edge_points": 1.5,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "clear",
+   "note": "22-for-24 with 2+ threes \u2014 91.7% raw, 5-for-5 lately, +1.5 edge at 87 cents.",
+   "bench": true
   }
  ],
  "risk": [
