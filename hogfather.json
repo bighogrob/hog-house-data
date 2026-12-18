@@ -1,24 +1,10 @@
 {
- "generated_at": 1797568619,
- "et_date": "2026-12-17",
+ "generated_at": 1797570624,
+ "et_date": "2026-12-18",
  "pick_record": "16\u20132",
  "lean_record": "10\u20131",
  "pick_pnl_flat1u": "+3.72u",
  "lean_pnl_flat1u": "+3.46u",
- "pick": {
-  "headline": "New Jersey Devils moneyline vs Toronto Maple Leafs",
-  "price_text": "67\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "New Jersey is 25-9-0 \u2014 a wagon in its own building, and Toronto limps in 12-17-6.",
-  "et_date": "2026-12-17"
- },
- "lean": {
-  "headline": "San Francisco 49ers moneyline at Los Angeles Chargers",
-  "price_text": "85\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "San Francisco is 12-1 and the Chargers are 2-11 with Slater and Derwin James both on IR \u2014 a contender walking into a triage unit.",
-  "et_date": "2026-12-17"
- }
+ "pick": null,
+ "lean": null
 }
