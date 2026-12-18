@@ -845,6 +845,7 @@
            { "generated_at": <unix seconds>,
              "generated_label": "Mon Dec 14 · 10:45 AM ET",
              "record_line": "Era 5 legs 41–12",
+             "risk_record_line": "Risk tier · legs 0–0",
              "nhl_record_line": "NHL points shelf · legs 2–0" | null,
              "legs": [ { "id": "<ticker>", "player": "", "team": "",
                          "sport": "NFL", "market": "REC 10+",
@@ -866,10 +867,22 @@
          alone cannot reach the target does it fill from the bench,
          best edge first (never a negative-edge leg), up to 12 legs
          total — so any target populates when the data honestly can.
+         RISK TIER (added 2026-12-18 at Robert's direction): the feed
+         may also carry a "risk" array — cheaper player-prop legs
+         (55–79¢) that passed every quality gate except the 80¢ price
+         floor, with smoothed edge ≥ +3, each marked "risk": true.
+         They render under their own 🎲 RISK TIER — HIGHER PAYOUT
+         section, labeled RISK with their real edge and hit rate, and
+         the feed's "risk_record_line" (their own separately tracked
+         record) shows in that section's header. Assembly NEVER
+         touches the risk tier — no auto-fill from risk, ever; a risk
+         leg only rides when a member picks it by hand.
          ================================================================ */
       var builderPool = {
         legs: [],          // normalized pool legs from the feed
         bench: [],         // normalized bench legs (missed only the edge gate)
+        risk: [],          // normalized risk-tier legs (passed every gate but the price floor)
+        riskRecordLine: null, // feed's risk_record_line (string) or null
         generatedAt: null, // ms epoch from the feed's generated_at
         generatedLabel: "",
         recordLine: "",
@@ -900,6 +913,7 @@
           tip_label: String(e.tip_label || e.tip || ""),
           shelf: e.shelf === "nhl" ? "nhl" : "main",
           bench: e.bench === true,
+          risk: e.risk === true,
           context: String(e.context || ""),
           note: String(e.note || ""),
         };
@@ -924,15 +938,24 @@
               var leg = normalizePoolLeg(e);
               if (leg) { leg.bench = true; bench.push(leg); }
             });
+            var risk = [];
+            ((json && json.risk) || []).forEach(function (e) {
+              var leg = normalizePoolLeg(e);
+              if (leg) { leg.risk = true; risk.push(leg); }
+            });
             var gen = json && typeof json.generated_at === "number"
               ? json.generated_at * 1000
               : null;
             var changed = gen !== builderPool.generatedAt || !builderPool.everLoaded;
             builderPool.legs = legs;
             builderPool.bench = bench;
+            builderPool.risk = risk;
             builderPool.generatedAt = gen;
             builderPool.generatedLabel = (json && json.generated_label) || "";
             builderPool.recordLine = (json && json.record_line) || "";
+            builderPool.riskRecordLine = (json && typeof json.risk_record_line === "string" && json.risk_record_line)
+              ? json.risk_record_line
+              : null;
             builderPool.nhlRecordLine = (json && typeof json.nhl_record_line === "string" && json.nhl_record_line)
               ? json.nhl_record_line
               : null;
@@ -1540,6 +1563,7 @@
         h += '<p class="stat-label">' + esc(leg.market) + (leg.sport ? " · " + esc(leg.sport.toUpperCase()) : "") + "</p></div></div>";
         h += '<p class="builder-figs">';
         if (leg.bench) h += '<span class="edge">🪑 BENCH</span> · ';
+        if (leg.risk) h += '<span class="edge">🎲 RISK</span> · ';
         if (caution) h += "⚠️ ";
         h += esc(leg.hits + "/" + leg.sample + " (" + fmtPct(leg.hit_pct) + ")") + " AT THE NUMBER";
         if (leg.last5) h += " · LAST 5 " + esc(leg.last5);
@@ -1574,10 +1598,11 @@
       }
 
       // The pool sections: main legs under THE SCREENED POOL, the
-      // bench under 🪑 THE BENCH, and — when the feed carries an
+      // bench under 🪑 THE BENCH, the risk tier under 🎲 RISK TIER —
+      // HIGHER PAYOUT, and — when the feed carries an
       // nhl_record_line — the NHL points legs under their own
       // 🏒 NHL POINTS SHELF section.
-      function builderPoolSectionsHtml(mainLegs, nhlLegs, benchLegs, withMeta) {
+      function builderPoolSectionsHtml(mainLegs, nhlLegs, benchLegs, riskLegs, withMeta) {
         var h = "";
         if (mainLegs.length) {
           h += '<section class="slip-section" aria-label="Builder pool">';
@@ -1595,6 +1620,19 @@
           h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">🪑 THE BENCH</p></div>';
           h += '<p class="slip-section-meta">NEXT BEST — PASSED EVERY SCREEN EXCEPT THE EDGE GATE · USED ONLY TO FILL A TARGET</p></div>';
           benchLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          h += "</section>";
+        }
+        if ((riskLegs && riskLegs.length) || builderPool.riskRecordLine) {
+          h += '<section class="slip-section" aria-label="Builder risk tier">';
+          h += '<div class="slip-section-head"><div class="slip-section-top"><p class="slip-section-title">🎲 RISK TIER — HIGHER PAYOUT</p></div>';
+          h += '<p class="slip-section-meta">' +
+            (builderPool.riskRecordLine ? esc(builderPool.riskRecordLine.toUpperCase()) + " · " : "") +
+            "CHEAPER LEGS (55–79¢) THAT PASSED EVERY QUALITY GATE EXCEPT THE PRICE FLOOR — LOWER HIT RATES, BIGGER PAYOUTS · THE AUTO-BUILDER NEVER PICKS FROM HERE</p></div>";
+          if (riskLegs && riskLegs.length) {
+            riskLegs.forEach(function (leg) { h += builderLegHtml(leg); });
+          } else {
+            h += '<p class="empty-note">No risk legs on the board right now — the next screen runs every half hour.</p>';
+          }
           h += "</section>";
         }
         if (builderPool.nhlRecordLine) {
@@ -1630,7 +1668,7 @@
           h += '<p class="empty-note">THE POOL IS EMPTY RIGHT NOW — THE HOGFATHER IS STILL SCREENING TODAY\'S PROPS.</p>';
         } else if (legs.length < 2) {
           h += '<p class="empty-note">The pool is thin right now — the Hogfather is still screening today\'s props.</p>';
-          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, false);
+          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, builderPool.risk, false);
         } else {
           var target = effectiveTarget();
           var customActive = state.builderCustom !== "" && parseFloat(state.builderCustom) === target && target !== state.builderPreset;
@@ -1646,7 +1684,7 @@
           h += '<button type="button" class="build-btn" data-action="build">🎩 BUILD IT, HOGFATHER</button>';
           h += "</div>";
           if (state.builderResult) h += builderResultHtml(state.builderResult);
-          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, true);
+          h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, builderPool.risk, true);
         }
         h += '<p class="money-foot">*Powered by Kalshi Research*</p>';
         h += "</div>";
