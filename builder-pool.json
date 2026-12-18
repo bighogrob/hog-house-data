@@ -1,9 +1,43 @@
 {
- "generated_at": 1797554835,
- "generated_label": "Thursday Dec 17 \u00b7 7:47 PM ET",
+ "generated_at": 1797556754,
+ "generated_label": "Thursday Dec 17 \u00b7 8:19 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
+  {
+   "id": "KXNBA3PT-26DEC18SACNOP-NOPSBEY41-1",
+   "player": "Saddiq Bey",
+   "team": "NOP",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 79,
+   "hits": 25,
+   "sample": 28,
+   "hit_pct": 89.3,
+   "last5": "5/5",
+   "edge_points": 7.7,
+   "game": "SAC @ NOP",
+   "tip_label": "8:00 PM ET",
+   "context": "caution: minutes trending down \u2014 last-3 min avg 21.0 vs season 29.3 (ratio 0.72)",
+   "note": "25-for-28 hittin' a three \u2014 89.3% raw, 5-for-5 lately, +7.7 edge at 79 cents; minutes trendin' down lately, so mind the role. \u26a0\ufe0f context: minutes trending down"
+  },
+  {
+   "id": "KXNBA3PT-26DEC18SACNOP-NOPMPORTER17-2",
+   "player": "Michael Porter Jr.",
+   "team": "NOP",
+   "sport": "NBA",
+   "market": "3PM 2+",
+   "ask_cents": 80,
+   "hits": 22,
+   "sample": 25,
+   "hit_pct": 88.0,
+   "last5": "5/5",
+   "edge_points": 5.2,
+   "game": "SAC @ NOP",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "22-for-25 with 2+ threes \u2014 88.0% raw, perfect 5-for-5 lately, +5.2 edge at 80 cents."
+  },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
    "player": "Evan Bouchard",
@@ -20,7 +54,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Bouchard has cashed a point in 31 of 36 and 4 of his last 5, sitting 20.2 points clear of this 64-cent ask even with the goalie unconfirmed."
+   "note": "Evan Bouchard is hitting at 86.1% with a +20.2 edge and 4/5 form \u2014 goalie unconfirmed, so I want that net confirmed before I call it clean."
   },
   {
    "id": "KXNHLPTS-26DEC17CARUTA-CARJBLAKE53-1",
@@ -38,81 +72,8 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Blake is perfect in his last 5 with a point in 28 of 33, a 19.9-point edge over 63 cents and only the unconfirmed goalie to mind."
+   "note": "Jackson Blake is hitting at 84.8% with a +19.9 edge and 5/5 form \u2014 goalie unconfirmed, so I want that net confirmed before I call it clean."
   }
  ],
- "bench": [
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENNJOKIC15-1",
-   "player": "Nikola Joki\u0107",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 76,
-   "hits": 20,
-   "sample": 24,
-   "hit_pct": 83.3,
-   "last5": "4/5",
-   "edge_points": 4.8,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "20-for-24 makin' a three \u2014 83.3% raw, +4.8 edge at 76 cents, a whisker under the +5 gate.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENCBRAUN0-1",
-   "player": "Christian Braun",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 76,
-   "hits": 19,
-   "sample": 23,
-   "hit_pct": 82.6,
-   "last5": "4/5",
-   "edge_points": 4.0,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "19-for-23 from deep \u2014 82.6% raw, +4.0 edge at 76 cents, knockin' on the gate's door.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-ATLAWIGGINS2-1",
-   "player": "Aaron Wiggins",
-   "team": "ATL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 94,
-   "hits": 25,
-   "sample": 25,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 2.3,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "Perfect 25-for-25 hittin' a three \u2014 but 94 cents eats the edge down to +2.3.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC17ATLDEN-DENCJOHNSON23-1",
-   "player": "Cameron Johnson",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 86,
-   "hits": 19,
-   "sample": 21,
-   "hit_pct": 90.5,
-   "last5": "5/5",
-   "edge_points": 1.0,
-   "game": "ATL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "19-for-21 from deep, 5-for-5 lately \u2014 price 86 cents leaves just +1.0 of edge.",
-   "bench": true
-  }
- ]
+ "bench": []
 }
