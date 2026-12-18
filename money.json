@@ -1,65 +1,65 @@
 {
- "generated_at": 1797575177,
+ "generated_at": 1797575975,
  "entries": [
   {
    "rank": 1,
    "title": "Nepal vs Namibia",
-   "money": 157510.0672,
+   "money": 181823.7554,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215namnep"
   },
   {
    "rank": 2,
    "title": "TYLOO vs. Chinggis Warriors",
-   "money": 149531.6275,
+   "money": 155090.1156,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180000tyloocw"
   },
   {
    "rank": 3,
-   "title": "Uganda vs United Arab Emirates",
-   "money": 90415.48370000001,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215uaeuga"
-  },
-  {
-   "rank": 4,
    "title": "Bhutan vs Maldives",
-   "money": 87002.2848,
+   "money": 117203.87759999999,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172230mdvbhu"
   },
   {
+   "rank": 4,
+   "title": "Uganda vs United Arab Emirates",
+   "money": 90586.8699,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215uaeuga"
+  },
+  {
    "rank": 5,
-   "title": "Sri Lanka vs Australia",
-   "money": 75638.89730000001,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
-  },
-  {
-   "rank": 6,
-   "title": "eBasketball: Indiana Pacers (Dirk) vs New Orleans Pelicans (Bryce)",
-   "money": 44420.1425,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180112dirkbryc"
-  },
-  {
-   "rank": 7,
-   "title": "Thailand vs Uzbekistan",
-   "money": 36400.635,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
-  },
-  {
-   "rank": 8,
-   "title": "Australia vs. Iran",
-   "money": 28127.759,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec172330ausirn"
-  },
-  {
-   "rank": 9,
    "title": "eBasketball: Dallas Mavericks (Tim) vs Denver Nuggets (Tatum)",
-   "money": 20819.2497,
+   "money": 81307.00069999999,
    "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180112timtatu"
   },
   {
+   "rank": 6,
+   "title": "Sri Lanka vs Australia",
+   "money": 79184.964,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
+  },
+  {
+   "rank": 7,
+   "title": "eBasketball: Indiana Pacers (Dirk) vs New Orleans Pelicans (Bryce)",
+   "money": 61889.1659,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180112dirkbryc"
+  },
+  {
+   "rank": 8,
+   "title": "Thailand vs Uzbekistan",
+   "money": 36401.155,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
+  },
+  {
+   "rank": 9,
+   "title": "Jang / Yoon Son vs An Lin / Wang",
+   "money": 26004.816199999997,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec18janyooanlwan"
+  },
+  {
    "rank": 10,
-   "title": "eSoccer: FC Barcelona (Hector) vs RC Celta (Bradley)",
-   "money": 17266.260000000002,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec180115hectbrad"
+   "title": "Argentina vs. Mongolia",
+   "money": 22287.8409,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec172330argmon"
   }
  ]
 }
