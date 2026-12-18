@@ -1,65 +1,65 @@
 {
- "generated_at": 1797620142,
+ "generated_at": 1797622011,
  "entries": [
   {
    "rank": 1,
    "title": "UConn vs Florida Atlantic",
-   "money": 3367407.8218,
+   "money": 3390860.3521,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18connfau"
   },
   {
    "rank": 2,
-   "title": "Frosinone vs Lazio",
-   "money": 1198453.9254,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec18frolaz"
-  },
-  {
-   "rank": 3,
    "title": "Chicago vs Ottawa",
-   "money": 236259.9031,
+   "money": 352218.4847,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18chiott"
   },
   {
+   "rank": 3,
+   "title": "Loyola Chicago vs Florida Atlantic",
+   "money": 227827.31710000001,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18lchifau"
+  },
+  {
    "rank": 4,
-   "title": "Olimpia Milano vs Anadolu Efes SK",
-   "money": 95040.32639999999,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181230olmefs"
+   "title": "fnatic vs. magic",
+   "money": 128875.82629999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
   },
   {
    "rank": 5,
-   "title": "fnatic vs. magic: Map 1 Winner",
-   "money": 64321.548,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec181300fncmgc-1"
+   "title": "Olimpia Milano vs Anadolu Efes SK",
+   "money": 113188.89820000001,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181230olmefs"
   },
   {
    "rank": 6,
-   "title": "HULIGANI vs. CyberHero",
-   "money": 14882.6504,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec181100hulch"
+   "title": "Gentle Mates vs. BBL Esports",
+   "money": 44330.118,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec181400gmbbl"
   },
   {
    "rank": 7,
-   "title": "KK Partizan Belgrade vs BC Olympiakos Piraeus",
-   "money": 14574.7568,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181330kpbopi"
+   "title": "Sodertalje BBK vs Hogsbo Basket",
+   "money": 32144.880299999997,
+   "link": "https://kalshi.com/markets/kxsesblgame/kxsesblgame-26dec181304sodhog"
   },
   {
    "rank": 8,
-   "title": "KK Cibona vs KK Borac Cacak",
-   "money": 10780.7722,
-   "link": "https://kalshi.com/markets/kxabagame/kxabagame-26dec181200cibbck"
+   "title": "KK Partizan Belgrade vs BC Olympiakos Piraeus",
+   "money": 27304.7184,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181330kpbopi"
   },
   {
    "rank": 9,
-   "title": "Olimpia Milano vs Anadolu Efes SK: Spread",
-   "money": 7498.7573999999995,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec181230olmefs"
+   "title": "HULIGANI vs. CyberHero",
+   "money": 21700.120600000002,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec181100hulch"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Manchester City (Declan) vs Manchester Utd (Pedri)",
-   "money": 7266.216100000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec181343declpedr"
+   "title": "fnatic vs. magic: Map 2 Winner",
+   "money": 18265.006800000003,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec181300fncmgc-2"
   }
  ]
 }
