@@ -1,26 +1,81 @@
 {
- "generated_at": 1797631832,
- "generated_label": "Friday Dec 18 \u00b7 5:10 PM ET",
+ "generated_at": 1797633795,
+ "generated_label": "Friday Dec 18 \u00b7 5:43 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 4\u20132",
  "legs": [
+  {
+   "id": "KXNFLRECYDS-26DEC19SEAPHI-SEACKUPP10-10",
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 65,
+   "hits": 11,
+   "sample": 13,
+   "hit_pct": 84.6,
+   "last5": "4/5",
+   "edge_points": 15.0,
+   "game": "SEA @ PHI",
+   "tip_label": "5:00 PM ET",
+   "context": "clear",
+   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 65 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board.",
+   "fair_cents": 80.0
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-30",
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "sport": "NFL",
+   "market": "REC 30+",
+   "ask_cents": 84,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 9.3,
+   "game": "CHI @ BUF",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "Rome Odunze has cleared 30+ receiving yards in all 13 games this season, perfect in his last 5 \u2014 84 cents against a smoothed fair of 93.3.",
+   "fair_cents": 93.3
+  },
   {
    "id": "KXNBAPRA-26DEC18ORLBKN-ORLWCARTER34-15",
    "player": "Wendell Carter Jr.",
    "team": "ORL",
    "sport": "NBA",
    "market": "PRA 15+",
-   "ask_cents": 81,
+   "ask_cents": 80,
    "hits": null,
    "sample": null,
    "hit_pct": 88.9,
    "last5": "\u2014",
-   "edge_points": 7.9,
+   "edge_points": 8.9,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
    "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
-   "note": "Wendell Carter Jr.'s PRA 15+ asks 82 cents against a smoothed fair of 88.9 \u2014 a +6.9 edge, carried with the caution that Orlando's conditioned sample is thin with Banchero and Wagner out."
+   "note": "Wendell Carter Jr.'s PRA 15+ asks 82 cents against a smoothed fair of 88.9 \u2014 a +6.9 edge, carried with the caution that Orlando's conditioned sample is thin with Banchero and Wagner out.",
+   "fair_cents": 88.9
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC19SEAPHI-SEAABARNER88-10",
+   "player": "AJ Barner",
+   "team": "SEA",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 72,
+   "hits": 11,
+   "sample": 13,
+   "hit_pct": 84.6,
+   "last5": "4/5",
+   "edge_points": 8.0,
+   "game": "SEA @ PHI",
+   "tip_label": "5:00 PM ET",
+   "context": "clear",
+   "note": "AJ Barner has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 72 cents against a smoothed fair of 80.0 earns a seat.",
+   "fair_cents": 80.0
   },
   {
    "id": "KXNBAPRA-26DEC18NYKWAS-WASTYOUNG3-20",
@@ -37,7 +92,8 @@
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "Trae Young has cleared 20+ PRA in 25 of 27, perfect in his last 5 \u2014 at 82 cents against a smoothed fair near 90, that's the fattest edge on the board."
+   "note": "Trae Young has cleared 20+ PRA in 25 of 27, perfect in his last 5 \u2014 at 82 cents against a smoothed fair near 90, that's the fattest edge on the board.",
+   "fair_cents": 89.7
   },
   {
    "id": "KXNBA3PT-26DEC18SACNOP-NOPSBEY41-1",
@@ -54,7 +110,8 @@
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
    "context": "caution: minutes trending down (last-3 avg 21.0 vs season 29.3)",
-   "note": "Saddiq Bey has hit 1+ threes in 25 of 28 and 5 straight \u2014 80 cents against a fair of 86.7, though his minutes are trending down, so keep an eye on it."
+   "note": "Saddiq Bey has hit 1+ threes in 25 of 28 and 5 straight \u2014 80 cents against a fair of 86.7, though his minutes are trending down, so keep an eye on it.",
+   "fair_cents": 86.7
   },
   {
    "id": "KXNBA3PT-26DEC18SACNOP-NOPMPORTER17-2",
@@ -71,7 +128,8 @@
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Michael Porter Jr. has buried 2+ threes in 22 of 25, perfect in his last 5 \u2014 80 cents with a +5.2 edge is a clean main-board leg."
+   "note": "Michael Porter Jr. has buried 2+ threes in 22 of 25, perfect in his last 5 \u2014 80 cents with a +5.2 edge is a clean main-board leg.",
+   "fair_cents": 85.2
   },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKJBRUNSON11-1",
@@ -88,7 +146,8 @@
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "Jalen Brunson has made a three in 26 of 27 \u2014 88 cents is steep, but a +5.1 edge on a 96% hitter earns its seat."
+   "note": "Jalen Brunson has made a three in 26 of 27 \u2014 88 cents is steep, but a +5.1 edge on a 96% hitter earns its seat.",
+   "fair_cents": 93.1
   },
   {
    "id": "KXNHLPTS-26DEC18NSHNYR-NSHSSTAMKOS91-1",
@@ -129,22 +188,42 @@
  ],
  "bench": [
   {
+   "id": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-25",
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "sport": "NFL",
+   "market": "REC 25+",
+   "ask_cents": 83,
+   "hits": 12,
+   "sample": 13,
+   "hit_pct": 92.3,
+   "last5": "5/5",
+   "edge_points": 3.7,
+   "game": "CHI @ BUF",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "Khalil Shakir has cleared 25+ receiving yards in 12 of 13, perfect in his last 5 \u2014 the rate is elite, the +3.7 edge is why he sits on the bench.",
+   "fair_cents": 86.7,
+   "bench": true
+  },
+  {
    "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
    "player": "Desmond Bane",
    "team": "ORL",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 84,
+   "ask_cents": 85,
    "hits": null,
    "sample": null,
    "hit_pct": 88.5,
    "last5": "\u2014",
-   "edge_points": 4.5,
+   "edge_points": 3.5,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
    "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
    "note": "Desmond Bane's PRA 20+ carries a smoothed fair of 88.5 against an 86-cent ask \u2014 a thin +2.5 edge, and the read comes with Banchero and Wagner out, so it sits on the bench.",
-   "bench": true
+   "bench": true,
+   "fair_cents": 88.5
   },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKOANUNOBY8-1",
@@ -162,7 +241,8 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "OG Anunoby has hit 1+ threes in 20 of 21 \u2014 the +3.3 edge keeps him on the bench, but the hit rate is as safe as they come.",
-   "bench": true
+   "bench": true,
+   "fair_cents": 91.3
   },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKLSHAMET44-1",
@@ -180,7 +260,8 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "Landry Shamet is 26 of 27 on 1+ threes \u2014 at 90 cents the edge thins to +3.1: bench fill with a near-perfect bat.",
-   "bench": true
+   "bench": true,
+   "fair_cents": 93.1
   },
   {
    "id": "KXNBA3PT-26DEC18ORLBKN-ORLTDASILVA23-1",
@@ -198,7 +279,8 @@
    "tip_label": "7:30 PM ET",
    "context": "caution: Banchero & Wagner both Out",
    "note": "Tristan da Silva is a perfect 23 for 23 on 1+ threes \u2014 at 94 cents only +2.0 of edge is left: bench material with a flawless card.",
-   "bench": true
+   "bench": true,
+   "fair_cents": 96.0
   },
   {
    "id": "KXNBA3PT-26DEC18ORLBKN-ORLDBANE3-2",
@@ -216,7 +298,8 @@
    "tip_label": "7:30 PM ET",
    "context": "caution: Banchero & Wagner both Out",
    "note": "Desmond Bane has hit 2+ threes in 22 of 24 \u2014 the +1.5 edge at 87 cents is the thinnest on the bench, priced that way for a reason.",
-   "bench": true
+   "bench": true,
+   "fair_cents": 88.5
   }
  ],
  "risk": [
@@ -236,7 +319,8 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "Darius Acuff Jr.'s 3PM 2+ sits at 79 cents against a smoothed fair of 85.2 \u2014 a +6.2 edge in the risk band, the cheap seat with real meat on it.",
-   "risk": true
+   "risk": true,
+   "fair_cents": 85.2
   }
  ]
 }
