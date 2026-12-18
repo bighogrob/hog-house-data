@@ -1,65 +1,65 @@
 {
- "generated_at": 1797564571,
+ "generated_at": 1797565636,
  "entries": [
   {
    "rank": 1,
    "title": "San Francisco vs Los Angeles C",
-   "money": 12249533.905100001,
+   "money": 12386709.121,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec17sflac"
   },
   {
    "rank": 2,
    "title": "Atlanta vs Denver",
-   "money": 2415332.6034,
+   "money": 3265077.0664,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17atlden"
   },
   {
    "rank": 3,
-   "title": "West Indies vs Pakistan",
-   "money": 575199.6991999999,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
+   "title": "Dallas vs Edmonton",
+   "money": 587097.0029000001,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
   },
   {
    "rank": 4,
-   "title": "Dallas vs Edmonton",
-   "money": 560947.0803,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
+   "title": "West Indies vs Pakistan",
+   "money": 575886.2551999999,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 5,
    "title": "Carolina vs Utah",
-   "money": 349582.01,
+   "money": 408568.33739999996,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17caruta"
   },
   {
    "rank": 6,
-   "title": "Onozawa vs Lee",
-   "money": 234660.91330000001,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17onolee"
+   "title": "Idaho St. vs UC Davis",
+   "money": 145108.10359999997,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17idstucd"
   },
   {
    "rank": 7,
-   "title": "Idaho St. vs UC Davis",
-   "money": 144740.20080000002,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17idstucd"
+   "title": "Naito vs Sharma",
+   "money": 143256.3528,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17naisha"
   },
   {
    "rank": 8,
    "title": "New Zealand vs Bangladesh",
-   "money": 109991.5804,
+   "money": 111438.6437,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171700bannzl"
   },
   {
    "rank": 9,
-   "title": "Wisconsin vs Pittsburgh",
-   "money": 93622.11660000001,
-   "link": "https://kalshi.com/markets/kxncaawvmatch/kxncaawvmatch-26dec172100wispitt"
+   "title": "Yodpetch vs Wang",
+   "money": 102911.0864,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17yodwan"
   },
   {
    "rank": 10,
-   "title": "Yodpetch vs Wang",
-   "money": 65774.9276,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec17yodwan"
+   "title": "Wisconsin vs Pittsburgh",
+   "money": 101191.23329999999,
+   "link": "https://kalshi.com/markets/kxncaawvmatch/kxncaawvmatch-26dec172100wispitt"
   }
  ]
 }
