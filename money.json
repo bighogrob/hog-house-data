@@ -1,65 +1,65 @@
 {
- "generated_at": 1797618257,
+ "generated_at": 1797620142,
  "entries": [
   {
    "rank": 1,
    "title": "UConn vs Florida Atlantic",
-   "money": 3307517.7257000003,
+   "money": 3367407.8218,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18connfau"
   },
   {
    "rank": 2,
    "title": "Frosinone vs Lazio",
-   "money": 809153.1694,
+   "money": 1198453.9254,
    "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec18frolaz"
   },
   {
    "rank": 3,
-   "title": "Charlotte vs UIC",
-   "money": 399641.9043,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18charuic"
-  },
-  {
-   "rank": 4,
-   "title": "B8 vs. Inner Circle Esports",
-   "money": 208586.352,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181030b8ice"
-  },
-  {
-   "rank": 5,
    "title": "Chicago vs Ottawa",
-   "money": 165564.104,
+   "money": 236259.9031,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18chiott"
   },
   {
-   "rank": 6,
-   "title": "Champion Christian College vs Arkansas-Pine Bluff",
-   "money": 56463.0888,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18cbaparpb"
+   "rank": 4,
+   "title": "Olimpia Milano vs Anadolu Efes SK",
+   "money": 95040.32639999999,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181230olmefs"
   },
   {
-   "rank": 7,
-   "title": "fnatic vs. magic",
-   "money": 56456.0854,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "title": "fnatic vs. magic: Map 1 Winner",
-   "money": 15944.494199999997,
+   "money": 64321.548,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec181300fncmgc-1"
   },
   {
+   "rank": 6,
+   "title": "HULIGANI vs. CyberHero",
+   "money": 14882.6504,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec181100hulch"
+  },
+  {
+   "rank": 7,
+   "title": "KK Partizan Belgrade vs BC Olympiakos Piraeus",
+   "money": 14574.7568,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181330kpbopi"
+  },
+  {
+   "rank": 8,
+   "title": "KK Cibona vs KK Borac Cacak",
+   "money": 10780.7722,
+   "link": "https://kalshi.com/markets/kxabagame/kxabagame-26dec181200cibbck"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: Dallas Mavericks (IceKimi) vs Denver Nuggets (Zach)",
-   "money": 10943.6594,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec181312icekzach"
+   "title": "Olimpia Milano vs Anadolu Efes SK: Spread",
+   "money": 7498.7573999999995,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec181230olmefs"
   },
   {
    "rank": 10,
-   "title": "HULIGANI vs. CyberHero",
-   "money": 10696.918699999998,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec181100hulch"
+   "title": "eSoccer: Manchester City (Declan) vs Manchester Utd (Pedri)",
+   "money": 7266.216100000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec181343declpedr"
   }
  ]
 }
