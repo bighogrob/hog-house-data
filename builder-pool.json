@@ -1,25 +1,26 @@
 {
- "generated_at": 1797556754,
- "generated_label": "Thursday Dec 17 \u00b7 8:19 PM ET",
+ "generated_at": 1797558296,
+ "generated_label": "Thursday Dec 17 \u00b7 8:44 PM ET",
  "record_line": "Era 5 legs 48\u201315",
+ "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
   {
-   "id": "KXNBA3PT-26DEC18SACNOP-NOPSBEY41-1",
-   "player": "Saddiq Bey",
-   "team": "NOP",
+   "id": "KXNBA3PT-26DEC18NYKWAS-NYKJBRUNSON11-1",
+   "player": "Jalen Brunson",
+   "team": "NYK",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 79,
-   "hits": 25,
-   "sample": 28,
-   "hit_pct": 89.3,
+   "ask_cents": 86,
+   "hits": 26,
+   "sample": 27,
+   "hit_pct": 96.3,
    "last5": "5/5",
-   "edge_points": 7.7,
-   "game": "SAC @ NOP",
-   "tip_label": "8:00 PM ET",
-   "context": "caution: minutes trending down \u2014 last-3 min avg 21.0 vs season 29.3 (ratio 0.72)",
-   "note": "25-for-28 hittin' a three \u2014 89.3% raw, 5-for-5 lately, +7.7 edge at 79 cents; minutes trendin' down lately, so mind the role. \u26a0\ufe0f context: minutes trending down"
+   "edge_points": 7.1,
+   "game": "NYK @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "26-for-27 hittin' a three \u2014 96.3% raw, 5-for-5 lately, +7.1 edge at 86 cents."
   },
   {
    "id": "KXNBA3PT-26DEC18SACNOP-NOPMPORTER17-2",
@@ -37,6 +38,23 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "22-for-25 with 2+ threes \u2014 88.0% raw, perfect 5-for-5 lately, +5.2 edge at 80 cents."
+  },
+  {
+   "id": "KXNBA3PT-26DEC18NYKWAS-NYKLSHAMET44-1",
+   "player": "Landry Shamet",
+   "team": "NYK",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 88,
+   "hits": 26,
+   "sample": 27,
+   "hit_pct": 96.3,
+   "last5": "5/5",
+   "edge_points": 5.1,
+   "game": "NYK @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "26-for-27 hittin' a three \u2014 96.3% raw, 5-for-5 lately, +5.1 edge at 88 cents."
   },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
@@ -75,5 +93,44 @@
    "note": "Jackson Blake is hitting at 84.8% with a +19.9 edge and 5/5 form \u2014 goalie unconfirmed, so I want that net confirmed before I call it clean."
   }
  ],
- "bench": []
+ "bench": [
+  {
+   "id": "KXNBA3PT-26DEC18NYKWAS-NYKOANUNOBY8-1",
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 87,
+   "hits": 20,
+   "sample": 21,
+   "hit_pct": 95.2,
+   "last5": "5/5",
+   "edge_points": 4.3,
+   "game": "NYK @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "bench": true,
+   "note": "20-for-21 hittin' a three \u2014 95.2% raw, 5-for-5 lately, +4.3 edge at 87 cents \u2014 just under the +5 gate."
+  }
+ ],
+ "risk": [
+  {
+   "id": "KXNBA3PT-26DEC18SACNOP-NOPSBEY41-1",
+   "player": "Saddiq Bey",
+   "team": "NOP",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 78,
+   "hits": 25,
+   "sample": 28,
+   "hit_pct": 89.3,
+   "last5": "5/5",
+   "edge_points": 8.7,
+   "game": "SAC @ NOP",
+   "tip_label": "8:00 PM ET",
+   "context": "caution: minutes trending down \u2014 last-3 min avg 21.0 vs season 29.3 (ratio 0.72)",
+   "risk": true,
+   "note": "25-for-28 hittin' a three \u2014 89.3% raw, 5-for-5 lately, +8.7 edge at 78 cents \u2014 cheaper leg, bigger payout; minutes trendin' down lately, so mind the role. \u26a0\ufe0f context: minutes trending down"
+  }
+ ]
 }
