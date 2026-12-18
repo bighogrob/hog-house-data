@@ -1,6 +1,6 @@
 {
- "generated_at": 1797559992,
- "generated_label": "Thursday Dec 17 \u00b7 9:13 PM ET",
+ "generated_at": 1797562120,
+ "generated_label": "Thursday Dec 17 \u00b7 9:48 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
@@ -23,6 +23,23 @@
    "note": "26-for-27 hittin' a three \u2014 96.3% raw, 5-for-5 lately, +7.1 edge at 86 cents."
   },
   {
+   "id": "KXNBAPRA-26DEC18NYKWAS-WASTYOUNG3-20",
+   "player": "Trae Young",
+   "team": "WAS",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 84,
+   "hits": 25,
+   "sample": 27,
+   "hit_pct": 92.6,
+   "last5": "5/5",
+   "edge_points": 5.7,
+   "game": "NYK @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "25-for-27 clearin' 20 PRA \u2014 92.6% raw, 5-for-5 lately, +5.7 edge at 84 cents."
+  },
+  {
    "id": "KXNBA3PT-26DEC18SACNOP-NOPMPORTER17-2",
    "player": "Michael Porter Jr.",
    "team": "NOP",
@@ -37,7 +54,7 @@
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "22-for-25 with 2+ threes \u2014 88.0% raw, perfect 5-for-5 lately, +5.2 edge at 80 cents."
+   "note": "22-for-25 with 2+ threes \u2014 88.0% raw, 5-for-5 lately, +5.2 edge at 80 cents."
   },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKLSHAMET44-1",
@@ -55,6 +72,23 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "26-for-27 hittin' a three \u2014 96.3% raw, 5-for-5 lately, +5.1 edge at 88 cents."
+  },
+  {
+   "id": "KXNBAGAME-26DEC18LACMIA-MIA",
+   "player": "Miami",
+   "team": "MIA",
+   "sport": "NBA",
+   "market": "Moneyline",
+   "ask_cents": 79,
+   "hits": null,
+   "sample": null,
+   "hit_pct": 80.4,
+   "last5": "\u2014",
+   "edge_points": 1.4,
+   "game": "LAC @ MIA",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "Books' no-vig fair sits at 80.4% against a 79-cent ask \u2014 +1.4 edge on the moneyline filler."
   },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
@@ -95,6 +129,24 @@
  ],
  "bench": [
   {
+   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 84,
+   "hits": 22,
+   "sample": 24,
+   "hit_pct": 91.7,
+   "last5": "5/5",
+   "edge_points": 4.5,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "22-for-24 clearin' 20 PRA \u2014 91.7% raw, 5-for-5 lately, +4.5 edge at 84 cents \u2014 just under the +5 gate.",
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKOANUNOBY8-1",
    "player": "OG Anunoby",
    "team": "NYK",
@@ -109,25 +161,43 @@
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "bench": true,
-   "note": "20-for-21 hittin' a three \u2014 95.2% raw, 5-for-5 lately, +4.3 edge at 87 cents \u2014 just under the +5 gate."
+   "note": "20-for-21 hittin' a three \u2014 95.2% raw, 5-for-5 lately, +4.3 edge at 87 cents \u2014 just under the +5 gate.",
+   "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC18ORLBKN-ORLTDASILVA23-1",
-   "player": "Tristan da Silva",
+   "id": "KXNBA3PT-26DEC18SACNOP-SACDACUFF5-2",
+   "player": "Darius Acuff Jr.",
+   "team": "SAC",
+   "sport": "NBA",
+   "market": "3PM 2+",
+   "ask_cents": 82,
+   "hits": 22,
+   "sample": 25,
+   "hit_pct": 88.0,
+   "last5": "4/5",
+   "edge_points": 3.2,
+   "game": "SAC @ NOP",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "22-for-25 with 2+ threes \u2014 88.0% raw, 4-for-5 lately, +3.2 edge at 82 cents \u2014 just under the +5 gate.",
+   "bench": true
+  },
+  {
+   "id": "KXNBAPRA-26DEC18ORLBKN-ORLWCARTER34-15",
+   "player": "Wendell Carter Jr.",
    "team": "ORL",
    "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 94,
+   "market": "PRA 15+",
+   "ask_cents": 86,
    "hits": 23,
-   "sample": 23,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 2.0,
+   "sample": 25,
+   "hit_pct": 92.0,
+   "last5": "4/5",
+   "edge_points": 2.9,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
-   "context": "clear",
-   "note": "23-for-23 hittin' a three \u2014 100.0% raw, 5-for-5 lately, +2.0 edge at 94 cents.",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "23-for-25 clearin' 15 PRA \u2014 92.0% raw, 4-for-5 lately, +2.9 edge at 86 cents \u2014 just under the +5 gate.",
    "bench": true
   },
   {
@@ -144,8 +214,26 @@
    "edge_points": 2.5,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
-   "context": "clear",
-   "note": "22-for-24 with 2+ threes \u2014 91.7% raw, 5-for-5 lately, +2.5 edge at 86 cents.",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "22-for-24 with 2+ threes \u2014 91.7% raw, 5-for-5 lately, +2.5 edge at 86 cents \u2014 just under the +5 gate.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC18ORLBKN-ORLTDASILVA23-1",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 94,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 2.0,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "23-for-23 hittin' a three \u2014 100.0% raw, 5-for-5 lately, +2.0 edge at 94 cents \u2014 just under the +5 gate.",
    "bench": true
   }
  ],
@@ -164,9 +252,9 @@
    "edge_points": 8.7,
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
-   "context": "caution: minutes trending down \u2014 last-3 min avg 21.0 vs season 29.3 (ratio 0.72)",
-   "risk": true,
-   "note": "25-for-28 hittin' a three \u2014 89.3% raw, 5-for-5 lately, +8.7 edge at 78 cents \u2014 cheaper leg, bigger payout; minutes trendin' down lately, so mind the role. \u26a0\ufe0f context: minutes trending down"
+   "context": "caution: minutes trending down \u2014 last-3 avg 21.0 min vs 29.3 season (ratio 0.72)",
+   "note": "25-for-28 hittin' a three \u2014 89.3% raw, 5-for-5 lately, +8.7 edge at 78 cents.",
+   "risk": true
   }
  ]
 }
