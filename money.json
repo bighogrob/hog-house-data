@@ -1,65 +1,65 @@
 {
- "generated_at": 1797600398,
+ "generated_at": 1797602108,
  "entries": [
   {
    "rank": 1,
-   "title": "Garland vs Ponchet",
-   "money": 1254500.3772,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec18garpon"
-  },
-  {
-   "rank": 2,
-   "title": "Lagutin vs Carboni",
-   "money": 458014.24859999993,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18lagcar"
-  },
-  {
-   "rank": 3,
-   "title": "Villet vs Mansouri",
-   "money": 211656.73209999996,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18vilman"
-  },
-  {
-   "rank": 4,
    "title": "Travaglia vs Sanchez Quilez",
-   "money": 155052.3964,
+   "money": 338187.5825,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18trasan"
   },
   {
-   "rank": 5,
-   "title": "Shanghai Sharks vs Nanjing Monkey Kings",
-   "money": 107384.3353,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec180635shadnan"
-  },
-  {
-   "rank": 6,
-   "title": "Baldisserri / Mazza vs Shylov / Stepanov",
-   "money": 95472.323,
-   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec18balmazshyste"
-  },
-  {
-   "rank": 7,
-   "title": "Beijing Ducks vs Tianjin Pioneers",
-   "money": 94923.569,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec180635bedtia"
-  },
-  {
-   "rank": 8,
-   "title": "TYLOO vs. Alter Ego",
-   "money": 94486.91560000001,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180500tylooalt"
-  },
-  {
-   "rank": 9,
+   "rank": 2,
    "title": "Persita vs Persebaya",
-   "money": 86995.7068,
+   "money": 177969.7054,
    "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec18ptaper"
   },
   {
-   "rank": 10,
+   "rank": 3,
+   "title": "Baldisserri / Mazza vs Shylov / Stepanov",
+   "money": 133410.6678,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec18balmazshyste"
+  },
+  {
+   "rank": 4,
+   "title": "TYLOO vs. Alter Ego",
+   "money": 111533.10939999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180500tylooalt"
+  },
+  {
+   "rank": 5,
+   "title": "Ningbo Rockets vs Xinjiang Flying Tigers",
+   "money": 101401.2646,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec180700ninxin"
+  },
+  {
+   "rank": 6,
    "title": "Luminosity vs. HOTU",
-   "money": 62114.0975,
+   "money": 70883.492,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180700lghotu"
+  },
+  {
+   "rank": 7,
+   "title": "The Cong - Viettel vs Gia Lai",
+   "money": 67061.35380000001,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec18vielai"
+  },
+  {
+   "rank": 8,
+   "title": "Dev S D / Sinha N vs Isaro / Sornlaksup",
+   "money": 55438.2537,
+   "link": "https://kalshi.com/markets/kxatpchallengerdoubles/kxatpchallengerdoubles-26dec18devsinisasor"
+  },
+  {
+   "rank": 9,
+   "title": "De Baene / Darta Feldmane vs Sakellaridi / Sakellaridi",
+   "money": 53955.778999999995,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec18debdarsaksak"
+  },
+  {
+   "rank": 10,
+   "title": "Hapoel Jerusalem vs H. Petah Tikva",
+   "money": 52815.0052,
+   "link": "https://kalshi.com/markets/kxisrplgame/kxisrplgame-26dec18hjrpet"
   }
  ]
 }
