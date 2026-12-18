@@ -1,5 +1,5 @@
 {
- "generated_at": 1797598583,
+ "generated_at": 1797600379,
  "et_date": "2026-12-18",
  "tally_line": "Rain Gauge all-time 38\u201375",
  "cities": [
@@ -22,25 +22,12 @@
    "side": "NO",
    "fair_pct": 25,
    "price_cents": 29,
-   "live_fair_pct": 26,
-   "live_price_cents": 29,
+   "live_fair_pct": 16,
+   "live_price_cents": 45,
    "edge_cents": 46,
-   "live_edge_cents": 45,
+   "live_edge_cents": 39,
    "peak": "3\u20135 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-pit"
-  },
-  {
-   "code": "DTW",
-   "city": "Detroit",
-   "side": "NO",
-   "fair_pct": 4,
-   "price_cents": 79,
-   "live_fair_pct": 7,
-   "live_price_cents": 73,
-   "edge_cents": 18,
-   "live_edge_cents": 20,
-   "peak": "12 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-dtw"
   },
   {
    "code": "MIA",
@@ -56,30 +43,43 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-mia"
   },
   {
-   "code": "CMH",
-   "city": "Columbus",
-   "side": "NO",
-   "fair_pct": 14,
-   "price_cents": 74,
-   "live_fair_pct": 7,
-   "live_price_cents": 90,
-   "edge_cents": 12,
-   "live_edge_cents": 3,
-   "peak": "1 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-cmh"
-  },
-  {
    "code": "ORL",
    "city": "Orlando",
    "side": "NO",
    "fair_pct": 10,
    "price_cents": 78,
    "live_fair_pct": 16,
-   "live_price_cents": 84,
+   "live_price_cents": 90,
    "edge_cents": 12,
-   "live_edge_cents": 0,
+   "live_edge_cents": -6,
    "peak": "7 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-orl"
+  },
+  {
+   "code": "DTW",
+   "city": "Detroit",
+   "side": "NO",
+   "fair_pct": 4,
+   "price_cents": 79,
+   "live_fair_pct": 7,
+   "live_price_cents": 88,
+   "edge_cents": 18,
+   "live_edge_cents": 5,
+   "peak": "12 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-dtw"
+  },
+  {
+   "code": "CMH",
+   "city": "Columbus",
+   "side": "NO",
+   "fair_pct": 14,
+   "price_cents": 74,
+   "live_fair_pct": 6,
+   "live_price_cents": 97,
+   "edge_cents": 12,
+   "live_edge_cents": -4,
+   "peak": "1 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-cmh"
   }
  ]
 }
