@@ -1,65 +1,65 @@
 {
- "generated_at": 1797605832,
+ "generated_at": 1797607490,
  "entries": [
   {
    "rank": 1,
-   "title": "Zhang vs Lim",
-   "money": 849851.5390999999,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec18zhalim"
-  },
-  {
-   "rank": 2,
    "title": "Branchetti vs Zapp",
-   "money": 187930.26919999998,
+   "money": 382927.8352,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18brazap"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Gulf Giants vs Dubai Capitals",
-   "money": 185096.1298,
+   "money": 249356.89879999997,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180930dubgul"
+  },
+  {
+   "rank": 3,
+   "title": "Pedretti vs Vaissaud",
+   "money": 221778.7416,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18pedvai"
   },
   {
    "rank": 4,
    "title": "TYLOO vs. Alter Ego",
-   "money": 163124.6746,
+   "money": 171440.00619999997,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180500tylooalt"
   },
   {
    "rank": 5,
-   "title": "Johnson vs Yesypchuk",
-   "money": 111211.18909999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18johyes"
-  },
-  {
-   "rank": 6,
-   "title": "Pedretti vs Vaissaud",
-   "money": 105393.0612,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18pedvai"
-  },
-  {
-   "rank": 7,
    "title": "Ferrari vs Gay",
-   "money": 97089.8898,
+   "money": 168699.209,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18fergay"
   },
   {
-   "rank": 8,
-   "title": "Nagel vs Cox",
-   "money": 88851.22589999999,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18nagcox"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "title": "Valente vs Gschwendtner",
-   "money": 72263.9491,
+   "money": 143087.0763,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18valgsc"
   },
   {
+   "rank": 7,
+   "title": "Connel vs Darderi",
+   "money": 85449.0128,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18condar"
+  },
+  {
+   "rank": 8,
+   "title": "Giovanni Branchetti vs Logan Zapp: Set 1 Winner",
+   "money": 50872.0946,
+   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec18brazap-1"
+  },
+  {
+   "rank": 9,
+   "title": "Grasso / Kosinski vs De Felipe Garcia / Marques",
+   "money": 48129.7656,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec18grakosdefmar"
+  },
+  {
    "rank": 10,
-   "title": "Fufygin / Yazdani vs Jovic / Radjenovic",
-   "money": 65694.7824,
-   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec18fufyazjovrad"
+   "title": "BIG Academy vs. Lazer Cats",
+   "money": 42945.8677,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180900bigalc"
   }
  ]
 }
