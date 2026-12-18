@@ -1,10 +1,47 @@
 {
- "generated_at": 1797585092,
- "generated_label": "Friday Dec 18 \u00b7 8:08 PM ET",
+ "generated_at": 1797586904,
+ "generated_label": "Friday Dec 18 \u00b7 8:38 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 4\u20132",
- "legs": [],
- "bench": [],
+ "legs": [
+  {
+   "id": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-30",
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "sport": "NFL",
+   "market": "REC 30+",
+   "ask_cents": 85,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 8.3,
+   "game": "CHI @ BUF",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "Perfect 13/13 at 30+ receiving yards this season and 5/5 in his last five \u2014 the market's 85\u00a2 still leaves +8.3 of smoothed edge."
+  }
+ ],
+ "bench": [
+  {
+   "id": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-25",
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "sport": "NFL",
+   "market": "REC 25+",
+   "ask_cents": 85,
+   "hits": 12,
+   "sample": 13,
+   "hit_pct": 92.3,
+   "last5": "5/5",
+   "edge_points": 1.7,
+   "game": "CHI @ BUF",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "12/13 at 25+ receiving yards and 5/5 in his last five, but at 85\u00a2 the smoothed edge is only +1.7 \u2014 bench, not slip grade.",
+   "bench": true
+  }
+ ],
  "risk": []
 }
