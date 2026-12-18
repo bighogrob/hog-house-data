@@ -1,65 +1,65 @@
 {
- "generated_at": 1797575975,
+ "generated_at": 1797576936,
  "entries": [
   {
    "rank": 1,
    "title": "Nepal vs Namibia",
-   "money": 181823.7554,
+   "money": 212061.8316,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215namnep"
   },
   {
    "rank": 2,
-   "title": "TYLOO vs. Chinggis Warriors",
-   "money": 155090.1156,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180000tyloocw"
-  },
-  {
-   "rank": 3,
-   "title": "Bhutan vs Maldives",
-   "money": 117203.87759999999,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172230mdvbhu"
-  },
-  {
-   "rank": 4,
-   "title": "Uganda vs United Arab Emirates",
-   "money": 90586.8699,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215uaeuga"
-  },
-  {
-   "rank": 5,
-   "title": "eBasketball: Dallas Mavericks (Tim) vs Denver Nuggets (Tatum)",
-   "money": 81307.00069999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180112timtatu"
-  },
-  {
-   "rank": 6,
    "title": "Sri Lanka vs Australia",
-   "money": 79184.964,
+   "money": 93778.59770000001,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
   },
   {
-   "rank": 7,
-   "title": "eBasketball: Indiana Pacers (Dirk) vs New Orleans Pelicans (Bryce)",
-   "money": 61889.1659,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec180112dirkbryc"
+   "rank": 3,
+   "title": "Uganda vs United Arab Emirates",
+   "money": 90602.0761,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215uaeuga"
   },
   {
-   "rank": 8,
-   "title": "Thailand vs Uzbekistan",
-   "money": 36401.155,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
-  },
-  {
-   "rank": 9,
+   "rank": 4,
    "title": "Jang / Yoon Son vs An Lin / Wang",
-   "money": 26004.816199999997,
+   "money": 73464.0294,
    "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec18janyooanlwan"
   },
   {
+   "rank": 5,
+   "title": "Tasmania JackJumpers vs New Zealand Breakers",
+   "money": 50044.922,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
+  },
+  {
+   "rank": 6,
+   "title": "Thailand vs Uzbekistan",
+   "money": 34975.6234,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
+  },
+  {
+   "rank": 7,
+   "title": "eFootball: Baltimore (Shade) vs Buffalo (Ghost)",
+   "money": 23529.744,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec180134shadghos"
+  },
+  {
+   "rank": 8,
+   "title": "Apisah / Shin vs Shao / Ying Shek",
+   "money": 14138.6357,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec18apishishayin"
+  },
+  {
+   "rank": 9,
+   "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
+   "money": 6723.144100000001,
+   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
+  },
+  {
    "rank": 10,
-   "title": "Argentina vs. Mongolia",
-   "money": 22287.8409,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec172330argmon"
+   "title": "Tasmania JackJumpers vs New Zealand Breakers: Spread",
+   "money": 4956.1228,
+   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec180130tasnzb"
   }
  ]
 }
