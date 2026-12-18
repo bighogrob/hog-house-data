@@ -1,6 +1,6 @@
 {
- "generated_at": 1797615556,
- "generated_label": "Friday Dec 18 \u00b7 12:39 PM ET",
+ "generated_at": 1797617392,
+ "generated_label": "Friday Dec 18 \u00b7 1:09 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 4\u20132",
@@ -40,24 +40,6 @@
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
    "note": "Cutter Gauthier has a point in 25 of 35 and 4/5 of his last five \u2014 at 62 cents the edge is real, even with the goalie unconfirmed."
-  },
-  {
-   "id": "KXNHLPTS-26DEC18NSHNYR-NSHFFORSBERG9-1",
-   "player": "Filip Forsberg",
-   "team": "NSH",
-   "sport": "NHL",
-   "market": "1+ PTS",
-   "ask_cents": 65,
-   "hits": 25,
-   "sample": 34,
-   "hit_pct": 73.5,
-   "last5": "4/5",
-   "edge_points": 7.2,
-   "game": "NSH @ NYR",
-   "tip": "7:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
-   "shelf": "nhl",
-   "note": "Filip Forsberg has a point in 25 of 34 and 4/5 of his last five \u2014 at 65 cents the edge is real, even with the goalie unconfirmed."
   }
  ],
  "bench": [],
