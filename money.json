@@ -1,65 +1,65 @@
 {
- "generated_at": 1797591260,
+ "generated_at": 1797593144,
  "entries": [
   {
    "rank": 1,
    "title": "Boussaffir vs Lukosiute",
-   "money": 609574.3212,
+   "money": 718111.3236,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18bouluk"
   },
   {
    "rank": 2,
-   "title": "Sri Lanka vs Australia",
-   "money": 284333.89119999995,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
-  },
-  {
-   "rank": 3,
    "title": "Melbourne Stars vs Adelaide Strikers",
-   "money": 249738.65949999998,
+   "money": 397978.1537,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180315adsms"
   },
   {
-   "rank": 4,
-   "title": "Rahmani vs Ovcharenko",
-   "money": 146372.8025,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18rahovc"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "Pigato vs Minnen",
-   "money": 98611.68250000001,
+   "money": 310963.7832,
    "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec18pigmin"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "Balan vs Argyrokastriti",
-   "money": 75764.56700000001,
+   "money": 114956.96130000001,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18balarg"
   },
   {
-   "rank": 7,
+   "rank": 5,
+   "title": "Gulin vs Gadamauri",
+   "money": 94424.0631,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18gulgad"
+  },
+  {
+   "rank": 6,
    "title": "Goyang Skygunners vs Samsung Thunders",
-   "money": 57409.9384,
+   "money": 93256.8468,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec180500goythu"
   },
   {
+   "rank": 7,
+   "title": "Miletich vs Marigliano",
+   "money": 57954.0671,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18milmar"
+  },
+  {
    "rank": 8,
-   "title": "MeatZn vs. Sharper Esport",
-   "money": 56316.3911,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec180300measpe"
+   "title": "Johor Darul Ta'zim vs Sabah",
+   "money": 52479.1947,
+   "link": "https://kalshi.com/markets/kxmyslgame/kxmyslgame-26dec18johsab"
   },
   {
    "rank": 9,
-   "title": "NAVI Junior vs. Acend",
-   "money": 52071.7133,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180400navijace"
+   "title": "Tasmania JackJumpers vs New Zealand Breakers",
+   "money": 48414.7345,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
   },
   {
    "rank": 10,
-   "title": "Tasmania JackJumpers vs New Zealand Breakers",
-   "money": 48378.9351,
-   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
+   "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
+   "money": 40751.4736,
+   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
   }
  ]
 }
