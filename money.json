@@ -1,65 +1,65 @@
 {
- "generated_at": 1797623816,
+ "generated_at": 1797625571,
  "entries": [
   {
    "rank": 1,
    "title": "Cincinnati vs Alabama",
-   "money": 1893237.4462000001,
+   "money": 2649611.3961,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18cinala"
   },
   {
    "rank": 2,
    "title": "Ficovich vs Alvarez Valdes",
-   "money": 858572.3838000001,
+   "money": 1114811.5471,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18ficalva"
   },
   {
    "rank": 3,
-   "title": "Bayern Munich vs Bremen",
-   "money": 601886.9971,
-   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec18bmusvw"
-  },
-  {
-   "rank": 4,
    "title": "Hampton vs North Carolina Central",
-   "money": 425045.355,
+   "money": 657751.4024,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec18hampnccu"
   },
   {
+   "rank": 4,
+   "title": "Bayern Munich vs Bremen",
+   "money": 652741.505,
+   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec18bmusvw"
+  },
+  {
    "rank": 5,
-   "title": "Chicago vs Ottawa",
-   "money": 424415.4556,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18chiott"
+   "title": "Loyola Chicago vs Florida Atlantic",
+   "money": 594550.7656,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18lchifau"
   },
   {
    "rank": 6,
-   "title": "Loyola Chicago vs Florida Atlantic",
-   "money": 387892.8102,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18lchifau"
+   "title": "Chicago vs Ottawa",
+   "money": 476937.55169999995,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18chiott"
   },
   {
    "rank": 7,
    "title": "Lecce vs Inter",
-   "money": 194455.10080000001,
+   "money": 374110.4214,
    "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec18lecint"
   },
   {
    "rank": 8,
    "title": "Roca Batalla vs Ribeiro",
-   "money": 193697.2549,
+   "money": 268179.5886,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18rocrib"
   },
   {
    "rank": 9,
-   "title": "fnatic vs. magic",
-   "money": 165890.9304,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
+   "title": "Hernandez Ramirez vs Alves",
+   "money": 222406.37,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18heralv"
   },
   {
    "rank": 10,
-   "title": "Tona vs Mediorreal Arias",
-   "money": 122989.31049999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18tonmed"
+   "title": "fnatic vs. magic",
+   "money": 183962.8148,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
   }
  ]
 }
