@@ -1,65 +1,65 @@
 {
- "generated_at": 1797632797,
+ "generated_at": 1797634647,
  "entries": [
   {
    "rank": 1,
    "title": "Cincinnati vs Alabama",
-   "money": 6400909.1223,
+   "money": 6860638.989800001,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18cinala"
   },
   {
    "rank": 2,
    "title": "Colorado St. vs Nevada",
-   "money": 492675.21210000006,
+   "money": 594593.5527,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18csunev"
   },
   {
    "rank": 3,
-   "title": "Howard vs California Baptist",
-   "money": 374626.85400000005,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec18howcbu"
-  },
-  {
-   "rank": 4,
-   "title": "fnatic vs. magic",
-   "money": 356216.75169999996,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
-  },
-  {
-   "rank": 5,
    "title": "Garcia Vidal vs Candiotto",
-   "money": 180999.12230000002,
+   "money": 377184.4682,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18garcan"
   },
   {
+   "rank": 4,
+   "title": "Missouri vs Indiana",
+   "money": 351636.9238,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18mizzind"
+  },
+  {
+   "rank": 5,
+   "title": "Leones vs. YFP Gaming",
+   "money": 38260.580799999996,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec181300leoyfp"
+  },
+  {
    "rank": 6,
-   "title": "Colorado St. vs Nevada: 1st Half Winner",
-   "money": 154840.37149999998,
-   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec18csunev"
+   "title": "Missouri vs Indiana: 1st Half Winner",
+   "money": 20587.191300000002,
+   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec18mizzind"
   },
   {
    "rank": 7,
-   "title": "HOTU vs. BBL",
-   "money": 141789.4722,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181400hotubbl"
+   "title": "Mogi das Cruzes vs Minas Tenis Clube MG",
+   "money": 17912.117,
+   "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec181700mogmit"
   },
   {
    "rank": 8,
-   "title": "Arias / Zeballos vs Gomez J / Perez",
-   "money": 128621.80470000001,
-   "link": "https://kalshi.com/markets/kxatpchallengerdoubles/kxatpchallengerdoubles-26dec18arizebgomper"
+   "title": "DNK vs. Fortress",
+   "money": 16804.7647,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181645dnkfor"
   },
   {
    "rank": 9,
-   "title": "Cigarran / de la Fuente vs Carou / Rodriguez Taverna",
-   "money": 78463.52369999999,
-   "link": "https://kalshi.com/markets/kxatpchallengerdoubles/kxatpchallengerdoubles-26dec18cigdlfcarrod"
+   "title": "eBasketball: Indiana Pacers (Josh) vs New Orleans Pelicans (Devin)",
+   "money": 16590.2077,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec181744joshdevi"
   },
   {
    "rank": 10,
-   "title": "Leones vs. YFP Gaming",
-   "money": 28900.5458,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec181300leoyfp"
+   "title": "Zero Tenacity vs. Team Lynx",
+   "money": 15083.099699999999,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec181400z10lynx"
   }
  ]
 }
