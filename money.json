@@ -1,65 +1,35 @@
 {
- "generated_at": 1797576936,
+ "generated_at": 1797577809,
  "entries": [
   {
    "rank": 1,
-   "title": "Nepal vs Namibia",
-   "money": 212061.8316,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215namnep"
-  },
-  {
-   "rank": 2,
-   "title": "Sri Lanka vs Australia",
-   "money": 93778.59770000001,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
-  },
-  {
-   "rank": 3,
-   "title": "Uganda vs United Arab Emirates",
-   "money": 90602.0761,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215uaeuga"
-  },
-  {
-   "rank": 4,
-   "title": "Jang / Yoon Son vs An Lin / Wang",
-   "money": 73464.0294,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec18janyooanlwan"
-  },
-  {
-   "rank": 5,
    "title": "Tasmania JackJumpers vs New Zealand Breakers",
-   "money": 50044.922,
+   "money": 49367.405,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
   },
   {
-   "rank": 6,
-   "title": "Thailand vs Uzbekistan",
-   "money": 34975.6234,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
-  },
-  {
-   "rank": 7,
-   "title": "eFootball: Baltimore (Shade) vs Buffalo (Ghost)",
-   "money": 23529.744,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec180134shadghos"
-  },
-  {
-   "rank": 8,
-   "title": "Apisah / Shin vs Shao / Ying Shek",
-   "money": 14138.6357,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec18apishishayin"
-  },
-  {
-   "rank": 9,
+   "rank": 2,
    "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
-   "money": 6723.144100000001,
+   "money": 5716.973800000002,
    "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
   },
   {
-   "rank": 10,
+   "rank": 3,
    "title": "Tasmania JackJumpers vs New Zealand Breakers: Spread",
    "money": 4956.1228,
    "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec180130tasnzb"
+  },
+  {
+   "rank": 4,
+   "title": "TYLOO vs. FlyQuest",
+   "money": 3144.0382,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180200tyloofly"
+  },
+  {
+   "rank": 5,
+   "title": "North Macedonia vs. Iran",
+   "money": 192.5962,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec180200mkdira"
   }
  ]
 }
