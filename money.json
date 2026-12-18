@@ -1,65 +1,65 @@
 {
- "generated_at": 1797585846,
+ "generated_at": 1797587653,
  "entries": [
   {
    "rank": 1,
    "title": "Nepal vs Namibia",
-   "money": 414522.49600000004,
+   "money": 463058.4005,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec172215namnep"
   },
   {
    "rank": 2,
    "title": "Melbourne Stars vs Adelaide Strikers",
-   "money": 156057.1398,
+   "money": 167241.135,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180315adsms"
   },
   {
    "rank": 3,
    "title": "Sri Lanka vs Australia",
-   "money": 146547.7945,
+   "money": 145867.5025,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec172330aussri"
   },
   {
    "rank": 4,
    "title": "Tasmania JackJumpers vs New Zealand Breakers",
-   "money": 46493.1891,
+   "money": 48159.005600000004,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec180130tasnzb"
   },
   {
    "rank": 5,
-   "title": "Philippines vs Thailand",
-   "money": 41254.4554,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180130thaphi"
-  },
-  {
-   "rank": 6,
    "title": "Thailand vs Uzbekistan",
-   "money": 36382.544799999996,
+   "money": 36130.4187,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec172130uzbtha"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "MeatZn vs. Sharper Esport",
-   "money": 22923.2768,
+   "money": 27683.3331,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec180300measpe"
   },
   {
-   "rank": 8,
-   "title": "NAVI Junior vs. Acend",
-   "money": 21141.450600000004,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec180400navijace"
-  },
-  {
-   "rank": 9,
+   "rank": 7,
    "title": "Tasmania JackJumpers vs New Zealand Breakers: Total Points",
-   "money": 16287.3557,
+   "money": 27397.7166,
    "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec180130tasnzb"
   },
   {
-   "rank": 10,
+   "rank": 8,
    "title": "Sydney Flames vs Bendigo Spirit",
-   "money": 12484.8138,
+   "money": 17133.674,
    "link": "https://kalshi.com/markets/kxwnblgame/kxwnblgame-26dec180300sydben"
+  },
+  {
+   "rank": 9,
+   "title": "Maldives vs Bahrain",
+   "money": 12846.528199999999,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180230bahmdv"
+  },
+  {
+   "rank": 10,
+   "title": "Sialkot Bisons vs Azad Jammu & Kashmir Jaguars",
+   "money": 11648.361099999998,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec180130ajkjagslkbsn"
   }
  ]
 }
