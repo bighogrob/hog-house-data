@@ -1,22 +1,39 @@
 {
- "generated_at": 1797628228,
- "generated_label": "Friday Dec 18 \u00b7 4:10 PM ET",
+ "generated_at": 1797629985,
+ "generated_label": "Friday Dec 18 \u00b7 4:39 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 4\u20132",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC18ORLBKN-ORLWCARTER34-15",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 15+",
+   "ask_cents": 81,
+   "hits": null,
+   "sample": null,
+   "hit_pct": 88.9,
+   "last5": "\u2014",
+   "edge_points": 7.9,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
+   "note": "Wendell Carter Jr.'s PRA 15+ asks 82 cents against a smoothed fair of 88.9 \u2014 a +6.9 edge, carried with the caution that Orlando's conditioned sample is thin with Banchero and Wagner out."
+  },
   {
    "id": "KXNBAPRA-26DEC18NYKWAS-WASTYOUNG3-20",
    "player": "Trae Young",
    "team": "WAS",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 82,
+   "ask_cents": 83,
    "hits": 25,
    "sample": 27,
    "hit_pct": 92.6,
    "last5": "5/5",
-   "edge_points": 7.7,
+   "edge_points": 6.7,
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
@@ -38,23 +55,6 @@
    "tip_label": "8:00 PM ET",
    "context": "caution: minutes trending down (last-3 avg 21.0 vs season 29.3)",
    "note": "Saddiq Bey has hit 1+ threes in 25 of 28 and 5 straight \u2014 80 cents against a fair of 86.7, though his minutes are trending down, so keep an eye on it."
-  },
-  {
-   "id": "KXNBAPRA-26DEC18ORLBKN-ORLWCARTER34-15",
-   "player": "Wendell Carter Jr.",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 83,
-   "hits": null,
-   "sample": null,
-   "hit_pct": 88.9,
-   "last5": "\u2014",
-   "edge_points": 5.9,
-   "game": "ORL @ BKN",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
-   "note": "Wendell Carter Jr.'s PRA 15+ asks 82 cents against a smoothed fair of 88.9 \u2014 a +6.9 edge, carried with the caution that Orlando's conditioned sample is thin with Banchero and Wagner out."
   },
   {
    "id": "KXNBA3PT-26DEC18SACNOP-NOPMPORTER17-2",
@@ -106,7 +106,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Steven Stamkos is hitting at 76.5% with a +13.0 edge and 4/5 form \u2014 goalie unconfirmed, but the numbers don't blink."
+   "note": "Steven Stamkos has a point in 26 of 34 and 4/5 of his last five \u2014 at 62 cents with a +13.0 edge and goalie unconfirmed, so stay sharp, that's a number I trust."
   },
   {
    "id": "KXNHLPTS-26DEC18ANAMIN-ANACGAUTHIER61-1",
@@ -124,10 +124,28 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Cutter Gauthier is hitting at 71.4% with a +8.3 edge and 4/5 form \u2014 goalie unconfirmed, but the numbers don't blink."
+   "note": "Cutter Gauthier has a point in 25 of 35 and 4/5 of his last five \u2014 at 62 cents with a +8.3 edge and goalie unconfirmed, so stay sharp, that's a number I trust."
   }
  ],
  "bench": [
+  {
+   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 85,
+   "hits": null,
+   "sample": null,
+   "hit_pct": 88.5,
+   "last5": "\u2014",
+   "edge_points": 3.5,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
+   "note": "Desmond Bane's PRA 20+ carries a smoothed fair of 88.5 against an 86-cent ask \u2014 a thin +2.5 edge, and the read comes with Banchero and Wagner out, so it sits on the bench.",
+   "bench": true
+  },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKOANUNOBY8-1",
    "player": "OG Anunoby",
@@ -162,24 +180,6 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "Landry Shamet is 26 of 27 on 1+ threes \u2014 at 90 cents the edge thins to +3.1: bench fill with a near-perfect bat.",
-   "bench": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 86,
-   "hits": null,
-   "sample": null,
-   "hit_pct": 88.5,
-   "last5": "\u2014",
-   "edge_points": 2.5,
-   "game": "ORL @ BKN",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
-   "note": "Desmond Bane's PRA 20+ carries a smoothed fair of 88.5 against an 86-cent ask \u2014 a thin +2.5 edge, and the read comes with Banchero and Wagner out, so it sits on the bench.",
    "bench": true
   },
   {
