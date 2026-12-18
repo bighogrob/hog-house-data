@@ -1,5 +1,5 @@
 {
- "generated_at": 1797596781,
+ "generated_at": 1797598583,
  "et_date": "2026-12-18",
  "tally_line": "Rain Gauge all-time 38\u201375",
  "cities": [
@@ -23,9 +23,9 @@
    "fair_pct": 25,
    "price_cents": 29,
    "live_fair_pct": 26,
-   "live_price_cents": 27,
+   "live_price_cents": 29,
    "edge_cents": 46,
-   "live_edge_cents": 47,
+   "live_edge_cents": 45,
    "peak": "3\u20135 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-pit"
   },
@@ -36,9 +36,9 @@
    "fair_pct": 4,
    "price_cents": 79,
    "live_fair_pct": 7,
-   "live_price_cents": 68,
+   "live_price_cents": 73,
    "edge_cents": 18,
-   "live_edge_cents": 25,
+   "live_edge_cents": 20,
    "peak": "12 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-dtw"
   },
@@ -56,19 +56,6 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-mia"
   },
   {
-   "code": "ORL",
-   "city": "Orlando",
-   "side": "NO",
-   "fair_pct": 10,
-   "price_cents": 78,
-   "live_fair_pct": 16,
-   "live_price_cents": 78,
-   "edge_cents": 12,
-   "live_edge_cents": 6,
-   "peak": "7 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-orl"
-  },
-  {
    "code": "CMH",
    "city": "Columbus",
    "side": "NO",
@@ -80,6 +67,19 @@
    "live_edge_cents": 3,
    "peak": "1 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-cmh"
+  },
+  {
+   "code": "ORL",
+   "city": "Orlando",
+   "side": "NO",
+   "fair_pct": 10,
+   "price_cents": 78,
+   "live_fair_pct": 16,
+   "live_price_cents": 84,
+   "edge_cents": 12,
+   "live_edge_cents": 0,
+   "peak": "7 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec18-orl"
   }
  ]
 }
