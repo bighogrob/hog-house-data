@@ -1,65 +1,65 @@
 {
- "generated_at": 1797560269,
+ "generated_at": 1797560923,
  "entries": [
   {
    "rank": 1,
    "title": "San Francisco vs Los Angeles C",
-   "money": 9295399.750799999,
+   "money": 9907726.9242,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec17sflac"
   },
   {
    "rank": 2,
    "title": "Dallas vs Philadelphia",
-   "money": 3993393.9187,
+   "money": 5088673.1144,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17dalphi"
   },
   {
    "rank": 3,
    "title": "Portland vs Indiana",
-   "money": 2408466.6032000002,
+   "money": 2892808.2002999997,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17porind"
   },
   {
    "rank": 4,
-   "title": "Manhattan vs Wagner",
-   "money": 784010.4024,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17manwag"
+   "title": "Atlanta vs Denver",
+   "money": 703223.4345,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17atlden"
   },
   {
    "rank": 5,
    "title": "West Indies vs Pakistan",
-   "money": 563564.8748999999,
+   "money": 563758.7274,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec171300pakwin"
   },
   {
    "rank": 6,
-   "title": "Atlanta vs Denver",
-   "money": 519950.34200000006,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec17atlden"
-  },
-  {
-   "rank": 7,
    "title": "Dallas vs Edmonton",
-   "money": 425549.1375,
+   "money": 432764.8409,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17daledm"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "St. Louis vs Boston",
-   "money": 307340.0701,
+   "money": 322279.67669999995,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17stlbos"
   },
   {
+   "rank": 8,
+   "title": "Inui vs Chang",
+   "money": 303443.8592,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec17inucha"
+  },
+  {
    "rank": 9,
-   "title": "Middle Tennessee vs UAB",
-   "money": 270324.82,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17mtuuab"
+   "title": "Green Bay vs North Dakota",
+   "money": 228195.3139,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17gbund"
   },
   {
    "rank": 10,
-   "title": "Green Bay vs North Dakota",
-   "money": 200169.7658,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec17gbund"
+   "title": "Toronto vs New Jersey",
+   "money": 185464.13090000002,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec17tornj"
   }
  ]
 }
