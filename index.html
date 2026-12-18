@@ -2,6 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <script>
+      /* Never serve a stale shell (Robert, 2026-12-18): GitHub Pages lets
+         browsers keep this page, and in-app browsers (Discord's) hold it far
+         past the limit — members kept opening an old version. If this copy
+         was not itself fetched fresh within the last 10 minutes, reload once
+         under a unique ?v= URL, which no cache can have stored. The page's
+         data files are already fetched with cache:"no-store". */
+      (function () {
+        try {
+          var m = /[?&]v=(\d+)/.exec(location.search);
+          var now = Date.now();
+          if (!m || now - +m[1] > 600000) {
+            var u = new URL(location.href);
+            u.searchParams.set("v", String(now));
+            location.replace(u.toString());
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
