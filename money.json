@@ -1,65 +1,65 @@
 {
- "generated_at": 1797629182,
+ "generated_at": 1797630696,
  "entries": [
   {
    "rank": 1,
    "title": "Cincinnati vs Alabama",
-   "money": 3439075.3246000004,
+   "money": 4885745.4716,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18cinala"
   },
   {
    "rank": 2,
    "title": "Roca Batalla vs Ribeiro",
-   "money": 1253852.1406999999,
+   "money": 2041542.2316,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18rocrib"
   },
   {
    "rank": 3,
-   "title": "Lecce vs Inter",
-   "money": 689865.5865000001,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec18lecint"
-  },
-  {
-   "rank": 4,
    "title": "fnatic vs. magic",
-   "money": 283568.84109999996,
+   "money": 300796.3152,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "West Bromwich vs Sheffield United",
-   "money": 164422.85890000002,
+   "money": 204699.4117,
    "link": "https://kalshi.com/markets/kxeflchampionshipgame/kxeflchampionshipgame-26dec18wbashu"
   },
   {
-   "rank": 6,
-   "title": "Virtus Bologna vs FC Barcelona",
-   "money": 119770.9326,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181445vibfcb"
+   "rank": 5,
+   "title": "Colorado St. vs Nevada",
+   "money": 196319.612,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18csunev"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Howard vs California Baptist",
-   "money": 95621.11980000001,
+   "money": 192700.17880000002,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec18howcbu"
   },
   {
+   "rank": 7,
+   "title": "Virtus Bologna vs FC Barcelona",
+   "money": 177428.59199999998,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181445vibfcb"
+  },
+  {
    "rank": 8,
-   "title": "Oriol Roca Batalla vs Eduardo Ribeiro: Set 2 Winner",
-   "money": 91172.9488,
-   "link": "https://kalshi.com/markets/kxatpchallengersetwinner/kxatpchallengersetwinner-26dec18rocrib-2"
+   "title": "Marseille vs Montpellier",
+   "money": 92609.6011,
+   "link": "https://kalshi.com/markets/kxfraplwgame/kxfraplwgame-26dec18ommon"
   },
   {
    "rank": 9,
-   "title": "Cambridge vs Stevenage",
-   "money": 73151.5742,
-   "link": "https://kalshi.com/markets/kxefll1game/kxefll1game-26dec18camste"
+   "title": "HOTU vs. BBL",
+   "money": 89387.2526,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181400hotubbl"
   },
   {
    "rank": 10,
-   "title": "HOTU vs. BBL",
-   "money": 65631.8477,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181400hotubbl"
+   "title": "Colorado St. vs Nevada: 1st Half Winner",
+   "money": 65408.90750000001,
+   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec18csunev"
   }
  ]
 }
