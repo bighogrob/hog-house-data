@@ -1,65 +1,65 @@
 {
- "generated_at": 1797627291,
+ "generated_at": 1797629182,
  "entries": [
   {
    "rank": 1,
    "title": "Cincinnati vs Alabama",
-   "money": 3044096.7065,
+   "money": 3439075.3246000004,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18cinala"
   },
   {
    "rank": 2,
-   "title": "Ficovich vs Alvarez Valdes",
-   "money": 1582358.4251999997,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18ficalva"
-  },
-  {
-   "rank": 3,
-   "title": "Loyola Chicago vs Florida Atlantic",
-   "money": 810795.6551999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18lchifau"
-  },
-  {
-   "rank": 4,
-   "title": "Bayern Munich vs Bremen",
-   "money": 751172.9065,
-   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec18bmusvw"
-  },
-  {
-   "rank": 5,
-   "title": "Chicago vs Ottawa",
-   "money": 595655.6704000001,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18chiott"
-  },
-  {
-   "rank": 6,
    "title": "Roca Batalla vs Ribeiro",
-   "money": 464040.00570000004,
+   "money": 1253852.1406999999,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec18rocrib"
   },
   {
-   "rank": 7,
+   "rank": 3,
    "title": "Lecce vs Inter",
-   "money": 434765.8185,
+   "money": 689865.5865000001,
    "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec18lecint"
   },
   {
-   "rank": 8,
+   "rank": 4,
    "title": "fnatic vs. magic",
-   "money": 238432.63160000002,
+   "money": 283568.84109999996,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181300fncmgc"
   },
   {
+   "rank": 5,
+   "title": "West Bromwich vs Sheffield United",
+   "money": 164422.85890000002,
+   "link": "https://kalshi.com/markets/kxeflchampionshipgame/kxeflchampionshipgame-26dec18wbashu"
+  },
+  {
+   "rank": 6,
+   "title": "Virtus Bologna vs FC Barcelona",
+   "money": 119770.9326,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec181445vibfcb"
+  },
+  {
+   "rank": 7,
+   "title": "Howard vs California Baptist",
+   "money": 95621.11980000001,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec18howcbu"
+  },
+  {
+   "rank": 8,
+   "title": "Oriol Roca Batalla vs Eduardo Ribeiro: Set 2 Winner",
+   "money": 91172.9488,
+   "link": "https://kalshi.com/markets/kxatpchallengersetwinner/kxatpchallengersetwinner-26dec18rocrib-2"
+  },
+  {
    "rank": 9,
-   "title": "Tona vs Mediorreal Arias",
-   "money": 124533.2754,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18tonmed"
+   "title": "Cambridge vs Stevenage",
+   "money": 73151.5742,
+   "link": "https://kalshi.com/markets/kxefll1game/kxefll1game-26dec18camste"
   },
   {
    "rank": 10,
-   "title": "Hrda vs Estevez",
-   "money": 94781.26749999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18hrdest"
+   "title": "HOTU vs. BBL",
+   "money": 65631.8477,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec181400hotubbl"
   }
  ]
 }
