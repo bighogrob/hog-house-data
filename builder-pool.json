@@ -1,9 +1,9 @@
 {
- "generated_at": 1797565416,
- "generated_label": "Thursday Dec 17 · 10:43 PM ET",
- "record_line": "Era 5 legs 48–15",
- "risk_record_line": "Risk tier · legs 0–0",
- "nhl_record_line": "NHL points shelf · legs 3–1",
+ "generated_at": 1797569103,
+ "generated_label": "Thursday Dec 17 \u00b7 11:45 PM ET",
+ "record_line": "Era 5 legs 48\u201315",
+ "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 3\u20131",
  "legs": [
   {
    "id": "KXNBAPRA-26DEC18NYKWAS-WASTYOUNG3-20",
@@ -11,16 +11,16 @@
    "team": "WAS",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 82,
+   "ask_cents": 81,
    "hits": 25,
    "sample": 27,
    "hit_pct": 92.6,
    "last5": "5/5",
-   "edge_points": 7.7,
+   "edge_points": 8.7,
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "25-for-27 clearin' 20 PRA — 92.6% raw, 5-for-5 lately, +5.7 edge at 84 cents."
+   "note": "25-for-27 clearin' 20 PRA \u2014 92.6% raw, 5-for-5 lately, +5.7 edge at 84 cents."
   },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKJBRUNSON11-1",
@@ -37,7 +37,7 @@
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "26-for-27 hittin' a three — 96.3% raw, 5-for-5 lately, +7.1 edge at 86 cents."
+   "note": "26-for-27 hittin' a three \u2014 96.3% raw, 5-for-5 lately, +7.1 edge at 86 cents."
   },
   {
    "id": "KXNBA3PT-26DEC18NYKWAS-NYKLSHAMET44-1",
@@ -54,24 +54,7 @@
    "game": "NYK @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "26-for-27 hittin' a three — 96.3% raw, 5-for-5 lately, +5.1 edge at 88 cents."
-  },
-  {
-   "id": "KXNBAGAME-26DEC18LACMIA-MIA",
-   "player": "Miami",
-   "team": "MIA",
-   "sport": "NBA",
-   "market": "Moneyline",
-   "ask_cents": 80,
-   "hits": null,
-   "sample": null,
-   "hit_pct": 80.4,
-   "last5": "—",
-   "edge_points": 0.4,
-   "game": "LAC @ MIA",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Books' no-vig fair sits at 80.4% against a 79-cent ask — +1.4 edge on the moneyline filler."
+   "note": "26-for-27 hittin' a three \u2014 96.3% raw, 5-for-5 lately, +5.1 edge at 88 cents."
   },
   {
    "id": "KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1",
@@ -87,9 +70,9 @@
    "edge_points": 20.2,
    "game": "DAL @ EDM",
    "tip": "8:00 PM ET",
-   "context": "caution — goalie unconfirmed",
+   "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Evan Bouchard is hitting at 86.1% with a +20.2 edge, 4/5 in his last five — the only question is who's actually in the other net."
+   "note": "Evan Bouchard is hitting at 86.1% with a +20.2 edge and 4/5 form, goalie unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC17CARUTA-CARJBLAKE53-1",
@@ -105,30 +88,12 @@
    "edge_points": 19.9,
    "game": "CAR @ UTA",
    "tip": "9:00 PM ET",
-   "context": "caution — goalie unconfirmed",
+   "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Jackson Blake is hitting at 84.8% with a +19.9 edge, 5/5 in his last five — the only question is who's actually in the other net."
+   "note": "Jackson Blake is hitting at 84.8% with a +19.9 edge and 5/5 form, goalie unconfirmed."
   }
  ],
  "bench": [
-  {
-   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 84,
-   "hits": 22,
-   "sample": 24,
-   "hit_pct": 91.7,
-   "last5": "5/5",
-   "edge_points": 4.5,
-   "game": "ORL @ BKN",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample — top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
-   "note": "22-for-24 clearin' 20 PRA — 91.7% raw, 5-for-5 lately, +4.5 edge at 84 cents — just under the +5 gate.",
-   "bench": true
-  },
   {
    "id": "KXNBAPRA-26DEC18ORLBKN-ORLWCARTER34-15",
    "player": "Wendell Carter Jr.",
@@ -143,26 +108,26 @@
    "edge_points": 3.9,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample — top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
-   "note": "23-for-25 clearin' 15 PRA — 92.0% raw, 4-for-5 lately, +2.9 edge at 86 cents — just under the +5 gate.",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "23-for-25 clearin' 15 PRA \u2014 92.0% raw, 4-for-5 lately, +2.9 edge at 86 cents \u2014 just under the +5 gate.",
    "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC18NYKWAS-NYKOANUNOBY8-1",
-   "player": "OG Anunoby",
-   "team": "NYK",
+   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
    "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 88,
-   "hits": 20,
-   "sample": 21,
-   "hit_pct": 95.2,
+   "market": "PRA 20+",
+   "ask_cents": 85,
+   "hits": 22,
+   "sample": 24,
+   "hit_pct": 91.7,
    "last5": "5/5",
-   "edge_points": 3.3,
-   "game": "NYK @ WAS",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "20-for-21 hittin' a three — 95.2% raw, 5-for-5 lately, +4.3 edge at 87 cents — just under the +5 gate.",
+   "edge_points": 3.5,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "22-for-24 clearin' 20 PRA \u2014 91.7% raw, 5-for-5 lately, +4.5 edge at 84 cents \u2014 just under the +5 gate.",
    "bench": true
   },
   {
@@ -171,34 +136,16 @@
    "team": "SAC",
    "sport": "NBA",
    "market": "3PM 2+",
-   "ask_cents": 82,
+   "ask_cents": 83,
    "hits": 22,
    "sample": 25,
    "hit_pct": 88.0,
    "last5": "4/5",
-   "edge_points": 3.2,
+   "edge_points": 2.2,
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "22-for-25 with 2+ threes — 88.0% raw, 4-for-5 lately, +3.2 edge at 82 cents — just under the +5 gate.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC18ORLBKN-ORLDBANE3-2",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "3PM 2+",
-   "ask_cents": 86,
-   "hits": 22,
-   "sample": 24,
-   "hit_pct": 91.7,
-   "last5": "5/5",
-   "edge_points": 2.5,
-   "game": "ORL @ BKN",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample — top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
-   "note": "22-for-24 with 2+ threes — 91.7% raw, 5-for-5 lately, +2.5 edge at 86 cents — just under the +5 gate.",
+   "note": "22-for-25 with 2+ threes \u2014 88.0% raw, 4-for-5 lately, +3.2 edge at 82 cents \u2014 just under the +5 gate.",
    "bench": true
   },
   {
@@ -215,8 +162,44 @@
    "edge_points": 2.0,
    "game": "ORL @ BKN",
    "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample — top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
-   "note": "23-for-23 hittin' a three — 100.0% raw, 5-for-5 lately, +2.0 edge at 94 cents — just under the +5 gate.",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "23-for-23 hittin' a three \u2014 100.0% raw, 5-for-5 lately, +2.0 edge at 94 cents \u2014 just under the +5 gate.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC18ORLBKN-ORLDBANE3-2",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "3PM 2+",
+   "ask_cents": 87,
+   "hits": 22,
+   "sample": 24,
+   "hit_pct": 91.7,
+   "last5": "5/5",
+   "edge_points": 1.5,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 top-2 teammates Banchero & Wagner both out; only 2 conditioned games",
+   "note": "22-for-24 with 2+ threes \u2014 91.7% raw, 5-for-5 lately, +2.5 edge at 86 cents \u2014 just under the +5 gate.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC18NYKWAS-NYKOANUNOBY8-1",
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 90,
+   "hits": 20,
+   "sample": 21,
+   "hit_pct": 95.2,
+   "last5": "5/5",
+   "edge_points": 1.3,
+   "game": "NYK @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "20-for-21 hittin' a three \u2014 95.2% raw, 5-for-5 lately, +4.3 edge at 87 cents \u2014 just under the +5 gate.",
    "bench": true
   }
  ],
@@ -235,8 +218,8 @@
    "edge_points": 8.7,
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
-   "context": "caution: minutes trending down — last-3 avg 21.0 min vs 29.3 season (ratio 0.72)",
-   "note": "25-for-28 hittin' a three — 89.3% raw, 5-for-5 lately, +8.7 edge at 78 cents.",
+   "context": "caution: minutes trending down \u2014 last-3 avg 21.0 min vs 29.3 season (ratio 0.72)",
+   "note": "25-for-28 hittin' a three \u2014 89.3% raw, 5-for-5 lately, +8.7 edge at 78 cents.",
    "risk": true
   }
  ]
