@@ -1,65 +1,65 @@
 {
- "generated_at": 1797657862,
+ "generated_at": 1797659691,
  "entries": [
   {
    "rank": 1,
-   "title": "New York I vs Vegas",
-   "money": 844214.1458,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18nyivgk"
-  },
-  {
-   "rank": 2,
    "title": "Southern University vs Pacific",
-   "money": 429993.59880000004,
+   "money": 990825.6559,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18soupac"
   },
   {
-   "rank": 3,
-   "title": "100 Thieves vs. Fnatic",
-   "money": 61617.85839999999,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec182230100tfnc"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 52735.86719999999,
+   "money": 67059.1176,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec181830vicwtt"
   },
   {
-   "rank": 5,
-   "title": "Bhutan vs Maldives",
-   "money": 33455.973099999996,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec182230mdvbhu"
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "title": "6yuBoJlbl vs. BC.Game Esports",
-   "money": 18738.8913,
+   "money": 36290.2164,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec190000yubbcg"
   },
   {
-   "rank": 7,
+   "rank": 4,
    "title": "Mobis Phoebus vs KCC Egis",
-   "money": 18029.1094,
+   "money": 32650.638500000005,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec190000phoegi"
   },
   {
-   "rank": 8,
-   "title": "Rex Regum Qeon vs. Nongshim RedForce",
-   "money": 14422.923800000002,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec190000rrqns"
+   "rank": 5,
+   "title": "100 Thieves vs. Fnatic: Map 1 Winner",
+   "money": 17223.0334,
+   "link": "https://kalshi.com/markets/kxvalorantmap/kxvalorantmap-26dec182230100tfnc-1"
   },
   {
-   "rank": 9,
+   "rank": 6,
+   "title": "eSoccer: Spurs (Mei) vs Manchester City (Annie)",
+   "money": 16107.7792,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec190042meianni"
+  },
+  {
+   "rank": 7,
+   "title": "Wonju DB Promy vs Seoul SK Knights",
+   "money": 14344.648999999998,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec190000wonkni"
+  },
+  {
+   "rank": 8,
    "title": "Tripura vs Kerala",
-   "money": 11032.2141,
+   "money": 14238.1823,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec182230kertpura"
   },
   {
+   "rank": 9,
+   "title": "eSoccer: Manchester Utd (Florie) vs Arsenal (Mia)",
+   "money": 12944.2829,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec190040flormia"
+  },
+  {
    "rank": 10,
-   "title": "Wonju DB Promy vs Seoul SK Knights",
-   "money": 7522.3812,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec190000wonkni"
+   "title": "Belarus vs. Mongolia",
+   "money": 12719.7315,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec182200blrmgl"
   }
  ]
 }
