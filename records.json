@@ -1,16 +1,16 @@
 {
- "generated_at": 1797650794,
- "generated_label": "Fri Dec 18 \u00b7 10:26 PM ET",
+ "generated_at": 1797652580,
+ "generated_label": "Fri Dec 18 \u00b7 10:56 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 15\u201311 \u00b7 Legs 48\u201315",
-   "pnl": "+7.26u"
+   "line": "Slips 16\u201311 \u00b7 Legs 52\u201315",
+   "pnl": "+8.68u"
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1310\u2013483 \u00b7 73%",
-   "pnl": "hypo \u221234.25u"
+   "line": "1312\u2013483 \u00b7 73%",
+   "pnl": "hypo \u221233.12u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -247,6 +247,42 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-17",
+   "date": "2026-12-17",
+   "sport": "NBA",
+   "result": "HIT",
+   "legs": [
+    {
+     "player": "Trae Young",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 84,
+     "result": "W"
+    },
+    {
+     "player": "Saddiq Bey",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 78,
+     "result": "W"
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "market": "3PM",
+     "line": 1.5,
+     "price": 80,
+     "result": "W"
+    },
+    {
+     "player": "Miami",
+     "market": "WIN",
+     "line": 0,
+     "price": 79,
+     "result": "W"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-16",
    "date": "2026-12-16",
    "sport": "NBA",
@@ -366,35 +402,6 @@
      "market": "REC_YDS",
      "line": 9.5,
      "price": 69,
-     "result": "L"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-12",
-   "date": "2026-12-12",
-   "sport": "NBA",
-   "result": "MISS",
-   "legs": [
-    {
-     "player": "VJ Edgecombe",
-     "market": "PRA",
-     "line": 19.5,
-     "price": 67,
-     "result": "W"
-    },
-    {
-     "player": "Tristan da Silva",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 88,
-     "result": "W"
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 83,
      "result": "L"
     }
    ]
