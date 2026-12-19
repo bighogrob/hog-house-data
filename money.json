@@ -1,65 +1,65 @@
 {
- "generated_at": 1797654349,
+ "generated_at": 1797656192,
  "entries": [
   {
    "rank": 1,
-   "title": "Carolina vs Colorado",
-   "money": 582806.2508,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18carcol"
-  },
-  {
-   "rank": 2,
    "title": "New Mexico vs UC Irvine",
-   "money": 484214.1732,
+   "money": 1047984.4349999999,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18unmuci"
   },
   {
-   "rank": 3,
-   "title": "Missouri St. vs Iowa St.",
-   "money": 426244.07279999997,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18mosuisu"
+   "rank": 2,
+   "title": "Carolina vs Colorado",
+   "money": 916448.7627000001,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18carcol"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "New York I vs Vegas",
-   "money": 399619.4958,
+   "money": 571662.8583,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18nyivgk"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "San Jose St. vs Stanford",
-   "money": 313811.6248,
+   "money": 541293.4657,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18sjsustan"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Iona vs Saint Mary's",
-   "money": 231483.5444,
+   "money": 397235.1717,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18ionasmc"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Southern University vs Pacific",
-   "money": 62568.8975,
+   "money": 180796.64,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18soupac"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 32236.220200000003,
+   "money": 46221.1894,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec181830vicwtt"
   },
   {
+   "rank": 8,
+   "title": "100 Thieves vs. Fnatic",
+   "money": 45478.087999999996,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec182230100tfnc"
+  },
+  {
    "rank": 9,
-   "title": "LAG Gaming vs. Voca",
-   "money": 20084.189199999997,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec182100lagvoc"
+   "title": "100RA vs. Lynn Vision",
+   "money": 28063.731200000002,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec182300ralvg"
   },
   {
    "rank": 10,
-   "title": "Bhutan vs Maldives",
-   "money": 13155.376900000003,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec182230mdvbhu"
+   "title": "LAG Gaming vs. Voca",
+   "money": 23028.5213,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec182100lagvoc"
   }
  ]
 }
