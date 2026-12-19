@@ -1,65 +1,65 @@
 {
- "generated_at": 1797720963,
+ "generated_at": 1797722649,
  "entries": [
   {
    "rank": 1,
    "title": "Boise St. vs Texas",
-   "money": 6327472.2532,
+   "money": 7582282.4725,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19bsutex"
   },
   {
    "rank": 2,
    "title": "Seattle vs Philadelphia",
-   "money": 5325188.022,
+   "money": 6680191.7245000005,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec19seaphi"
   },
   {
    "rank": 3,
-   "title": "Naito vs Ito",
-   "money": 717720.3569,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec19naiito"
-  },
-  {
-   "rank": 4,
    "title": "Michigan St. vs Gonzaga",
-   "money": 649957.852,
+   "money": 923701.7096,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19msugonz"
   },
   {
+   "rank": 4,
+   "title": "Portland vs Charlotte",
+   "money": 636410.7765,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec19porcha"
+  },
+  {
    "rank": 5,
-   "title": "Wisconsin vs Auburn",
-   "money": 567641.363,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19wisaub"
-  },
-  {
-   "rank": 6,
-   "title": "UNLV vs SMU",
-   "money": 475433.82489999995,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19unlvsmu"
-  },
-  {
-   "rank": 7,
-   "title": "Utah vs Edmonton",
-   "money": 444593.19049999997,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19utaedm"
-  },
-  {
-   "rank": 8,
-   "title": "South Dakota vs South Dakota St.",
-   "money": 364358.3814,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19sdaksdst"
-  },
-  {
-   "rank": 9,
    "title": "South Dakota vs South Dakota St.: Spread",
-   "money": 305954.2266,
+   "money": 436777.5549,
    "link": "https://kalshi.com/markets/kxncaafspread/kxncaafspread-26dec19sdaksdst"
   },
   {
-   "rank": 10,
+   "rank": 6,
    "title": "Virginia Tech vs UCF",
-   "money": 253872.5466,
+   "money": 435827.90550000005,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19vtucf"
+  },
+  {
+   "rank": 7,
+   "title": "South Dakota vs South Dakota St.",
+   "money": 431940.7955,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19sdaksdst"
+  },
+  {
+   "rank": 8,
+   "title": "University at Albany vs Drexel",
+   "money": 343763.35370000004,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19albydrex"
+  },
+  {
+   "rank": 9,
+   "title": "Marshall vs Louisiana",
+   "money": 183576.3307,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19mrshull"
+  },
+  {
+   "rank": 10,
+   "title": "LOUD vs. Fnatic",
+   "money": 182584.2018,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec191500loudfnc"
   }
  ]
 }
