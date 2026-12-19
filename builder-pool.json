@@ -1,6 +1,6 @@
 {
- "generated_at": 1797661125,
- "generated_label": "Saturday Dec 19 \u00b7 5:19 PM ET",
+ "generated_at": 1797722280,
+ "generated_label": "Saturday Dec 19 \u00b7 5:38 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -11,16 +11,17 @@
    "team": "NO",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 81,
+   "ask_cents": 83,
    "hits": 13,
    "sample": 13,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 12.3,
+   "edge_points": 10.3,
    "game": "NO @ TB",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "Perfect 13-for-13 at this floor and the price still leaves meat on the bone."
+   "note": "Perfect 13-for-13 at this floor and the price still leaves meat on the bone.",
+   "fair_cents": 93.3
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUXHUTCHINSON19-10",
@@ -240,24 +241,6 @@
    "risk": true
   },
   {
-   "id": "KXNFLRECYDS-26DEC20NOTB-TBCGODWIN14-10",
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 78,
-   "hits": 11,
-   "sample": 12,
-   "hit_pct": 91.7,
-   "last5": "4/5",
-   "edge_points": 7.7,
-   "game": "NO @ TB",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "11-of-12 at 10+ \u2014 Tampa's safety valve keeps clearing this.",
-   "risk": true
-  },
-  {
    "id": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10",
    "player": "Malachi Fields",
    "team": "NYG",
@@ -274,6 +257,25 @@
    "context": "clear",
    "note": "12-of-13 at the floor with a 4-of-5 recent run.",
    "risk": true
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC20NOTB-TBCGODWIN14-10",
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 79,
+   "hits": 11,
+   "sample": 12,
+   "hit_pct": 91.7,
+   "last5": "4/5",
+   "edge_points": 6.7,
+   "game": "NO @ TB",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "11-of-12 at 10+ \u2014 Tampa's safety valve keeps clearing this.",
+   "risk": true,
+   "fair_cents": 85.7
   }
  ]
 }
