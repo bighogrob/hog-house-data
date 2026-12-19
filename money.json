@@ -1,65 +1,65 @@
 {
- "generated_at": 1797695692,
+ "generated_at": 1797697511,
  "entries": [
   {
    "rank": 1,
    "title": "Manchester City vs Hull City",
-   "money": 1253040.6114,
+   "money": 1306763.0809,
    "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec19mcihul"
   },
   {
    "rank": 2,
-   "title": "India vs Sri Lanka",
-   "money": 1203172.2014,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec190330sriind"
+   "title": "Alexandrova vs Zhang",
+   "money": 437188.8912,
+   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec19alezha"
   },
   {
    "rank": 3,
-   "title": "Sassuolo vs Parma Calcio",
-   "money": 480862.2414,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec19saspar"
-  },
-  {
-   "rank": 4,
    "title": "Leeds United vs Fulham",
-   "money": 248407.205,
+   "money": 412354.145,
    "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec19leeful"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Leverkusen vs Frankfurt",
-   "money": 158160.9406,
+   "money": 264069.6291999999,
    "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec19levsge"
+  },
+  {
+   "rank": 5,
+   "title": "Kicker vs De la Fuente",
+   "money": 236753.11970000004,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec19kicdlf"
   },
   {
    "rank": 6,
    "title": "South Africa vs India",
-   "money": 145986.9791,
+   "money": 209123.73299999998,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec190700indrsa"
   },
   {
    "rank": 7,
-   "title": "Bournemouth vs Coventry",
-   "money": 132425.3108,
-   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec19boucov"
-  },
-  {
-   "rank": 8,
    "title": "Valencia vs Espanyol",
-   "money": 91166.5935,
+   "money": 178638.7856,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec19vcfesp"
   },
   {
+   "rank": 8,
+   "title": "Bournemouth vs Coventry",
+   "money": 165182.91640000002,
+   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec19boucov"
+  },
+  {
    "rank": 9,
-   "title": "Augsburg vs Paderborn",
-   "money": 85225.9129,
-   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec19fcapad"
+   "title": "Elversberg vs Hamburg",
+   "money": 160021.9914,
+   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec19svehsv"
   },
   {
    "rank": 10,
-   "title": "Elversberg vs Hamburg",
-   "money": 29765.537900000003,
-   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec19svehsv"
+   "title": "Lopez vs Crivellaro",
+   "money": 140908.831,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec19lopcri"
   }
  ]
 }
