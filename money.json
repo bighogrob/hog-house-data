@@ -1,65 +1,65 @@
 {
- "generated_at": 1797713751,
+ "generated_at": 1797715488,
  "entries": [
   {
    "rank": 1,
    "title": "Boise St. vs Texas",
-   "money": 3233878.1458,
+   "money": 4168416.2024,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19bsutex"
   },
   {
    "rank": 2,
    "title": "Barcelona vs Real Sociedad",
-   "money": 2422735.7181,
+   "money": 2976100.0418,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec19barrso"
   },
   {
    "rank": 3,
-   "title": "Roca Batalla vs Guillen Meza",
-   "money": 1623082.4301,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec19rocgui"
-  },
-  {
-   "rank": 4,
    "title": "Kentucky vs North Carolina",
-   "money": 539424.5046,
+   "money": 968757.9023999999,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19ukunc"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Roma vs Juventus",
-   "money": 489958.58099999995,
+   "money": 786155.1627999999,
    "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec19romjuv"
   },
   {
-   "rank": 6,
-   "title": "Wright St. vs Temple",
-   "money": 452960.1512,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19wrsttem"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Utah vs Edmonton",
-   "money": 193483.16460000005,
+   "money": 282494.5448,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19utaedm"
   },
   {
+   "rank": 6,
+   "title": "Rice vs Denver",
+   "money": 223260.3099,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19riceden"
+  },
+  {
+   "rank": 7,
+   "title": "Bochum vs Magdeburg",
+   "money": 178413.1756,
+   "link": "https://kalshi.com/markets/kxbundesliga2game/kxbundesliga2game-26dec19bocfcm"
+  },
+  {
    "rank": 8,
-   "title": "Presbyterian vs Navy",
-   "money": 164173.48899999997,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19prenavy"
+   "title": "South Dakota vs South Dakota St.",
+   "money": 158435.68420000002,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19sdaksdst"
   },
   {
    "rank": 9,
-   "title": "Abilene Christian vs Stetson",
-   "money": 124115.2452,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19acstet"
+   "title": "Almeria vs Valladolid",
+   "money": 156210.10950000002,
+   "link": "https://kalshi.com/markets/kxlaliga2game/kxlaliga2game-26dec19almvll"
   },
   {
    "rank": 10,
-   "title": "Texas Southern vs Texas St.: Spread",
-   "money": 115148.88430000002,
-   "link": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec19txsotxst"
+   "title": "VCU vs Mississippi St.",
+   "money": 139227.0087,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19vcumsst"
   }
  ]
 }
