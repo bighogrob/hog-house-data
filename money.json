@@ -1,65 +1,65 @@
 {
- "generated_at": 1797650808,
+ "generated_at": 1797652482,
  "entries": [
   {
    "rank": 1,
    "title": "Indiana vs BYU",
-   "money": 15828686.489999998,
+   "money": 16103939.886000002,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec18indbyu"
   },
   {
    "rank": 2,
-   "title": "Los Angeles L vs Minnesota",
-   "money": 3720605.4535,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec18lalmin"
-  },
-  {
-   "rank": 3,
-   "title": "Chicago vs San Antonio",
-   "money": 3558694.868,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec18chisas"
-  },
-  {
-   "rank": 4,
-   "title": "Los Angeles C vs Miami",
-   "money": 1168887.0942,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec18lacmia"
-  },
-  {
-   "rank": 5,
-   "title": "Sacramento vs New Orleans",
-   "money": 1050040.4916,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec18sacnop"
-  },
-  {
-   "rank": 6,
-   "title": "Houston vs Memphis",
-   "money": 547830.8535,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec18houmem"
-  },
-  {
-   "rank": 7,
    "title": "Becroft vs Jones",
-   "money": 434102.0777,
+   "money": 639932.0388,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec18becjon"
   },
   {
-   "rank": 8,
-   "title": "Phoenix vs Milwaukee",
-   "money": 342281.9217,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec18phxmil"
+   "rank": 3,
+   "title": "Missouri St. vs Iowa St.",
+   "money": 365835.6609,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18mosuisu"
   },
   {
-   "rank": 9,
+   "rank": 4,
+   "title": "Shao vs Shek",
+   "money": 342150.81500000006,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec18shashe"
+  },
+  {
+   "rank": 5,
    "title": "Vancouver vs New England",
-   "money": 287275.1208,
+   "money": 330406.05380000005,
    "link": "https://kalshi.com/markets/kxmlsadvance/kxmlsadvance-26dec18vanne"
   },
   {
+   "rank": 6,
+   "title": "Pepperdine vs Montana",
+   "money": 318746.5246,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18peppmont"
+  },
+  {
+   "rank": 7,
+   "title": "Carolina vs Colorado",
+   "money": 268750.2032,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18carcol"
+  },
+  {
+   "rank": 8,
+   "title": "Iona vs Saint Mary's",
+   "money": 217357.7455,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18ionasmc"
+  },
+  {
+   "rank": 9,
+   "title": "New Mexico vs UC Irvine",
+   "money": 214686.0589,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18unmuci"
+  },
+  {
    "rank": 10,
-   "title": "Anaheim vs Minnesota",
-   "money": 283245.114,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18anamin"
+   "title": "CF Monterrey (women) vs Club America Mexico (women)",
+   "money": 209829.69659999997,
+   "link": "https://kalshi.com/markets/kxligamxwgame/kxligamxwgame-26dec18mtycfa"
   }
  ]
 }
