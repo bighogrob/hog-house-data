@@ -1,65 +1,65 @@
 {
- "generated_at": 1797679570,
+ "generated_at": 1797681270,
  "entries": [
   {
    "rank": 1,
-   "title": "Sydney Thunder vs Sydney Sixers",
-   "money": 537230.14,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec190315ssst"
-  },
-  {
-   "rank": 2,
    "title": "India vs Sri Lanka",
-   "money": 404359.78,
+   "money": 458815.4089999999,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec190330sriind"
   },
   {
-   "rank": 3,
-   "title": "Saurashtra vs Services",
-   "money": 147317.653,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec182230svcssau"
-  },
-  {
-   "rank": 4,
-   "title": "Nice Try vs. GenOne",
-   "money": 69155.7484,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec190400nicg1"
-  },
-  {
-   "rank": 5,
+   "rank": 2,
    "title": "Tripura vs Kerala",
-   "money": 63244.697400000005,
+   "money": 71191.8011,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec182230kertpura"
   },
   {
-   "rank": 6,
+   "rank": 3,
    "title": "QT DIG vs. Gen.G Esports",
-   "money": 55409.5532,
+   "money": 56087.46829999999,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec190300qtdgeng"
   },
   {
-   "rank": 7,
-   "title": "Nice Try vs. GenOne: Map 2 Winner",
-   "money": 45556.8836,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec190400nicg1-2"
-  },
-  {
-   "rank": 8,
+   "rank": 4,
    "title": "Bursaspor vs K\u00f6rfez Basket",
-   "money": 32292.5498,
+   "money": 40768.861300000004,
    "link": "https://kalshi.com/markets/kxbslgame/kxbslgame-26dec190500brskor"
   },
   {
+   "rank": 5,
+   "title": "Gujarat vs Hyderabad",
+   "money": 16307.5445,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec182230hydguj"
+  },
+  {
+   "rank": 6,
+   "title": "Kryon Esports vs. Sharper Esport",
+   "money": 14017.078599999999,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec190300kryspe"
+  },
+  {
+   "rank": 7,
+   "title": "Kalmychata vs. Yellow Submarine: Map 2 Winner",
+   "money": 12409.6201,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec190500kalmyyes-2"
+  },
+  {
+   "rank": 8,
+   "title": "Beijing Royal Fighters vs Guangdong Southern Tigers",
+   "money": 11441.2002,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec190635brfgst"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: Los Angeles Lakers (Ray) vs New York Knicks (Miles)",
-   "money": 17991.946600000003,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec190604raymile"
+   "title": "Bursaspor vs K\u00f6rfez Basket: Total Points",
+   "money": 10807.368999999999,
+   "link": "https://kalshi.com/markets/kxbsltotal/kxbsltotal-26dec190500brskor"
   },
   {
    "rank": 10,
-   "title": "Kryon Esports vs. Sharper Esport",
-   "money": 13928.7234,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec190300kryspe"
+   "title": "Kalmychata vs. Yellow Submarine",
+   "money": 9800.0796,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec190500kalmyyes"
   }
  ]
 }
