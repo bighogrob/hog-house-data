@@ -1,6 +1,6 @@
 {
- "generated_at": 1797708396,
- "generated_label": "Sat Dec 19 \u00b7 2:26 PM ET",
+ "generated_at": 1797710177,
+ "generated_label": "Sat Dec 19 \u00b7 2:56 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
@@ -9,8 +9,8 @@
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1352\u2013501 \u00b7 73%",
-   "pnl": "hypo \u221234.44u"
+   "line": "1354\u2013501 \u00b7 73%",
+   "pnl": "hypo \u221233.78u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -22,7 +22,7 @@
   },
   {
    "name": "Prime Calls \u2014 grading quietly",
-   "line": "45 bets \u00b7 \u221210.49u"
+   "line": "46 bets \u00b7 \u22129.90u"
   },
   {
    "name": "Hogfather \u2014 Daily Pick",
@@ -48,9 +48,9 @@
  "lock500": {
   "stake": 500,
   "target": 50,
-  "count": 23,
-  "record": "19\u20134",
-  "running": -461.33,
+  "count": 24,
+  "record": "20\u20134",
+  "running": -422.31,
   "complete": false,
   "bets": [
    {
@@ -282,6 +282,16 @@
     "result": "W",
     "pnl": 118.0,
     "running": -461.33
+   },
+   {
+    "n": 24,
+    "date": "2026-12-20",
+    "time": "03:15",
+    "call": "UP",
+    "price": 92.3,
+    "result": "W",
+    "pnl": 39.02,
+    "running": -422.31
    }
   ]
  },
