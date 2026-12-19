@@ -1,6 +1,6 @@
 {
- "generated_at": 1797685899,
- "generated_label": "Saturday Dec 19 \u00b7 8:11 AM ET",
+ "generated_at": 1797687585,
+ "generated_label": "Saturday Dec 19 \u00b7 8:39 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -42,6 +42,24 @@
    "fair_cents": 93.3
   },
   {
+   "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
+   "player": "Stefon Diggs",
+   "team": "WSH",
+   "sport": "NFL",
+   "market": "REC 20+",
+   "ask_cents": 85,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 7.9,
+   "game": "ATL @ WSH",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
+   "fair_cents": 92.9
+  },
+  {
    "id": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-10",
    "player": "Jakobi Meyers",
    "team": "JAX",
@@ -58,24 +76,6 @@
    "context": "caution: starting QB Trevor Lawrence is out",
    "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence \u2014 he's out Sunday.",
    "fair_cents": 93.3
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-25",
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "sport": "NFL",
-   "market": "REC 25+",
-   "ask_cents": 86,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 6.9,
-   "game": "NYJ @ ARI",
-   "tip_label": "4:05 PM ET",
-   "context": "clear",
-   "note": "Perfect 12-for-12 at 25+ \u2014 the slide to 86\u00a2 pushed his edge over the main bar.",
-   "fair_cents": 92.9
   },
   {
    "id": "KXNFLRECYDS-26DEC20BALPIT-PITPFREIERMUTH88-10",
@@ -96,21 +96,21 @@
    "fair_cents": 86.7
   },
   {
-   "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
-   "player": "Stefon Diggs",
-   "team": "WSH",
+   "id": "KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-25",
+   "player": "Garrett Wilson",
+   "team": "NYJ",
    "sport": "NFL",
-   "market": "REC 20+",
+   "market": "REC 25+",
    "ask_cents": 87,
    "hits": 12,
    "sample": 12,
    "hit_pct": 100.0,
    "last5": "5/5",
    "edge_points": 5.9,
-   "game": "ATL @ WSH",
-   "tip_label": "1:00 PM ET",
+   "game": "NYJ @ ARI",
+   "tip_label": "4:05 PM ET",
    "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
+   "note": "Perfect 12-for-12 at 25+ and still priced with room \u2014 a clean main-band edge.",
    "fair_cents": 92.9
   },
   {
