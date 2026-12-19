@@ -1,28 +1,10 @@
 {
- "generated_at": 1797720097,
- "generated_label": "Saturday Dec 19 \u00b7 5:41 PM ET",
+ "generated_at": 1797721847,
+ "generated_label": "Saturday Dec 19 \u00b7 6:10 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
  "legs": [
-  {
-   "id": "KXNBAPRA-26DEC19LALDEN-LALWKESSLER14-20",
-   "player": "Walker Kessler",
-   "team": "LAL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 81,
-   "hits": 25,
-   "sample": 26,
-   "hit_pct": 96.2,
-   "last5": "5/5",
-   "edge_points": 11.9,
-   "game": "LAL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "25-of-26 at this floor and the price still leaves meat on the bone.",
-   "fair_cents": 92.9
-  },
   {
    "id": "KXNFLRECYDS-26DEC20NOTB-NODVELE14-10",
    "player": "Devaughn Vele",
@@ -60,24 +42,6 @@
    "fair_cents": 93.3
   },
   {
-   "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
-   "player": "Stefon Diggs",
-   "team": "WSH",
-   "sport": "NFL",
-   "market": "REC 20+",
-   "ask_cents": 87,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.9,
-   "game": "ATL @ WSH",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
-   "fair_cents": 92.9
-  },
-  {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUXHUTCHINSON19-10",
    "player": "Xavier Hutchinson",
    "team": "HOU",
@@ -96,6 +60,24 @@
    "fair_cents": 93.3
   },
   {
+   "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
+   "player": "Stefon Diggs",
+   "team": "WSH",
+   "sport": "NFL",
+   "market": "REC 20+",
+   "ask_cents": 85,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 7.9,
+   "game": "ATL @ WSH",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
+   "fair_cents": 92.9
+  },
+  {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
    "player": "Tank Dell",
    "team": "HOU",
@@ -112,24 +94,6 @@
    "context": "clear",
    "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record.",
    "fair_cents": 88.9
-  },
-  {
-   "id": "KXNBA3PT-26DEC19PORCHA-PORJMORANT1-1",
-   "player": "Ja Morant",
-   "team": "POR",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 80,
-   "hits": 11,
-   "sample": 12,
-   "hit_pct": 91.7,
-   "last5": "4/5",
-   "edge_points": 5.7,
-   "game": "POR @ CHA",
-   "tip_label": "6:00 PM ET",
-   "context": "caution: Miller day-to-day",
-   "note": "11-of-12 from deep at this floor; the caution is the company, not the shot.",
-   "fair_cents": 85.7
   },
   {
    "id": "KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1",
@@ -249,25 +213,6 @@
    "risk": true
   },
   {
-   "id": "KXNBAPRA-26DEC19PORCHA-CHAGALLEN8-15",
-   "player": "Grayson Allen",
-   "team": "CHA",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 75,
-   "hits": 19,
-   "sample": 22,
-   "hit_pct": 86.4,
-   "last5": "5/5",
-   "edge_points": 8.3,
-   "game": "POR @ CHA",
-   "tip_label": "6:00 PM ET",
-   "context": "clear",
-   "note": "19-of-22 at 15+ with a perfect last five \u2014 priced in the risk band.",
-   "fair_cents": 83.3,
-   "risk": true
-  },
-  {
    "id": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10",
    "player": "Malachi Fields",
    "team": "NYG",
@@ -284,25 +229,6 @@
    "context": "clear",
    "note": "12-of-13 at the floor with a 4-of-5 recent run.",
    "fair_cents": 86.7,
-   "risk": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC19LALDEN-DENNJOKIC15-1",
-   "player": "Nikola Joki\u0107",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 76,
-   "hits": 21,
-   "sample": 25,
-   "hit_pct": 84.0,
-   "last5": "4/5",
-   "edge_points": 5.5,
-   "game": "LAL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "21-of-25 from deep at 1+ \u2014 the big man only needs one to fall.",
-   "fair_cents": 81.5,
    "risk": true
   }
  ]
