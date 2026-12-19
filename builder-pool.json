@@ -1,6 +1,6 @@
 {
- "generated_at": 1797653425,
- "generated_label": "Friday Dec 18 \u00b7 11:10 PM ET",
+ "generated_at": 1797655233,
+ "generated_label": "Friday Dec 18 \u00b7 11:40 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -11,16 +11,16 @@
    "team": "SEA",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 64,
+   "ask_cents": 65,
    "hits": 11,
    "sample": 13,
    "hit_pct": 84.6,
    "last5": "4/5",
-   "edge_points": 16.0,
+   "edge_points": 15.0,
    "game": "SEA @ PHI",
    "tip_label": "5:00 PM ET",
    "context": "clear",
-   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 64 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board."
+   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 65 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board."
   },
   {
    "id": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-30",
