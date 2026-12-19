@@ -1,65 +1,65 @@
 {
- "generated_at": 1797686664,
+ "generated_at": 1797688475,
  "entries": [
   {
    "rank": 1,
-   "title": "Tabacco vs Debru",
-   "money": 938725.3134,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec19tabdeb"
-  },
-  {
-   "rank": 2,
    "title": "India vs Sri Lanka",
-   "money": 771278.6754,
+   "money": 877671.6579000001,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec190330sriind"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Brentford vs Newcastle",
-   "money": 292605.6677,
+   "money": 644502.5493,
    "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec19brenew"
+  },
+  {
+   "rank": 3,
+   "title": "St. Pauli vs Hertha",
+   "money": 123968.4746,
+   "link": "https://kalshi.com/markets/kxbundesliga2game/kxbundesliga2game-26dec19stpbsc"
   },
   {
    "rank": 4,
    "title": "Sevilla vs Santander",
-   "money": 76880.13339999999,
+   "money": 117076.6456,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec19sevsan"
   },
   {
    "rank": 5,
-   "title": "Chiangrai vs Rasisalai United",
-   "money": 61590.8598,
-   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec19chiras"
-  },
-  {
-   "rank": 6,
-   "title": "Beijing Royal Fighters vs Guangdong Southern Tigers",
-   "money": 57124.5409,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec190635brfgst"
-  },
-  {
-   "rank": 7,
    "title": "HOTU vs. B8",
-   "money": 56090.1892,
+   "money": 71123.97379999999,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec190700hotub8"
   },
   {
-   "rank": 8,
-   "title": "St. Pauli vs Hertha",
-   "money": 53495.606,
-   "link": "https://kalshi.com/markets/kxbundesliga2game/kxbundesliga2game-26dec19stpbsc"
+   "rank": 6,
+   "title": "Barnsley vs Huddersfield",
+   "money": 66843.71250000001,
+   "link": "https://kalshi.com/markets/kxefll1game/kxefll1game-26dec19barhud"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "title": "South Africa vs India",
-   "money": 48992.287800000006,
+   "money": 53224.416,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec190700indrsa"
   },
   {
+   "rank": 8,
+   "title": "Watford vs Bolton",
+   "money": 51684.4039,
+   "link": "https://kalshi.com/markets/kxeflchampionshipgame/kxeflchampionshipgame-26dec19watbol"
+  },
+  {
+   "rank": 9,
+   "title": "Bristol City vs Cardiff",
+   "money": 51332.4922,
+   "link": "https://kalshi.com/markets/kxeflchampionshipgame/kxeflchampionshipgame-26dec19brccar"
+  },
+  {
    "rank": 10,
-   "title": "Wolfsburg vs Bielefeld",
-   "money": 40255.371,
-   "link": "https://kalshi.com/markets/kxbundesliga2game/kxbundesliga2game-26dec19wobarm"
+   "title": "Birmingham vs West Ham",
+   "money": 46877.156299999995,
+   "link": "https://kalshi.com/markets/kxeflchampionshipgame/kxeflchampionshipgame-26dec19bcwhu"
   }
  ]
 }
