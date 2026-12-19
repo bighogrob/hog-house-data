@@ -1,6 +1,6 @@
 {
- "generated_at": 1797693267,
- "generated_label": "Saturday Dec 19 \u00b7 10:14 AM ET",
+ "generated_at": 1797694842,
+ "generated_label": "Saturday Dec 19 \u00b7 10:40 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -150,22 +150,40 @@
    "fair_cents": 86.7
   },
   {
+   "id": "KXNFLRECYDS-26DEC20NOTB-TBCGODWIN14-10",
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 80,
+   "hits": 11,
+   "sample": 12,
+   "hit_pct": 91.7,
+   "last5": "4/5",
+   "edge_points": 5.7,
+   "game": "NO @ TB",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "11-of-12 at 10+ \u2014 Tampa's safety valve keeps clearing this.",
+   "fair_cents": 85.7
+  },
+  {
    "id": "KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1",
    "player": "Evan Bouchard",
    "team": "EDM",
    "sport": "NHL",
    "market": "1+ PTS",
-   "ask_cents": 67,
+   "ask_cents": 66,
    "hits": 32,
    "sample": 37,
    "hit_pct": 86.5,
    "last5": "4/5",
-   "edge_points": 17.6,
+   "edge_points": 18.6,
    "game": "UTA @ EDM",
    "tip": "3:30 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Evan Bouchard has a point in 32 of 37 and 4/5 of his last five \u2014 at 67 cents the edge is real, even with the goalie unconfirmed."
+   "note": "Evan Bouchard has a point in 32 of 37 and 4/5 of his last five \u2014 at 66 cents the edge is real, even with the goalie unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC19UTAEDM-EDMCMCDAVID97-1",
@@ -224,25 +242,6 @@
  ],
  "bench": [
   {
-   "id": "KXNFLPASSYDS-26DEC20DALLAR-DALDPRESCOTT4-175",
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "sport": "NFL",
-   "market": "PASS 175+",
-   "ask_cents": 89,
-   "hits": 13,
-   "sample": 13,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 4.3,
-   "game": "DAL @ LAR",
-   "tip_label": "4:25 PM ET",
-   "context": "clear",
-   "note": "13-for-13 at 175+ \u2014 Dak clears this before halftime most weeks.",
-   "fair_cents": 93.3,
-   "bench": true
-  },
-  {
    "id": "KXNBAPRA-26DEC19CHIDAL-CHIMBUZELIS14-15",
    "player": "Matas Buzelis",
    "team": "CHI",
@@ -258,8 +257,8 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "25-of-27 at 15+ \u2014 the edge is thin, the record isn't.",
-   "bench": true,
-   "fair_cents": 89.7
+   "fair_cents": 89.7,
+   "bench": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20DALLAR-DALRFLOURNOY19-10",
@@ -278,8 +277,8 @@
    "context": "clear",
    "note": "12-of-13 at the floor. INCENTIVE: needs 40 rec yds for $500000",
    "fair_cents": 86.7,
-   "bench": true,
-   "incentive": "INCENTIVE: needs 40 rec yds for $500000"
+   "incentive": "INCENTIVE: needs 40 rec yds for $500000",
+   "bench": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20DENLV-LVAJEANTY2-10",
@@ -298,6 +297,25 @@
    "context": "clear",
    "note": "12-of-13 at 10+ out of the backfield.",
    "fair_cents": 86.7,
+   "bench": true
+  },
+  {
+   "id": "KXNFLPASSYDS-26DEC20DALLAR-DALDPRESCOTT4-175",
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "sport": "NFL",
+   "market": "PASS 175+",
+   "ask_cents": 92,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.3,
+   "game": "DAL @ LAR",
+   "tip_label": "4:25 PM ET",
+   "context": "clear",
+   "note": "13-for-13 at 175+ \u2014 Dak clears this before halftime most weeks.",
+   "fair_cents": 93.3,
    "bench": true
   }
  ],
@@ -360,25 +378,6 @@
    "risk": true
   },
   {
-   "id": "KXNFLRECYDS-26DEC20NOTB-TBCGODWIN14-10",
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 79,
-   "hits": 11,
-   "sample": 12,
-   "hit_pct": 91.7,
-   "last5": "4/5",
-   "edge_points": 6.7,
-   "game": "NO @ TB",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "11-of-12 at 10+ \u2014 Tampa's safety valve keeps clearing this.",
-   "fair_cents": 85.7,
-   "risk": true
-  },
-  {
    "id": "KXNBA3PT-26DEC19LALDEN-DENNJOKIC15-1",
    "player": "Nikola Joki\u0107",
    "team": "DEN",
@@ -394,8 +393,8 @@
    "tip_label": "9:00 PM ET",
    "context": "clear",
    "note": "21-of-25 at 1+ from deep and the price just eased into the risk band.",
-   "risk": true,
-   "fair_cents": 81.5
+   "fair_cents": 81.5,
+   "risk": true
   }
  ]
 }
