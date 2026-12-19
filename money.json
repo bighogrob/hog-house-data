@@ -1,65 +1,65 @@
 {
- "generated_at": 1797670540,
+ "generated_at": 1797672399,
  "entries": [
   {
    "rank": 1,
    "title": "Belozertsev vs Miletich",
-   "money": 351570.3348,
+   "money": 491878.69680000003,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec19belmil"
   },
   {
    "rank": 2,
-   "title": "Frontale vs Kashiwa",
-   "money": 232261.9306,
-   "link": "https://kalshi.com/markets/kxjleaguegame/kxjleaguegame-26dec19kawrey"
-  },
-  {
-   "rank": 3,
-   "title": "Gamba vs Machida Z",
-   "money": 211784.01820000002,
-   "link": "https://kalshi.com/markets/kxjleaguegame/kxjleaguegame-26dec19gammac"
-  },
-  {
-   "rank": 4,
    "title": "India vs Sri Lanka",
-   "money": 204295.37840000005,
+   "money": 239549.74839999998,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec190330sriind"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "title": "Resp Gaming vs. Team Tidebound: Map 2 Winner",
-   "money": 184674.281,
+   "money": 157470.54690000002,
    "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec190300rgtt-2"
   },
   {
-   "rank": 6,
-   "title": "Sydney Thunder vs Sydney Sixers",
-   "money": 119020.6271,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec190315ssst"
-  },
-  {
-   "rank": 7,
+   "rank": 4,
    "title": "Babel vs Eigelsbach",
-   "money": 116480.524,
+   "money": 155956.3277,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec19babeig"
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "title": "Sydney Thunder vs Sydney Sixers",
+   "money": 153536.499,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec190315ssst"
+  },
+  {
+   "rank": 6,
    "title": "LG Sakers vs KT Sonicboom",
-   "money": 66949.18000000001,
+   "money": 100849.39679999999,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec190230sakson"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "title": "Thailand vs Singapore",
+   "money": 68810.1438,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec190130sintha"
+  },
+  {
+   "rank": 8,
    "title": "Ivanova / Kostova vs Garnevska / Simeonova",
-   "money": 41336.8111,
+   "money": 61940.92,
    "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec19ivakosgarsim"
   },
   {
+   "rank": 9,
+   "title": "Boussaffir vs Paoletti",
+   "money": 49679.1128,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec19boupao"
+  },
+  {
    "rank": 10,
-   "title": "Thailand vs Singapore",
-   "money": 38336.8048,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec190130sintha"
+   "title": "6yuBoJlbl vs. Lynn Vision",
+   "money": 47644.4016,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec190300yublvg"
   }
  ]
 }
