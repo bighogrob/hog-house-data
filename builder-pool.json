@@ -1,10 +1,28 @@
 {
- "generated_at": 1797711071,
- "generated_label": "Saturday Dec 19 · 3:08 PM ET",
- "record_line": "Era 5 legs 52–15",
- "risk_record_line": "Risk tier · legs 1–1",
- "nhl_record_line": "NHL points shelf · legs 5–3",
+ "generated_at": 1797712794,
+ "generated_label": "Saturday Dec 19 \u00b7 3:38 PM ET",
+ "record_line": "Era 5 legs 52\u201315",
+ "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC19LALDEN-LALWKESSLER14-20",
+   "player": "Walker Kessler",
+   "team": "LAL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 80,
+   "hits": 25,
+   "sample": 26,
+   "hit_pct": 96.2,
+   "last5": "5/5",
+   "edge_points": 12.9,
+   "game": "LAL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "25-of-26 at 20+ PRA, 5-for-5 lately \u2014 a monster edge hiding in the risk band.",
+   "fair_cents": 92.9
+  },
   {
    "id": "KXNFLRECYDS-26DEC20NOTB-NODVELE14-10",
    "player": "Devaughn Vele",
@@ -24,25 +42,6 @@
    "fair_cents": 93.3
   },
   {
-   "id": "KXNBAPRA-26DEC19LALDEN-LALWKESSLER14-20",
-   "player": "Walker Kessler",
-   "team": "LAL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 81,
-   "hits": 25,
-   "sample": 26,
-   "hit_pct": 96.2,
-   "last5": "5/5",
-   "edge_points": 11.9,
-   "game": "LAL @ DEN",
-   "tip_label": "9:00 PM ET",
-   "context": "clear",
-   "note": "25-of-26 at 20+ PRA, 5-for-5 lately — a monster edge hiding in the risk band.",
-   "fair_cents": 92.9,
-   "risk": true
-  },
-  {
    "id": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-10",
    "player": "Jakobi Meyers",
    "team": "JAX",
@@ -57,7 +56,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "caution: starting QB Trevor Lawrence is out",
-   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence — he's out Sunday.",
+   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence \u2014 he's out Sunday.",
    "fair_cents": 93.3
   },
   {
@@ -75,7 +74,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "13-for-13 at 10+ — Stroud feeds him early and often.",
+   "note": "13-for-13 at 10+ \u2014 Stroud feeds him early and often.",
    "fair_cents": 93.3
   },
   {
@@ -93,7 +92,7 @@
    "game": "ATL @ WSH",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five — the veteran cashes this in his sleep.",
+   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
    "fair_cents": 92.9
   },
   {
@@ -111,8 +110,26 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "Perfect 7-for-7 at the floor since he's been back — small sample, clean record.",
+   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record.",
    "fair_cents": 88.9
+  },
+  {
+   "id": "KXNBA3PT-26DEC19PORCHA-PORJMORANT1-1",
+   "player": "Ja Morant",
+   "team": "POR",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 80,
+   "hits": 11,
+   "sample": 12,
+   "hit_pct": 91.7,
+   "last5": "4/5",
+   "edge_points": 5.7,
+   "game": "POR @ CHA",
+   "tip_label": "6:00 PM ET",
+   "context": "caution: opponent return possible: Brandon Miller day-to-day",
+   "note": "11-of-12 at 1+ from deep, 4-of-5 lately \u2014 one make is all this leg asks.",
+   "fair_cents": 85.7
   },
   {
    "id": "KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1",
@@ -128,9 +145,9 @@
    "edge_points": 18.6,
    "game": "UTA @ EDM",
    "tip": "3:30 PM ET",
-   "context": "caution — goalie unconfirmed",
+   "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Evan Bouchard has a point in 32 of 37 and 4/5 of his last five, with the goalie still unconfirmed — the number is there."
+   "note": "Evan Bouchard has a point in 32 of 37 and 4/5 of his last five, with the goalie still unconfirmed \u2014 the number is there."
   },
   {
    "id": "KXNHLPTS-26DEC19DALWPG-DALMRANTANEN96-1",
@@ -146,9 +163,9 @@
    "edge_points": 8.3,
    "game": "DAL @ WPG",
    "tip": "7:00 PM ET",
-   "context": "caution — goalie unconfirmed",
+   "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Mikko Rantanen has a point in 25 of 33 and 4/5 of his last five, with the goalie still unconfirmed — the number is there."
+   "note": "Mikko Rantanen has a point in 25 of 33 and 4/5 of his last five, with the goalie still unconfirmed \u2014 the number is there."
   }
  ],
  "bench": [
@@ -167,7 +184,7 @@
    "game": "IND @ TEN",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-of-13 at the floor; the drop to 81¢ pushed his edge over the main bar.",
+   "note": "12-of-13 at the floor; the drop to 81\u00a2 pushed his edge over the main bar.",
    "fair_cents": 86.7,
    "bench": true
   },
@@ -186,7 +203,7 @@
    "game": "POR @ CHA",
    "tip_label": "6:00 PM ET",
    "context": "clear",
-   "note": "24-for-26 from deep at this floor — the edge is thin but the stroke is real.",
+   "note": "24-for-26 from deep at this floor \u2014 the edge is thin but the stroke is real.",
    "bench": true,
    "fair_cents": 89.3
   },
@@ -205,13 +222,13 @@
    "game": "ORL @ ATL",
    "tip_label": "7:00 PM ET",
    "context": "caution: thin conditioned sample Franz Wagner out: 3 games",
-   "note": "Perfect 24-for-24 at 1+ from deep — priced like it, so he sits on the bench.",
+   "note": "Perfect 24-for-24 at 1+ from deep \u2014 priced like it, so he sits on the bench.",
    "fair_cents": 96.2,
    "bench": true
   },
   {
    "id": "KXNBAPRA-26DEC19PORCHA-CHAMDIABATE14-15",
-   "player": "Moussa Diabaté",
+   "player": "Moussa Diabat\u00e9",
    "team": "CHA",
    "sport": "NBA",
    "market": "PRA 15+",
@@ -224,7 +241,7 @@
    "game": "POR @ CHA",
    "tip_label": "6:00 PM ET",
    "context": "caution: minutes trending down (last-3 vs season ratio 0.75)",
-   "note": "20-for-23 at the floor, but his minutes are trending down — handle with care.",
+   "note": "20-for-23 at the floor, but his minutes are trending down \u2014 handle with care.",
    "bench": true,
    "fair_cents": 84.0
   },
@@ -243,7 +260,7 @@
    "game": "ORL @ ATL",
    "tip_label": "7:00 PM ET",
    "context": "caution: thin conditioned sample Franz Wagner out: 3 games",
-   "note": "23-of-25 at 2+ threes, 5-for-5 lately — the edge is thin, the stroke isn't.",
+   "note": "23-of-25 at 2+ threes, 5-for-5 lately \u2014 the edge is thin, the stroke isn't.",
    "fair_cents": 88.9,
    "bench": true
   },
@@ -284,7 +301,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "9-of-10 at 10+ priced like a coin flip — the biggest edge on the board.",
+   "note": "9-of-10 at 10+ priced like a coin flip \u2014 the biggest edge on the board.",
    "fair_cents": 83.3,
    "risk": true
   },
@@ -303,7 +320,7 @@
    "game": "BAL @ PIT",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-of-13 at the floor, 5-for-5 lately — the old pro at a discount.",
+   "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
    "fair_cents": 86.7,
    "risk": true
   },
@@ -322,7 +339,7 @@
    "game": "POR @ CHA",
    "tip_label": "6:00 PM ET",
    "context": "clear",
-   "note": "19-for-22 at this floor and the price just slid into range — 75¢ for an 86% bat.",
+   "note": "19-for-22 at this floor and the price just slid into range \u2014 75\u00a2 for an 86% bat.",
    "risk": true,
    "fair_cents": 83.3
   },
@@ -341,7 +358,7 @@
    "game": "POR @ CHA",
    "tip_label": "6:00 PM ET",
    "context": "caution: opponent return possible: Brandon Miller day-to-day",
-   "note": "22-of-27 at 20+ PRA, 4-of-5 lately — the big man keeps clearing this floor at a discount.",
+   "note": "22-of-27 at 20+ PRA, 4-of-5 lately \u2014 the big man keeps clearing this floor at a discount.",
    "fair_cents": 79.3,
    "risk": true
   },
@@ -365,22 +382,22 @@
    "risk": true
   },
   {
-   "id": "KXNBA3PT-26DEC19PORCHA-PORJMORANT1-1",
-   "player": "Ja Morant",
-   "team": "POR",
+   "id": "KXNBA3PT-26DEC19LALDEN-DENNJOKIC15-1",
+   "player": "Nikola Joki\u0107",
+   "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 79,
-   "hits": 11,
-   "sample": 12,
-   "hit_pct": 91.7,
+   "ask_cents": 76,
+   "hits": 21,
+   "sample": 25,
+   "hit_pct": 84.0,
    "last5": "4/5",
-   "edge_points": 6.7,
-   "game": "POR @ CHA",
-   "tip_label": "6:00 PM ET",
-   "context": "caution: opponent return possible: Brandon Miller day-to-day",
-   "note": "11-of-12 at 1+ from deep, 4-of-5 lately — one make is all this leg asks.",
-   "fair_cents": 85.7,
+   "edge_points": 5.5,
+   "game": "LAL @ DEN",
+   "tip_label": "9:00 PM ET",
+   "context": "clear",
+   "note": "21-of-25 at 1+ threes with 4-of-5 lately \u2014 the big man clears this floor most nights.",
+   "fair_cents": 81.5,
    "risk": true
   }
  ]
