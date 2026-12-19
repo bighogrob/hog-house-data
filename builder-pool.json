@@ -1,6 +1,6 @@
 {
- "generated_at": 1797707384,
- "generated_label": "Saturday Dec 19 \u00b7 2:09 PM ET",
+ "generated_at": 1797709239,
+ "generated_label": "Saturday Dec 19 \u00b7 2:40 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -96,24 +96,6 @@
    "fair_cents": 88.9
   },
   {
-   "id": "KXNBA3PT-26DEC19PORCHA-PORJMORANT1-1",
-   "player": "Ja Morant",
-   "team": "POR",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 80,
-   "hits": 11,
-   "sample": 12,
-   "hit_pct": 91.7,
-   "last5": "4/5",
-   "edge_points": 5.7,
-   "game": "POR @ CHA",
-   "tip_label": "6:00 PM ET",
-   "context": "caution: opponent return possible: Brandon Miller day-to-day",
-   "note": "11-of-12 at 1+ from deep, 4-of-5 lately \u2014 one make is all this leg asks.",
-   "fair_cents": 85.7
-  },
-  {
    "id": "KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1",
    "player": "Evan Bouchard",
    "team": "EDM",
@@ -129,7 +111,7 @@
    "tip": "3:30 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Bouchard is cashing points in 32 of 37 and 4 of his last 5 \u2014 at 66 cents with an 18.6 edge, the blue line is producing like a top forward, goalie just isn't confirmed yet."
+   "note": "Evan Bouchard has a point in 32 of 37 and 4/5 of his last five, with the goalie still unconfirmed \u2014 the number is there."
   },
   {
    "id": "KXNHLPTS-26DEC19DALWPG-DALMRANTANEN96-1",
@@ -147,7 +129,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Rantanen has a point in 25 of 33 and 4 of his last 5 \u2014 66 cents against a 74.3 fair is value on a man who lives on the scoresheet, goalie unconfirmed or not."
+   "note": "Mikko Rantanen has a point in 25 of 33 and 4/5 of his last five, with the goalie still unconfirmed \u2014 the number is there."
   }
  ],
  "bench": [
@@ -206,25 +188,6 @@
    "context": "caution: thin conditioned sample Franz Wagner out: 3 games",
    "note": "23-of-25 at 2+ threes, 5-for-5 lately \u2014 the edge is thin, the stroke isn't.",
    "fair_cents": 88.9,
-   "bench": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC19CHIDAL-CHIMBUZELIS14-15",
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 87,
-   "hits": 25,
-   "sample": 27,
-   "hit_pct": 92.6,
-   "last5": "5/5",
-   "edge_points": 2.7,
-   "game": "CHI @ DAL",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "25-of-27 at 15+ PRA with a perfect last five \u2014 the dip to 84\u00a2 pushed his edge over the main bar.",
-   "fair_cents": 89.7,
    "bench": true
   },
   {
@@ -361,6 +324,25 @@
    "context": "clear",
    "note": "12-of-13 at the floor with a 4-of-5 recent run.",
    "fair_cents": 86.7,
+   "risk": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC19PORCHA-PORJMORANT1-1",
+   "player": "Ja Morant",
+   "team": "POR",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 79,
+   "hits": 11,
+   "sample": 12,
+   "hit_pct": 91.7,
+   "last5": "4/5",
+   "edge_points": 6.7,
+   "game": "POR @ CHA",
+   "tip_label": "6:00 PM ET",
+   "context": "caution: opponent return possible: Brandon Miller day-to-day",
+   "note": "11-of-12 at 1+ from deep, 4-of-5 lately \u2014 one make is all this leg asks.",
+   "fair_cents": 85.7,
    "risk": true
   }
  ]
