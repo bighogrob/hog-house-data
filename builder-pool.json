@@ -1,7 +1,7 @@
 {
- "generated_at": 1797649783,
- "generated_label": "Friday Dec 18 \u00b7 10:09 PM ET",
- "record_line": "Era 5 legs 48\u201315",
+ "generated_at": 1797651686,
+ "generated_label": "Friday Dec 18 \u00b7 10:41 PM ET",
+ "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 4\u20132",
  "legs": [
@@ -20,7 +20,8 @@
    "game": "SEA @ PHI",
    "tip_label": "5:00 PM ET",
    "context": "clear",
-   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 65 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board."
+   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 65 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board.",
+   "fair_cents": 80.0
   },
   {
    "id": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-30",
@@ -37,7 +38,8 @@
    "game": "CHI @ BUF",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "Rome Odunze has cleared 30+ receiving yards in all 13 games this season, perfect in his last 5 \u2014 84 cents against a smoothed fair of 93.3."
+   "note": "Rome Odunze has cleared 30+ receiving yards in all 13 games this season, perfect in his last 5 \u2014 84 cents against a smoothed fair of 93.3.",
+   "fair_cents": 93.3
   },
   {
    "id": "KXNFLRECYDS-26DEC19SEAPHI-SEAABARNER88-10",
@@ -54,7 +56,8 @@
    "game": "SEA @ PHI",
    "tip_label": "5:00 PM ET",
    "context": "clear",
-   "note": "AJ Barner has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 73 cents against a smoothed fair of 80.0 earns a seat."
+   "note": "AJ Barner has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 73 cents against a smoothed fair of 80.0 earns a seat.",
+   "fair_cents": 80.0
   },
   {
    "id": "KXNHLPTS-26DEC18NSHNYR-NSHSSTAMKOS91-1",
@@ -110,7 +113,8 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "Khalil Shakir has cleared 25+ receiving yards in 12 of 13, perfect in his last 5 \u2014 the rate is elite, the +2.7 edge is why he sits on the bench.",
-   "bench": true
+   "bench": true,
+   "fair_cents": 86.7
   }
  ],
  "risk": []
