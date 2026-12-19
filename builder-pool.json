@@ -1,9 +1,9 @@
 {
- "generated_at": 1797700222,
- "generated_label": "Saturday Dec 19 · 12:10 PM ET",
- "record_line": "Era 5 legs 52–15",
- "risk_record_line": "Risk tier · legs 1–1",
- "nhl_record_line": "NHL points shelf · legs 5–3",
+ "generated_at": 1797702343,
+ "generated_label": "Saturday Dec 19 \u00b7 12:45 PM ET",
+ "record_line": "Era 5 legs 52\u201315",
+ "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
  "legs": [
   {
    "id": "KXNFLRECYDS-26DEC20NOTB-NODVELE14-10",
@@ -38,7 +38,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "caution: starting QB Trevor Lawrence is out",
-   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence — he's out Sunday.",
+   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence \u2014 he's out Sunday.",
    "fair_cents": 93.3
   },
   {
@@ -56,7 +56,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "13-for-13 at 10+ — Stroud feeds him early and often.",
+   "note": "13-for-13 at 10+ \u2014 Stroud feeds him early and often.",
    "fair_cents": 93.3
   },
   {
@@ -74,7 +74,7 @@
    "game": "ATL @ WSH",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five — the veteran cashes this in his sleep.",
+   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
    "fair_cents": 92.9
   },
   {
@@ -92,7 +92,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "Perfect 7-for-7 at the floor since he's been back — small sample, clean record.",
+   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record.",
    "fair_cents": 88.9
   },
   {
@@ -110,7 +110,7 @@
    "game": "IND @ TEN",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-of-13 at the floor; the drop to 81¢ pushed his edge over the main bar.",
+   "note": "12-of-13 at the floor; the drop to 81\u00a2 pushed his edge over the main bar.",
    "fair_cents": 86.7
   },
   {
@@ -128,8 +128,8 @@
    "game": "POR @ CHA",
    "tip_label": "6:00 PM ET",
    "context": "caution: opponent return possible: Brandon Miller day-to-day",
-   "fair_cents": 85.7,
-   "note": "11-of-12 at 1+ from deep, 4-of-5 lately — one make is all this leg asks."
+   "note": "11-of-12 at 1+ from deep, 4-of-5 lately \u2014 one make is all this leg asks.",
+   "fair_cents": 85.7
   },
   {
    "id": "KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1",
@@ -145,9 +145,9 @@
    "edge_points": 18.6,
    "game": "UTA @ EDM",
    "tip": "3:30 PM ET",
-   "context": "caution — goalie unconfirmed",
+   "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Bouchard is cashing a point in 86.5% of his games with an 18.6-point edge — goalie unconfirmed, but the number is the number."
+   "note": "Bouchard's been money all year \u2014 32 of 37 with a point, 4 of his last 5, and that +18.6 edge is the widest on the board, goalie still unconfirmed or not."
   },
   {
    "id": "KXNHLPTS-26DEC19DALWPG-DALMRANTANEN96-1",
@@ -163,9 +163,9 @@
    "edge_points": 8.3,
    "game": "DAL @ WPG",
    "tip": "7:00 PM ET",
-   "context": "caution — goalie unconfirmed",
+   "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Rantanen has a point in 75.8% of his games and 4 of his last 5, carrying an 8.3-point edge even with the goalie unconfirmed."
+   "note": "Rantanen's cashed in 25 of 33 and 4 of his last 5, a clean +8.3 edge even with the goalie picture still unconfirmed."
   }
  ],
  "bench": [
@@ -184,28 +184,9 @@
    "game": "CHI @ DAL",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "fair_cents": 89.7,
-   "note": "25-of-27 at 15+ PRA with a perfect last five — the second-year wing keeps clearing this floor.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC19ORLATL-ORLDBANE3-2",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "3PM 2+",
-   "ask_cents": 85,
-   "hits": 23,
-   "sample": 25,
-   "hit_pct": 92.0,
-   "last5": "5/5",
-   "edge_points": 3.9,
-   "game": "ORL @ ATL",
-   "tip_label": "7:00 PM ET",
-   "context": "caution: thin conditioned sample Franz Wagner out: 3 games",
-   "fair_cents": 88.9,
-   "note": "23-of-25 at 2+ threes, 5-for-5 lately — the edge is thin, the stroke isn't.",
-   "bench": true
+   "note": "25-of-27 at 15+ PRA with a perfect last five \u2014 the edge thinned as the price rose to 85\u00a2.",
+   "bench": true,
+   "fair_cents": 89.7
   },
   {
    "id": "KXNBA3PT-26DEC19ORLATL-ORLTDASILVA23-1",
@@ -222,9 +203,28 @@
    "game": "ORL @ ATL",
    "tip_label": "7:00 PM ET",
    "context": "caution: thin conditioned sample Franz Wagner out: 3 games",
-   "fair_cents": 96.2,
-   "note": "Perfect 24-for-24 at 1+ from deep — priced like it, so he sits on the bench.",
-   "bench": true
+   "note": "Perfect 24-for-24 at 1+ from deep \u2014 priced like it, so he sits on the bench.",
+   "bench": true,
+   "fair_cents": 96.2
+  },
+  {
+   "id": "KXNBA3PT-26DEC19ORLATL-ORLDBANE3-2",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "3PM 2+",
+   "ask_cents": 86,
+   "hits": 23,
+   "sample": 25,
+   "hit_pct": 92.0,
+   "last5": "5/5",
+   "edge_points": 2.9,
+   "game": "ORL @ ATL",
+   "tip_label": "7:00 PM ET",
+   "context": "caution: thin conditioned sample Franz Wagner out: 3 games",
+   "note": "23-of-25 at 2+ threes, 5-for-5 lately \u2014 the edge is thin, the stroke isn't.",
+   "bench": true,
+   "fair_cents": 88.9
   },
   {
    "id": "KXNFLRECYDS-26DEC20DALLAR-DALRFLOURNOY19-10",
@@ -242,9 +242,9 @@
    "tip_label": "4:25 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor. INCENTIVE: needs 40 rec yds for $500000",
+   "bench": true,
    "incentive": "INCENTIVE: needs 40 rec yds for $500000",
-   "fair_cents": 86.7,
-   "bench": true
+   "fair_cents": 86.7
   },
   {
    "id": "KXNFLRECYDS-26DEC20DENLV-LVAJEANTY2-10",
@@ -262,8 +262,8 @@
    "tip_label": "4:25 PM ET",
    "context": "clear",
    "note": "12-of-13 at 10+ out of the backfield.",
-   "fair_cents": 86.7,
-   "bench": true
+   "bench": true,
+   "fair_cents": 86.7
   },
   {
    "id": "KXNFLPASSYDS-26DEC20DALLAR-DALDPRESCOTT4-175",
@@ -280,9 +280,9 @@
    "game": "DAL @ LAR",
    "tip_label": "4:25 PM ET",
    "context": "clear",
-   "note": "13-for-13 at 175+ — Dak clears this before halftime most weeks.",
-   "fair_cents": 93.3,
-   "bench": true
+   "note": "13-for-13 at 175+ \u2014 Dak clears this before halftime most weeks.",
+   "bench": true,
+   "fair_cents": 93.3
   }
  ],
  "risk": [
@@ -301,9 +301,9 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "9-of-10 at 10+ priced like a coin flip — the biggest edge on the board.",
-   "fair_cents": 83.3,
-   "risk": true
+   "note": "9-of-10 at 10+ priced like a coin flip \u2014 the biggest edge on the board.",
+   "risk": true,
+   "fair_cents": 83.3
   },
   {
    "id": "KXNBAPRA-26DEC19LALDEN-LALWKESSLER14-20",
@@ -311,18 +311,18 @@
    "team": "LAL",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 76,
+   "ask_cents": 77,
    "hits": 25,
    "sample": 26,
    "hit_pct": 96.2,
    "last5": "5/5",
-   "edge_points": 16.9,
+   "edge_points": 15.9,
    "game": "LAL @ DEN",
    "tip_label": "9:00 PM ET",
    "context": "clear",
-   "fair_cents": 92.9,
-   "note": "25-of-26 at 20+ PRA, 5-for-5 lately — a monster edge hiding in the risk band.",
-   "risk": true
+   "note": "25-of-26 at 20+ PRA, 5-for-5 lately \u2014 a monster edge hiding in the risk band.",
+   "risk": true,
+   "fair_cents": 92.9
   },
   {
    "id": "KXNFLRECYDS-26DEC20BALPIT-BALMANDREWS89-10",
@@ -339,9 +339,9 @@
    "game": "BAL @ PIT",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-of-13 at the floor, 5-for-5 lately — the old pro at a discount.",
-   "fair_cents": 86.7,
-   "risk": true
+   "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
+   "risk": true,
+   "fair_cents": 86.7
   },
   {
    "id": "KXNBAPRA-26DEC19PORCHA-PORDCLINGAN23-20",
@@ -358,9 +358,9 @@
    "game": "POR @ CHA",
    "tip_label": "6:00 PM ET",
    "context": "caution: opponent return possible: Brandon Miller day-to-day",
-   "fair_cents": 79.3,
-   "note": "22-of-27 at 20+ PRA with a 4-of-5 recent run — cheap for a starting center's floor.",
-   "risk": true
+   "note": "22-of-27 at 20+ PRA, 4-of-5 lately \u2014 the big man keeps clearing this floor at a discount.",
+   "risk": true,
+   "fair_cents": 79.3
   },
   {
    "id": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10",
@@ -378,27 +378,27 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor with a 4-of-5 recent run.",
-   "fair_cents": 86.7,
-   "risk": true
+   "risk": true,
+   "fair_cents": 86.7
   },
   {
-   "id": "KXNFLRECYDS-26DEC20NOTB-TBCGODWIN14-10",
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 78,
-   "hits": 11,
-   "sample": 12,
-   "hit_pct": 91.7,
+   "id": "KXNBA3PT-26DEC19LALDEN-DENNJOKIC15-1",
+   "player": "Nikola Joki\u0107",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 76,
+   "hits": 21,
+   "sample": 25,
+   "hit_pct": 84.0,
    "last5": "4/5",
-   "edge_points": 7.7,
-   "game": "NO @ TB",
-   "tip_label": "1:00 PM ET",
+   "edge_points": 5.5,
+   "game": "LAL @ DEN",
+   "tip_label": "9:00 PM ET",
    "context": "clear",
-   "note": "11-of-12 at the floor, 4-of-5 lately — back inside the risk band at 78 cents.",
-   "fair_cents": 85.7,
-   "risk": true
+   "note": "21-of-25 at 1+ from deep, 4-of-5 lately \u2014 the Joker at a risk-band price.",
+   "risk": true,
+   "fair_cents": 81.5
   }
  ]
 }
