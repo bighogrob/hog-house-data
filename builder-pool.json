@@ -1,6 +1,6 @@
 {
- "generated_at": 1797639024,
- "generated_label": "Friday Dec 18 \u00b7 7:09 PM ET",
+ "generated_at": 1797640812,
+ "generated_label": "Friday Dec 18 \u00b7 7:40 PM ET",
  "record_line": "Era 5 legs 48\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 0\u20130",
  "nhl_record_line": "NHL points shelf \u00b7 legs 4\u20132",
@@ -11,16 +11,16 @@
    "team": "SEA",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 65,
+   "ask_cents": 64,
    "hits": 11,
    "sample": 13,
    "hit_pct": 84.6,
    "last5": "4/5",
-   "edge_points": 15.0,
+   "edge_points": 16.0,
    "game": "SEA @ PHI",
    "tip_label": "5:00 PM ET",
    "context": "clear",
-   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 65 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board."
+   "note": "Cooper Kupp has cleared 10+ receiving yards in 11 of 13, 4 of his last 5 \u2014 64 cents against a smoothed fair of 80.0 is the biggest edge on the NFL board."
   },
   {
    "id": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-30",
@@ -62,16 +62,16 @@
    "team": "NOP",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 80,
+   "ask_cents": 81,
    "hits": 25,
    "sample": 28,
    "hit_pct": 89.3,
    "last5": "5/5",
-   "edge_points": 6.7,
+   "edge_points": 5.7,
    "game": "SAC @ NOP",
    "tip_label": "8:00 PM ET",
    "context": "caution: minutes trending down (last-3 avg 21.0 vs season 29.3)",
-   "note": "Saddiq Bey has hit 1+ threes in 25 of 28 and 5 straight \u2014 80 cents against a fair of 86.7, though his minutes are trending down, so keep an eye on it."
+   "note": "Saddiq Bey has hit 1+ threes in 25 of 28 and 5 straight \u2014 81 cents against a fair of 86.7, though his minutes are trending down, so keep an eye on it."
   },
   {
    "id": "KXNBA3PT-26DEC18SACNOP-NOPMPORTER17-2",
@@ -106,7 +106,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Steven Stamkos is cashing points at 76.5% (26/34), +13.0 edge, 4/5 in his last five \u2014 goalie across the ice ain't confirmed yet, so keep one eye open."
+   "note": "Stamkos is cashing a point in 76.5% of his games with a +13.0 edge and 4 of his last 5 on the sheet \u2014 the only fog here is the unconfirmed goalie, and that does not scare me."
   },
   {
    "id": "KXNHLPTS-26DEC18ANAMIN-ANACGAUTHIER61-1",
@@ -124,28 +124,10 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Cutter Gauthier is cashing points at 71.4% (25/35), +8.3 edge, 4/5 in his last five \u2014 goalie across the ice ain't confirmed yet, so keep one eye open."
+   "note": "Gauthier has a point in 71.4% of his games, a +8.3 edge and 4 of his last 5 with a point \u2014 goalie unconfirmed, but the kid keeps showing up on the scoresheet."
   }
  ],
  "bench": [
-  {
-   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 85,
-   "hits": null,
-   "sample": null,
-   "hit_pct": 88.5,
-   "last5": "\u2014",
-   "edge_points": 3.5,
-   "game": "ORL @ BKN",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
-   "note": "Desmond Bane's PRA 20+ carries a smoothed fair of 88.5 against an 86-cent ask \u2014 a thin +2.5 edge, and the read comes with Banchero and Wagner out, so it sits on the bench.",
-   "bench": true
-  },
   {
    "id": "KXNFLRECYDS-26DEC19CHIBUF-BUFKSHAKIR10-25",
    "player": "Khalil Shakir",
@@ -161,25 +143,25 @@
    "game": "CHI @ BUF",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "Khalil Shakir has cleared 25+ receiving yards in 12 of 13, perfect in his last 5 \u2014 the rate is elite, the +3.7 edge is why he sits on the bench.",
+   "note": "Khalil Shakir has cleared 25+ receiving yards in 12 of 13, perfect in his last 5 \u2014 the rate is elite, the +2.7 edge is why he sits on the bench.",
    "bench": true
   },
   {
-   "id": "KXNBA3PT-26DEC18ORLBKN-ORLTDASILVA23-1",
-   "player": "Tristan da Silva",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 94,
-   "hits": 23,
-   "sample": 23,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 2.0,
-   "game": "ORL @ BKN",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: Banchero & Wagner both Out",
-   "note": "Tristan da Silva is a perfect 23 for 23 on 1+ threes \u2014 at 94 cents only +2.0 of edge is left: bench material with a flawless card.",
+   "id": "KXNFLRECYDS-26DEC19CHIBUF-CHILBURDEN10-25",
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "sport": "NFL",
+   "market": "REC 25+",
+   "ask_cents": 85,
+   "hits": 12,
+   "sample": 13,
+   "hit_pct": 92.3,
+   "last5": "4/5",
+   "edge_points": 1.7,
+   "game": "CHI @ BUF",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "Luther Burden III has cleared 25+ receiving yards in 12 of 13, 4 of his last 5 \u2014 at 85 cents the edge is only +1.7, so he sits on the bench.",
    "bench": true
   },
   {
@@ -198,6 +180,42 @@
    "tip_label": "7:30 PM ET",
    "context": "caution: Banchero & Wagner both Out",
    "note": "Desmond Bane has hit 2+ threes in 22 of 24 \u2014 the +1.5 edge at 87 cents is the thinnest on the bench, priced that way for a reason.",
+   "bench": true
+  },
+  {
+   "id": "KXNBAPRA-26DEC18ORLBKN-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 87,
+   "hits": null,
+   "sample": null,
+   "hit_pct": 88.5,
+   "last5": "\u2014",
+   "edge_points": 1.5,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: thin conditioned sample \u2014 Banchero & Wagner both Out",
+   "note": "Desmond Bane's PRA 20+ carries a smoothed fair of 88.5 against an 87-cent ask \u2014 a thin +1.5 edge, and the read comes with Banchero and Wagner out, so it sits on the bench.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC18ORLBKN-ORLTDASILVA23-1",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 95,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.0,
+   "game": "ORL @ BKN",
+   "tip_label": "7:30 PM ET",
+   "context": "caution: Banchero & Wagner both Out",
+   "note": "Tristan da Silva is a perfect 23 for 23 on 1+ threes \u2014 at 95 cents only +1.0 of edge is left: bench material with a flawless card.",
    "bench": true
   }
  ],
