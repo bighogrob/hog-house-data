@@ -1,6 +1,6 @@
 {
- "generated_at": 1797729480,
- "generated_label": "Saturday Dec 19 \u00b7 7:38 PM ET",
+ "generated_at": 1797731280,
+ "generated_label": "Saturday Dec 19 \u00b7 8:08 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -90,6 +90,23 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record."
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC20INDTEN-TENEAYOMANOR5-10",
+   "player": "Elic Ayomanor",
+   "team": "TEN",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 81,
+   "hits": 12,
+   "sample": 13,
+   "hit_pct": 92.3,
+   "last5": "5/5",
+   "edge_points": 5.7,
+   "game": "IND @ TEN",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "12-of-13 at the floor; the drop to 81\u00a2 pushed his edge over the main bar."
   }
  ],
  "bench": [
@@ -109,24 +126,6 @@
    "tip_label": "4:05 PM ET",
    "context": "clear",
    "note": "Perfect 12-for-12 at 25+ \u2014 the edge is thin, the record isn't.",
-   "bench": true
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC20INDTEN-TENEAYOMANOR5-10",
-   "player": "Elic Ayomanor",
-   "team": "TEN",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 82,
-   "hits": 12,
-   "sample": 13,
-   "hit_pct": 92.3,
-   "last5": "5/5",
-   "edge_points": 4.7,
-   "game": "IND @ TEN",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "12-of-13 at the floor; a whisker under the main edge bar.",
    "bench": true
   },
   {
