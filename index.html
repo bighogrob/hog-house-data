@@ -304,18 +304,6 @@
                        (statLabel "REC YDS")
          ──────────────────────────────────────────────────────────── */
       var SLIPS = [
-        {
-          id: "settle-2026-12-17",
-          chain: "NBA",
-          etDate: "2026-12-17",
-          combinedMultiple: 2.42,
-          legs: [
-            { playerName: "Trae Young", playerTeam: "Washington Wizards", statKind: "PRA", statLabel: "PRA", statDetail: "", target: 20, priceCents: 84, gameLabel: "New York Knicks at Washington Wizards", espnLeague: "basketball/nba", espnEventId: "401910135" },
-            { playerName: "Saddiq Bey", playerTeam: "New Orleans Pelicans", statKind: "3PM", statLabel: "3PM", statDetail: "", target: 1, priceCents: 78, gameLabel: "Sacramento Kings at New Orleans Pelicans", espnLeague: "basketball/nba", espnEventId: "401910143" },
-            { playerName: "Michael Porter Jr.", playerTeam: "New Orleans Pelicans", statKind: "3PM", statLabel: "3PM", statDetail: "", target: 2, priceCents: 80, gameLabel: "Sacramento Kings at New Orleans Pelicans", espnLeague: "basketball/nba", espnEventId: "401910143" },
-            { playerName: "Miami", playerTeam: "Miami Heat", statKind: "WIN", statLabel: "WIN", statDetail: "", target: 0, priceCents: 79, gameLabel: "Los Angeles Clippers at Miami Heat", espnLeague: "basketball/nba", espnEventId: "401910134" }
-          ]
-        }
         ];
         // end of slips block ─────────────────── */
 
@@ -437,7 +425,6 @@
         builderPreset: 2,
         builderCustom: "",
         builderResult: null,
-        builderMax: false,
         // league -> { leagueName, games, fetchedAt, error, loading, everLoaded }
         boards: {},
         // slip id -> { legs, overallStatus, fetchedAt, error, loading, everLoaded }
@@ -1309,46 +1296,6 @@
         };
       }
 
-      // MAX (added 2026-12-18 at Robert's direction, ported from the
-      // in-app terminal): a select-all toggle in the target row. This
-      // page's builder has no per-leg manual picking — the target
-      // auto-build is the only selection — so MAX is a select-all
-      // state of its own: on, the selection is EVERY leg the builder
-      // displays (screened pool + NHL shelf + bench + risk tier) and
-      // the combined multiple of the whole board shows in the footer;
-      // tapping again clears the selection. Computed from the live
-      // pool at render time, so a pool refresh updates it in place.
-      function allBuilderLegs() {
-        return builderPool.legs
-          .concat(builderPool.bench || [])
-          .concat(builderPool.risk || []);
-      }
-
-      function builderMaxHtml() {
-        var legs = allBuilderLegs();
-        var product = 1;
-        var hitProduct = 1;
-        legs.forEach(function (leg) {
-          product *= leg.ask_cents / 100;
-          hitProduct *= leg.hit_pct / 100;
-        });
-        var mult = (product > 0 ? 1 / product : 0).toFixed(2) + "x";
-        var h = '<section class="slip-section" aria-label="Max selection — every leg on the board">';
-        h += '<div class="slip-section-head"><div class="slip-section-top">';
-        h += '<p class="slip-section-title">🎩 MAX — EVERY LEG ON THE BOARD <span class="payout">· ' + esc(mult) + "</span></p></div>";
-        h += '<p class="slip-section-meta">' + legs.length + (legs.length === 1 ? " LEG" : " LEGS") +
-          " SELECTED · SCREENED POOL + BENCH + RISK TIER + NHL SHELF";
-        if (builderPool.recordLine) h += " · " + esc(builderPool.recordLine.toUpperCase());
-        h += "</p></div>";
-        legs.forEach(function (leg) { h += builderLegHtml(leg, true); });
-        h += '<div class="builder-result-foot">COMBINED <span class="mult">' + esc(mult) + "</span>" +
-          " · HISTORICAL HIT EST " + esc(fmtPct(hitProduct * 100));
-        if (builderPool.recordLine) h += " · " + esc(builderPool.recordLine.toUpperCase());
-        h += "</div>";
-        h += "</section>";
-        return h;
-      }
-
       function fmtTarget(t) {
         var r = Math.round(t * 100) / 100;
         return r % 1 === 0 ? String(r.toFixed(0)) : String(r);
@@ -1802,12 +1749,9 @@
           });
           h += '<input id="builder-custom" class="builder-custom" type="number" min="1.5" max="50" step="0.5" ' +
             'inputmode="decimal" placeholder="ANY X" aria-label="Custom target payout, 1.5 to 20" value="' + esc(state.builderCustom) + '" />';
-          h += '<button type="button" class="tgt-btn' + (state.builderMax ? " active" : "") + '" data-action="max" aria-pressed="' + !!state.builderMax +
-            '" aria-label="Select every leg on the board">' + (state.builderMax ? "[− MAX]" : "[MAX]") + "</button>";
           h += '<button type="button" class="build-btn" data-action="build">🎩 BUILD IT, HOGFATHER</button>';
           h += "</div>";
           if (state.builderResult) h += builderResultHtml(state.builderResult);
-          if (state.builderMax) h += builderMaxHtml();
           h += builderPoolSectionsHtml(mainLegs, nhlLegs, builderPool.bench, builderPool.risk, true);
         }
         h += '<p class="money-foot">*Powered by Kalshi Research*</p>';
@@ -1971,13 +1915,6 @@
           btn.addEventListener("click", function (e) {
             e.stopPropagation();
             state.builderResult = assembleParlay(effectiveTarget());
-            render();
-          });
-        });
-        appEl.querySelectorAll('[data-action="max"]').forEach(function (btn) {
-          btn.addEventListener("click", function (e) {
-            e.stopPropagation();
-            state.builderMax = !state.builderMax;
             render();
           });
         });
