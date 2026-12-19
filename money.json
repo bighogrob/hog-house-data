@@ -1,65 +1,65 @@
 {
- "generated_at": 1797656192,
+ "generated_at": 1797657862,
  "entries": [
   {
    "rank": 1,
-   "title": "New Mexico vs UC Irvine",
-   "money": 1047984.4349999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18unmuci"
-  },
-  {
-   "rank": 2,
-   "title": "Carolina vs Colorado",
-   "money": 916448.7627000001,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18carcol"
-  },
-  {
-   "rank": 3,
    "title": "New York I vs Vegas",
-   "money": 571662.8583,
+   "money": 844214.1458,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec18nyivgk"
   },
   {
-   "rank": 4,
-   "title": "San Jose St. vs Stanford",
-   "money": 541293.4657,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18sjsustan"
-  },
-  {
-   "rank": 5,
-   "title": "Iona vs Saint Mary's",
-   "money": 397235.1717,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18ionasmc"
-  },
-  {
-   "rank": 6,
+   "rank": 2,
    "title": "Southern University vs Pacific",
-   "money": 180796.64,
+   "money": 429993.59880000004,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec18soupac"
   },
   {
-   "rank": 7,
-   "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 46221.1894,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec181830vicwtt"
-  },
-  {
-   "rank": 8,
+   "rank": 3,
    "title": "100 Thieves vs. Fnatic",
-   "money": 45478.087999999996,
+   "money": 61617.85839999999,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec182230100tfnc"
   },
   {
+   "rank": 4,
+   "title": "Tasmanian Tigers vs Victoria Women",
+   "money": 52735.86719999999,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec181830vicwtt"
+  },
+  {
+   "rank": 5,
+   "title": "Bhutan vs Maldives",
+   "money": 33455.973099999996,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec182230mdvbhu"
+  },
+  {
+   "rank": 6,
+   "title": "6yuBoJlbl vs. BC.Game Esports",
+   "money": 18738.8913,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec190000yubbcg"
+  },
+  {
+   "rank": 7,
+   "title": "Mobis Phoebus vs KCC Egis",
+   "money": 18029.1094,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec190000phoegi"
+  },
+  {
+   "rank": 8,
+   "title": "Rex Regum Qeon vs. Nongshim RedForce",
+   "money": 14422.923800000002,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec190000rrqns"
+  },
+  {
    "rank": 9,
-   "title": "100RA vs. Lynn Vision",
-   "money": 28063.731200000002,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec182300ralvg"
+   "title": "Tripura vs Kerala",
+   "money": 11032.2141,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec182230kertpura"
   },
   {
    "rank": 10,
-   "title": "LAG Gaming vs. Voca",
-   "money": 23028.5213,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec182100lagvoc"
+   "title": "Wonju DB Promy vs Seoul SK Knights",
+   "money": 7522.3812,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec190000wonkni"
   }
  ]
 }
