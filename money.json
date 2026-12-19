@@ -1,65 +1,65 @@
 {
- "generated_at": 1797706542,
+ "generated_at": 1797708353,
  "entries": [
   {
    "rank": 1,
    "title": "Iowa vs Tennessee",
-   "money": 9710706.414,
+   "money": 10579728.546099998,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19iowatenn"
   },
   {
    "rank": 2,
-   "title": "Mercyhurst vs St. Bonaventure",
-   "money": 1187764.7356,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19mhusbon"
-  },
-  {
-   "rank": 3,
    "title": "Darderi vs Gallego",
-   "money": 1068129.3113,
+   "money": 1332000.5277,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec19dargal"
   },
   {
-   "rank": 4,
-   "title": "Leipzig vs Dortmund",
-   "money": 1017890.8056,
-   "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec19rblbvb"
-  },
-  {
-   "rank": 5,
-   "title": "Kansas vs Ohio St.",
-   "money": 852132.4687,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19kuosu"
-  },
-  {
-   "rank": 6,
-   "title": "Liverpool vs Tottenham",
-   "money": 737929.7542,
-   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec19lfctot"
-  },
-  {
-   "rank": 7,
-   "title": "Garland vs Minnen",
-   "money": 730957.1945,
-   "link": "https://kalshi.com/markets/kxwtachallengermatch/kxwtachallengermatch-26dec19garmin"
-  },
-  {
-   "rank": 8,
-   "title": "Milan vs Como",
-   "money": 582433.7035000001,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec19acmcom"
-  },
-  {
-   "rank": 9,
+   "rank": 3,
    "title": "Osasuna vs Villarreal",
-   "money": 499179.34949999995,
+   "money": 604024.8816000001,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec19osavil"
   },
   {
+   "rank": 4,
+   "title": "Roca Batalla vs Guillen Meza",
+   "money": 478567.7855,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec19rocgui"
+  },
+  {
+   "rank": 5,
+   "title": "Calgary vs Florida",
+   "money": 391006.5718,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19cgyfla"
+  },
+  {
+   "rank": 6,
+   "title": "Boston vs New Jersey",
+   "money": 299776.8848,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19bosnj"
+  },
+  {
+   "rank": 7,
+   "title": "South Carolina vs Maryland",
+   "money": 213274.928,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19scarmd"
+  },
+  {
+   "rank": 8,
+   "title": "Ficovich vs Fernandez",
+   "money": 206410.5589,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec19ficfer"
+  },
+  {
+   "rank": 9,
+   "title": "Rhode Island vs Northeastern",
+   "money": 146998.8792,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19urine"
+  },
+  {
    "rank": 10,
-   "title": "Syracuse vs Providence",
-   "money": 492626.56740000006,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19syrprov"
+   "title": "Eastern Michigan vs Louisville",
+   "money": 98984.69149999999,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19emulou"
   }
  ]
 }
