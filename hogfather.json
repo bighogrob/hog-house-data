@@ -1,24 +1,10 @@
 {
- "generated_at": 1797656180,
- "et_date": "2026-12-18",
+ "generated_at": 1797657981,
+ "et_date": "2026-12-19",
  "pick_record": "17\u20132",
  "lean_record": "11\u20131",
  "pick_pnl_flat1u": "+4.21u",
  "lean_pnl_flat1u": "+3.64u",
- "pick": {
-  "headline": "Ottawa Senators moneyline vs Chicago Blackhawks",
-  "price_text": "77\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Ottawa is 22-9-5 \u2014 a wagon in its own building, and Chicago limps in 12-20-2.",
-  "et_date": "2026-12-18"
- },
- "lean": {
-  "headline": "Phoenix Suns moneyline at Milwaukee Bucks",
-  "price_text": "70\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Milwaukee is 5\u201323 and walks in without Turner, Kuzma and Jaquez Jr. \u2014 the books hang Phoenix -6.5 on the road for a reason.",
-  "et_date": "2026-12-18"
- }
+ "pick": null,
+ "lean": null
 }
