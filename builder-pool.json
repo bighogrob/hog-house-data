@@ -1,6 +1,6 @@
 {
- "generated_at": 1797687585,
- "generated_label": "Saturday Dec 19 \u00b7 8:39 AM ET",
+ "generated_at": 1797689588,
+ "generated_label": "Saturday Dec 20 \u00b7 1:08 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 1\u20131",
  "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
@@ -78,6 +78,24 @@
    "fair_cents": 93.3
   },
   {
+   "id": "KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-25",
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "sport": "NFL",
+   "market": "REC 25+",
+   "ask_cents": 86,
+   "hits": 12,
+   "sample": 12,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 6.9,
+   "game": "NYJ @ ARI",
+   "tip_label": "4:05 PM ET",
+   "context": "clear",
+   "note": "Perfect 12-for-12 at 25+ and still priced with room \u2014 a clean main-band edge.",
+   "fair_cents": 92.9
+  },
+  {
    "id": "KXNFLRECYDS-26DEC20BALPIT-PITPFREIERMUTH88-10",
    "player": "Pat Freiermuth",
    "team": "PIT",
@@ -94,24 +112,6 @@
    "context": "clear",
    "note": "12-of-13 at 10+ \u2014 steady hands, and at 80\u00a2 his edge clears the main bar.",
    "fair_cents": 86.7
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-25",
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "sport": "NFL",
-   "market": "REC 25+",
-   "ask_cents": 87,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.9,
-   "game": "NYJ @ ARI",
-   "tip_label": "4:05 PM ET",
-   "context": "clear",
-   "note": "Perfect 12-for-12 at 25+ and still priced with room \u2014 a clean main-band edge.",
-   "fair_cents": 92.9
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
@@ -239,9 +239,9 @@
    "tip_label": "4:25 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor. INCENTIVE: needs 40 rec yds for $500000",
+   "fair_cents": 86.7,
    "bench": true,
-   "incentive": "INCENTIVE: needs 40 rec yds for $500000",
-   "fair_cents": 86.7
+   "incentive": "INCENTIVE: needs 40 rec yds for $500000"
   },
   {
    "id": "KXNFLRECYDS-26DEC20DENLV-LVAJEANTY2-10",
@@ -259,8 +259,8 @@
    "tip_label": "4:25 PM ET",
    "context": "clear",
    "note": "12-of-13 at 10+ out of the backfield.",
-   "bench": true,
-   "fair_cents": 86.7
+   "fair_cents": 86.7,
+   "bench": true
   },
   {
    "id": "KXNFLPASSYDS-26DEC20DALLAR-DALDPRESCOTT4-175",
@@ -278,8 +278,8 @@
    "tip_label": "4:25 PM ET",
    "context": "clear",
    "note": "13-for-13 at 175+ \u2014 Dak clears this before halftime most weeks.",
-   "bench": true,
-   "fair_cents": 93.3
+   "fair_cents": 93.3,
+   "bench": true
   }
  ],
  "risk": [
@@ -299,8 +299,8 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "9-of-10 at 10+ priced like a coin flip \u2014 the biggest edge on the board.",
-   "risk": true,
-   "fair_cents": 83.3
+   "fair_cents": 83.3,
+   "risk": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20BALPIT-BALMANDREWS89-10",
@@ -318,8 +318,8 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
-   "risk": true,
-   "fair_cents": 86.7
+   "fair_cents": 86.7,
+   "risk": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10",
@@ -337,8 +337,8 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor with a 4-of-5 recent run.",
-   "risk": true,
-   "fair_cents": 86.7
+   "fair_cents": 86.7,
+   "risk": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20NOTB-TBCGODWIN14-10",
@@ -356,8 +356,8 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "11-of-12 at 10+ \u2014 Tampa's safety valve keeps clearing this.",
-   "risk": true,
-   "fair_cents": 85.7
+   "fair_cents": 85.7,
+   "risk": true
   }
  ]
 }
