@@ -1,8 +1,21 @@
 {
- "generated_at": 1797765978,
+ "generated_at": 1797767828,
  "et_date": "2026-12-20",
  "tally_line": "Rain Gauge all-time 44\u201378",
  "cities": [
+  {
+   "code": "CLE",
+   "city": "Cleveland",
+   "side": "NO",
+   "fair_pct": 14,
+   "price_cents": 74,
+   "live_fair_pct": 16,
+   "live_price_cents": 70,
+   "edge_cents": 12,
+   "live_edge_cents": 14,
+   "peak": "1 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cle"
+  },
   {
    "code": "DTW",
    "city": "Detroit",
@@ -10,9 +23,9 @@
    "fair_pct": 15,
    "price_cents": 61,
    "live_fair_pct": 14,
-   "live_price_cents": 70,
+   "live_price_cents": 72,
    "edge_cents": 24,
-   "live_edge_cents": 16,
+   "live_edge_cents": 14,
    "peak": "10 AM\u201312 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-dtw"
   },
@@ -28,19 +41,6 @@
    "live_edge_cents": 12,
    "peak": "6\u20139 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
-  },
-  {
-   "code": "CLE",
-   "city": "Cleveland",
-   "side": "NO",
-   "fair_pct": 14,
-   "price_cents": 74,
-   "live_fair_pct": 16,
-   "live_price_cents": 73,
-   "edge_cents": 12,
-   "live_edge_cents": 10,
-   "peak": "1 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cle"
   }
  ]
 }
