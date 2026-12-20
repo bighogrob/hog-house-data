@@ -1,6 +1,6 @@
 {
- "generated_at": 1797756082,
- "generated_label": "Sunday Dec 20 \u00b7 3:41 AM ET",
+ "generated_at": 1797757762,
+ "generated_label": "Sunday Dec 20 \u00b7 4:09 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 4\u20133",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -72,23 +72,6 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "13-for-13 at 10+ \u2014 Stroud feeds him early and often."
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
-   "player": "Stefon Diggs",
-   "team": "WSH",
-   "sport": "NFL",
-   "market": "REC 20+",
-   "ask_cents": 86,
-   "hits": 12,
-   "sample": 12,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 6.9,
-   "game": "ATL @ WSH",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep."
   },
   {
    "id": "KXNBA3PT-26DEC20HOUTOR-HOUFVANVLEET5-1",
@@ -271,24 +254,6 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
-   "risk": true
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10",
-   "player": "Malachi Fields",
-   "team": "NYG",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 79,
-   "hits": 12,
-   "sample": 13,
-   "hit_pct": 92.3,
-   "last5": "4/5",
-   "edge_points": 7.7,
-   "game": "CLE @ NYG",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "12-of-13 at the floor with a 4-of-5 recent run.",
    "risk": true
   }
  ]
