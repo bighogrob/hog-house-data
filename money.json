@@ -1,47 +1,47 @@
 {
- "generated_at": 1797765984,
+ "generated_at": 1797767759,
  "entries": [
   {
    "rank": 1,
    "title": "Gulin vs Tabacco",
-   "money": 723732.1386,
+   "money": 1002102.5434999999,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec20gultab"
   },
   {
    "rank": 2,
-   "title": "Sri Lanka vs Australia",
-   "money": 331357.0613,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
-  },
-  {
-   "rank": 3,
    "title": "Deportivo De La Coruna vs Real Madrid",
-   "money": 186092.5452,
+   "money": 187691.89429999999,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20deprma"
   },
   {
+   "rank": 3,
+   "title": "Fiorentina vs Bologna",
+   "money": 72446.6491,
+   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20fiobfc"
+  },
+  {
    "rank": 4,
-   "title": "BC.Game Esports vs. TYLOO",
-   "money": 103621.47299999998,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200430bcgtyloo"
+   "title": "Genclerbirligi vs Corum",
+   "money": 43526.3864,
+   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec20gencor"
   },
   {
    "rank": 5,
-   "title": "Dubai Royals vs Alif Pharma",
-   "money": 28119.218799999995,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200300alifphdubroy"
+   "title": "Istanbulspor vs Sivasspor",
+   "money": 29417.0658,
+   "link": "https://kalshi.com/markets/kxtff1liggame/kxtff1liggame-26dec20iassiv"
   },
   {
    "rank": 6,
-   "title": "Vizela vs Penafiel",
-   "money": 27463.0584,
-   "link": "https://kalshi.com/markets/kxligaportugal2game/kxligaportugal2game-26dec20vizpen"
+   "title": "Kobe Storks vs Ryukyu Golden Kings Okinawa",
+   "money": 27851.9688,
+   "link": "https://kalshi.com/markets/kxjbleaguegame/kxjbleaguegame-26dec200405kobgol"
   },
   {
    "rank": 7,
-   "title": "Kobe Storks vs Ryukyu Golden Kings Okinawa",
-   "money": 27269.2175,
-   "link": "https://kalshi.com/markets/kxjbleaguegame/kxjbleaguegame-26dec200405kobgol"
+   "title": "Vizela vs Penafiel",
+   "money": 25107.0834,
+   "link": "https://kalshi.com/markets/kxligaportugal2game/kxligaportugal2game-26dec20vizpen"
   },
   {
    "rank": 8,
@@ -51,15 +51,15 @@
   },
   {
    "rank": 9,
-   "title": "Genclerbirligi vs Corum",
-   "money": 23227.1112,
-   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec20gencor"
+   "title": "Twente vs Alkmaar",
+   "money": 23798.609800000002,
+   "link": "https://kalshi.com/markets/kxeredivisiewgame/kxeredivisiewgame-26dec20twealk"
   },
   {
    "rank": 10,
-   "title": "Twente vs Alkmaar",
-   "money": 13858.746399999998,
-   "link": "https://kalshi.com/markets/kxeredivisiewgame/kxeredivisiewgame-26dec20twealk"
+   "title": "Nijmegen vs Den Haag",
+   "money": 17049.904700000003,
+   "link": "https://kalshi.com/markets/kxeredivisiegame/kxeredivisiegame-26dec20nijado"
   }
  ]
 }
