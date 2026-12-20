@@ -1,6 +1,6 @@
 {
- "generated_at": 1797738105,
- "generated_label": "Saturday Dec 19 \u00b7 10:41 PM ET",
+ "generated_at": 1797740329,
+ "generated_label": "Saturday Dec 19 \u00b7 11:18 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 2\u20133",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -20,8 +20,7 @@
    "game": "NO @ TB",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "Perfect 13-for-13 at this floor and the price still leaves meat on the bone.",
-   "fair_cents": 93.3
+   "note": "Perfect 13-for-13 at this floor and the price still leaves meat on the bone."
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-10",
@@ -38,8 +37,24 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "caution: starting QB Trevor Lawrence is out",
-   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence \u2014 he's out Sunday.",
-   "fair_cents": 93.3
+   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence \u2014 he's out Sunday."
+  },
+  {
+   "id": "KXNBAPRA-26DEC20HOUTOR-HOUATHOMPSON1-20",
+   "player": "Amen Thompson",
+   "team": "HOU",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 81,
+   "hits": 25,
+   "sample": 27,
+   "hit_pct": 92.6,
+   "last5": "4/5",
+   "edge_points": 8.7,
+   "game": "HOU @ TOR",
+   "tip_label": "3:30 PM ET",
+   "context": "clear",
+   "note": "25-of-27 at 20+ PRA this season \u2014 Houston's engine room, and the price still leaves room."
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUXHUTCHINSON19-10",
@@ -56,8 +71,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "13-for-13 at 10+ \u2014 Stroud feeds him early and often.",
-   "fair_cents": 93.3
+   "note": "13-for-13 at 10+ \u2014 Stroud feeds him early and often."
   },
   {
    "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
@@ -74,26 +88,24 @@
    "game": "ATL @ WSH",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep.",
-   "fair_cents": 92.9
+   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep."
   },
   {
-   "id": "KXNBA3PT-26DEC20WASBKN-BKNDWOLF2-1",
-   "player": "Danny Wolf",
-   "team": "BKN",
+   "id": "KXNBA3PT-26DEC20HOUTOR-HOUFVANVLEET5-1",
+   "player": "Fred VanVleet",
+   "team": "HOU",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 84,
-   "hits": 21,
-   "sample": 22,
-   "hit_pct": 95.5,
-   "last5": "4/5",
-   "edge_points": 7.7,
-   "game": "WAS @ BKN",
-   "tip_label": "3:00 PM ET",
+   "ask_cents": 86,
+   "hits": 22,
+   "sample": 23,
+   "hit_pct": 95.7,
+   "last5": "5/5",
+   "edge_points": 6.0,
+   "game": "HOU @ TOR",
+   "tip_label": "3:30 PM ET",
    "context": "clear",
-   "note": "21-for-22 at 1+ threes this season \u2014 the rookie's floor is a made three.",
-   "fair_cents": 91.7
+   "note": "22-of-23 games with a made three \u2014 his floor is one triple and he lives above it."
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
@@ -110,26 +122,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record.",
-   "fair_cents": 88.9
-  },
-  {
-   "id": "KXNBA3PT-26DEC20PHXMEM-MEMJGRANT9-1",
-   "player": "Jerami Grant",
-   "team": "MEM",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 80,
-   "hits": 17,
-   "sample": 19,
-   "hit_pct": 89.5,
-   "last5": "4/5",
-   "edge_points": 5.7,
-   "game": "PHX @ MEM",
-   "tip_label": "4:00 PM ET",
-   "context": "clear",
-   "note": "17-of-19 at 1+ threes, and 7-of-8 in the games Jerome missed \u2014 tonight's condition is already in his numbers.",
-   "fair_cents": 85.7
+   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record."
   }
  ],
  "bench": [
@@ -149,8 +142,25 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor; the drop to 81\u00a2 pushed his edge over the main bar.",
-   "bench": true,
-   "fair_cents": 86.7
+   "bench": true
+  },
+  {
+   "id": "KXNBAPRA-26DEC20HOUTOR-HOUJSMITH10-15",
+   "player": "Jabari Smith Jr.",
+   "team": "HOU",
+   "sport": "NBA",
+   "market": "PRA 15+",
+   "ask_cents": 87,
+   "hits": 26,
+   "sample": 28,
+   "hit_pct": 92.9,
+   "last5": "5/5",
+   "edge_points": 3.0,
+   "game": "HOU @ TOR",
+   "tip_label": "3:30 PM ET",
+   "context": "clear",
+   "note": "26-of-28 at 15+ PRA \u2014 the record is real, the price just eats the edge.",
+   "bench": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20DALLAR-DALRFLOURNOY19-10",
@@ -169,8 +179,61 @@
    "context": "clear",
    "note": "12-of-13 at the floor. INCENTIVE: needs 40 rec yds for $500000",
    "bench": true,
-   "incentive": "INCENTIVE: needs 40 rec yds for $500000",
-   "fair_cents": 86.7
+   "incentive": "INCENTIVE: needs 40 rec yds for $500000"
+  },
+  {
+   "id": "KXNBA3PT-26DEC20WASBKN-BKNTMURPHY25-1",
+   "player": "Trey Murphy III",
+   "team": "BKN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 93,
+   "hits": 23,
+   "sample": 23,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 2.2,
+   "game": "WAS @ BKN",
+   "tip_label": "3:00 PM ET",
+   "context": "clear",
+   "note": "Perfect 23-for-23 at 1+ threes \u2014 priced like it, so he sits on the bench.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-1",
+   "player": "Cam Spencer",
+   "team": "MEM",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 92,
+   "hits": 28,
+   "sample": 29,
+   "hit_pct": 96.6,
+   "last5": "5/5",
+   "edge_points": 1.5,
+   "game": "PHX @ MEM",
+   "tip_label": "4:00 PM ET",
+   "context": "clear",
+   "note": "28-of-29 at 1+ threes \u2014 a near-lock wearing a near-lock price.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC20PHXMEM-MEMJWELLS0-1",
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 83,
+   "hits": 25,
+   "sample": 29,
+   "hit_pct": 86.2,
+   "last5": "4/5",
+   "edge_points": 0.9,
+   "game": "PHX @ MEM",
+   "tip_label": "4:00 PM ET",
+   "context": "clear",
+   "note": "25-of-29 at 1+ threes; the edge is a whisper, not a shout.",
+   "bench": true
   }
  ],
  "risk": [
@@ -190,8 +253,7 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "9-of-10 at 10+ priced like a coin flip \u2014 the biggest edge on the board.",
-   "risk": true,
-   "fair_cents": 83.3
+   "risk": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20BALPIT-BALMANDREWS89-10",
@@ -209,8 +271,25 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
-   "risk": true,
-   "fair_cents": 86.7
+   "risk": true
+  },
+  {
+   "id": "KXNBAPRA-26DEC20HOUTOR-HOUFVANVLEET5-15",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "sport": "NBA",
+   "market": "PRA 15+",
+   "ask_cents": 71,
+   "hits": 20,
+   "sample": 23,
+   "hit_pct": 87.0,
+   "last5": "4/5",
+   "edge_points": 13.0,
+   "game": "HOU @ TOR",
+   "tip_label": "3:30 PM ET",
+   "context": "clear",
+   "note": "20-of-23 at 15+ PRA with a +13.0 edge \u2014 the cheapest real edge on the board.",
+   "risk": true
   },
   {
    "id": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10",
@@ -228,8 +307,7 @@
    "tip_label": "1:00 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor with a 4-of-5 recent run.",
-   "risk": true,
-   "fair_cents": 86.7
+   "risk": true
   }
  ]
 }
