@@ -1,65 +1,65 @@
 {
- "generated_at": 1797791111,
+ "generated_at": 1797793049,
  "entries": [
   {
    "rank": 1,
-   "title": "Arsenal vs Manchester United",
-   "money": 2871150.8734999998,
-   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec20arsmun"
+   "title": "Cleveland vs New York G",
+   "money": 3029622.892,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20clenyg"
   },
   {
    "rank": 2,
-   "title": "Cleveland vs New York G",
-   "money": 2352503.4919,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20clenyg"
+   "title": "Cincinnati vs Carolina",
+   "money": 3028602.324,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20cincar"
   },
   {
    "rank": 3,
    "title": "Jacksonville vs Houston",
-   "money": 2298668.8037,
+   "money": 2808164.5183,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20jachou"
   },
   {
    "rank": 4,
    "title": "Miami vs Green Bay",
-   "money": 2114910.2556,
+   "money": 2517175.949,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20miagb"
   },
   {
    "rank": 5,
-   "title": "Cincinnati vs Carolina",
-   "money": 1754628.3081999999,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20cincar"
+   "title": "Baltimore vs Pittsburgh",
+   "money": 1413592.8538,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20balpit"
   },
   {
    "rank": 6,
    "title": "Indianapolis vs Tennessee",
-   "money": 943512.8282,
+   "money": 1327606.1014999999,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20indten"
   },
   {
    "rank": 7,
-   "title": "Abu Dhabi Knight Riders vs Gulf Giants",
-   "money": 902331.0435,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200930guladkr"
-  },
-  {
-   "rank": 8,
    "title": "Atlanta vs Washington",
-   "money": 900541.7921000001,
+   "money": 1319783.4318,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20atlwas"
   },
   {
+   "rank": 8,
+   "title": "Lopez vs Darderi",
+   "money": 696157.5964,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec20lopdar"
+  },
+  {
    "rank": 9,
-   "title": "Baltimore vs Pittsburgh",
-   "money": 826578.2670999999,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20balpit"
+   "title": "New Orleans vs Tampa Bay",
+   "money": 516865.04480000003,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20notb"
   },
   {
    "rank": 10,
-   "title": "Lopez vs Darderi",
-   "money": 461780.91880000004,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec20lopdar"
+   "title": "Alaves vs Elche",
+   "money": 384611.50440000003,
+   "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20alaelc"
   }
  ]
 }
