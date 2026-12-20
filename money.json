@@ -1,53 +1,53 @@
 {
- "generated_at": 1797755188,
+ "generated_at": 1797756872,
  "entries": [
   {
    "rank": 1,
    "title": "Italy vs Jersey",
-   "money": 228124.7771,
+   "money": 246182.2636,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215jerita"
   },
   {
    "rank": 2,
    "title": "BC.Game Esports vs. FlyQuest",
-   "money": 183529.8371,
+   "money": 216071.32770000002,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200200bcgfly"
   },
   {
    "rank": 3,
-   "title": "Rex Regum Qeon vs. Gen.G Esports",
-   "money": 149935.90949999998,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200000rrqgeng"
-  },
-  {
-   "rank": 4,
    "title": "Sri Lanka vs Australia",
-   "money": 132289.1745,
+   "money": 160589.30070000002,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Namibia vs United Arab Emirates",
-   "money": 128896.90049999999,
+   "money": 130763.4,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Perth Scorchers vs Hobart Hurricanes",
-   "money": 86559.3564,
+   "money": 124063.20899999999,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200315hhupsc"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "BC.Game Esports vs. FlyQuest: Map 2 Winner",
-   "money": 40973.1336,
+   "money": 56342.975399999996,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec200200bcgfly-2"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Seoul SK Knights vs Goyang Skygunners",
-   "money": 33233.095799999996,
+   "money": 40196.96720000001,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230knigoy"
+  },
+  {
+   "rank": 8,
+   "title": "KT Sonicboom vs Samsung Thunders",
+   "money": 34455.2236,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230sonthu"
   },
   {
    "rank": 9,
@@ -57,9 +57,9 @@
   },
   {
    "rank": 10,
-   "title": "KT Sonicboom vs Samsung Thunders",
-   "money": 26202.7656,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230sonthu"
+   "title": "Philippines vs Singapore",
+   "money": 23280.752999999997,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200130sinphi"
   }
  ]
 }
