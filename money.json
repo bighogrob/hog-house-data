@@ -1,65 +1,65 @@
 {
- "generated_at": 1797737136,
+ "generated_at": 1797738967,
  "entries": [
   {
    "rank": 1,
    "title": "Chicago vs Buffalo",
-   "money": 14578579.61,
+   "money": 18520262.6794,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec19chibuf"
   },
   {
    "rank": 2,
    "title": "Texas Tech vs Miami (FL)",
-   "money": 10899333.59,
+   "money": 14036676.690899998,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19ttumia"
   },
   {
    "rank": 3,
    "title": "Los Angeles L vs Denver",
-   "money": 3055750.9861000003,
+   "money": 3605252.1553,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec19lalden"
   },
   {
    "rank": 4,
-   "title": "Chicago vs Dallas",
-   "money": 1312027.6352000001,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec19chidal"
-  },
-  {
-   "rank": 5,
    "title": "Stephen F. Austin vs Montana St.",
-   "money": 654506.8618000001,
+   "money": 869295.6906,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19sfamtst"
   },
   {
-   "rank": 6,
-   "title": "DePaul vs St. John's",
-   "money": 331667.0626,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19depsju"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Clemson vs Cincinnati",
-   "money": 249431.9545,
+   "money": 380638.59579999995,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19clemcin"
   },
   {
+   "rank": 6,
+   "title": "Utah St. vs Tulsa",
+   "money": 279051.3101,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19usutlsa"
+  },
+  {
+   "rank": 7,
+   "title": "BYU vs San Diego St.",
+   "money": 223662.6059,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19byusdsu"
+  },
+  {
    "rank": 8,
-   "title": "Fnatic vs. Sentinels",
-   "money": 225930.1813,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec191730fncsen"
+   "title": "San Jose vs Vancouver",
+   "money": 185327.67760000002,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19sjvan"
   },
   {
    "rank": 9,
-   "title": "UCLA vs South Carolina",
-   "money": 168699.8662,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec19uclascar"
+   "title": "Naklo vs Cheapchandej",
+   "money": 185052.6901,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec19nakche"
   },
   {
    "rank": 10,
-   "title": "Utah St. vs Tulsa",
-   "money": 149966.94,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19usutlsa"
+   "title": "Ball St. vs Oregon St.",
+   "money": 68905.49599999998,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec19ballorst"
   }
  ]
 }
