@@ -1,6 +1,6 @@
 {
- "generated_at": 1797768587,
- "generated_label": "Sunday Dec 20 \u00b7 7:08 AM ET",
+ "generated_at": 1797770392,
+ "generated_label": "Sunday Dec 20 \u00b7 7:39 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 4\u20133",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -106,6 +106,23 @@
    "tip_label": "3:30 PM ET",
    "context": "clear",
    "note": "22-of-23 games with a made three \u2014 his floor is one triple and he lives above it."
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 83,
+   "hits": 7,
+   "sample": 7,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 5.9,
+   "game": "JAX @ HOU",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record."
   }
  ],
  "bench": [
