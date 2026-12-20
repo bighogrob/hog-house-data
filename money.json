@@ -1,65 +1,65 @@
 {
- "generated_at": 1797801881,
+ "generated_at": 1797803786,
  "entries": [
   {
    "rank": 1,
-   "title": "Baltimore vs Pittsburgh",
-   "money": 7089318.832700001,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20balpit"
+   "title": "Dallas vs Los Angeles R",
+   "money": 2554538.5121,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20dallar"
   },
   {
    "rank": 2,
-   "title": "Deportivo De La Coruna vs Real Madrid",
-   "money": 2239274.0572,
-   "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20deprma"
+   "title": "Denver vs Las Vegas",
+   "money": 1926741.6341,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20denlv"
   },
   {
    "rank": 3,
    "title": "Washington vs Brooklyn",
-   "money": 887433.7385,
+   "money": 1458574.3119,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20wasbkn"
   },
   {
    "rank": 4,
    "title": "New York J vs Arizona",
-   "money": 777842.915,
+   "money": 1234151.9973,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20nyjari"
   },
   {
    "rank": 5,
-   "title": "Atalanta vs Napoli",
-   "money": 565368.6742,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20atanap"
-  },
-  {
-   "rank": 6,
    "title": "Virginia vs UConn",
-   "money": 480188.68090000004,
+   "money": 965024.4063,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20uvaconn"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Houston vs Toronto",
-   "money": 402493.343,
+   "money": 516772.2442,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20houtor"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Phoenix vs Memphis",
-   "money": 128420.70109999999,
+   "money": 298670.4196,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20phxmem"
   },
   {
+   "rank": 8,
+   "title": "TTG Esports vs. Falcons Force",
+   "money": 165651.8945,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec201330ttgfal"
+  },
+  {
    "rank": 9,
-   "title": "FDU vs Nebraska",
-   "money": 118074.24969999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20fduneb"
+   "title": "West Indies vs Pakistan",
+   "money": 145446.9068,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201300pakwin"
   },
   {
    "rank": 10,
-   "title": "West Indies vs Pakistan",
-   "money": 109950.8126,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201300pakwin"
+   "title": "Marist vs Tennessee",
+   "money": 123935.0909,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20mrsttenn"
   }
  ]
 }
