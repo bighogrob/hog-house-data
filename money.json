@@ -1,65 +1,65 @@
 {
- "generated_at": 1797807355,
+ "generated_at": 1797809094,
  "entries": [
   {
    "rank": 1,
    "title": "Dallas vs Los Angeles R",
-   "money": 6139164.291300001,
+   "money": 7278669.038700001,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20dallar"
   },
   {
    "rank": 2,
    "title": "Denver vs Las Vegas",
-   "money": 4302724.427,
+   "money": 5300475.3034,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20denlv"
   },
   {
    "rank": 3,
-   "title": "Houston vs Toronto",
-   "money": 2339056.9412000002,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20houtor"
-  },
-  {
-   "rank": 4,
    "title": "New York J vs Arizona",
-   "money": 1735954.1861,
+   "money": 1873097.8487,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20nyjari"
   },
   {
+   "rank": 4,
+   "title": "Utah vs Cleveland",
+   "money": 512863.6483,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20utacle"
+  },
+  {
    "rank": 5,
-   "title": "Phoenix vs Memphis",
-   "money": 1163997.7117,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20phxmem"
-  },
-  {
-   "rank": 6,
-   "title": "Northern Kentucky vs Harvard",
-   "money": 452074.4789,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20nkuharv"
-  },
-  {
-   "rank": 7,
    "title": "Portland St. vs Oregon",
-   "money": 312729.89,
+   "money": 405114.1115,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20prstore"
   },
   {
-   "rank": 8,
-   "title": "Bethune-Cookman vs North Texas",
-   "money": 287747.86590000003,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20cookunt"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "title": "West Indies vs Pakistan",
-   "money": 195824.45700000002,
+   "money": 244892.4192,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201300pakwin"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Sacramento vs Miami",
+   "money": 244126.13460000002,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20sacmia"
+  },
+  {
+   "rank": 8,
    "title": "Texas vs UCLA",
-   "money": 139609.8724,
+   "money": 238240.4686,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20texucla"
+  },
+  {
+   "rank": 9,
+   "title": "Tampa Bay vs Detroit",
+   "money": 135227.049,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20tbdet"
+  },
+  {
+   "rank": 10,
+   "title": "Dallas vs Winnipeg",
+   "money": 133197.96910000002,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20dalwpg"
   }
  ]
 }
