@@ -1,65 +1,65 @@
 {
- "generated_at": 1797764090,
+ "generated_at": 1797765984,
  "entries": [
   {
    "rank": 1,
    "title": "Gulin vs Tabacco",
-   "money": 331712.53150000004,
+   "money": 723732.1386,
    "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec20gultab"
   },
   {
    "rank": 2,
-   "title": "Carboni vs Bouchelaghem",
-   "money": 297658.8574,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec20carbou"
-  },
-  {
-   "rank": 3,
-   "title": "Namibia vs United Arab Emirates",
-   "money": 290131.47589999996,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
-  },
-  {
-   "rank": 4,
    "title": "Sri Lanka vs Australia",
-   "money": 264044.9653,
+   "money": 331357.0613,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
   },
   {
-   "rank": 5,
-   "title": "Perth Scorchers vs Hobart Hurricanes",
-   "money": 213042.32100000003,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200315hhupsc"
+   "rank": 3,
+   "title": "Deportivo De La Coruna vs Real Madrid",
+   "money": 186092.5452,
+   "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20deprma"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "BC.Game Esports vs. TYLOO",
-   "money": 67711.7703,
+   "money": 103621.47299999998,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200430bcgtyloo"
   },
   {
+   "rank": 5,
+   "title": "Dubai Royals vs Alif Pharma",
+   "money": 28119.218799999995,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200300alifphdubroy"
+  },
+  {
+   "rank": 6,
+   "title": "Vizela vs Penafiel",
+   "money": 27463.0584,
+   "link": "https://kalshi.com/markets/kxligaportugal2game/kxligaportugal2game-26dec20vizpen"
+  },
+  {
    "rank": 7,
-   "title": "QT DIG vs. Nongshim RedForce",
-   "money": 58030.239,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200300qtdns"
+   "title": "Kobe Storks vs Ryukyu Golden Kings Okinawa",
+   "money": 27269.2175,
+   "link": "https://kalshi.com/markets/kxjbleaguegame/kxjbleaguegame-26dec200405kobgol"
   },
   {
    "rank": 8,
-   "title": "GLITCH vs. Phantom",
-   "money": 54350.7521,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200400gltpha"
-  },
-  {
-   "rank": 9,
-   "title": "Melbourne Pirates vs Westside Falcons",
-   "money": 30371.005699999998,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec191800wstfalmelpir"
-  },
-  {
-   "rank": 10,
    "title": "Melbourne Tuskers vs Kerala Tigers",
    "money": 24107.3908,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec192145kertgrmeltus"
+  },
+  {
+   "rank": 9,
+   "title": "Genclerbirligi vs Corum",
+   "money": 23227.1112,
+   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec20gencor"
+  },
+  {
+   "rank": 10,
+   "title": "Twente vs Alkmaar",
+   "money": 13858.746399999998,
+   "link": "https://kalshi.com/markets/kxeredivisiewgame/kxeredivisiewgame-26dec20twealk"
   }
  ]
 }
