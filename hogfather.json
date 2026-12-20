@@ -1,10 +1,24 @@
 {
- "generated_at": 1797776789,
+ "generated_at": 1797778586,
  "et_date": "2026-12-20",
- "pick_record": "17\u20133",
- "lean_record": "12\u20131",
- "pick_pnl_flat1u": "+3.21u",
- "lean_pnl_flat1u": "+4.06u",
- "pick": null,
- "lean": null
+ "pick_record": "18\u20133",
+ "lean_record": "13\u20131",
+ "pick_pnl_flat1u": "+3.73u",
+ "lean_pnl_flat1u": "+4.56u",
+ "pick": {
+  "headline": "Edmonton Oilers moneyline vs Anaheim Ducks",
+  "price_text": "58\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Edmonton is 26\u20138\u20134 \u2014 the best record on today's NHL board, in its own building.",
+  "et_date": "2026-12-20"
+ },
+ "lean": {
+  "headline": "Denver Broncos moneyline at Las Vegas Raiders",
+  "price_text": "74\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Denver is 10\u20133 and the books hang them -6.5 on the road \u2014 Las Vegas is 5\u20138 in its own building.",
+  "et_date": "2026-12-20"
+ }
 }
