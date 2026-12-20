@@ -1,65 +1,65 @@
 {
- "generated_at": 1797773166,
+ "generated_at": 1797774978,
  "entries": [
   {
    "rank": 1,
-   "title": "Fiorentina vs Bologna",
-   "money": 648075.5346,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20fiobfc"
-  },
-  {
-   "rank": 2,
    "title": "Vallecano vs Malaga",
-   "money": 172401.62240000002,
+   "money": 269133.58660000004,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20rvcmcf"
   },
   {
+   "rank": 2,
+   "title": "Efremova vs Johnson",
+   "money": 134859.6535,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20efrjoh"
+  },
+  {
    "rank": 3,
-   "title": "Jilin Northeast Tigers vs Tianjin Pioneers",
-   "money": 75653.22899999999,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec200635jiltia"
+   "title": "Ottawa vs Chicago",
+   "money": 121655.9169,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20ottchi"
   },
   {
    "rank": 4,
-   "title": "Aberdeen vs Celtic",
-   "money": 74160.7258,
-   "link": "https://kalshi.com/markets/kxscottishpremgame/kxscottishpremgame-26dec20abecel"
+   "title": "Larraya Guidi vs Estevez",
+   "money": 121382.8656,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20larest"
   },
   {
    "rank": 5,
    "title": "Manchester City vs Everton",
-   "money": 66099.49489999999,
+   "money": 79473.24250000001,
    "link": "https://kalshi.com/markets/kxewslgame/kxewslgame-26dec20mcieve"
   },
   {
    "rank": 6,
-   "title": "Ottawa vs Chicago",
-   "money": 61263.9354,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20ottchi"
-  },
-  {
-   "rank": 7,
-   "title": "Ratchaburi vs Pattani FC",
-   "money": 40152.806500000006,
-   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec20ratpat"
-  },
-  {
-   "rank": 8,
    "title": "QUAZAR vs. NAVI Junior",
-   "money": 39371.6505,
+   "money": 74912.7779,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200630quanavij"
   },
   {
+   "rank": 7,
+   "title": "Vaduz vs Lugano",
+   "money": 61769.105599999995,
+   "link": "https://kalshi.com/markets/kxswissleaguegame/kxswissleaguegame-26dec20vadlug"
+  },
+  {
+   "rank": 8,
+   "title": "Hrda / Konishi Camargo Silva vs Bernardes / Rosa Dourado",
+   "money": 41237.6108,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec20hrdkonberros"
+  },
+  {
    "rank": 9,
-   "title": "SC Delhi vs Churchill",
-   "money": 38775.494699999996,
-   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec20scdchu"
+   "title": "Albacete vs Mallorca",
+   "money": 36508.103,
+   "link": "https://kalshi.com/markets/kxlaliga2game/kxlaliga2game-26dec20albmal"
   },
   {
    "rank": 10,
-   "title": "Vaduz vs Lugano",
-   "money": 37918.63540000001,
-   "link": "https://kalshi.com/markets/kxswissleaguegame/kxswissleaguegame-26dec20vadlug"
+   "title": "Sol Ailin Larraya Guidi vs Josefina Estevez: Set 1 Winner",
+   "money": 34209.24990000001,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec20larest-1"
   }
  ]
 }
