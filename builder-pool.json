@@ -1,8 +1,8 @@
 {
- "generated_at": 1797802977,
- "generated_label": "Sunday Dec 20 \u00b7 4:41 PM ET",
+ "generated_at": 1797804845,
+ "generated_label": "Sunday Dec 20 \u00b7 5:14 PM ET",
  "record_line": "Era 5 legs 53\u201315",
- "risk_record_line": "Risk tier \u00b7 legs 4\u20135",
+ "risk_record_line": "Risk tier \u00b7 legs 5\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
  "legs": [
   {
@@ -93,6 +93,24 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "Jared Goff has cleared 175 passing yards in 12 of 13 games, 5/5 in his last five \u2014 edge +3.7, just under the main gate.",
+   "bench": true
+  },
+  {
+   "id": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-150",
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "sport": "NFL",
+   "market": "PASS 150+",
+   "ask_cents": 92,
+   "hits": 14,
+   "sample": 14,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.8,
+   "game": "DET @ MIN",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "Kirk Cousins has cleared 150 passing yards in all 14 games this season \u2014 priced like it at 92 cents, so he sits on the bench.",
    "bench": true
   }
  ],
