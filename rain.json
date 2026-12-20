@@ -1,6 +1,20 @@
 {
- "generated_at": 1797746204,
+ "generated_at": 1797748006,
  "et_date": "2026-12-20",
  "tally_line": "Rain Gauge all-time 44\u201378",
- "cities": []
+ "cities": [
+  {
+   "code": "DTW",
+   "city": "Detroit",
+   "side": "NO",
+   "fair_pct": 15,
+   "price_cents": 61,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 24,
+   "live_edge_cents": null,
+   "peak": "10 AM\u201312 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-dtw"
+  }
+ ]
 }
