@@ -1,8 +1,21 @@
 {
- "generated_at": 1797769597,
+ "generated_at": 1797771411,
  "et_date": "2026-12-20",
  "tally_line": "Rain Gauge all-time 44\u201378",
  "cities": [
+  {
+   "code": "SATX",
+   "city": "San Antonio",
+   "side": "NO",
+   "fair_pct": 11,
+   "price_cents": 79,
+   "live_fair_pct": 10,
+   "live_price_cents": 78,
+   "edge_cents": 10,
+   "live_edge_cents": 12,
+   "peak": "6\u20139 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
+  },
   {
    "code": "DTW",
    "city": "Detroit",
@@ -10,9 +23,9 @@
    "fair_pct": 15,
    "price_cents": 61,
    "live_fair_pct": 15,
-   "live_price_cents": 75,
+   "live_price_cents": 76,
    "edge_cents": 24,
-   "live_edge_cents": 10,
+   "live_edge_cents": 9,
    "peak": "10 AM\u201312 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-dtw"
   },
@@ -23,24 +36,11 @@
    "fair_pct": 14,
    "price_cents": 74,
    "live_fair_pct": 17,
-   "live_price_cents": 76,
+   "live_price_cents": 85,
    "edge_cents": 12,
-   "live_edge_cents": 7,
+   "live_edge_cents": -2,
    "peak": "1 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cle"
-  },
-  {
-   "code": "SATX",
-   "city": "San Antonio",
-   "side": "NO",
-   "fair_pct": 11,
-   "price_cents": 79,
-   "live_fair_pct": 10,
-   "live_price_cents": 87,
-   "edge_cents": 10,
-   "live_edge_cents": 4,
-   "peak": "6\u20139 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
   }
  ]
 }
