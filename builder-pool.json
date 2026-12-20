@@ -1,6 +1,6 @@
 {
- "generated_at": 1797808686,
- "generated_label": "Sunday Dec 20 \u00b7 6:08 PM ET",
+ "generated_at": 1797810845,
+ "generated_label": "Sunday Dec 20 \u00b7 7:46 PM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 6\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -20,8 +20,7 @@
    "game": "DET @ MIN",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "Perfect 13/13 at 20+ and 5/5 in the last five \u2014 the +11.3 edge is the fattest number on tonight's board.",
-   "fair_cents": 93.3
+   "note": "Perfect 13/13 at 20+ and 5/5 in the last five \u2014 the +11.3 edge is the fattest number on tonight's board."
   },
   {
    "id": "KXNFLRECYDS-26DEC20DETMIN-DETSLAPORTA87-15",
@@ -38,8 +37,7 @@
    "game": "DET @ MIN",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "13/13 at 15+ with a spotless last five \u2014 same +11.3 edge as Williams, a different profile, so both can ride.",
-   "fair_cents": 93.3
+   "note": "13/13 at 15+ with a spotless last five \u2014 same +11.3 edge as Williams, a different profile, so both can ride."
   },
   {
    "id": "KXNBA3PT-26DEC20INDLAC-LACDGARLAND10-1",
@@ -47,17 +45,16 @@
    "team": "LAC",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 90,
    "hits": 26,
    "sample": 26,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.4,
+   "edge_points": 6.4,
    "game": "IND @ LAC",
    "tip_label": "10:00 PM ET",
    "context": "clear",
-   "note": "26-for-26 from deep this season \u2014 he has not missed this number once, and it still pays +7.4 edge at 89 cents.",
-   "fair_cents": 96.4
+   "note": "26-for-26 from deep this season \u2014 he has not missed this number once, and it still pays +6.4 edge at 90 cents. Kawhi has missed nearly the whole season; Garland is 26/26 in the games without him too."
   },
   {
    "id": "KXNBA3PT-26DEC20DETBOS-BOSDWHITE9-1",
@@ -74,26 +71,25 @@
    "game": "DET @ BOS",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "26 of 27 at 1+ with a 5/5 last five \u2014 Boston's quietest sure thing, +5.1 edge.",
-   "fair_cents": 93.1
+   "note": "26 of 27 at 1+ with a 5/5 last five \u2014 Boston's quietest sure thing, +5.1 edge."
   },
   {
-   "id": "KXNHLPTS-26DEC20NSHNJ-NSHFFORSBERG9-1",
-   "player": "Filip Forsberg",
-   "team": "NSH",
-   "sport": "NHL",
-   "market": "1+ PTS",
-   "ask_cents": 63,
-   "hits": 26,
-   "sample": 35,
-   "hit_pct": 74.3,
-   "last5": "4/5",
-   "edge_points": 10.0,
-   "game": "NSH @ NJ",
-   "tip": "7:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
-   "shelf": "nhl",
-   "note": "Filip Forsberg has a point in 26 of 35 and 4/5 of his last five \u2014 at 63 cents the edge is real, even with the goalie unconfirmed."
+   "id": "KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-10",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 70,
+   "hits": 8,
+   "sample": 10,
+   "hit_pct": 80.0,
+   "last5": "5/5",
+   "edge_points": 5.0,
+   "game": "NE @ KC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "8 of 10 at 10+ receiving with a perfect last five \u2014 the +5.0 edge just clears the gate at 70 cents. INCENTIVE: needs 131 total yds for $200000",
+   "incentive": "INCENTIVE: needs 131 total yds for $200000"
   }
  ],
  "bench": [
@@ -103,17 +99,16 @@
    "team": "DET",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 82,
+   "ask_cents": 81,
    "hits": 11,
    "sample": 12,
    "hit_pct": 91.7,
    "last5": "4/5",
-   "edge_points": 3.7,
+   "edge_points": 4.7,
    "game": "DET @ MIN",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "11 of 12 at 10+ \u2014 real form, but the +3.7 edge sits under the main gate, so he waits on the bench.",
-   "fair_cents": 85.7,
+   "note": "11 of 12 at 10+ \u2014 real form, but the +4.7 edge sits under the main gate, so he waits on the bench.",
    "bench": true
   },
   {
@@ -132,26 +127,6 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "12 of 13 over 175 with a perfect last five \u2014 priced tight at 83, edge +3.7 keeps him on the bench.",
-   "fair_cents": 86.7,
-   "bench": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC20SASNOP-NOPJFEARS0-15",
-   "player": "Jeremiah Fears",
-   "team": "NOP",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 84,
-   "hits": 26,
-   "sample": 29,
-   "hit_pct": 89.7,
-   "last5": "4/5",
-   "edge_points": 3.1,
-   "game": "SAS @ NOP",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "26 of 29 at 15+ PRA \u2014 the rate is there, the +3.1 edge is not, so the bench is where he sits.",
-   "fair_cents": 87.1,
    "bench": true
   },
   {
@@ -170,7 +145,6 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "14-for-14 over 150 \u2014 a perfect record the 91-cent price already knows about. Edge +2.8, bench only.",
-   "fair_cents": 93.8,
    "bench": true
   },
   {
@@ -189,7 +163,24 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "20-for-20 from deep, but 93 cents leaves only +2.5 of edge \u2014 perfection at a perfection price.",
-   "fair_cents": 95.5,
+   "bench": true
+  },
+  {
+   "id": "KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-150",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "sport": "NFL",
+   "market": "PASS 150+",
+   "ask_cents": 91,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 2.3,
+   "game": "NE @ KC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "13-for-13 over 150 passing \u2014 perfect, but 91 cents leaves only +2.3 of edge, so he sits on the bench.",
    "bench": true
   },
   {
@@ -208,9 +199,27 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "25 of 27 at 1+ \u2014 the stroke is real, the +1.7 edge is not enough for the main board.",
-   "fair_cents": 89.7,
    "bench": true
   }
  ],
- "risk": []
+ "risk": [
+  {
+   "id": "KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10",
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 76,
+   "hits": 11,
+   "sample": 13,
+   "hit_pct": 84.6,
+   "last5": "4/5",
+   "edge_points": 4.0,
+   "game": "NE @ KC",
+   "tip_label": "8:15 PM ET",
+   "context": "caution: thin conditioned sample \u2014 Maye out tonight, only 3 games in his sample without Maye (3/3 at the strike)",
+   "note": "11 of 13 at 10+ at a cheaper 76 cents (+4.0 edge) \u2014 risk tier, and flagged Questionable with Maye out tonight.",
+   "risk": true
+  }
+ ]
 }
