@@ -1,28 +1,10 @@
 {
- "generated_at": 1797799330,
- "generated_label": "Sunday Dec 20 \u00b7 3:42 PM ET",
+ "generated_at": 1797801052,
+ "generated_label": "Sunday Dec 20 \u00b7 4:08 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 4\u20133",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
  "legs": [
-  {
-   "id": "KXNHLPTS-26DEC20NSHNJ-NSHSSTAMKOS91-1",
-   "player": "Steven Stamkos",
-   "team": "NSH",
-   "sport": "NHL",
-   "market": "1+ PTS",
-   "ask_cents": 60,
-   "hits": 27,
-   "sample": 35,
-   "hit_pct": 77.1,
-   "last5": "4/5",
-   "edge_points": 15.7,
-   "game": "NSH @ NJ",
-   "tip": "7:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
-   "shelf": "nhl",
-   "note": "Steven Stamkos has a point in 27 of 35 and 4/5 of his last five \u2014 at 60 cents the edge is real, even with the goalie unconfirmed."
-  },
   {
    "id": "KXNHLPTS-26DEC20NSHNJ-NSHFFORSBERG9-1",
    "player": "Filip Forsberg",
@@ -61,42 +43,6 @@
    "note": "12-of-13 at the floor. INCENTIVE: needs 40 rec yds for $500000",
    "bench": true,
    "incentive": "INCENTIVE: needs 40 rec yds for $500000"
-  },
-  {
-   "id": "KXNBA3PT-26DEC20PHXMEM-MEMJWELLS0-1",
-   "player": "Jaylen Wells",
-   "team": "MEM",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 81,
-   "hits": 25,
-   "sample": 29,
-   "hit_pct": 86.2,
-   "last5": "4/5",
-   "edge_points": 2.9,
-   "game": "PHX @ MEM",
-   "tip_label": "4:00 PM ET",
-   "context": "clear",
-   "note": "25-of-29 at 1+ threes; the edge is a whisper, not a shout.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-1",
-   "player": "Cam Spencer",
-   "team": "MEM",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 91,
-   "hits": 28,
-   "sample": 29,
-   "hit_pct": 96.6,
-   "last5": "5/5",
-   "edge_points": 2.5,
-   "game": "PHX @ MEM",
-   "tip_label": "4:00 PM ET",
-   "context": "clear",
-   "note": "28-of-29 at 1+ threes \u2014 a near-lock wearing a near-lock price.",
-   "bench": true
   }
  ],
  "risk": []
