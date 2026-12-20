@@ -1,65 +1,65 @@
 {
- "generated_at": 1797769335,
+ "generated_at": 1797771379,
  "entries": [
   {
    "rank": 1,
-   "title": "Gulin vs Tabacco",
-   "money": 1271271.5026,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec20gultab"
-  },
-  {
-   "rank": 2,
    "title": "Deportivo De La Coruna vs Real Madrid",
-   "money": 189822.3505,
+   "money": 192737.4753,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20deprma"
   },
   {
-   "rank": 3,
-   "title": "Genclerbirligi vs Corum",
-   "money": 124186.3764,
-   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec20gencor"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "title": "Fiorentina vs Bologna",
-   "money": 81641.8159,
+   "money": 178309.95530000003,
    "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20fiobfc"
   },
   {
-   "rank": 5,
-   "title": "Istanbulspor vs Sivasspor",
-   "money": 47858.61609999999,
-   "link": "https://kalshi.com/markets/kxtff1liggame/kxtff1liggame-26dec20iassiv"
-  },
-  {
-   "rank": 6,
-   "title": "Buriram vs Lamphun Warriors",
-   "money": 43045.96720000001,
-   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec20burlam"
-  },
-  {
-   "rank": 7,
-   "title": "Jilin Northeast Tigers vs Tianjin Pioneers",
-   "money": 29373.900500000003,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec200635jiltia"
-  },
-  {
-   "rank": 8,
+   "rank": 3,
    "title": "Vizela vs Penafiel",
-   "money": 28236.4581,
+   "money": 73545.1247,
    "link": "https://kalshi.com/markets/kxligaportugal2game/kxligaportugal2game-26dec20vizpen"
   },
   {
-   "rank": 9,
+   "rank": 4,
+   "title": "Aberdeen vs Celtic",
+   "money": 57062.872899999995,
+   "link": "https://kalshi.com/markets/kxscottishpremgame/kxscottishpremgame-26dec20abecel"
+  },
+  {
+   "rank": 5,
+   "title": "Jilin Northeast Tigers vs Tianjin Pioneers",
+   "money": 42875.824799999995,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec200635jiltia"
+  },
+  {
+   "rank": 6,
+   "title": "Manchester City vs Everton",
+   "money": 39315.2679,
+   "link": "https://kalshi.com/markets/kxewslgame/kxewslgame-26dec20mcieve"
+  },
+  {
+   "rank": 7,
    "title": "Ratchaburi vs Pattani FC",
-   "money": 26037.448799999995,
+   "money": 39149.163400000005,
    "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec20ratpat"
   },
   {
-   "rank": 10,
+   "rank": 8,
+   "title": "Nijmegen vs Den Haag",
+   "money": 34717.750400000004,
+   "link": "https://kalshi.com/markets/kxeredivisiegame/kxeredivisiegame-26dec20nijado"
+  },
+  {
+   "rank": 9,
    "title": "Twente vs Alkmaar",
-   "money": 24622.514800000004,
+   "money": 28005.0669,
    "link": "https://kalshi.com/markets/kxeredivisiewgame/kxeredivisiewgame-26dec20twealk"
+  },
+  {
+   "rank": 10,
+   "title": "Chonburi vs Ayutthaya Utd",
+   "money": 27583.004399999998,
+   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec20choayu"
   }
  ]
 }
