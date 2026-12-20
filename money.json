@@ -1,65 +1,65 @@
 {
- "generated_at": 1797798355,
+ "generated_at": 1797800139,
  "entries": [
   {
    "rank": 1,
-   "title": "Cleveland vs New York G",
-   "money": 6046136.6402,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20clenyg"
+   "title": "Cincinnati vs Carolina",
+   "money": 14680545.819200002,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20cincar"
   },
   {
    "rank": 2,
-   "title": "Cincinnati vs Carolina",
-   "money": 5133872.5668,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20cincar"
+   "title": "Cleveland vs New York G",
+   "money": 8487856.773799999,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20clenyg"
   },
   {
    "rank": 3,
    "title": "Jacksonville vs Houston",
-   "money": 4754744.4035,
+   "money": 5638882.722800001,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20jachou"
   },
   {
    "rank": 4,
-   "title": "Miami vs Green Bay",
-   "money": 3564143.9603,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20miagb"
-  },
-  {
-   "rank": 5,
    "title": "Baltimore vs Pittsburgh",
-   "money": 2958198.9925,
+   "money": 4017511.9565,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20balpit"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Indianapolis vs Tennessee",
-   "money": 2587371.3611,
+   "money": 3242053.7552,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20indten"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Atlanta vs Washington",
-   "money": 2384061.8274,
+   "money": 3075447.8274000003,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20atlwas"
+  },
+  {
+   "rank": 7,
+   "title": "New Orleans vs Tampa Bay",
+   "money": 1940813.0055999998,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20notb"
   },
   {
    "rank": 8,
    "title": "Deportivo De La Coruna vs Real Madrid",
-   "money": 1726978.3989,
+   "money": 1851971.9907,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20deprma"
   },
   {
    "rank": 9,
-   "title": "New Orleans vs Tampa Bay",
-   "money": 1374597.5315999999,
-   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20notb"
+   "title": "Washington vs Brooklyn",
+   "money": 646043.8607,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20wasbkn"
   },
   {
    "rank": 10,
-   "title": "Delaware vs Bryant",
-   "money": 758217.7400999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20delbry"
+   "title": "Atalanta vs Napoli",
+   "money": 413897.90290000004,
+   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20atanap"
   }
  ]
 }
