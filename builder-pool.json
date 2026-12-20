@@ -1,9 +1,9 @@
 {
- "generated_at": 1797779490,
- "generated_label": "Sunday Dec 20 \u00b7 10:11 AM ET",
- "record_line": "Era 5 legs 52\u201315",
- "risk_record_line": "Risk tier \u00b7 legs 4\u20133",
- "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
+ "generated_at": 1797781215,
+ "generated_label": "Sunday Dec 20 · 10:40 AM ET",
+ "record_line": "Era 5 legs 52–15",
+ "risk_record_line": "Risk tier · legs 4–3",
+ "nhl_record_line": "NHL points shelf · legs 6–4",
  "legs": [
   {
    "id": "KXNFLRECYDS-26DEC20NOTB-NODVELE14-10",
@@ -28,16 +28,16 @@
    "team": "JAX",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 84,
+   "ask_cents": 85,
    "hits": 13,
    "sample": 13,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 9.3,
+   "edge_points": 8.3,
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "caution: starting QB Trevor Lawrence is out",
-   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence \u2014 he's out Sunday."
+   "note": "13-for-13 at the floor, but those numbers were compiled with Trevor Lawrence — he's out Sunday."
   },
   {
    "id": "KXNBAPRA-26DEC20HOUTOR-HOUATHOMPSON1-20",
@@ -45,16 +45,16 @@
    "team": "HOU",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 81,
+   "ask_cents": 82,
    "hits": 25,
    "sample": 27,
    "hit_pct": 92.6,
    "last5": "4/5",
-   "edge_points": 8.7,
+   "edge_points": 7.7,
    "game": "HOU @ TOR",
    "tip_label": "3:30 PM ET",
    "context": "clear",
-   "note": "25-of-27 at 20+ PRA this season \u2014 Houston's engine room, and the price still leaves room."
+   "note": "25-of-27 at 20+ PRA this season — Houston's engine room, and the price still leaves room."
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUXHUTCHINSON19-10",
@@ -71,7 +71,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "13-for-13 at 10+ \u2014 Stroud feeds him early and often."
+   "note": "13-for-13 at 10+ — Stroud feeds him early and often."
   },
   {
    "id": "KXNFLRECYDS-26DEC20ATLWAS-WASSDIGGS3-20",
@@ -88,7 +88,7 @@
    "game": "ATL @ WSH",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-for-12 at 20+ with a perfect last five \u2014 the veteran cashes this in his sleep."
+   "note": "12-for-12 at 20+ with a perfect last five — the veteran cashes this in his sleep."
   },
   {
    "id": "KXNBA3PT-26DEC20HOUTOR-HOUFVANVLEET5-1",
@@ -105,7 +105,7 @@
    "game": "HOU @ TOR",
    "tip_label": "3:30 PM ET",
    "context": "clear",
-   "note": "22-of-23 games with a made three \u2014 his floor is one triple and he lives above it."
+   "note": "22-of-23 games with a made three — his floor is one triple and he lives above it."
   },
   {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
@@ -122,7 +122,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record."
+   "note": "Perfect 7-for-7 at the floor since he's been back — small sample, clean record."
   }
  ],
  "bench": [
@@ -141,7 +141,7 @@
    "game": "IND @ TEN",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "12-of-13 at the floor; the drop to 81\u00a2 pushed his edge over the main bar.",
+   "note": "12-of-13 at the floor; the drop to 81¢ pushed his edge over the main bar.",
    "bench": true
   },
   {
@@ -178,7 +178,7 @@
    "game": "WAS @ BKN",
    "tip_label": "3:00 PM ET",
    "context": "clear",
-   "note": "Perfect 23-for-23 at 1+ threes \u2014 priced like it, so he sits on the bench.",
+   "note": "Perfect 23-for-23 at 1+ threes — priced like it, so he sits on the bench.",
    "bench": true
   },
   {
@@ -214,7 +214,7 @@
    "game": "PHX @ MEM",
    "tip_label": "4:00 PM ET",
    "context": "clear",
-   "note": "28-of-29 at 1+ threes \u2014 a near-lock wearing a near-lock price.",
+   "note": "28-of-29 at 1+ threes — a near-lock wearing a near-lock price.",
    "bench": true
   }
  ],
@@ -234,7 +234,7 @@
    "game": "JAX @ HOU",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "9-of-10 at 10+ priced like a coin flip \u2014 the biggest edge on the board.",
+   "note": "9-of-10 at 10+ priced like a coin flip — the biggest edge on the board.",
    "risk": true
   },
   {
@@ -252,7 +252,7 @@
    "game": "BAL @ PIT",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
+   "note": "12-of-13 at the floor, 5-for-5 lately — the old pro at a discount.",
    "risk": true
   },
   {
@@ -270,7 +270,7 @@
    "game": "HOU @ TOR",
    "tip_label": "3:30 PM ET",
    "context": "clear",
-   "note": "20-of-23 at 15+ PRA with a +13.0 edge \u2014 the cheapest real edge on the board.",
+   "note": "20-of-23 at 15+ PRA with a +13.0 edge — the cheapest real edge on the board.",
    "risk": true
   }
  ]
