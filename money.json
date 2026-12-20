@@ -1,65 +1,65 @@
 {
- "generated_at": 1797733634,
+ "generated_at": 1797735320,
  "entries": [
   {
    "rank": 1,
    "title": "Chicago vs Buffalo",
-   "money": 11018471.8456,
+   "money": 12840125.331799999,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec19chibuf"
   },
   {
    "rank": 2,
    "title": "Texas Tech vs Miami (FL)",
-   "money": 4415249.448600001,
+   "money": 5373759.7153,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19ttumia"
   },
   {
    "rank": 3,
-   "title": "Orlando vs Atlanta",
-   "money": 1607010.3931999998,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec19orlatl"
-  },
-  {
-   "rank": 4,
    "title": "Los Angeles L vs Denver",
-   "money": 1179537.2268,
+   "money": 2395367.9609000003,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec19lalden"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Chicago vs Dallas",
-   "money": 715583.8698000001,
+   "money": 1147171.5232000002,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec19chidal"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Stephen F. Austin vs Montana St.",
-   "money": 441018.87490000005,
+   "money": 471023.1034,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec19sfamtst"
   },
   {
+   "rank": 6,
+   "title": "Los Angeles vs Columbus",
+   "money": 267822.90150000004,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19lacbj"
+  },
+  {
    "rank": 7,
-   "title": "Montreal vs Minnesota",
-   "money": 437764.00350000005,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19mtlmin"
+   "title": "Central Arkansas vs Oral Roberts",
+   "money": 222268.491,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19carkoru"
   },
   {
    "rank": 8,
-   "title": "Washington St. vs Seattle",
-   "money": 169274.8215,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19wsusea"
+   "title": "Villanova vs Creighton",
+   "money": 206493.2301,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19villcrei"
   },
   {
    "rank": 9,
-   "title": "St. Louis vs Washington",
-   "money": 169060.36339999997,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19stlwsh"
+   "title": "Clemson vs Cincinnati",
+   "money": 187188.3847,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec19clemcin"
   },
   {
    "rank": 10,
-   "title": "Tampa Bay vs Toronto",
-   "money": 153415.7925,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec19tbtor"
+   "title": "Chicago vs Buffalo: 1st Half Winner",
+   "money": 182259.16530000002,
+   "link": "https://kalshi.com/markets/kxnfl1h/kxnfl1h-26dec19chibuf"
   }
  ]
 }
