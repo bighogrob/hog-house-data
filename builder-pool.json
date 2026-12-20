@@ -1,6 +1,6 @@
 {
- "generated_at": 1797748790,
- "generated_label": "Sunday Dec 20 \u00b7 1:39 AM ET",
+ "generated_at": 1797750638,
+ "generated_label": "Sunday Dec 20 \u00b7 2:08 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 4\u20133",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -106,23 +106,6 @@
    "tip_label": "3:30 PM ET",
    "context": "clear",
    "note": "22-of-23 games with a made three \u2014 his floor is one triple and he lives above it."
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
-   "player": "Tank Dell",
-   "team": "HOU",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 83,
-   "hits": 7,
-   "sample": 7,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.9,
-   "game": "JAX @ HOU",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "Perfect 7-for-7 at the floor since he's been back \u2014 small sample, clean record."
   }
  ],
  "bench": [
@@ -164,24 +147,6 @@
    "incentive": "INCENTIVE: needs 40 rec yds for $500000"
   },
   {
-   "id": "KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-1",
-   "player": "Cam Spencer",
-   "team": "MEM",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 91,
-   "hits": 28,
-   "sample": 29,
-   "hit_pct": 96.6,
-   "last5": "5/5",
-   "edge_points": 2.5,
-   "game": "PHX @ MEM",
-   "tip_label": "4:00 PM ET",
-   "context": "clear",
-   "note": "28-of-29 at 1+ threes \u2014 a near-lock wearing a near-lock price.",
-   "bench": true
-  },
-  {
    "id": "KXNBA3PT-26DEC20PHXMEM-MEMJWELLS0-1",
    "player": "Jaylen Wells",
    "team": "MEM",
@@ -197,6 +162,24 @@
    "tip_label": "4:00 PM ET",
    "context": "clear",
    "note": "25-of-29 at 1+ threes; the edge is a whisper, not a shout.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-1",
+   "player": "Cam Spencer",
+   "team": "MEM",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 92,
+   "hits": 28,
+   "sample": 29,
+   "hit_pct": 96.6,
+   "last5": "5/5",
+   "edge_points": 1.5,
+   "game": "PHX @ MEM",
+   "tip_label": "4:00 PM ET",
+   "context": "clear",
+   "note": "28-of-29 at 1+ threes \u2014 a near-lock wearing a near-lock price.",
    "bench": true
   },
   {
