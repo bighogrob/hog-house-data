@@ -1,65 +1,65 @@
 {
- "generated_at": 1797756872,
+ "generated_at": 1797758733,
  "entries": [
   {
    "rank": 1,
    "title": "Italy vs Jersey",
-   "money": 246182.2636,
+   "money": 319681.0258,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215jerita"
   },
   {
    "rank": 2,
-   "title": "BC.Game Esports vs. FlyQuest",
-   "money": 216071.32770000002,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200200bcgfly"
-  },
-  {
-   "rank": 3,
    "title": "Sri Lanka vs Australia",
-   "money": 160589.30070000002,
+   "money": 194600.2408,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Namibia vs United Arab Emirates",
-   "money": 130763.4,
+   "money": 154882.002,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Perth Scorchers vs Hobart Hurricanes",
-   "money": 124063.20899999999,
+   "money": 152905.34920000003,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200315hhupsc"
   },
   {
-   "rank": 6,
-   "title": "BC.Game Esports vs. FlyQuest: Map 2 Winner",
-   "money": 56342.975399999996,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec200200bcgfly-2"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Seoul SK Knights vs Goyang Skygunners",
-   "money": 40196.96720000001,
+   "money": 74373.9927,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230knigoy"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "title": "KT Sonicboom vs Samsung Thunders",
-   "money": 34455.2236,
+   "money": 51086.1133,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230sonthu"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "title": "Melbourne Pirates vs Westside Falcons",
-   "money": 30370.085,
+   "money": 30371.005699999998,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec191800wstfalmelpir"
   },
   {
-   "rank": 10,
+   "rank": 8,
    "title": "Philippines vs Singapore",
-   "money": 23280.752999999997,
+   "money": 28677.6893,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200130sinphi"
+  },
+  {
+   "rank": 9,
+   "title": "Melbourne Tuskers vs Kerala Tigers",
+   "money": 22543.0324,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec192145kertgrmeltus"
+  },
+  {
+   "rank": 10,
+   "title": "Mustafa Fragrance House Strikers vs IAS Invincibles",
+   "money": 19436.7549,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200100iasinvmfhstr"
   }
  ]
 }
