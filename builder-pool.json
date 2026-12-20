@@ -1,6 +1,6 @@
 {
- "generated_at": 1797772261,
- "generated_label": "Sunday Dec 20 \u00b7 8:11 AM ET",
+ "generated_at": 1797773979,
+ "generated_label": "Sunday Dec 20 \u00b7 8:39 AM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 4\u20133",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -127,6 +127,24 @@
  ],
  "bench": [
   {
+   "id": "KXNFLRECYDS-26DEC20INDTEN-TENEAYOMANOR5-10",
+   "player": "Elic Ayomanor",
+   "team": "TEN",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 82,
+   "hits": 12,
+   "sample": 13,
+   "hit_pct": 92.3,
+   "last5": "5/5",
+   "edge_points": 4.7,
+   "game": "IND @ TEN",
+   "tip_label": "1:00 PM ET",
+   "context": "clear",
+   "note": "12-of-13 at the floor; the drop to 81\u00a2 pushed his edge over the main bar.",
+   "bench": true
+  },
+  {
    "id": "KXNFLRECYDS-26DEC20DALLAR-DALRFLOURNOY19-10",
    "player": "Ryan Flournoy",
    "team": "DAL",
@@ -220,24 +238,6 @@
    "risk": true
   },
   {
-   "id": "KXNBAPRA-26DEC20HOUTOR-HOUFVANVLEET5-15",
-   "player": "Fred VanVleet",
-   "team": "HOU",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 68,
-   "hits": 20,
-   "sample": 23,
-   "hit_pct": 87.0,
-   "last5": "4/5",
-   "edge_points": 16.0,
-   "game": "HOU @ TOR",
-   "tip_label": "3:30 PM ET",
-   "context": "clear",
-   "note": "20-of-23 at 15+ PRA with a +13.0 edge \u2014 the cheapest real edge on the board.",
-   "risk": true
-  },
-  {
    "id": "KXNFLRECYDS-26DEC20BALPIT-BALMANDREWS89-10",
    "player": "Mark Andrews",
    "team": "BAL",
@@ -253,6 +253,24 @@
    "tip_label": "8:20 PM ET",
    "context": "clear",
    "note": "12-of-13 at the floor, 5-for-5 lately \u2014 the old pro at a discount.",
+   "risk": true
+  },
+  {
+   "id": "KXNBAPRA-26DEC20HOUTOR-HOUFVANVLEET5-15",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "sport": "NBA",
+   "market": "PRA 15+",
+   "ask_cents": 71,
+   "hits": 20,
+   "sample": 23,
+   "hit_pct": 87.0,
+   "last5": "4/5",
+   "edge_points": 13.0,
+   "game": "HOU @ TOR",
+   "tip_label": "3:30 PM ET",
+   "context": "clear",
+   "note": "20-of-23 at 15+ PRA with a +13.0 edge \u2014 the cheapest real edge on the board.",
    "risk": true
   }
  ]
