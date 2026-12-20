@@ -1,33 +1,6 @@
 {
- "generated_at": 1797742624,
- "et_date": "2026-12-19",
- "tally_line": "Rain Gauge all-time 43\u201377",
- "cities": [
-  {
-   "code": "WPB",
-   "city": "West Palm Beach",
-   "side": "NO",
-   "fair_pct": 31,
-   "price_cents": 3,
-   "live_fair_pct": null,
-   "live_price_cents": null,
-   "edge_cents": 66,
-   "live_edge_cents": null,
-   "peak": "2 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec19-wpb"
-  },
-  {
-   "code": "CLE",
-   "city": "Cleveland",
-   "side": "NO",
-   "fair_pct": 18,
-   "price_cents": 66,
-   "live_fair_pct": 2,
-   "live_price_cents": 100,
-   "edge_cents": 16,
-   "live_edge_cents": -2,
-   "peak": "10 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec19-cle"
-  }
- ]
+ "generated_at": 1797744397,
+ "et_date": "2026-12-20",
+ "tally_line": "Rain Gauge all-time 44\u201378",
+ "cities": []
 }
