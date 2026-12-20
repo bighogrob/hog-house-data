@@ -1,5 +1,5 @@
 {
- "generated_at": 1797809195,
+ "generated_at": 1797811012,
  "et_date": "2026-12-20",
  "tally_line": "Rain Gauge all-time 44\u201378",
  "cities": [
@@ -22,12 +22,38 @@
    "side": "YES",
    "fair_pct": 15,
    "price_cents": 2,
-   "live_fair_pct": 10,
+   "live_fair_pct": 13,
    "live_price_cents": 1,
    "edge_cents": 13,
-   "live_edge_cents": 10,
+   "live_edge_cents": 12,
    "peak": "10 PM\u20131 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-nyc"
+  },
+  {
+   "code": "CLL",
+   "city": "College Station",
+   "side": "NO",
+   "fair_pct": 3,
+   "price_cents": 87,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 10,
+   "live_edge_cents": null,
+   "peak": "5 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cll"
+  },
+  {
+   "code": "SATX",
+   "city": "San Antonio",
+   "side": "NO",
+   "fair_pct": 11,
+   "price_cents": 79,
+   "live_fair_pct": 19,
+   "live_price_cents": 89,
+   "edge_cents": 10,
+   "live_edge_cents": -8,
+   "peak": "6\u20139 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
   },
   {
    "code": "DTW",
@@ -48,25 +74,12 @@
    "side": "YES",
    "fair_pct": 24,
    "price_cents": 6,
-   "live_fair_pct": 8,
-   "live_price_cents": 5,
+   "live_fair_pct": 7,
+   "live_price_cents": 4,
    "edge_cents": 18,
-   "live_edge_cents": 4,
+   "live_edge_cents": 3,
    "peak": "4 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cle"
-  },
-  {
-   "code": "SATX",
-   "city": "San Antonio",
-   "side": "NO",
-   "fair_pct": 11,
-   "price_cents": 79,
-   "live_fair_pct": 10,
-   "live_price_cents": 93,
-   "edge_cents": 10,
-   "live_edge_cents": -3,
-   "peak": "6\u20139 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
   },
   {
    "code": "MIN",
