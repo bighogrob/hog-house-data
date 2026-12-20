@@ -1,9 +1,9 @@
 {
- "generated_at": 1797736224,
- "generated_label": "Friday Dec 19 \u00b7 10:30 PM ET",
+ "generated_at": 1797738105,
+ "generated_label": "Saturday Dec 19 \u00b7 10:41 PM ET",
  "record_line": "Era 5 legs 52\u201315",
  "risk_record_line": "Risk tier \u00b7 legs 2\u20133",
- "nhl_record_line": "NHL points shelf \u00b7 legs 5\u20133",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
  "legs": [
   {
    "id": "KXNFLRECYDS-26DEC20NOTB-NODVELE14-10",
@@ -78,6 +78,24 @@
    "fair_cents": 92.9
   },
   {
+   "id": "KXNBA3PT-26DEC20WASBKN-BKNDWOLF2-1",
+   "player": "Danny Wolf",
+   "team": "BKN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 84,
+   "hits": 21,
+   "sample": 22,
+   "hit_pct": 95.5,
+   "last5": "4/5",
+   "edge_points": 7.7,
+   "game": "WAS @ BKN",
+   "tip_label": "3:00 PM ET",
+   "context": "clear",
+   "note": "21-for-22 at 1+ threes this season \u2014 the rookie's floor is a made three.",
+   "fair_cents": 91.7
+  },
+  {
    "id": "KXNFLRECYDS-26DEC20JACHOU-HOUTDELL1-10",
    "player": "Tank Dell",
    "team": "HOU",
@@ -96,40 +114,22 @@
    "fair_cents": 88.9
   },
   {
-   "id": "KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1",
-   "player": "Evan Bouchard",
-   "team": "EDM",
-   "sport": "NHL",
-   "market": "1+ PTS",
-   "ask_cents": 66,
-   "hits": 32,
-   "sample": 37,
-   "hit_pct": 86.5,
+   "id": "KXNBA3PT-26DEC20PHXMEM-MEMJGRANT9-1",
+   "player": "Jerami Grant",
+   "team": "MEM",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 80,
+   "hits": 17,
+   "sample": 19,
+   "hit_pct": 89.5,
    "last5": "4/5",
-   "edge_points": 18.6,
-   "game": "UTA @ EDM",
-   "tip": "3:30 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
-   "shelf": "nhl",
-   "note": "Evan Bouchard is hitting at 86.5% with a +18.6 edge and 4/5 form \u2014 the crease is unconfirmed, but the numbers don't blink."
-  },
-  {
-   "id": "KXNHLPTS-26DEC19DALWPG-DALMRANTANEN96-1",
-   "player": "Mikko Rantanen",
-   "team": "DAL",
-   "sport": "NHL",
-   "market": "1+ PTS",
-   "ask_cents": 66,
-   "hits": 25,
-   "sample": 33,
-   "hit_pct": 75.8,
-   "last5": "4/5",
-   "edge_points": 8.3,
-   "game": "DAL @ WPG",
-   "tip": "7:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
-   "shelf": "nhl",
-   "note": "Mikko Rantanen is hitting at 75.8% with a +8.3 edge and 4/5 form \u2014 the crease is unconfirmed, but the numbers don't blink."
+   "edge_points": 5.7,
+   "game": "PHX @ MEM",
+   "tip_label": "4:00 PM ET",
+   "context": "clear",
+   "note": "17-of-19 at 1+ threes, and 7-of-8 in the games Jerome missed \u2014 tonight's condition is already in his numbers.",
+   "fair_cents": 85.7
   }
  ],
  "bench": [
