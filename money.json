@@ -1,65 +1,65 @@
 {
- "generated_at": 1797746095,
+ "generated_at": 1797747935,
  "entries": [
   {
    "rank": 1,
-   "title": "Notre Dame vs USC",
-   "money": 964473.4782,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec19ndusc"
-  },
-  {
-   "rank": 2,
-   "title": "Moriya vs Sharipov",
-   "money": 872266.4845999999,
-   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec19morsha"
-  },
-  {
-   "rank": 3,
-   "title": "100 Thieves vs. LOUD",
-   "money": 99320.14199999999,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec192000100tloud"
-  },
-  {
-   "rank": 4,
-   "title": "Melbourne United vs Illawarra Hawks",
-   "money": 93580.4519,
-   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec192300melilla"
-  },
-  {
-   "rank": 5,
-   "title": "Sri Lanka vs Australia",
-   "money": 54501.2596,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
-  },
-  {
-   "rank": 6,
    "title": "Italy vs Jersey",
-   "money": 53888.846300000005,
+   "money": 76979.02549999999,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215jerita"
   },
   {
-   "rank": 7,
-   "title": "Namibia vs United Arab Emirates",
-   "money": 38969.075600000004,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
+   "rank": 2,
+   "title": "Sri Lanka vs Australia",
+   "money": 74923.324,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
   },
   {
-   "rank": 8,
-   "title": "Rex Regum Qeon vs. Gen.G Esports",
-   "money": 33900.3521,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200000rrqgeng"
-  },
-  {
-   "rank": 9,
+   "rank": 3,
    "title": "100 Thieves vs. Sentinels",
-   "money": 32297.234299999996,
+   "money": 72876.155,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec192230100tsen"
   },
   {
-   "rank": 10,
+   "rank": 4,
+   "title": "Rex Regum Qeon vs. Gen.G Esports",
+   "money": 53801.3698,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200000rrqgeng"
+  },
+  {
+   "rank": 5,
+   "title": "Namibia vs United Arab Emirates",
+   "money": 50490.194800000005,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
+  },
+  {
+   "rank": 6,
+   "title": "Perth Wildcats vs Cairns Taipans",
+   "money": 36879.4782,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec200100percar"
+  },
+  {
+   "rank": 7,
+   "title": "Daegu Pegasus vs Anyang Jungkwanjang Red Boosters",
+   "money": 34713.625700000004,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200000daeany"
+  },
+  {
+   "rank": 8,
+   "title": "Lithuania vs. Kazakhstan",
+   "money": 30666.0732,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200100ltukaz"
+  },
+  {
+   "rank": 9,
    "title": "Melbourne Pirates vs Westside Falcons",
-   "money": 30369.4217,
+   "money": 30370.085,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec191800wstfalmelpir"
+  },
+  {
+   "rank": 10,
+   "title": "Shiga Lakestars vs Altiri Chiba",
+   "money": 20906.049400000004,
+   "link": "https://kalshi.com/markets/kxjbleaguegame/kxjbleaguegame-26dec200005shlalt"
   }
  ]
 }
