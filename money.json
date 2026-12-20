@@ -1,65 +1,65 @@
 {
- "generated_at": 1797780305,
+ "generated_at": 1797782079,
  "entries": [
   {
    "rank": 1,
    "title": "Sunderland vs Crystal Palace",
-   "money": 489636.9598,
+   "money": 871610.8988,
    "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec20suncry"
   },
   {
    "rank": 2,
    "title": "Celta Vigo vs Atletico",
-   "money": 445805.5864,
+   "money": 573527.3055,
    "link": "https://kalshi.com/markets/kxlaligagame/kxlaligagame-26dec20rccatm"
   },
   {
    "rank": 3,
-   "title": "Brighton vs Ipswich Town",
-   "money": 310747.1517,
-   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec20briips"
-  },
-  {
-   "rank": 4,
    "title": "Nottingham Forest vs Everton",
-   "money": 281998.50409999996,
+   "money": 525807.3678,
    "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec20nfoeve"
   },
   {
+   "rank": 4,
+   "title": "Brighton vs Ipswich Town",
+   "money": 411102.25869999995,
+   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec20briips"
+  },
+  {
    "rank": 5,
-   "title": "Ottawa vs Chicago",
-   "money": 185708.8183,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20ottchi"
+   "title": "Torino vs Cagliari",
+   "money": 331753.3966999999,
+   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20torcag"
   },
   {
    "rank": 6,
-   "title": "Torino vs Cagliari",
-   "money": 178341.6381,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20torcag"
+   "title": "Abu Dhabi Knight Riders vs Gulf Giants",
+   "money": 229398.9418,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200930guladkr"
   },
   {
    "rank": 7,
    "title": "Freiburg vs Stuttgart",
-   "money": 167518.5242,
+   "money": 175966.3234,
    "link": "https://kalshi.com/markets/kxbundesligagame/kxbundesligagame-26dec20scfvfb"
   },
   {
    "rank": 8,
-   "title": "Abu Dhabi Knight Riders vs Gulf Giants",
-   "money": 165602.82779999997,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200930guladkr"
+   "title": "B8 vs. Inner Circle Esports",
+   "money": 97121.57680000001,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200700b8ice"
   },
   {
    "rank": 9,
-   "title": "Venezia vs Monza",
-   "money": 106287.45239999998,
-   "link": "https://kalshi.com/markets/kxserieagame/kxserieagame-26dec20venmon"
+   "title": "B8 vs. Inner Circle Esports: Map 2 Winner",
+   "money": 49393.962999999996,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec200700b8ice-2"
   },
   {
    "rank": 10,
-   "title": "Northern Cape Heat vs Tuskers",
-   "money": 62578.468199999996,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec200300tusnch"
+   "title": "Team Lynx vs. V",
+   "money": 32568.164,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec200800lynxv"
   }
  ]
 }
