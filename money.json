@@ -1,65 +1,65 @@
 {
- "generated_at": 1797760573,
+ "generated_at": 1797762370,
  "entries": [
   {
    "rank": 1,
-   "title": "Italy vs Jersey",
-   "money": 405719.0813,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215jerita"
+   "title": "Namibia vs United Arab Emirates",
+   "money": 278998.6639,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
   },
   {
    "rank": 2,
    "title": "Sri Lanka vs Australia",
-   "money": 216670.92149999997,
+   "money": 232756.0351,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
   },
   {
    "rank": 3,
-   "title": "Namibia vs United Arab Emirates",
-   "money": 187841.3594,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
-  },
-  {
-   "rank": 4,
    "title": "Perth Scorchers vs Hobart Hurricanes",
-   "money": 179355.2892,
+   "money": 203156.6785,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200315hhupsc"
   },
   {
+   "rank": 4,
+   "title": "Carboni vs Bouchelaghem",
+   "money": 180222.074,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec20carbou"
+  },
+  {
    "rank": 5,
-   "title": "Philippines vs Singapore",
-   "money": 74361.693,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200130sinphi"
+   "title": "Gulin vs Tabacco",
+   "money": 107229.3878,
+   "link": "https://kalshi.com/markets/kxatpchallengermatch/kxatpchallengermatch-26dec20gultab"
   },
   {
    "rank": 6,
-   "title": "QT DIG vs. Nongshim RedForce",
-   "money": 31716.9402,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200300qtdns"
+   "title": "BC.Game Esports vs. TYLOO",
+   "money": 59423.9591,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200430bcgtyloo"
   },
   {
    "rank": 7,
+   "title": "QT DIG vs. Nongshim RedForce",
+   "money": 56897.3822,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200300qtdns"
+  },
+  {
+   "rank": 8,
    "title": "Melbourne Pirates vs Westside Falcons",
    "money": 30371.005699999998,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec191800wstfalmelpir"
   },
   {
-   "rank": 8,
-   "title": "BC.Game Esports vs. TYLOO",
-   "money": 27284.9241,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200430bcgtyloo"
-  },
-  {
    "rank": 9,
-   "title": "Melbourne Tuskers vs Kerala Tigers",
-   "money": 24107.3908,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec192145kertgrmeltus"
+   "title": "GLITCH vs. Phantom",
+   "money": 28512.790800000002,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200400gltpha"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Dallas Mavericks (Clyde) vs Denver Nuggets (Shaq)",
-   "money": 22122.7482,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec200440clydshaq"
+   "title": "Melbourne Tuskers vs Kerala Tigers",
+   "money": 24107.3908,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec192145kertgrmeltus"
   }
  ]
 }
