@@ -1,41 +1,41 @@
 {
- "generated_at": 1797758733,
+ "generated_at": 1797760573,
  "entries": [
   {
    "rank": 1,
    "title": "Italy vs Jersey",
-   "money": 319681.0258,
+   "money": 405719.0813,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215jerita"
   },
   {
    "rank": 2,
    "title": "Sri Lanka vs Australia",
-   "money": 194600.2408,
+   "money": 216670.92149999997,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec192330aussri"
   },
   {
    "rank": 3,
    "title": "Namibia vs United Arab Emirates",
-   "money": 154882.002,
+   "money": 187841.3594,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec192215uaenam"
   },
   {
    "rank": 4,
    "title": "Perth Scorchers vs Hobart Hurricanes",
-   "money": 152905.34920000003,
+   "money": 179355.2892,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200315hhupsc"
   },
   {
    "rank": 5,
-   "title": "Seoul SK Knights vs Goyang Skygunners",
-   "money": 74373.9927,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230knigoy"
+   "title": "Philippines vs Singapore",
+   "money": 74361.693,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200130sinphi"
   },
   {
    "rank": 6,
-   "title": "KT Sonicboom vs Samsung Thunders",
-   "money": 51086.1133,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec200230sonthu"
+   "title": "QT DIG vs. Nongshim RedForce",
+   "money": 31716.9402,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec200300qtdns"
   },
   {
    "rank": 7,
@@ -45,21 +45,21 @@
   },
   {
    "rank": 8,
-   "title": "Philippines vs Singapore",
-   "money": 28677.6893,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200130sinphi"
+   "title": "BC.Game Esports vs. TYLOO",
+   "money": 27284.9241,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec200430bcgtyloo"
   },
   {
    "rank": 9,
    "title": "Melbourne Tuskers vs Kerala Tigers",
-   "money": 22543.0324,
+   "money": 24107.3908,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec192145kertgrmeltus"
   },
   {
    "rank": 10,
-   "title": "Mustafa Fragrance House Strikers vs IAS Invincibles",
-   "money": 19436.7549,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec200100iasinvmfhstr"
+   "title": "eBasketball: Dallas Mavericks (Clyde) vs Denver Nuggets (Shaq)",
+   "money": 22122.7482,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec200440clydshaq"
   }
  ]
 }
