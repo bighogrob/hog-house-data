@@ -1,65 +1,65 @@
 {
- "generated_at": 1797857713,
+ "generated_at": 1797859574,
  "entries": [
   {
    "rank": 1,
    "title": "Shanxi Loongs vs Zhejiang Golden Bulls",
-   "money": 185875.44700000001,
+   "money": 204831.99169999998,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635shaxzgb"
   },
   {
    "rank": 2,
-   "title": "Da Nang vs CONG AN",
-   "money": 125373.68070000001,
-   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec21dancon"
-  },
-  {
-   "rank": 3,
    "title": "Zhejiang Lions vs Beijing Royal Fighters",
-   "money": 94048.3215,
+   "money": 199088.47770000002,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635zhebrf"
   },
   {
-   "rank": 4,
-   "title": "Bac Ninh vs Thanh Hoa",
-   "money": 79470.2597,
-   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec21bacdth"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "NAVI Junior vs. GLITCH",
-   "money": 74321.9354,
+   "money": 89370.7704,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "title": "Guangzhou Loong Lions vs Xinjiang Flying Tigers",
+   "money": 51038.7134,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210700gllxin"
+  },
+  {
+   "rank": 5,
    "title": "Tripura vs Assam",
-   "money": 48154.9582,
+   "money": 48252.28799999999,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Goa vs Rajasthan",
    "money": 40440.615600000005,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230rajgoa"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Uttar Pradesh vs Odisha",
-   "money": 28726.4947,
+   "money": 28727.4298,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215odshup"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "title": "Trabzonspor vs Kocaeli",
-   "money": 23277.625,
+   "money": 24626.421400000003,
    "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec21trakoc"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "title": "Shanxi Loongs vs Zhejiang Golden Bulls: Spread",
-   "money": 15796.3317,
+   "money": 18903.497799999997,
    "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec210635shaxzgb"
+  },
+  {
+   "rank": 10,
+   "title": "Zhejiang Lions vs Beijing Royal Fighters: Spread",
+   "money": 17548.4144,
+   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec210635zhebrf"
   }
  ]
 }
