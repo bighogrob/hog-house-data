@@ -1,65 +1,65 @@
 {
- "generated_at": 1797866815,
+ "generated_at": 1797868523,
  "entries": [
   {
    "rank": 1,
-   "title": "NAVI Junior vs. GLITCH",
-   "money": 347423.14940000005,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
-  },
-  {
-   "rank": 2,
-   "title": "Mumbai vs Inter Kashi",
-   "money": 152445.2742,
-   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec21mumiks"
-  },
-  {
-   "rank": 3,
    "title": "BBL Esports vs. FUT Esports",
-   "money": 74444.4237,
+   "money": 108038.77399999999,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec210930bblfut"
   },
   {
+   "rank": 2,
+   "title": "Team Aunkere vs. Team OverDrive",
+   "money": 31196.336199999998,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec211000aunkoverdrive"
+  },
+  {
+   "rank": 3,
+   "title": "eSoccer: Manchester Utd (Florie) vs Arsenal (Mia)",
+   "money": 13651.005,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec211045flormia"
+  },
+  {
    "rank": 4,
-   "title": "Mardin vs Pendik",
-   "money": 64727.5975,
-   "link": "https://kalshi.com/markets/kxtff1liggame/kxtff1liggame-26dec21marpen"
+   "title": "BBL Esports vs. FUT Esports: Map 2 Winner",
+   "money": 13627.821699999999,
+   "link": "https://kalshi.com/markets/kxvalorantmap/kxvalorantmap-26dec210930bblfut-2"
   },
   {
    "rank": 5,
-   "title": "HULIGANI vs. Team Lynx",
-   "money": 22127.3086,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210800hullynx"
+   "title": "eBasketball: Golden State Warriors (Gavi) vs Brooklyn Nets (Miles)",
+   "money": 12035.1103,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec211048gavimile"
   },
   {
    "rank": 6,
-   "title": "NAVI Junior vs. GLITCH: Total Maps",
-   "money": 16558.343999999997,
-   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec210630navijglt"
+   "title": "eBasketball: Los Angeles Lakers (Zach) vs New York Knicks (Jason)",
+   "money": 5912.8732,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec211048zachjaso"
   },
   {
    "rank": 7,
-   "title": "eSoccer: Chelsea (Olive) vs Arsenal (Mia)",
-   "money": 8757.5642,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec211017olivmia"
+   "title": "V vs. Troll Division: Map 1 Winner",
+   "money": 5093.9193,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec210700vtro-1"
   },
   {
    "rank": 8,
-   "title": "eBasketball: Indiana Pacers (IceKimi) vs New Orleans Pelicans (Zach)",
-   "money": 8347.0764,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec211020icekzach"
+   "title": "Team Aunkere vs. Team OverDrive: Map 1 Winner",
+   "money": 3352.6486999999997,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec211000aunkoverdrive-1"
   },
   {
    "rank": 9,
-   "title": "HULIGANI vs. Team Lynx: Map 2 Winner",
-   "money": 8095.7952,
-   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec210800hullynx-2"
+   "title": "eSoccer: Olympique de Marseille (Nate) vs Paris Saint-Germain (Rendeto)",
+   "money": 2792.7532,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec211046naterend"
   },
   {
    "rank": 10,
-   "title": "BBL Esports vs. FUT Esports: Map 2 Winner",
-   "money": 6377.595,
-   "link": "https://kalshi.com/markets/kxvalorantmap/kxvalorantmap-26dec210930bblfut-2"
+   "title": "eSoccer: Leverkusen (Mantis) vs Werder Bremen (NINJA)",
+   "money": 2791.4022,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec211050mantninj"
   }
  ]
 }
