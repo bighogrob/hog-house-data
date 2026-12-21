@@ -1,10 +1,24 @@
 {
- "generated_at": 1797863189,
+ "generated_at": 1797865006,
  "et_date": "2026-12-21",
- "pick_record": "18\u20133",
- "lean_record": "13\u20131",
- "pick_pnl_flat1u": "+3.73u",
- "lean_pnl_flat1u": "+4.56u",
- "pick": null,
- "lean": null
+ "pick_record": "19\u20133",
+ "lean_record": "14\u20131",
+ "pick_pnl_flat1u": "+4.45u",
+ "lean_pnl_flat1u": "+4.91u",
+ "pick": {
+  "headline": "Florida Panthers moneyline vs St. Louis Blues",
+  "price_text": "65\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Florida is 21-10-5 in its own building, and St. Louis walks in with Pavel Buchnevich day-to-day and two men on IR.",
+  "et_date": "2026-12-21"
+ },
+ "lean": {
+  "headline": "Memphis Grizzlies moneyline at New Orleans Pelicans",
+  "price_text": "63\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Memphis is 19-11 and New Orleans is 8-22 with Bennedict Mathurin out \u2014 that's a house with the lights off.",
+  "et_date": "2026-12-21"
+ }
 }
