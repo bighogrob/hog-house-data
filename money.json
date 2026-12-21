@@ -1,65 +1,65 @@
 {
- "generated_at": 1797816292,
+ "generated_at": 1797818212,
  "entries": [
   {
    "rank": 1,
    "title": "Detroit vs Minnesota",
-   "money": 4534822.3022,
+   "money": 7081945.6592999995,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20detmin"
   },
   {
    "rank": 2,
-   "title": "Utah vs Cleveland",
-   "money": 3788684.7314,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20utacle"
-  },
-  {
-   "rank": 3,
    "title": "Oklahoma City vs Atlanta",
-   "money": 1354629.0602000002,
+   "money": 1949637.9808,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20okcatl"
   },
   {
-   "rank": 4,
-   "title": "Sacramento vs Miami",
-   "money": 1100134.9979,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20sacmia"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "San Antonio vs New Orleans",
-   "money": 789327.0145,
+   "money": 1253005.2337999998,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20sasnop"
   },
   {
-   "rank": 6,
-   "title": "Golden State vs Milwaukee",
-   "money": 410933.4621,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20gswmil"
-  },
-  {
-   "rank": 7,
-   "title": "Anaheim vs Edmonton",
-   "money": 407493.168,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20anaedm"
-  },
-  {
-   "rank": 8,
+   "rank": 4,
    "title": "Detroit vs Boston",
-   "money": 259255.8955,
+   "money": 1037154.6217999998,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20detbos"
   },
   {
-   "rank": 9,
+   "rank": 5,
+   "title": "Golden State vs Milwaukee",
+   "money": 692457.5607,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20gswmil"
+  },
+  {
+   "rank": 6,
+   "title": "Anaheim vs Edmonton",
+   "money": 374483.8703,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20anaedm"
+  },
+  {
+   "rank": 7,
    "title": "Nashville vs New Jersey",
-   "money": 229852.34399999998,
+   "money": 317281.5359,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20nshnj"
   },
   {
-   "rank": 10,
+   "rank": 8,
    "title": "Illinois vs Missouri",
-   "money": 190925.45059999998,
+   "money": 315662.28109999996,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20illmizz"
+  },
+  {
+   "rank": 9,
+   "title": "Kent St. vs Omaha",
+   "money": 296329.6478,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20kentneom"
+  },
+  {
+   "rank": 10,
+   "title": "Detroit vs Minnesota: 1st Half Winner",
+   "money": 187413.6262,
+   "link": "https://kalshi.com/markets/kxnfl1h/kxnfl1h-26dec20detmin"
   }
  ]
 }
