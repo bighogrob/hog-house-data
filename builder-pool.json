@@ -1,6 +1,6 @@
 {
- "generated_at": 1797899895,
- "generated_label": "Sunday Dec 21 \u00b7 7:38 PM ET",
+ "generated_at": 1797844240,
+ "generated_label": "Monday Dec 21 \u00b7 8:08 PM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 7\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -20,7 +20,7 @@
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "26 of 27 at 20+ PRA this season, 4 of his last 5 \u2014 carried at the fresh 80c ask, edge recomputed +13.1."
+   "note": "26 of 27 at 20+ PRA this season, 4 of his last 5 \u2014 fresh screen at 81c, edge +12.1."
   },
   {
    "id": "KXNBAPRA-26DEC21CHIMIA-CHITJONES30-15",
@@ -71,7 +71,7 @@
    "game": "NE @ KC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "8 of 10 at 10+ receiving with a perfect last five \u2014 carried at the fresh verified 70c ask, edge recomputed +5.0. INCENTIVE: needs 131 total yds for $200000",
+   "note": "8 of 10 at 10+ receiving with a perfect last five \u2014 carried at the fresh verified 69c ask, edge recomputed +6.0. INCENTIVE: needs 131 total yds for $200000",
    "incentive": "INCENTIVE: needs 131 total yds for $200000"
   }
  ],
@@ -91,7 +91,7 @@
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "24 of 27 with a made three, 4 of his last 5 \u2014 bench band at the fresh 82c ask, edge +4.2.",
+   "note": "24 of 27 with a made three, 4 of his last 5 \u2014 bench band at the fresh 84c ask, edge +2.2.",
    "bench": true
   },
   {
@@ -127,7 +127,7 @@
    "game": "PHX @ MIN",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "24 of 28 with a made three and a perfect last five \u2014 bench band at the fresh 80c ask, edge +3.3.",
+   "note": "24 of 28 with a made three and a perfect last five \u2014 bench band at the fresh 82c ask, edge +1.3.",
    "bench": true
   }
  ],
