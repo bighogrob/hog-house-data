@@ -1,65 +1,65 @@
 {
- "generated_at": 1797893840,
+ "generated_at": 1797895557,
  "entries": [
   {
    "rank": 1,
-   "title": "Western Michigan vs Texas St.",
-   "money": 1255173.2694,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21wmutxst"
-  },
-  {
-   "rank": 2,
-   "title": "San Francisco vs Tulsa",
-   "money": 1203947.8497,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21sftlsa"
-  },
-  {
-   "rank": 3,
-   "title": "San Jose St. vs San Diego",
-   "money": 761320.5312,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21sjsuusd"
-  },
-  {
-   "rank": 4,
    "title": "Boise St. vs Santa Clara",
-   "money": 237227.25850000003,
+   "money": 635214.0456,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21bsuscu"
   },
   {
-   "rank": 5,
-   "title": "Milwaukee vs Vanderbilt",
-   "money": 201573.1383,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21milwvan"
-  },
-  {
-   "rank": 6,
-   "title": "Montana St. vs Santa Clara",
-   "money": 180538.9824,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21mtstscu"
-  },
-  {
-   "rank": 7,
+   "rank": 2,
    "title": "Northern Arizona vs Long Beach St.",
-   "money": 70837.8792,
+   "money": 371914.9366,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21naulbsu"
   },
   {
-   "rank": 8,
-   "title": "Milwaukee vs San Antonio: Spread",
-   "money": 65767.94420000001,
-   "link": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec21milsas"
+   "rank": 3,
+   "title": "Milwaukee vs Vanderbilt",
+   "money": 204786.60009999998,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21milwvan"
   },
   {
-   "rank": 9,
+   "rank": 4,
+   "title": "VMI vs Virginia Tech",
+   "money": 124409.0449,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21vmivt"
+  },
+  {
+   "rank": 5,
    "title": "Seattle vs Idaho",
-   "money": 53185.884000000005,
+   "money": 123530.057,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21seaidho"
   },
   {
-   "rank": 10,
+   "rank": 6,
+   "title": "Boise St. vs Santa Clara: 1st Half Winner",
+   "money": 102380.02540000001,
+   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec21bsuscu"
+  },
+  {
+   "rank": 7,
    "title": "Inner Circle vs. Spirit Academy",
-   "money": 48882.3701,
+   "money": 52646.6768,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec211400icspiritac"
+  },
+  {
+   "rank": 8,
+   "title": "Brown vs Bryant",
+   "money": 51481.8634,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21brwnbry"
+  },
+  {
+   "rank": 9,
+   "title": "VMI vs Virginia Tech: Spread",
+   "money": 51413.538199999995,
+   "link": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec21vmivt"
+  },
+  {
+   "rank": 10,
+   "title": "California Baptist vs Purdue",
+   "money": 21856.390900000002,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21cbupur"
   }
  ]
 }
