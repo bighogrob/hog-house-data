@@ -1,65 +1,65 @@
 {
- "generated_at": 1797863211,
+ "generated_at": 1797864914,
  "entries": [
   {
    "rank": 1,
    "title": "NAVI Junior vs. GLITCH",
-   "money": 168474.5436,
+   "money": 256478.9165,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
   },
   {
    "rank": 2,
-   "title": "Legends Gaming vs. MODUS",
-   "money": 34271.5001,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210600legmodus"
+   "title": "Mumbai vs Inter Kashi",
+   "money": 132960.1139,
+   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec21mumiks"
   },
   {
    "rank": 3,
-   "title": "Mumbai vs Inter Kashi",
-   "money": 27351.7401,
-   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec21mumiks"
+   "title": "BBL Esports vs. FUT Esports",
+   "money": 55943.4018,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec210930bblfut"
   },
   {
    "rank": 4,
    "title": "Mardin vs Pendik",
-   "money": 23256.706599999998,
+   "money": 37557.6195,
    "link": "https://kalshi.com/markets/kxtff1liggame/kxtff1liggame-26dec21marpen"
   },
   {
    "rank": 5,
-   "title": "Team Solo vs. Team OverDrive",
-   "money": 19846.621000000003,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210700solooverdrive"
+   "title": "eBasketball: Dallas Mavericks (Gavi) vs Denver Nuggets (Miles)",
+   "money": 35144.1972,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210925gavimile"
   },
   {
    "rank": 6,
    "title": "NAVI Junior vs. GLITCH: Total Maps",
-   "money": 16398.993599999998,
+   "money": 16558.343999999997,
    "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec210630navijglt"
   },
   {
    "rank": 7,
    "title": "HULIGANI vs. Team Lynx",
-   "money": 9743.7787,
+   "money": 12193.0795,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210800hullynx"
   },
   {
    "rank": 8,
-   "title": "Admiral Vladivostok vs Sibir Novosibirsk",
-   "money": 5200.3134,
-   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec210730admsib"
-  },
-  {
-   "rank": 9,
    "title": "Krzysztof Ratajski vs Christian Perez",
-   "money": 4239.617499999999,
+   "money": 10586.172299999998,
    "link": "https://kalshi.com/markets/kxdartsmatch/kxdartsmatch-26dec210740kratcper"
   },
   {
+   "rank": 9,
+   "title": "eBasketball: Indiana Pacers (IceKimi) vs New Orleans Pelicans (Jason)",
+   "money": 6830.1376,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210952icekjaso"
+  },
+  {
    "rank": 10,
-   "title": "eBasketball: Dallas Mavericks (Gavi) vs Denver Nuggets (Miles)",
-   "money": 2843.2133999999996,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210925gavimile"
+   "title": "eSoccer: Chelsea (Olive) vs Manchester Utd (Florie)",
+   "money": 3855.7436,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210949olivflor"
   }
  ]
 }
