@@ -1,65 +1,65 @@
 {
- "generated_at": 1797861433,
+ "generated_at": 1797863211,
  "entries": [
   {
    "rank": 1,
    "title": "NAVI Junior vs. GLITCH",
-   "money": 127666.9143,
+   "money": 168474.5436,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
   },
   {
    "rank": 2,
-   "title": "Tripura vs Assam",
-   "money": 48285.71799999999,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
-  },
-  {
-   "rank": 3,
-   "title": "Goa vs Rajasthan",
-   "money": 40440.615600000005,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230rajgoa"
-  },
-  {
-   "rank": 4,
-   "title": "Uttar Pradesh vs Odisha",
-   "money": 28727.8998,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215odshup"
-  },
-  {
-   "rank": 5,
-   "title": "NAVI Junior vs. GLITCH: Map 2 Winner",
-   "money": 28058.5671,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec210630navijglt-2"
-  },
-  {
-   "rank": 6,
-   "title": "Team Solo vs. Team OverDrive",
-   "money": 14428.2529,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210700solooverdrive"
-  },
-  {
-   "rank": 7,
-   "title": "NAVI Junior vs. GLITCH: Total Maps",
-   "money": 13341.333600000002,
-   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec210630navijglt"
-  },
-  {
-   "rank": 8,
    "title": "Legends Gaming vs. MODUS",
-   "money": 12807.070099999999,
+   "money": 34271.5001,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210600legmodus"
   },
   {
+   "rank": 3,
+   "title": "Mumbai vs Inter Kashi",
+   "money": 27351.7401,
+   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec21mumiks"
+  },
+  {
+   "rank": 4,
+   "title": "Mardin vs Pendik",
+   "money": 23256.706599999998,
+   "link": "https://kalshi.com/markets/kxtff1liggame/kxtff1liggame-26dec21marpen"
+  },
+  {
+   "rank": 5,
+   "title": "Team Solo vs. Team OverDrive",
+   "money": 19846.621000000003,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210700solooverdrive"
+  },
+  {
+   "rank": 6,
+   "title": "NAVI Junior vs. GLITCH: Total Maps",
+   "money": 16398.993599999998,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec210630navijglt"
+  },
+  {
+   "rank": 7,
+   "title": "HULIGANI vs. Team Lynx",
+   "money": 9743.7787,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210800hullynx"
+  },
+  {
+   "rank": 8,
+   "title": "Admiral Vladivostok vs Sibir Novosibirsk",
+   "money": 5200.3134,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec210730admsib"
+  },
+  {
    "rank": 9,
-   "title": "Gujarat vs Haryana",
-   "money": 12221.3094,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hrynaguj"
+   "title": "Krzysztof Ratajski vs Christian Perez",
+   "money": 4239.617499999999,
+   "link": "https://kalshi.com/markets/kxdartsmatch/kxdartsmatch-26dec210740kratcper"
   },
   {
    "rank": 10,
-   "title": "Eclipse vs. Zero Tenacity",
-   "money": 9585.6731,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210700ecpz10"
+   "title": "eBasketball: Dallas Mavericks (Gavi) vs Denver Nuggets (Miles)",
+   "money": 2843.2133999999996,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210925gavimile"
   }
  ]
 }
