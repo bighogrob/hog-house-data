@@ -1,65 +1,65 @@
 {
- "generated_at": 1797819020,
- "generated_label": "Sunday Dec 20 \u00b7 9:10 PM ET",
- "record_line": "Era 5 legs 55\u201316",
- "risk_record_line": "Risk tier \u00b7 legs 6\u20135",
- "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
- "legs": [
-  {
-   "id": "KXNBA3PT-26DEC20INDLAC-LACDGARLAND10-1",
-   "player": "Darius Garland",
-   "team": "LAC",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 90,
-   "hits": 26,
-   "sample": 26,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 6.4,
-   "game": "IND @ LAC",
-   "tip_label": "10:00 PM ET",
-   "context": "clear",
-   "note": "26-for-26 from deep this season \u2014 he has not missed this number once, and it still pays +6.4 edge at 90 cents."
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-10",
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 70,
-   "hits": 8,
-   "sample": 10,
-   "hit_pct": 80.0,
-   "last5": "5/5",
-   "edge_points": 5.0,
-   "game": "NE @ KC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "8 of 10 at 10+ receiving with a perfect last five \u2014 carried at the fresh verified 70c ask, edge +5.0. INCENTIVE: needs 131 total yds for $200000",
-   "incentive": "INCENTIVE: needs 131 total yds for $200000"
-  }
- ],
- "bench": [],
- "risk": [
-  {
-   "id": "KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10",
-   "player": "DeMario Douglas",
-   "team": "NE",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 75,
-   "hits": 11,
-   "sample": 13,
-   "hit_pct": 84.6,
-   "last5": "4/5",
-   "edge_points": 5.0,
-   "game": "NE @ KC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "Risk tier: fresh verified 75c ask, edge recomputed +5.0 at the fresh price.",
-   "risk": true
-  }
- ]
+  "generated_at": 1797820795,
+  "generated_label": "Sunday Dec 20 \u00b7 9:39 PM ET",
+  "record_line": "Era 5 legs 55\u201316",
+  "risk_record_line": "Risk tier \u00b7 legs 6\u20135",
+  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
+  "legs": [
+    {
+      "id": "KXNBA3PT-26DEC20INDLAC-LACDGARLAND10-1",
+      "player": "Darius Garland",
+      "team": "LAC",
+      "sport": "NBA",
+      "market": "3PM 1+",
+      "ask_cents": 90,
+      "hits": 26,
+      "sample": 26,
+      "hit_pct": 100.0,
+      "last5": "5/5",
+      "edge_points": 6.4,
+      "game": "IND @ LAC",
+      "tip_label": "10:00 PM ET",
+      "context": "clear",
+      "note": "26-for-26 from deep this season \u2014 he has not missed this number once, and it still pays +6.4 edge at 90 cents."
+    },
+    {
+      "id": "KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-10",
+      "player": "Kenneth Walker III",
+      "team": "KC",
+      "sport": "NFL",
+      "market": "REC 10+",
+      "ask_cents": 70,
+      "hits": 8,
+      "sample": 10,
+      "hit_pct": 80.0,
+      "last5": "5/5",
+      "edge_points": 5.0,
+      "game": "NE @ KC",
+      "tip_label": "8:15 PM ET",
+      "context": "clear",
+      "note": "8 of 10 at 10+ receiving with a perfect last five \u2014 carried at the fresh verified 70c ask, edge +5.0. INCENTIVE: needs 131 total yds for $200000",
+      "incentive": "INCENTIVE: needs 131 total yds for $200000"
+    }
+  ],
+  "bench": [],
+  "risk": [
+    {
+      "id": "KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10",
+      "player": "DeMario Douglas",
+      "team": "NE",
+      "sport": "NFL",
+      "market": "REC 10+",
+      "ask_cents": 75,
+      "hits": 11,
+      "sample": 13,
+      "hit_pct": 84.6,
+      "last5": "4/5",
+      "edge_points": 5.0,
+      "game": "NE @ KC",
+      "tip_label": "8:15 PM ET",
+      "context": "clear",
+      "note": "Risk tier: fresh verified 75c ask, edge recomputed +5.0 at the fresh price.",
+      "risk": true
+    }
+  ]
 }
