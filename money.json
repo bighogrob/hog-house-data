@@ -1,65 +1,65 @@
 {
- "generated_at": 1797819880,
+ "generated_at": 1797821697,
  "entries": [
   {
    "rank": 1,
    "title": "Detroit vs Minnesota",
-   "money": 10684124.6807,
+   "money": 11190403.5265,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20detmin"
   },
   {
    "rank": 2,
-   "title": "Oklahoma City vs Atlanta",
-   "money": 3108833.7374,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20okcatl"
-  },
-  {
-   "rank": 3,
-   "title": "San Antonio vs New Orleans",
-   "money": 1452500.7609,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20sasnop"
-  },
-  {
-   "rank": 4,
    "title": "Detroit vs Boston",
-   "money": 1298697.6544,
+   "money": 1993658.8810999999,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20detbos"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "title": "Golden State vs Milwaukee",
-   "money": 1067875.8909,
+   "money": 1833181.4689,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20gswmil"
   },
   {
-   "rank": 6,
-   "title": "Anaheim vs Edmonton",
-   "money": 594827.2962999999,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20anaedm"
-  },
-  {
-   "rank": 7,
+   "rank": 4,
    "title": "Illinois vs Missouri",
-   "money": 563309.7272,
+   "money": 998986.5324999999,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20illmizz"
   },
   {
+   "rank": 5,
+   "title": "Seattle vs Colorado",
+   "money": 182574.483,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20seacol"
+  },
+  {
+   "rank": 6,
+   "title": "Loyola Chicago vs Nevada",
+   "money": 138561.2562,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20lchinev"
+  },
+  {
+   "rank": 7,
+   "title": "Ohio St. vs Stanford",
+   "money": 72533.14489999998,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20osustan"
+  },
+  {
    "rank": 8,
-   "title": "Nashville vs New Jersey",
-   "money": 284760.9571,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20nshnj"
+   "title": "New Zealand vs Bangladesh",
+   "money": 55101.837199999994,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201700bannzl"
   },
   {
    "rank": 9,
-   "title": "New York R vs New York I",
-   "money": 166423.3503,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20nyrnyi"
+   "title": "Tasmanian Tigers vs Victoria Women",
+   "money": 40993.759,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201830vicwtt"
   },
   {
    "rank": 10,
-   "title": "Notre Dame vs South Carolina",
-   "money": 154188.0975,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20ndscar"
+   "title": "Howard vs UTEP",
+   "money": 20619.117,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20howutep"
   }
  ]
 }
