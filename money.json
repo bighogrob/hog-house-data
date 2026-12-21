@@ -1,47 +1,47 @@
 {
- "generated_at": 1797852408,
+ "generated_at": 1797854100,
  "entries": [
   {
    "rank": 1,
-   "title": "Melbourne Stars vs Brisbane Heat",
-   "money": 462273.68419999996,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec210315bhms"
+   "title": "LG Sakers vs KCC Egis",
+   "money": 133410.8898,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec210500sakegi"
   },
   {
    "rank": 2,
-   "title": "Jammu & Kashmir vs Hyderabad",
-   "money": 108622.12789999999,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hydjk"
+   "title": "The Chosen Few vs. Bad Beavers",
+   "money": 65029.551400000004,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210400tcfbbv"
   },
   {
    "rank": 3,
-   "title": "LG Sakers vs KCC Egis",
-   "money": 85922.11,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec210500sakegi"
+   "title": "Shanxi Loongs vs Zhejiang Golden Bulls",
+   "money": 54855.5016,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635shaxzgb"
   },
   {
    "rank": 4,
    "title": "Tripura vs Assam",
-   "money": 48151.1079,
+   "money": 48154.9582,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
   },
   {
    "rank": 5,
-   "title": "The Chosen Few vs. Bad Beavers",
-   "money": 42880.3435,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210400tcfbbv"
-  },
-  {
-   "rank": 6,
    "title": "Goa vs Rajasthan",
-   "money": 40438.7453,
+   "money": 40440.615600000005,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230rajgoa"
   },
   {
+   "rank": 6,
+   "title": "LG Sakers vs KCC Egis: Total Points",
+   "money": 33893.06050000001,
+   "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec210500sakegi"
+  },
+  {
    "rank": 7,
-   "title": "eBasketball: Golden State Warriors (Clyde) vs Brooklyn Nets (Shaq)",
-   "money": 35029.798800000004,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210604clydshaq"
+   "title": "NAVI Junior vs. GLITCH",
+   "money": 30174.050600000002,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
   },
   {
    "rank": 8,
@@ -51,15 +51,15 @@
   },
   {
    "rank": 9,
-   "title": "LG Sakers vs KCC Egis: Total Points",
-   "money": 17052.000099999997,
-   "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec210500sakegi"
+   "title": "Gujarat vs Haryana",
+   "money": 12221.3094,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hrynaguj"
   },
   {
    "rank": 10,
-   "title": "Chandigarh vs Delhi",
-   "money": 16231.6689,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230delhichgrh"
+   "title": "eSoccer: England (Trinity) vs France (Gigi)",
+   "money": 9465.0432,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210641tringigi"
   }
  ]
 }
