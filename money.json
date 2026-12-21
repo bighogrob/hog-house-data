@@ -1,65 +1,65 @@
 {
- "generated_at": 1797886558,
+ "generated_at": 1797888277,
  "entries": [
   {
    "rank": 1,
-   "title": "Western Michigan vs Texas St.",
-   "money": 1206889.039,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21wmutxst"
+   "title": "Chelsea vs Aston Villa",
+   "money": 1771913.6296,
+   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec21cfcavl"
   },
   {
    "rank": 2,
-   "title": "Chelsea vs Aston Villa",
-   "money": 998753.5170999999,
-   "link": "https://kalshi.com/markets/kxeplgame/kxeplgame-26dec21cfcavl"
+   "title": "Western Michigan vs Texas St.",
+   "money": 1218395.7330999998,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21wmutxst"
   },
   {
    "rank": 3,
    "title": "Washington vs Toronto",
-   "money": 504669.0865000001,
+   "money": 643588.8499,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec21wshtor"
   },
   {
    "rank": 4,
-   "title": "North Florida vs Texas A&M",
-   "money": 483897.5078,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21unftxam"
-  },
-  {
-   "rank": 5,
-   "title": "Merrimack vs Maine",
-   "money": 197413.92709999997,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21mrmkme"
-  },
-  {
-   "rank": 6,
-   "title": "Delaware vs Bucknell",
-   "money": 160455.5769,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21delbuck"
-  },
-  {
-   "rank": 7,
-   "title": "Eastern Kentucky vs Air Force",
-   "money": 150780.8814,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21ekyafa"
-  },
-  {
-   "rank": 8,
    "title": "Utah vs Arizona St.",
-   "money": 133114.55719999998,
+   "money": 396287.0982,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21utahasu"
   },
   {
-   "rank": 9,
+   "rank": 5,
+   "title": "Eastern Kentucky vs Air Force",
+   "money": 250337.93779999999,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21ekyafa"
+  },
+  {
+   "rank": 6,
    "title": "SIU Edwardsville vs Kansas City",
-   "money": 115831.5642,
+   "money": 232930.7364,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21siueumkc"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Famalicao vs Porto",
+   "money": 192616.96060000002,
+   "link": "https://kalshi.com/markets/kxligaportugalgame/kxligaportugalgame-26dec21famfcp"
+  },
+  {
+   "rank": 8,
    "title": "Celta Fortuna vs Eldense",
-   "money": 111029.64799999999,
+   "money": 168036.9791,
    "link": "https://kalshi.com/markets/kxlaliga2game/kxlaliga2game-26dec21rcccde"
+  },
+  {
+   "rank": 9,
+   "title": "San Francisco vs Tulsa",
+   "money": 126087.08300000001,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21sftlsa"
+  },
+  {
+   "rank": 10,
+   "title": "DNK vs. ENCELADE",
+   "money": 106892.255,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec211400dnkenc"
   }
  ]
 }
