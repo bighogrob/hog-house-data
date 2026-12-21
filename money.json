@@ -1,65 +1,65 @@
 {
- "generated_at": 1797818212,
+ "generated_at": 1797819880,
  "entries": [
   {
    "rank": 1,
    "title": "Detroit vs Minnesota",
-   "money": 7081945.6592999995,
+   "money": 10684124.6807,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20detmin"
   },
   {
    "rank": 2,
    "title": "Oklahoma City vs Atlanta",
-   "money": 1949637.9808,
+   "money": 3108833.7374,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20okcatl"
   },
   {
    "rank": 3,
    "title": "San Antonio vs New Orleans",
-   "money": 1253005.2337999998,
+   "money": 1452500.7609,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20sasnop"
   },
   {
    "rank": 4,
    "title": "Detroit vs Boston",
-   "money": 1037154.6217999998,
+   "money": 1298697.6544,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20detbos"
   },
   {
    "rank": 5,
    "title": "Golden State vs Milwaukee",
-   "money": 692457.5607,
+   "money": 1067875.8909,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20gswmil"
   },
   {
    "rank": 6,
    "title": "Anaheim vs Edmonton",
-   "money": 374483.8703,
+   "money": 594827.2962999999,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20anaedm"
   },
   {
    "rank": 7,
-   "title": "Nashville vs New Jersey",
-   "money": 317281.5359,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20nshnj"
-  },
-  {
-   "rank": 8,
    "title": "Illinois vs Missouri",
-   "money": 315662.28109999996,
+   "money": 563309.7272,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20illmizz"
   },
   {
+   "rank": 8,
+   "title": "Nashville vs New Jersey",
+   "money": 284760.9571,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20nshnj"
+  },
+  {
    "rank": 9,
-   "title": "Kent St. vs Omaha",
-   "money": 296329.6478,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20kentneom"
+   "title": "New York R vs New York I",
+   "money": 166423.3503,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20nyrnyi"
   },
   {
    "rank": 10,
-   "title": "Detroit vs Minnesota: 1st Half Winner",
-   "money": 187413.6262,
-   "link": "https://kalshi.com/markets/kxnfl1h/kxnfl1h-26dec20detmin"
+   "title": "Notre Dame vs South Carolina",
+   "money": 154188.0975,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20ndscar"
   }
  ]
 }
