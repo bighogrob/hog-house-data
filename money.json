@@ -1,65 +1,65 @@
 {
- "generated_at": 1797875664,
+ "generated_at": 1797875844,
  "entries": [
   {
    "rank": 1,
    "title": "Appalachian St. vs Middle Tennessee",
-   "money": 1635803.0603,
+   "money": 1637798.8472,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21appmtu"
   },
   {
    "rank": 2,
    "title": "North Dakota St. vs Temple",
-   "money": 747197.0384000001,
+   "money": 788252.9049999999,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21ndsutem"
   },
   {
    "rank": 3,
    "title": "Quinnipiac vs Siena",
-   "money": 533263.423,
+   "money": 535064.7379,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21quinsie"
   },
   {
    "rank": 4,
    "title": "New Orleans vs Incarnate Word",
-   "money": 359956.2831,
+   "money": 370050.12289999996,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21unoiw"
   },
   {
    "rank": 5,
-   "title": "Holy Cross vs Washington St.",
-   "money": 259963.69499999998,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21hcwsu"
-  },
-  {
-   "rank": 6,
    "title": "Saint Peter's vs Sacred Heart",
-   "money": 239027.1471,
+   "money": 238627.0233,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21spcshu"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "title": "Trabzonspor vs Kocaeli",
-   "money": 170778.3215,
+   "money": 174955.64489999998,
    "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec21trakoc"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Pcific Esports vs. Eternal Fire",
-   "money": 63304.803199999995,
+   "money": 62504.88159999999,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec211230pcficef"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "title": "Wolfsburg vs Union Berlin",
-   "money": 56885.9778,
+   "money": 57398.485100000005,
    "link": "https://kalshi.com/markets/kxbundesligawgame/kxbundesligawgame-26dec21wobuni"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "title": "Towson vs Stetson",
-   "money": 42433.79289999999,
+   "money": 45872.458199999994,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21towsstet"
+  },
+  {
+   "rank": 10,
+   "title": "American vs UMBC",
+   "money": 33383.6303,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21amerumbc"
   }
  ]
 }
