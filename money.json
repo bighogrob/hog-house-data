@@ -1,65 +1,65 @@
 {
- "generated_at": 1797856027,
+ "generated_at": 1797857713,
  "entries": [
   {
    "rank": 1,
    "title": "Shanxi Loongs vs Zhejiang Golden Bulls",
-   "money": 100314.26040000001,
+   "money": 185875.44700000001,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635shaxzgb"
   },
   {
    "rank": 2,
-   "title": "Zhejiang Lions vs Beijing Royal Fighters",
-   "money": 62607.794400000006,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635zhebrf"
+   "title": "Da Nang vs CONG AN",
+   "money": 125373.68070000001,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec21dancon"
   },
   {
    "rank": 3,
+   "title": "Zhejiang Lions vs Beijing Royal Fighters",
+   "money": 94048.3215,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635zhebrf"
+  },
+  {
+   "rank": 4,
+   "title": "Bac Ninh vs Thanh Hoa",
+   "money": 79470.2597,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec21bacdth"
+  },
+  {
+   "rank": 5,
+   "title": "NAVI Junior vs. GLITCH",
+   "money": 74321.9354,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
+  },
+  {
+   "rank": 6,
    "title": "Tripura vs Assam",
    "money": 48154.9582,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
   },
   {
-   "rank": 4,
-   "title": "NAVI Junior vs. GLITCH",
-   "money": 44231.177200000006,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210630navijglt"
-  },
-  {
-   "rank": 5,
+   "rank": 7,
    "title": "Goa vs Rajasthan",
    "money": 40440.615600000005,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230rajgoa"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "title": "Uttar Pradesh vs Odisha",
    "money": 28726.4947,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215odshup"
   },
   {
-   "rank": 7,
-   "title": "NAVI Junior vs. GLITCH: Map 1 Winner",
-   "money": 20035.6324,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec210630navijglt-1"
-  },
-  {
-   "rank": 8,
-   "title": "Gujarat vs Haryana",
-   "money": 12221.3094,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hrynaguj"
-  },
-  {
    "rank": 9,
-   "title": "Eclipse vs. Zero Tenacity",
-   "money": 10396.594799999999,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec210700ecpz10"
+   "title": "Trabzonspor vs Kocaeli",
+   "money": 23277.625,
+   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec21trakoc"
   },
   {
    "rank": 10,
-   "title": "Guangdong Southern Tigers vs Sichuan Blue Whales",
-   "money": 7463.3087,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec210635gstsbw"
+   "title": "Shanxi Loongs vs Zhejiang Golden Bulls: Spread",
+   "money": 15796.3317,
+   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec210635shaxzgb"
   }
  ]
 }
