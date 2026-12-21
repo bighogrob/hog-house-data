@@ -1,65 +1,65 @@
 {
- "generated_at": 1797821697,
+ "generated_at": 1797823615,
  "entries": [
   {
    "rank": 1,
    "title": "Detroit vs Minnesota",
-   "money": 11190403.5265,
+   "money": 15898728.116400002,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20detmin"
   },
   {
    "rank": 2,
    "title": "Detroit vs Boston",
-   "money": 1993658.8810999999,
+   "money": 3887246.8178000003,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20detbos"
   },
   {
    "rank": 3,
-   "title": "Golden State vs Milwaukee",
-   "money": 1833181.4689,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20gswmil"
-  },
-  {
-   "rank": 4,
-   "title": "Illinois vs Missouri",
-   "money": 998986.5324999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20illmizz"
-  },
-  {
-   "rank": 5,
-   "title": "Seattle vs Colorado",
-   "money": 182574.483,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20seacol"
-  },
-  {
-   "rank": 6,
    "title": "Loyola Chicago vs Nevada",
-   "money": 138561.2562,
+   "money": 340403.88469999994,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20lchinev"
   },
   {
+   "rank": 4,
+   "title": "Seattle vs Colorado",
+   "money": 302005.51900000003,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20seacol"
+  },
+  {
+   "rank": 5,
+   "title": "Duke vs USC",
+   "money": 188085.4299,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20dukeusc"
+  },
+  {
+   "rank": 6,
+   "title": "UC Irvine vs Hawai'i",
+   "money": 147439.46600000001,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20ucihaw"
+  },
+  {
    "rank": 7,
-   "title": "Ohio St. vs Stanford",
-   "money": 72533.14489999998,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20osustan"
+   "title": "New Zealand vs Bangladesh",
+   "money": 100178.93149999999,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201700bannzl"
   },
   {
    "rank": 8,
-   "title": "New Zealand vs Bangladesh",
-   "money": 55101.837199999994,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201700bannzl"
+   "title": "Howard vs UTEP",
+   "money": 57285.14,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20howutep"
   },
   {
    "rank": 9,
    "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 40993.759,
+   "money": 39285.6805,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201830vicwtt"
   },
   {
    "rank": 10,
-   "title": "Howard vs UTEP",
-   "money": 20619.117,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20howutep"
+   "title": "Melbourne Pirates vs Melbourne Tuskers",
+   "money": 9109.6669,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec202145meltusmelpir"
   }
  ]
 }
