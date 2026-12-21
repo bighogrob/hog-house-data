@@ -1,6 +1,6 @@
 {
- "generated_at": 1797894628,
- "generated_label": "Mon Dec 21 \u00b7 6:09 PM ET",
+ "generated_at": 1797896400,
+ "generated_label": "Mon Dec 21 \u00b7 6:40 PM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 7\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -90,7 +90,7 @@
    "tip": "10:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Sebastian Aho has a point in 27 of 35 and 4 of his last 5, priced 63 cents against a 75.7 fair \u2014 goalie still unconfirmed, and the edge is his."
+   "note": "Sebastian Aho has a point in 27 of 35 and 4/5 of his last five \u2014 at 63 cents the edge is real, even with the goalie unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC21UTAVAN-UTALCOOLEY92-1",
@@ -108,7 +108,7 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Logan Cooley has a point in 24 of 33 and 4 of his last 5, priced 66 cents against a 71.4 fair \u2014 goalie still unconfirmed, and the edge is his."
+   "note": "Logan Cooley has a point in 24 of 33 and 4/5 of his last five \u2014 at 66 cents the edge is real, even with the goalie unconfirmed."
   }
  ],
  "bench": [
@@ -174,12 +174,12 @@
    "team": "NE",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 74,
+   "ask_cents": 73,
    "hits": 11,
    "sample": 13,
    "hit_pct": 84.6,
    "last5": "4/5",
-   "edge_points": 6.0,
+   "edge_points": 7.0,
    "game": "NE @ KC",
    "tip_label": "8:15 PM ET",
    "context": "caution: thin conditioned sample \u2014 Maye out tonight, only 3 games in his sample without Maye (3/3 at the strike)",
