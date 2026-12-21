@@ -1,64 +1,64 @@
 {
- "generated_at": 1797873976,
+ "generated_at": 1797875664,
  "entries": [
   {
    "rank": 1,
    "title": "Appalachian St. vs Middle Tennessee",
-   "money": 1584786.8148999999,
+   "money": 1635803.0603,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21appmtu"
   },
   {
    "rank": 2,
-   "title": "Quinnipiac vs Siena",
-   "money": 487191.25480000005,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21quinsie"
+   "title": "North Dakota St. vs Temple",
+   "money": 747197.0384000001,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21ndsutem"
   },
   {
    "rank": 3,
-   "title": "North Dakota St. vs Temple",
-   "money": 237548.86030000003,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21ndsutem"
+   "title": "Quinnipiac vs Siena",
+   "money": 533263.423,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21quinsie"
   },
   {
    "rank": 4,
    "title": "New Orleans vs Incarnate Word",
-   "money": 220957.3348,
+   "money": 359956.2831,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21unoiw"
   },
   {
    "rank": 5,
-   "title": "Saint Peter's vs Sacred Heart",
-   "money": 217796.5804,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21spcshu"
-  },
-  {
-   "rank": 6,
-   "title": "Trabzonspor vs Kocaeli",
-   "money": 141777.6078,
-   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec21trakoc"
-  },
-  {
-   "rank": 7,
    "title": "Holy Cross vs Washington St.",
-   "money": 109934.14819999998,
+   "money": 259963.69499999998,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21hcwsu"
   },
   {
+   "rank": 6,
+   "title": "Saint Peter's vs Sacred Heart",
+   "money": 239027.1471,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21spcshu"
+  },
+  {
+   "rank": 7,
+   "title": "Trabzonspor vs Kocaeli",
+   "money": 170778.3215,
+   "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec21trakoc"
+  },
+  {
    "rank": 8,
-   "title": "UMass Boston vs UMass: Spread",
-   "money": 52444.0941,
-   "link": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec21mabomass"
+   "title": "Pcific Esports vs. Eternal Fire",
+   "money": 63304.803199999995,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec211230pcficef"
   },
   {
    "rank": 9,
    "title": "Wolfsburg vs Union Berlin",
-   "money": 44813.6112,
+   "money": 56885.9778,
    "link": "https://kalshi.com/markets/kxbundesligawgame/kxbundesligawgame-26dec21wobuni"
   },
   {
    "rank": 10,
    "title": "Towson vs Stetson",
-   "money": 32091.2097,
+   "money": 42433.79289999999,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21towsstet"
   }
  ]
