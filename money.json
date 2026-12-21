@@ -1,65 +1,65 @@
 {
- "generated_at": 1797823615,
+ "generated_at": 1797825377,
  "entries": [
   {
    "rank": 1,
    "title": "Detroit vs Minnesota",
-   "money": 15898728.116400002,
+   "money": 24548430.5904,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec20detmin"
   },
   {
    "rank": 2,
-   "title": "Detroit vs Boston",
-   "money": 3887246.8178000003,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20detbos"
-  },
-  {
-   "rank": 3,
-   "title": "Loyola Chicago vs Nevada",
-   "money": 340403.88469999994,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20lchinev"
-  },
-  {
-   "rank": 4,
-   "title": "Seattle vs Colorado",
-   "money": 302005.51900000003,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec20seacol"
-  },
-  {
-   "rank": 5,
    "title": "Duke vs USC",
-   "money": 188085.4299,
+   "money": 279759.68769999995,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec20dukeusc"
   },
   {
-   "rank": 6,
+   "rank": 3,
    "title": "UC Irvine vs Hawai'i",
-   "money": 147439.46600000001,
+   "money": 192935.8249,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20ucihaw"
   },
   {
-   "rank": 7,
+   "rank": 4,
    "title": "New Zealand vs Bangladesh",
-   "money": 100178.93149999999,
+   "money": 108829.83549999999,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201700bannzl"
   },
   {
-   "rank": 8,
+   "rank": 5,
    "title": "Howard vs UTEP",
-   "money": 57285.14,
+   "money": 92454.2168,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec20howutep"
   },
   {
-   "rank": 9,
+   "rank": 6,
    "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 39285.6805,
+   "money": 52600.143,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201830vicwtt"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Nepal vs Kuwait",
+   "money": 21917.1017,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kuwnep"
+  },
+  {
+   "rank": 8,
    "title": "Melbourne Pirates vs Melbourne Tuskers",
-   "money": 9109.6669,
+   "money": 13287.4634,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec202145meltusmelpir"
+  },
+  {
+   "rank": 9,
+   "title": "Canada vs Uganda",
+   "money": 13151.192900000002,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215ugacan"
+  },
+  {
+   "rank": 10,
+   "title": "Auscon Melbourne United vs Melbourne Wolves",
+   "money": 6898.9515,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec201800mlbwlvamlbutd"
   }
  ]
 }
