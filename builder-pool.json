@@ -1,6 +1,6 @@
 {
- "generated_at": 1797810845,
- "generated_label": "Sunday Dec 20 \u00b7 7:46 PM ET",
+ "generated_at": 1797812123,
+ "generated_label": "Sunday Dec 20 \u00b7 7:09 PM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 6\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -28,16 +28,16 @@
    "team": "DET",
    "sport": "NFL",
    "market": "REC 15+",
-   "ask_cents": 82,
+   "ask_cents": 83,
    "hits": 13,
    "sample": 13,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 11.3,
+   "edge_points": 10.3,
    "game": "DET @ MIN",
    "tip_label": "8:20 PM ET",
    "context": "clear",
-   "note": "13/13 at 15+ with a spotless last five \u2014 same +11.3 edge as Williams, a different profile, so both can ride."
+   "note": "13/13 at 15+ with a spotless last five \u2014 the ask ticked to 83, edge +10.3, still elite."
   },
   {
    "id": "KXNBA3PT-26DEC20INDLAC-LACDGARLAND10-1",
@@ -130,24 +130,6 @@
    "bench": true
   },
   {
-   "id": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-150",
-   "player": "Kirk Cousins",
-   "team": "MIN",
-   "sport": "NFL",
-   "market": "PASS 150+",
-   "ask_cents": 91,
-   "hits": 14,
-   "sample": 14,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 2.8,
-   "game": "DET @ MIN",
-   "tip_label": "8:20 PM ET",
-   "context": "clear",
-   "note": "14-for-14 over 150 \u2014 a perfect record the 91-cent price already knows about. Edge +2.8, bench only.",
-   "bench": true
-  },
-  {
    "id": "KXNBA3PT-26DEC20DETBOS-DETDROBINSON55-1",
    "player": "Duncan Robinson",
    "team": "DET",
@@ -184,21 +166,39 @@
    "bench": true
   },
   {
+   "id": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-150",
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "sport": "NFL",
+   "market": "PASS 150+",
+   "ask_cents": 92,
+   "hits": 14,
+   "sample": 14,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.8,
+   "game": "DET @ MIN",
+   "tip_label": "8:20 PM ET",
+   "context": "clear",
+   "note": "14-for-14 over 150 \u2014 a perfect record the 92-cent price already knows about. Edge +1.8, bench only.",
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC20DETBOS-DETDJENKINS24-1",
    "player": "Daniss Jenkins",
    "team": "DET",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 88,
+   "ask_cents": 89,
    "hits": 25,
    "sample": 27,
    "hit_pct": 92.6,
    "last5": "5/5",
-   "edge_points": 1.7,
+   "edge_points": 0.7,
    "game": "DET @ BOS",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "25 of 27 at 1+ \u2014 the stroke is real, the +1.7 edge is not enough for the main board.",
+   "note": "25 of 27 at 1+ \u2014 the stroke is real, the +0.7 edge is not enough for the main board.",
    "bench": true
   }
  ],
@@ -219,6 +219,24 @@
    "tip_label": "8:15 PM ET",
    "context": "caution: thin conditioned sample \u2014 Maye out tonight, only 3 games in his sample without Maye (3/3 at the strike)",
    "note": "11 of 13 at 10+ at a cheaper 76 cents (+4.0 edge) \u2014 risk tier, and flagged Questionable with Maye out tonight.",
+   "risk": true
+  },
+  {
+   "id": "KXNBAPRA-26DEC20DETBOS-DETATHOMPSON9-20",
+   "player": "Ausar Thompson",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 75,
+   "hits": 21,
+   "sample": 26,
+   "hit_pct": 80.8,
+   "last5": "4/5",
+   "edge_points": 3.6,
+   "game": "DET @ BOS",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "21 of 26 at 20+ PRA at a cheaper 75 cents \u2014 the +3.6 edge clears the risk bar, not the main one.",
    "risk": true
   }
  ]
