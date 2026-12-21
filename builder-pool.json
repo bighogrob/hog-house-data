@@ -1,6 +1,6 @@
 {
- "generated_at": 1797828223,
- "generated_label": "Sunday Dec 20 \u00b7 11:38 PM ET",
+ "generated_at": 1797829937,
+ "generated_label": "Monday Dec 21 \u00b7 12:12 AM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 7\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -11,16 +11,16 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 85,
+   "ask_cents": 83,
    "hits": 26,
    "sample": 27,
    "hit_pct": 96.3,
    "last5": "4/5",
-   "edge_points": 8.1,
+   "edge_points": 10.1,
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "26 of 27 at 20+ PRA this season, 4 of his last 5 \u2014 fresh screen at 85c, edge +8.1."
+   "note": "26 of 27 at 20+ PRA this season, 4 of his last 5 \u2014 fresh screen at 83c, edge +10.1."
   },
   {
    "id": "KXNBAPRA-26DEC21CHIMIA-CHITJONES30-15",
@@ -65,16 +65,16 @@
    "team": "KC",
    "sport": "NFL",
    "market": "PASS 150+",
-   "ask_cents": 89,
+   "ask_cents": 90,
    "hits": 13,
    "sample": 13,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 4.3,
+   "edge_points": 3.3,
    "game": "NE @ KC",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "13-for-13 over 150 passing \u2014 carried at the fresh 89c ask, edge recomputed +4.3, bench band only.",
+   "note": "13-for-13 over 150 passing \u2014 carried at the fresh 90c ask, edge recomputed +3.3, bench band only.",
    "bench": true
   },
   {
