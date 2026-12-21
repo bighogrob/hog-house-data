@@ -1,65 +1,65 @@
 {
- "generated_at": 1797850563,
+ "generated_at": 1797852408,
  "entries": [
   {
    "rank": 1,
    "title": "Melbourne Stars vs Brisbane Heat",
-   "money": 426413.03080000007,
+   "money": 462273.68419999996,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec210315bhms"
   },
   {
    "rank": 2,
    "title": "Jammu & Kashmir vs Hyderabad",
-   "money": 96112.7766,
+   "money": 108622.12789999999,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hydjk"
   },
   {
    "rank": 3,
-   "title": "Fire Flux Esports vs. Nice Try",
-   "money": 90772.13130000001,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210400firenic"
-  },
-  {
-   "rank": 4,
-   "title": "Pondicherry vs Bengal",
-   "money": 69350.6795,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230bengpon"
-  },
-  {
-   "rank": 5,
    "title": "LG Sakers vs KCC Egis",
-   "money": 56723.85320000001,
+   "money": 85922.11,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec210500sakegi"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "Tripura vs Assam",
-   "money": 42626.7037,
+   "money": 48151.1079,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
   },
   {
-   "rank": 7,
+   "rank": 5,
+   "title": "The Chosen Few vs. Bad Beavers",
+   "money": 42880.3435,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210400tcfbbv"
+  },
+  {
+   "rank": 6,
    "title": "Goa vs Rajasthan",
    "money": 40438.7453,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230rajgoa"
   },
   {
+   "rank": 7,
+   "title": "eBasketball: Golden State Warriors (Clyde) vs Brooklyn Nets (Shaq)",
+   "money": 35029.798800000004,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210604clydshaq"
+  },
+  {
    "rank": 8,
    "title": "Uttar Pradesh vs Odisha",
-   "money": 24382.7798,
+   "money": 28726.4947,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215odshup"
   },
   {
    "rank": 9,
-   "title": "Karnataka vs Kerala",
-   "money": 22024.397800000002,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kerkntka"
+   "title": "LG Sakers vs KCC Egis: Total Points",
+   "money": 17052.000099999997,
+   "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec210500sakegi"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Los Angeles Lakers (Barry) vs New York Knicks (Melo)",
-   "money": 16321.4714,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210536barrmelo"
+   "title": "Chandigarh vs Delhi",
+   "money": 16231.6689,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230delhichgrh"
   }
  ]
 }
