@@ -1,5 +1,5 @@
 {
- "generated_at": 1797841584,
+ "generated_at": 1797843390,
  "et_date": "2026-12-21",
  "tally_line": "Rain Gauge all-time 46\u201383",
  "cities": [
@@ -10,9 +10,9 @@
    "fair_pct": 35,
    "price_cents": 31,
    "live_fair_pct": 31,
-   "live_price_cents": 37,
+   "live_price_cents": 26,
    "edge_cents": 34,
-   "live_edge_cents": 32,
+   "live_edge_cents": 43,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-orl"
   },
@@ -23,11 +23,37 @@
    "fair_pct": 23,
    "price_cents": 35,
    "live_fair_pct": 33,
-   "live_price_cents": 39,
+   "live_price_cents": 32,
    "edge_cents": 42,
-   "live_edge_cents": 28,
+   "live_edge_cents": 35,
    "peak": "7 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-tpa"
+  },
+  {
+   "code": "SATX",
+   "city": "San Antonio",
+   "side": "NO",
+   "fair_pct": 8,
+   "price_cents": 65,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 27,
+   "live_edge_cents": null,
+   "peak": "3\u20136 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-satx"
+  },
+  {
+   "code": "WPB",
+   "city": "West Palm Beach",
+   "side": "NO",
+   "fair_pct": 38,
+   "price_cents": 37,
+   "live_fair_pct": 38,
+   "live_price_cents": 37,
+   "edge_cents": 24,
+   "live_edge_cents": 24,
+   "peak": "2 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-wpb"
   },
   {
    "code": "AUS",
@@ -35,25 +61,12 @@
    "side": "NO",
    "fair_pct": 10,
    "price_cents": 73,
-   "live_fair_pct": null,
-   "live_price_cents": null,
+   "live_fair_pct": 10,
+   "live_price_cents": 71,
    "edge_cents": 18,
-   "live_edge_cents": null,
+   "live_edge_cents": 20,
    "peak": "3\u20136 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-aus"
-  },
-  {
-   "code": "WPB",
-   "city": "West Palm Beach",
-   "side": "NO",
-   "fair_pct": 42,
-   "price_cents": 46,
-   "live_fair_pct": 38,
-   "live_price_cents": 43,
-   "edge_cents": 12,
-   "live_edge_cents": 18,
-   "peak": "2 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-wpb"
   },
   {
    "code": "CLL",
@@ -62,9 +75,9 @@
    "fair_pct": 13,
    "price_cents": 77,
    "live_fair_pct": 12,
-   "live_price_cents": 75,
+   "live_price_cents": 82,
    "edge_cents": 10,
-   "live_edge_cents": 13,
+   "live_edge_cents": 6,
    "peak": "10 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-cll"
   }
