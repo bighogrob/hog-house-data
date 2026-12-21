@@ -1,5 +1,5 @@
 {
- "generated_at": 1797855985,
+ "generated_at": 1797857785,
  "et_date": "2026-12-21",
  "tally_line": "Rain Gauge all-time 46\u201383",
  "cities": [
@@ -17,30 +17,30 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-tpa"
   },
   {
-   "code": "ORL",
-   "city": "Orlando",
-   "side": "NO",
-   "fair_pct": 35,
-   "price_cents": 17,
-   "live_fair_pct": 38,
-   "live_price_cents": 20,
-   "edge_cents": 48,
-   "live_edge_cents": 42,
-   "peak": "3 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-orl"
-  },
-  {
    "code": "WPB",
    "city": "West Palm Beach",
    "side": "NO",
    "fair_pct": 34,
    "price_cents": 30,
-   "live_fair_pct": 38,
-   "live_price_cents": 36,
+   "live_fair_pct": 30,
+   "live_price_cents": 29,
    "edge_cents": 36,
-   "live_edge_cents": 26,
+   "live_edge_cents": 41,
    "peak": "1 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-wpb"
+  },
+  {
+   "code": "ORL",
+   "city": "Orlando",
+   "side": "NO",
+   "fair_pct": 35,
+   "price_cents": 17,
+   "live_fair_pct": 30,
+   "live_price_cents": 29,
+   "edge_cents": 48,
+   "live_edge_cents": 40,
+   "peak": "3 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-orl"
   },
   {
    "code": "SATX",
@@ -48,12 +48,25 @@
    "side": "NO",
    "fair_pct": 8,
    "price_cents": 65,
-   "live_fair_pct": 8,
-   "live_price_cents": 70,
+   "live_fair_pct": 3,
+   "live_price_cents": 72,
    "edge_cents": 27,
-   "live_edge_cents": 22,
+   "live_edge_cents": 25,
    "peak": "3\u20136 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-satx"
+  },
+  {
+   "code": "SEA",
+   "city": "Seattle",
+   "side": "NO",
+   "fair_pct": 13,
+   "price_cents": 76,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 11,
+   "live_edge_cents": null,
+   "peak": "6 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-sea"
   },
   {
    "code": "AUS",
@@ -61,10 +74,10 @@
    "side": "NO",
    "fair_pct": 10,
    "price_cents": 73,
-   "live_fair_pct": 11,
-   "live_price_cents": 69,
+   "live_fair_pct": 10,
+   "live_price_cents": 79,
    "edge_cents": 18,
-   "live_edge_cents": 20,
+   "live_edge_cents": 10,
    "peak": "3\u20136 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-aus"
   },
@@ -75,9 +88,9 @@
    "fair_pct": 13,
    "price_cents": 77,
    "live_fair_pct": 12,
-   "live_price_cents": 88,
+   "live_price_cents": 90,
    "edge_cents": 10,
-   "live_edge_cents": 0,
+   "live_edge_cents": -2,
    "peak": "10 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-cll"
   }
