@@ -1,6 +1,6 @@
 {
- "generated_at": 1797876621,
- "generated_label": "Monday Dec 21 \u00b7 1:10 PM ET",
+ "generated_at": 1797878382,
+ "generated_label": "Monday Dec 21 \u00b7 1:38 PM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 7\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -11,16 +11,16 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 80,
+   "ask_cents": 79,
    "hits": 26,
    "sample": 27,
    "hit_pct": 96.3,
    "last5": "4/5",
-   "edge_points": 13.1,
+   "edge_points": 14.1,
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "26 of 27 at 20+ PRA this season, 4 of his last 5 \u2014 carried at the fresh 80c ask, edge recomputed +13.1."
+   "note": "26 of 27 at 20+ PRA this season, 4 of his last 5 \u2014 carried at the fresh 79c ask, edge recomputed +14.1."
   },
   {
    "id": "KXNBAPRA-26DEC21CHIMIA-CHITJONES30-15",
@@ -73,6 +73,24 @@
    "context": "clear",
    "note": "8 of 10 at 10+ receiving with a perfect last five \u2014 carried at the fresh verified 69c ask, edge recomputed +6.0. INCENTIVE: needs 131 total yds for $200000",
    "incentive": "INCENTIVE: needs 131 total yds for $200000"
+  },
+  {
+   "id": "KXNHLPTS-26DEC21UTAVAN-UTALCOOLEY92-1",
+   "player": "Logan Cooley",
+   "team": "UTA",
+   "sport": "NHL",
+   "market": "1+ PTS",
+   "ask_cents": 66,
+   "hits": 24,
+   "sample": 33,
+   "hit_pct": 72.7,
+   "last5": "4/5",
+   "edge_points": 5.4,
+   "game": "UTA @ VAN",
+   "tip": "9:00 PM ET",
+   "context": "caution \u2014 goalie unconfirmed",
+   "shelf": "nhl",
+   "note": "Logan Cooley has a point in 24 of 33 and 4/5 of his last five \u2014 at 66 cents the edge is real, even with the goalie unconfirmed."
   }
  ],
  "bench": [
@@ -138,16 +156,16 @@
    "team": "NE",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 74,
+   "ask_cents": 75,
    "hits": 11,
    "sample": 13,
    "hit_pct": 84.6,
    "last5": "4/5",
-   "edge_points": 6.0,
+   "edge_points": 5.0,
    "game": "NE @ KC",
    "tip_label": "8:15 PM ET",
    "context": "caution: thin conditioned sample \u2014 Maye out tonight, only 3 games in his sample without Maye (3/3 at the strike)",
-   "note": "Risk tier: carried at the fresh 74c ask, edge recomputed +6.0 at the fresh price.",
+   "note": "Risk tier: carried at the fresh 75c ask, edge recomputed +5.0 at the fresh price.",
    "risk": true
   }
  ]
