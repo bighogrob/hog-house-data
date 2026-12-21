@@ -1,5 +1,5 @@
 {
- "generated_at": 1797839788,
+ "generated_at": 1797841584,
  "et_date": "2026-12-21",
  "tally_line": "Rain Gauge all-time 46\u201383",
  "cities": [
@@ -10,9 +10,9 @@
    "fair_pct": 35,
    "price_cents": 31,
    "live_fair_pct": 31,
-   "live_price_cents": 26,
+   "live_price_cents": 37,
    "edge_cents": 34,
-   "live_edge_cents": 43,
+   "live_edge_cents": 32,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-orl"
   },
@@ -23,11 +23,24 @@
    "fair_pct": 23,
    "price_cents": 35,
    "live_fair_pct": 33,
-   "live_price_cents": 36,
+   "live_price_cents": 39,
    "edge_cents": 42,
-   "live_edge_cents": 31,
+   "live_edge_cents": 28,
    "peak": "7 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-tpa"
+  },
+  {
+   "code": "AUS",
+   "city": "Austin",
+   "side": "NO",
+   "fair_pct": 10,
+   "price_cents": 73,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 18,
+   "live_edge_cents": null,
+   "peak": "3\u20136 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-aus"
   },
   {
    "code": "WPB",
