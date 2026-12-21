@@ -1,65 +1,65 @@
 {
- "generated_at": 1797846903,
+ "generated_at": 1797848795,
  "entries": [
   {
    "rank": 1,
    "title": "Panwar vs Rachapudi",
-   "money": 326273.03170000005,
+   "money": 505100.2561,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec21panrac"
   },
   {
    "rank": 2,
    "title": "Melbourne Stars vs Brisbane Heat",
-   "money": 236691.14289999998,
+   "money": 332778.5735,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec210315bhms"
   },
   {
    "rank": 3,
    "title": "Adelaide 36ers vs Tasmania JackJumpers",
-   "money": 52828.5935,
+   "money": 76959.89899999999,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec210330a36tas"
   },
   {
    "rank": 4,
-   "title": "Jammu & Kashmir vs Hyderabad",
-   "money": 48757.0798,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hydjk"
-  },
-  {
-   "rank": 5,
    "title": "Fire Flux Esports vs. Nice Try",
-   "money": 45675.16100000001,
+   "money": 56856.688200000004,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec210400firenic"
   },
   {
-   "rank": 6,
-   "title": "Tripura vs Assam",
-   "money": 42137.5999,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Pondicherry vs Bengal",
-   "money": 35145.6714,
+   "money": 50368.524600000004,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230bengpon"
   },
   {
-   "rank": 8,
+   "rank": 6,
+   "title": "Jammu & Kashmir vs Hyderabad",
+   "money": 47619.5504,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hydjk"
+  },
+  {
+   "rank": 7,
    "title": "Goa vs Rajasthan",
-   "money": 28994.8399,
+   "money": 40438.7453,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230rajgoa"
   },
   {
+   "rank": 8,
+   "title": "Tripura vs Assam",
+   "money": 37126.2368,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215assamtpura"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: Indiana Pacers (Steph) vs New Orleans Pelicans (Melo)",
-   "money": 18571.7104,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210440stepmelo"
+   "title": "LG Sakers vs KCC Egis",
+   "money": 24027.6774,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec210500sakegi"
   },
   {
    "rank": 10,
-   "title": "Chandigarh vs Delhi",
-   "money": 16085.9277,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230delhichgrh"
+   "title": "Adelaide 36ers vs Tasmania JackJumpers: Spread",
+   "money": 23630.9818,
+   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec210330a36tas"
   }
  ]
 }
