@@ -1,5 +1,5 @@
 {
- "generated_at": 1797888384,
+ "generated_at": 1797890189,
  "et_date": "2026-12-21",
  "tally_line": "Rain Gauge all-time 46\u201383",
  "cities": [
@@ -56,6 +56,19 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-satx"
   },
   {
+   "code": "AUS",
+   "city": "Austin",
+   "side": "NO",
+   "fair_pct": 10,
+   "price_cents": 73,
+   "live_fair_pct": 12,
+   "live_price_cents": 85,
+   "edge_cents": 18,
+   "live_edge_cents": 4,
+   "peak": "3\u20136 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-aus"
+  },
+  {
    "code": "SEA",
    "city": "Seattle",
    "side": "NO",
@@ -67,19 +80,6 @@
    "live_edge_cents": 4,
    "peak": "6 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-sea"
-  },
-  {
-   "code": "AUS",
-   "city": "Austin",
-   "side": "NO",
-   "fair_pct": 10,
-   "price_cents": 73,
-   "live_fair_pct": 12,
-   "live_price_cents": 86,
-   "edge_cents": 18,
-   "live_edge_cents": 2,
-   "peak": "3\u20136 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-aus"
   },
   {
    "code": "CLL",
