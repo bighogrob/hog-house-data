@@ -1,65 +1,65 @@
 {
- "generated_at": 1797875844,
+ "generated_at": 1797877496,
  "entries": [
   {
    "rank": 1,
    "title": "Appalachian St. vs Middle Tennessee",
-   "money": 1637798.8472,
+   "money": 1736656.6071000001,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21appmtu"
   },
   {
    "rank": 2,
-   "title": "North Dakota St. vs Temple",
-   "money": 788252.9049999999,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21ndsutem"
-  },
-  {
-   "rank": 3,
-   "title": "Quinnipiac vs Siena",
-   "money": 535064.7379,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21quinsie"
-  },
-  {
-   "rank": 4,
    "title": "New Orleans vs Incarnate Word",
-   "money": 370050.12289999996,
+   "money": 624925.1328,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21unoiw"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "title": "Saint Peter's vs Sacred Heart",
-   "money": 238627.0233,
+   "money": 294435.94980000006,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21spcshu"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "Trabzonspor vs Kocaeli",
-   "money": 174955.64489999998,
+   "money": 227838.8323,
    "link": "https://kalshi.com/markets/kxsuperliggame/kxsuperliggame-26dec21trakoc"
   },
   {
-   "rank": 7,
-   "title": "Pcific Esports vs. Eternal Fire",
-   "money": 62504.88159999999,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec211230pcficef"
-  },
-  {
-   "rank": 8,
-   "title": "Wolfsburg vs Union Berlin",
-   "money": 57398.485100000005,
-   "link": "https://kalshi.com/markets/kxbundesligawgame/kxbundesligawgame-26dec21wobuni"
-  },
-  {
-   "rank": 9,
+   "rank": 5,
    "title": "Towson vs Stetson",
-   "money": 45872.458199999994,
+   "money": 105498.76969999999,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21towsstet"
   },
   {
+   "rank": 6,
+   "title": "Pcific Esports vs. Eternal Fire",
+   "money": 75895.61249999999,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec211230pcficef"
+  },
+  {
+   "rank": 7,
+   "title": "Wolfsburg vs Union Berlin",
+   "money": 73651.95179999998,
+   "link": "https://kalshi.com/markets/kxbundesligawgame/kxbundesligawgame-26dec21wobuni"
+  },
+  {
+   "rank": 8,
+   "title": "William Carey vs Troy",
+   "money": 61015.2374,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21wcutroy"
+  },
+  {
+   "rank": 9,
+   "title": "West Georgia vs Georgia Tech",
+   "money": 44190.9987,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21uwgagt"
+  },
+  {
    "rank": 10,
-   "title": "American vs UMBC",
-   "money": 33383.6303,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21amerumbc"
+   "title": "Appalachian St. vs Middle Tennessee: 3rd Quarter Winner",
+   "money": 37640.6352,
+   "link": "https://kalshi.com/markets/kxncaaf3q/kxncaaf3q-26dec21appmtu"
   }
  ]
 }
