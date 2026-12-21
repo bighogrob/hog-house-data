@@ -1,65 +1,65 @@
 {
- "generated_at": 1797879389,
+ "generated_at": 1797881092,
  "entries": [
   {
    "rank": 1,
-   "title": "Appalachian St. vs Middle Tennessee",
-   "money": 1745797.4465,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec21appmtu"
-  },
-  {
-   "rank": 2,
-   "title": "New Orleans vs Incarnate Word",
-   "money": 1133089.6053000002,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21unoiw"
-  },
-  {
-   "rank": 3,
-   "title": "West Georgia vs Georgia Tech",
-   "money": 156991.791,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21uwgagt"
-  },
-  {
-   "rank": 4,
    "title": "Southern Miss vs VCU",
-   "money": 124319.0399,
+   "money": 357613.4212,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21usmvcu"
   },
   {
+   "rank": 2,
+   "title": "Appalachian St. vs Grambling St.",
+   "money": 272380.7484,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21appgram"
+  },
+  {
+   "rank": 3,
+   "title": "Rio Ave vs SL Benfica",
+   "money": 250766.82719999997,
+   "link": "https://kalshi.com/markets/kxligaportugalgame/kxligaportugalgame-26dec21ravben"
+  },
+  {
+   "rank": 4,
+   "title": "Washington vs Toronto",
+   "money": 213760.7085,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec21wshtor"
+  },
+  {
    "rank": 5,
-   "title": "Pcific Esports vs. Eternal Fire",
-   "money": 98902.90999999999,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec211230pcficef"
+   "title": "West Georgia vs Georgia Tech",
+   "money": 204422.49469999998,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21uwgagt"
   },
   {
    "rank": 6,
    "title": "Ole Miss vs South Dakota St.",
-   "money": 94751.53320000002,
+   "money": 170214.3792,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec21misssdst"
   },
   {
    "rank": 7,
-   "title": "Hapoel Kfar Shelem vs Bnei Yehuda",
-   "money": 70824.05679999999,
-   "link": "https://kalshi.com/markets/kxisrnlgame/kxisrnlgame-26dec21hkfbye"
+   "title": "MODUS vs. Yellow Submarine",
+   "money": 89703.26620000001,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec211100modusyes"
   },
   {
    "rank": 8,
-   "title": "Rio Ave vs SL Benfica",
-   "money": 68595.3623,
-   "link": "https://kalshi.com/markets/kxligaportugalgame/kxligaportugalgame-26dec21ravben"
+   "title": "Maccabi Haifa vs Maccabi Tel Aviv",
+   "money": 81437.30759999999,
+   "link": "https://kalshi.com/markets/kxisrplgame/kxisrplgame-26dec21mahmta"
   },
   {
    "rank": 9,
-   "title": "William Carey vs Troy",
-   "money": 61060.862499999996,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21wcutroy"
+   "title": "West Georgia vs Georgia Tech: Spread",
+   "money": 67958.8879,
+   "link": "https://kalshi.com/markets/kxncaawbspread/kxncaawbspread-26dec21uwgagt"
   },
   {
    "rank": 10,
-   "title": "MODUS vs. Yellow Submarine",
-   "money": 60193.7622,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec211100modusyes"
+   "title": "William Carey vs Troy",
+   "money": 61206.8677,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21wcutroy"
   }
  ]
 }
