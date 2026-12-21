@@ -1,65 +1,65 @@
 {
- "generated_at": 1797832562,
+ "generated_at": 1797834371,
  "entries": [
   {
    "rank": 1,
-   "title": "Farzami vs Mundhe",
-   "money": 755949.4416,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20farmun"
-  },
-  {
-   "rank": 2,
-   "title": "Nitture vs Matsumoto",
-   "money": 261628.85809999998,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20nitmat"
-  },
-  {
-   "rank": 3,
-   "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 95999.9329,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201830vicwtt"
-  },
-  {
-   "rank": 4,
    "title": "Nepal vs Kuwait",
-   "money": 87146.7477,
+   "money": 126482.96940000002,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kuwnep"
   },
   {
-   "rank": 5,
+   "rank": 2,
    "title": "Canada vs Uganda",
-   "money": 58221.5103,
+   "money": 107227.1583,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215ugacan"
   },
   {
+   "rank": 3,
+   "title": "Mikhailova vs Tzeng",
+   "money": 28443.393600000003,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec21miktze"
+  },
+  {
+   "rank": 4,
+   "title": "Luikham vs Tamhankar",
+   "money": 28102.138899999998,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec21luitam"
+  },
+  {
+   "rank": 5,
+   "title": "eFootball: Baltimore (Pablo) vs Buffalo (Speed)",
+   "money": 26902.5814,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec210114pablspee"
+  },
+  {
    "rank": 6,
-   "title": "eBasketball: Denver Nuggets (Rodzilla) vs Dallas Mavericks (Lonzo)",
-   "money": 24058.4626,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210050rodzlonz"
+   "title": "eSoccer: Manchester Utd (Lotta) vs Arsenal (Demi)",
+   "money": 7784.1131000000005,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210121lottdemi"
   },
   {
    "rank": 7,
-   "title": "eSoccer: Spurs (Trinity) vs Manchester City (Gigi)",
-   "money": 21415.9551,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210042tringigi"
+   "title": "eSoccer: Toulouse FC (Nyvex) vs Nantes (Skillz)",
+   "money": 6969.6122,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210113nyveskil"
   },
   {
    "rank": 8,
-   "title": "eBasketball: New Orleans Pelicans (Wemby) vs Indiana Pacers (Davis)",
-   "money": 5471.0945,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210050wembdavi"
+   "title": "Pondicherry vs Bengal",
+   "money": 6543.7065,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230bengpon"
   },
   {
    "rank": 9,
-   "title": "Gujarat vs Haryana",
-   "money": 4652.7255000000005,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hrynaguj"
+   "title": "eBasketball: Dallas Mavericks (Barry) vs Denver Nuggets (Melo)",
+   "money": 6308.3318,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210125barrmelo"
   },
   {
    "rank": 10,
-   "title": "Pondicherry vs Bengal",
-   "money": 4605.1876,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230bengpon"
+   "title": "Karnataka vs Kerala",
+   "money": 5844.723599999999,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kerkntka"
   }
  ]
 }
