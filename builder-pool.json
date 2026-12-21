@@ -1,6 +1,6 @@
 {
- "generated_at": 1797885639,
- "generated_label": "Monday Dec 21 \u00b7 3:40 PM ET",
+ "generated_at": 1797887431,
+ "generated_label": "Mon Dec 21 \u00b7 4:10 PM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 7\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -45,12 +45,12 @@
    "team": "MIN",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 77,
+   "ask_cents": 76,
    "hits": 24,
    "sample": 28,
    "hit_pct": 85.7,
    "last5": "5/5",
-   "edge_points": 6.3,
+   "edge_points": 7.3,
    "game": "PHX @ MIN",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -90,7 +90,7 @@
    "tip": "10:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Sebastian Aho has a point in 27 of 35 and 4/5 of his last five \u2014 at 63 cents the edge is real, even with the goalie unconfirmed."
+   "note": "Sebastian Aho is cashing points in 4/5 and the price leaves 12.7 points of edge \u2014 goalie unconfirmed, so tread with eyes open."
   },
   {
    "id": "KXNHLPTS-26DEC21UTAVAN-UTALCOOLEY92-1",
@@ -108,7 +108,7 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Logan Cooley has a point in 24 of 33 and 4/5 of his last five \u2014 at 66 cents the edge is real, even with the goalie unconfirmed."
+   "note": "Logan Cooley is cashing points in 4/5 and the price leaves 5.4 points of edge \u2014 goalie unconfirmed, so tread with eyes open."
   }
  ],
  "bench": [
