@@ -1,65 +1,65 @@
 {
- "generated_at": 1797830843,
+ "generated_at": 1797832562,
  "entries": [
   {
    "rank": 1,
-   "title": "Indiana vs Los Angeles C",
-   "money": 4931315.8338,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec20indlac"
-  },
-  {
-   "rank": 2,
    "title": "Farzami vs Mundhe",
-   "money": 290579.4280000001,
+   "money": 755949.4416,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20farmun"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Nitture vs Matsumoto",
-   "money": 172437.76859999998,
+   "money": 261628.85809999998,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20nitmat"
   },
   {
-   "rank": 4,
-   "title": "Jadhav vs Sachdeva",
-   "money": 96522.1764,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec20jadsac"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "Tasmanian Tigers vs Victoria Women",
-   "money": 91147.54130000001,
+   "money": 95999.9329,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec201830vicwtt"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "title": "Nepal vs Kuwait",
-   "money": 55783.0394,
+   "money": 87146.7477,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kuwnep"
   },
   {
-   "rank": 7,
-   "title": "Indiana vs Los Angeles C: 4th Quarter Winner",
-   "money": 29868.7444,
-   "link": "https://kalshi.com/markets/kxnba4q/kxnba4q-26dec20indlac"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "title": "Canada vs Uganda",
-   "money": 27221.9549,
+   "money": 58221.5103,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215ugacan"
   },
   {
+   "rank": 6,
+   "title": "eBasketball: Denver Nuggets (Rodzilla) vs Dallas Mavericks (Lonzo)",
+   "money": 24058.4626,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210050rodzlonz"
+  },
+  {
+   "rank": 7,
+   "title": "eSoccer: Spurs (Trinity) vs Manchester City (Gigi)",
+   "money": 21415.9551,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210042tringigi"
+  },
+  {
+   "rank": 8,
+   "title": "eBasketball: New Orleans Pelicans (Wemby) vs Indiana Pacers (Davis)",
+   "money": 5471.0945,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210050wembdavi"
+  },
+  {
    "rank": 9,
-   "title": "Melbourne Pirates vs Melbourne Tuskers",
-   "money": 24360.9358,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec202145meltusmelpir"
+   "title": "Gujarat vs Haryana",
+   "money": 4652.7255000000005,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hrynaguj"
   },
   {
    "rank": 10,
-   "title": "Indiana vs Los Angeles C: 2nd Half Winner",
-   "money": 7923.800200000001,
-   "link": "https://kalshi.com/markets/kxnba2h/kxnba2h-26dec20indlac"
+   "title": "Pondicherry vs Bengal",
+   "money": 4605.1876,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230bengpon"
   }
  ]
 }
