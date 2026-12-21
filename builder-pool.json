@@ -1,6 +1,6 @@
 {
- "generated_at": 1797853168,
- "generated_label": "Monday Dec 21 \u00b7 6:39 AM ET",
+ "generated_at": 1797855020,
+ "generated_label": "Monday Dec 21 \u00b7 7:10 AM ET",
  "record_line": "Era 5 legs 55\u201316",
  "risk_record_line": "Risk tier \u00b7 legs 7\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
@@ -77,6 +77,24 @@
  ],
  "bench": [
   {
+   "id": "KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-150",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "sport": "NFL",
+   "market": "PASS 150+",
+   "ask_cents": 89,
+   "hits": 13,
+   "sample": 13,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 4.3,
+   "game": "NE @ KC",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "13-for-13 over 150 passing \u2014 carried at the fresh 90c ask, edge recomputed +3.3, bench band only.",
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC21CHIMIA-MIADMITCHELL2-1",
    "player": "Davion Mitchell",
    "team": "MIA",
@@ -92,24 +110,6 @@
    "tip_label": "7:30 PM ET",
    "context": "clear",
    "note": "24 of 27 with a made three, 4 of his last 5 \u2014 bench band at the fresh 84c ask, edge +2.2.",
-   "bench": true
-  },
-  {
-   "id": "KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-150",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "sport": "NFL",
-   "market": "PASS 150+",
-   "ask_cents": 90,
-   "hits": 13,
-   "sample": 13,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 3.3,
-   "game": "NE @ KC",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "13-for-13 over 150 passing \u2014 carried at the fresh 90c ask, edge recomputed +3.3, bench band only.",
    "bench": true
   },
   {
