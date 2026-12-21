@@ -1,21 +1,8 @@
 {
- "generated_at": 1797827183,
+ "generated_at": 1797829005,
  "et_date": "2026-12-20",
  "tally_line": "Rain Gauge all-time 44\u201378",
  "cities": [
-  {
-   "code": "LAX",
-   "city": "Los Angeles",
-   "side": "YES",
-   "fair_pct": 73,
-   "price_cents": 23,
-   "live_fair_pct": 44,
-   "live_price_cents": 12,
-   "edge_cents": 50,
-   "live_edge_cents": 32,
-   "peak": "10 PM\u20134 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-lax"
-  },
   {
    "code": "SATX",
    "city": "San Antonio",
@@ -23,11 +10,37 @@
    "fair_pct": 11,
    "price_cents": 79,
    "live_fair_pct": 10,
-   "live_price_cents": 72,
+   "live_price_cents": 1,
    "edge_cents": 10,
-   "live_edge_cents": 18,
+   "live_edge_cents": 89,
    "peak": "6\u20139 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
+  },
+  {
+   "code": "LAX",
+   "city": "Los Angeles",
+   "side": "YES",
+   "fair_pct": 73,
+   "price_cents": 23,
+   "live_fair_pct": 44,
+   "live_price_cents": 16,
+   "edge_cents": 50,
+   "live_edge_cents": 28,
+   "peak": "10 PM\u20134 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-lax"
+  },
+  {
+   "code": "CLL",
+   "city": "College Station",
+   "side": "NO",
+   "fair_pct": 3,
+   "price_cents": 87,
+   "live_fair_pct": 1,
+   "live_price_cents": 91,
+   "edge_cents": 10,
+   "live_edge_cents": 8,
+   "peak": "5 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cll"
   },
   {
    "code": "NYC",
@@ -67,19 +80,6 @@
    "live_edge_cents": -1,
    "peak": "7 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-min"
-  },
-  {
-   "code": "CLL",
-   "city": "College Station",
-   "side": "NO",
-   "fair_pct": 3,
-   "price_cents": 87,
-   "live_fair_pct": 1,
-   "live_price_cents": 99,
-   "edge_cents": 10,
-   "live_edge_cents": 0,
-   "peak": "5 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cll"
   },
   {
    "code": "DTW",
