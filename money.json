@@ -1,65 +1,65 @@
 {
- "generated_at": 1797839769,
+ "generated_at": 1797841441,
  "entries": [
   {
    "rank": 1,
    "title": "Luikham vs Tamhankar",
-   "money": 649733.9922,
+   "money": 1168298.6121,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec21luitam"
   },
   {
    "rank": 2,
-   "title": "Mikhailova vs Tzeng",
-   "money": 328001.8632,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec21miktze"
-  },
-  {
-   "rank": 3,
    "title": "Canada vs Uganda",
-   "money": 200464.8705,
+   "money": 241941.4941,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215ugacan"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Nepal vs Kuwait",
-   "money": 181557.477,
+   "money": 184692.91659999997,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kuwnep"
+  },
+  {
+   "rank": 4,
+   "title": "Melbourne Stars vs Brisbane Heat",
+   "money": 103066.73419999999,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec210315bhms"
   },
   {
    "rank": 5,
    "title": "Thailand vs Philippines",
-   "money": 18839.88,
+   "money": 25227.3886,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec210130phitha"
   },
   {
    "rank": 6,
-   "title": "eBasketball: Golden State Warriors (Barry) vs Brooklyn Nets (Melo)",
-   "money": 15199.2942,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210248barrmelo"
+   "title": "Jammu & Kashmir vs Hyderabad",
+   "money": 19609.0638,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hydjk"
   },
   {
    "rank": 7,
    "title": "Pondicherry vs Bengal",
-   "money": 11975.9175,
+   "money": 16400.610099999998,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230bengpon"
   },
   {
    "rank": 8,
-   "title": "Jammu & Kashmir vs Hyderabad",
-   "money": 10060.474300000002,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230hydjk"
+   "title": "eSoccer: Paris Saint-Germain (Millie) vs RC Lens (Lotta)",
+   "money": 11428.792899999999,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210313milllott"
   },
   {
    "rank": 9,
-   "title": "eSoccer: Manchester Utd (Lotta) vs Arsenal (Demi)",
-   "money": 9001.918899999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec210245lottdemi"
+   "title": "Karnataka vs Kerala",
+   "money": 10419.854800000001,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202215kerkntka"
   },
   {
    "rank": 10,
-   "title": "Chandigarh vs Delhi",
-   "money": 6919.2417,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec202230delhichgrh"
+   "title": "eBasketball: Golden State Warriors (Steph) vs Brooklyn Nets (Melo)",
+   "money": 8580.5394,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec210316stepmelo"
   }
  ]
 }
