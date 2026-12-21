@@ -1,5 +1,5 @@
 {
- "generated_at": 1797821786,
+ "generated_at": 1797823587,
  "et_date": "2026-12-20",
  "tally_line": "Rain Gauge all-time 44\u201378",
  "cities": [
@@ -9,12 +9,25 @@
    "side": "YES",
    "fair_pct": 73,
    "price_cents": 23,
-   "live_fair_pct": 44,
-   "live_price_cents": 27,
+   "live_fair_pct": 73,
+   "live_price_cents": 24,
    "edge_cents": 50,
-   "live_edge_cents": 18,
+   "live_edge_cents": 49,
    "peak": "10 PM\u20134 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-lax"
+  },
+  {
+   "code": "SATX",
+   "city": "San Antonio",
+   "side": "NO",
+   "fair_pct": 11,
+   "price_cents": 79,
+   "live_fair_pct": 19,
+   "live_price_cents": 96,
+   "edge_cents": 10,
+   "live_edge_cents": -15,
+   "peak": "6\u20139 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
   },
   {
    "code": "NYC",
@@ -30,19 +43,6 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-nyc"
   },
   {
-   "code": "SATX",
-   "city": "San Antonio",
-   "side": "NO",
-   "fair_pct": 11,
-   "price_cents": 79,
-   "live_fair_pct": 10,
-   "live_price_cents": 93,
-   "edge_cents": 10,
-   "live_edge_cents": -3,
-   "peak": "6\u20139 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-satx"
-  },
-  {
    "code": "CLE",
    "city": "Cleveland",
    "side": "YES",
@@ -54,6 +54,19 @@
    "live_edge_cents": 2,
    "peak": "4 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cle"
+  },
+  {
+   "code": "CLL",
+   "city": "College Station",
+   "side": "NO",
+   "fair_pct": 3,
+   "price_cents": 87,
+   "live_fair_pct": 2,
+   "live_price_cents": 97,
+   "edge_cents": 10,
+   "live_edge_cents": 1,
+   "peak": "5 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cll"
   },
   {
    "code": "MIN",
@@ -69,25 +82,12 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-min"
   },
   {
-   "code": "CLL",
-   "city": "College Station",
-   "side": "NO",
-   "fair_pct": 3,
-   "price_cents": 87,
-   "live_fair_pct": 2,
-   "live_price_cents": 99,
-   "edge_cents": 10,
-   "live_edge_cents": 0,
-   "peak": "5 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec20-cll"
-  },
-  {
    "code": "DTW",
    "city": "Detroit",
    "side": "NO",
    "fair_pct": 15,
    "price_cents": 61,
-   "live_fair_pct": 1,
+   "live_fair_pct": 0,
    "live_price_cents": 99,
    "edge_cents": 24,
    "live_edge_cents": 0,
