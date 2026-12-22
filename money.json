@@ -1,65 +1,65 @@
 {
- "generated_at": 1797927847,
+ "generated_at": 1797929710,
  "entries": [
   {
    "rank": 1,
-   "title": "Brisbane Bullets vs New Zealand Breakers",
-   "money": 343702.0917,
-   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec220130brinzb"
-  },
-  {
-   "rank": 2,
    "title": "Sydney Sixers vs Melbourne Renegades",
-   "money": 107328.00839999999,
+   "money": 295049.9512,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220315mrss"
   },
   {
-   "rank": 3,
-   "title": "Brisbane Bullets vs New Zealand Breakers: Spread",
-   "money": 42271.091199999995,
-   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec220130brinzb"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "title": "Rawalpindi Rams vs Hyderabad Hawks",
-   "money": 24240.877600000003,
+   "money": 35468.541900000004,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130hydhwkrwlrms"
   },
   {
-   "rank": 5,
-   "title": "eSoccer: Paris Saint-Germain (Kate) vs RC Lens (Adri)",
-   "money": 16880.5718,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220313kateadri"
-  },
-  {
-   "rank": 6,
-   "title": "Brisbane Bullets vs New Zealand Breakers: Total Points",
-   "money": 16009.870299999999,
-   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec220130brinzb"
-  },
-  {
-   "rank": 7,
-   "title": "Larkana Bulls vs Islamabad Leopards",
-   "money": 14707.2773,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130islbulls"
-  },
-  {
-   "rank": 8,
+   "rank": 3,
    "title": "Sialkot Bisons vs Lahore Eagles",
-   "money": 13419.0108,
+   "money": 20276.5939,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130laheagslkbsn"
   },
   {
+   "rank": 4,
+   "title": "Larkana Bulls vs Islamabad Leopards",
+   "money": 19809.5763,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130islbulls"
+  },
+  {
+   "rank": 5,
+   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Bryce)",
+   "money": 15929.3648,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220344dirkbryc"
+  },
+  {
+   "rank": 6,
+   "title": "eSoccer: Montpellier (Trinity) vs Olympique de Marseille (Gigi)",
+   "money": 14582.643,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220343tringigi"
+  },
+  {
+   "rank": 7,
+   "title": "4Pirates vs. Monaspa: Map 1 Winner",
+   "money": 10479.997200000002,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec2203004pmnsp-1"
+  },
+  {
+   "rank": 8,
+   "title": "4Pirates vs. Monaspa",
+   "money": 9582.676800000001,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec2203004pmnsp"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Jalen)",
-   "money": 13219.155,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220316dirkjale"
+   "title": "Dera Murad Jamali Ibexes vs Quetta Bears",
+   "money": 8463.2616,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130qtabrsdmjibx"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Los Angeles Lakers (Tatum) vs New York Knicks (Conor)",
-   "money": 5317.1456,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220316tatucono"
+   "title": "Bendigo Spirit vs Adelaide Lightning",
+   "money": 6174.092599999999,
+   "link": "https://kalshi.com/markets/kxwnblgame/kxwnblgame-26dec220300benlig"
   }
  ]
 }
