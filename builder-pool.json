@@ -1,6 +1,6 @@
 {
- "generated_at": 1797968484,
- "generated_label": "Tuesday Dec 22 \u00b7 2:41 PM ET",
+ "generated_at": 1797970318,
+ "generated_label": "Tuesday Dec 22 \u00b7 3:11 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -21,7 +21,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Hughes has a point in 28 of 32 and 4 of his last 5 \u2014 at 67 cents with an 18.3-point edge, that's a man producing every night, goalie or no goalie."
+   "note": "Quinn Hughes has a point in 28 of 32 (87.5%), 4/5 in his last five, edge +18.3 at 67\u00a2 \u2014 goalie unconfirmed, so mind the net, but the numbers still shout."
   },
   {
    "id": "KXNHLPTS-26DEC22WPGNSH-NSHSSTAMKOS91-1",
@@ -39,7 +39,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Stamkos has cashed a point in 28 of 36 with 4 of his last 5 \u2014 63 cents against a 13.3-point edge is the old sniper still doing sniper things."
+   "note": "Steven Stamkos has a point in 28 of 36 (77.8%), 4/5 in his last five, edge +13.3 at 63\u00a2 \u2014 goalie unconfirmed, so mind the net, but the numbers still shout."
   }
  ],
  "bench": [
@@ -77,7 +77,7 @@
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28, 5/5 in his last five, but at 90\u00a2 his edge is flat (+0.0).",
+   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28 with 5/5 in his last five \u2014 at 90\u00a2 the edge is exactly 0.0, priced to perfection.",
    "fair_cents": 90.0,
    "bench": true
   }
