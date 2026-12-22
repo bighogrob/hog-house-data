@@ -1,65 +1,65 @@
 {
- "generated_at": 1797954945,
+ "generated_at": 1797956835,
  "entries": [
   {
    "rank": 1,
    "title": "India vs Sri Lanka",
-   "money": 1192597.2650000001,
+   "money": 1293210.7493,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220830sriind"
   },
   {
    "rank": 2,
-   "title": "Schliemann vs Ritzer",
-   "money": 556070.6076,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22schrit"
-  },
-  {
-   "rank": 3,
-   "title": "Goa vs Mohun Bagan",
-   "money": 383975.57729999995,
-   "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec22goamoh"
-  },
-  {
-   "rank": 4,
    "title": "South Africa vs India",
-   "money": 252294.3631,
+   "money": 308666.99370000005,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec220700indrsa"
   },
   {
+   "rank": 3,
+   "title": "Bosio / Campese vs Robert / Zick",
+   "money": 197690.80299999999,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec22boscamrobzic"
+  },
+  {
+   "rank": 4,
+   "title": "UMass Lowell vs Northeastern",
+   "money": 186398.28340000001,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22masslne"
+  },
+  {
    "rank": 5,
-   "title": "Kenzhibayeva / Snigireva vs Soke / Turkmen",
-   "money": 108330.6425,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22kensnisoktur"
+   "title": "Asyut Petroleum vs Enppi",
+   "money": 143363.4696,
+   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec22asyenp"
   },
   {
    "rank": 6,
    "title": "Eternal Fire vs. BBL Esports",
-   "money": 90134.9987,
+   "money": 109677.2103,
    "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec221000efbbl"
   },
   {
    "rank": 7,
-   "title": "Kalmychata vs. MODUS",
-   "money": 54541.102100000004,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec220800kalmymodus"
+   "title": "Garakani / Semenistaja vs Bill / Nicole Pilaguano Chicue",
+   "money": 67465.3293,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22garsembilnic"
   },
   {
    "rank": 8,
-   "title": "Asyut Petroleum vs Enppi",
-   "money": 42540.7574,
-   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec22asyenp"
-  },
-  {
-   "rank": 9,
    "title": "V vs. Eclipse",
-   "money": 41372.109599999996,
+   "money": 42819.085,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec220700vecp"
   },
   {
+   "rank": 9,
+   "title": "Avice Team vs. Stray Team",
+   "money": 26149.959799999997,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec220700avist"
+  },
+  {
    "rank": 10,
-   "title": "Garakani / Semenistaja vs Bill / Nicole Pilaguano Chicue",
-   "money": 28536.302499999998,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22garsembilnic"
+   "title": "Knani / Omarkhanov vs Djonov / Paganetti",
+   "money": 18483.9012,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec22knaomadjopag"
   }
  ]
 }
