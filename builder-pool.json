@@ -1,6 +1,6 @@
 {
- "generated_at": 1797979268,
- "generated_label": "Tuesday Dec 22 \u00b7 5:41 PM ET",
+ "generated_at": 1797981191,
+ "generated_label": "Tuesday Dec 22 \u00b7 6:13 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -58,9 +58,26 @@
    "game": "TOR @ WAS",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "Twenty-seven of twenty-nine at this strike and five-for-five in form, but at eighty-six cents the edge slipped to +4.3 \u2014 he waits on the bench until the price gives something back.",
-   "bench": true,
-   "fair_cents": 90.3
+   "note": "Trae Young is clearing PRA 20+ at 93.1% (27 of 29) with a perfect last five \u2014 the edge is +4.3, a whisker under the main gate.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC22TORWAS-TORJWALTER14-1",
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 83,
+   "hits": 25,
+   "sample": 28,
+   "hit_pct": 89.3,
+   "last5": "4/5",
+   "edge_points": 3.7,
+   "game": "TOR @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "Ja'Kobe Walter has made a three in 25 of 28 (89.3%), 4 of his last 5 \u2014 edge +3.7 keeps him on the bench, not the slip.",
+   "bench": true
   },
   {
    "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
@@ -77,28 +94,8 @@
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "A perfect twenty-one for twenty-one at one-plus threes \u2014 but at ninety-four cents the edge is a sliver, so he waits on the bench.",
-   "bench": true,
-   "fair_cents": 95.7
-  },
-  {
-   "id": "KXNBA3PT-26DEC22TORWAS-TORJWALTER14-1",
-   "player": "Ja'Kobe Walter",
-   "team": "TOR",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 85,
-   "hits": 25,
-   "sample": 28,
-   "hit_pct": 89.3,
-   "last5": "4/5",
-   "edge_points": 1.7,
-   "game": "TOR @ WAS",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "Eighty-nine point three percent at the strike with four of his last five cashing \u2014 real form, but the eighty-five-cent price leaves almost no edge.",
-   "bench": true,
-   "fair_cents": 86.7
+   "note": "Duncan Robinson is a perfect 21 of 21 on 1+ threes \u2014 but at 94\u00a2 the edge is only +1.7, so he waits on the bench.",
+   "bench": true
   },
   {
    "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
@@ -115,9 +112,8 @@
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Ninety-two point nine percent at the strike and five-for-five in form, yet the price eats the whole edge \u2014 bench, honestly labeled.",
-   "bench": true,
-   "fair_cents": 90.0
+   "note": "Daniss Jenkins has hit a three in 26 of 28 (92.9%), last five perfect \u2014 at 90\u00a2 the edge is dead even, bench only.",
+   "bench": true
   }
  ],
  "risk": []
