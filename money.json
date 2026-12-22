@@ -1,65 +1,65 @@
 {
- "generated_at": 1797974781,
+ "generated_at": 1797976648,
  "entries": [
   {
    "rank": 1,
    "title": "Delaware vs Miami (OH)",
-   "money": 6776427.267900001,
+   "money": 7487270.780099999,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22delmoh"
   },
   {
    "rank": 2,
-   "title": "Texas Southern vs Rice",
-   "money": 1283653.9452,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22txsorice"
+   "title": "Stony Brook vs Brown",
+   "money": 363317.8559,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stonbrwn"
   },
   {
    "rank": 3,
    "title": "Jackson St. vs Louisiana Tech",
-   "money": 180176.4854,
+   "money": 183152.1261,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22jkstlt"
   },
   {
    "rank": 4,
-   "title": "Stony Brook vs Brown",
-   "money": 119791.9774,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stonbrwn"
-  },
-  {
-   "rank": 5,
-   "title": "Real Madrid vs Virtus Bologna",
-   "money": 90883.8721,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec221430rmavib"
-  },
-  {
-   "rank": 6,
    "title": "Presbyterian vs Wake Forest",
-   "money": 80472.814,
+   "money": 153852.22290000002,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22prewake"
   },
   {
-   "rank": 7,
-   "title": "North Dakota vs Colorado",
-   "money": 58361.6872,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22undcolo"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "title": "Cal State Bakersfield vs San Diego",
-   "money": 37106.6943,
+   "money": 91012.81499999999,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22csbusd"
   },
   {
+   "rank": 6,
+   "title": "Hawai'i vs Fresno St.",
+   "money": 65409.7368,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22hawfres"
+  },
+  {
+   "rank": 7,
+   "title": "Saint Mary's vs Boise St.",
+   "money": 57121.69600000001,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22smcbsu"
+  },
+  {
+   "rank": 8,
+   "title": "Southern Miss vs Ole Miss",
+   "money": 34731.065,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22usmmiss"
+  },
+  {
    "rank": 9,
-   "title": "Coppin St. vs James Madison",
-   "money": 35947.9391,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22coppjmu"
+   "title": "Maryland-Eastern Shore vs Liberty",
+   "money": 21242.2104,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22umeslib"
   },
   {
    "rank": 10,
-   "title": "Southern Miss vs Ole Miss",
-   "money": 34174.1375,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22usmmiss"
+   "title": "Basquet Manresa vs BC Roma Spqr",
+   "money": 13721.412399999997,
+   "link": "https://kalshi.com/markets/kxeurocupgame/kxeurocupgame-26dec221500manrom"
   }
  ]
 }
