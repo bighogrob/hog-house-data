@@ -1,5 +1,5 @@
 {
- "generated_at": 1797938784,
+ "generated_at": 1797940601,
  "et_date": "2026-12-22",
  "tally_line": "Rain Gauge all-time 49\u201387",
  "cities": [
@@ -17,32 +17,6 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-cll"
   },
   {
-   "code": "MKE",
-   "city": "Milwaukee",
-   "side": "NO",
-   "fair_pct": 22,
-   "price_cents": 41,
-   "live_fair_pct": 20,
-   "live_price_cents": 47,
-   "edge_cents": 38,
-   "live_edge_cents": 32,
-   "peak": "5 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-mke"
-  },
-  {
-   "code": "ATL",
-   "city": "Atlanta",
-   "side": "NO",
-   "fair_pct": 45,
-   "price_cents": 6,
-   "live_fair_pct": 47,
-   "live_price_cents": 22,
-   "edge_cents": 49,
-   "live_edge_cents": 31,
-   "peak": "11 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-atl"
-  },
-  {
    "code": "AUS",
    "city": "Austin",
    "side": "NO",
@@ -56,17 +30,43 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-aus"
   },
   {
-   "code": "CHI",
-   "city": "Chicago",
+   "code": "ATL",
+   "city": "Atlanta",
    "side": "NO",
    "fair_pct": 45,
-   "price_cents": 38,
-   "live_fair_pct": 36,
-   "live_price_cents": 39,
-   "edge_cents": 17,
-   "live_edge_cents": 25,
+   "price_cents": 6,
+   "live_fair_pct": 47,
+   "live_price_cents": 25,
+   "edge_cents": 49,
+   "live_edge_cents": 28,
    "peak": "11 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-chi"
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-atl"
+  },
+  {
+   "code": "MKE",
+   "city": "Milwaukee",
+   "side": "NO",
+   "fair_pct": 22,
+   "price_cents": 41,
+   "live_fair_pct": 20,
+   "live_price_cents": 53,
+   "edge_cents": 38,
+   "live_edge_cents": 26,
+   "peak": "5 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-mke"
+  },
+  {
+   "code": "MIN",
+   "city": "Minneapolis",
+   "side": "NO",
+   "fair_pct": 16,
+   "price_cents": 58,
+   "live_fair_pct": 18,
+   "live_price_cents": 57,
+   "edge_cents": 26,
+   "live_edge_cents": 25,
+   "peak": "10 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-min"
   },
   {
    "code": "TPA",
@@ -82,17 +82,17 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-tpa"
   },
   {
-   "code": "MIN",
-   "city": "Minneapolis",
+   "code": "SATX",
+   "city": "San Antonio",
    "side": "NO",
-   "fair_pct": 16,
-   "price_cents": 58,
+   "fair_pct": 18,
+   "price_cents": 65,
    "live_fair_pct": 18,
-   "live_price_cents": 59,
-   "edge_cents": 26,
-   "live_edge_cents": 23,
-   "peak": "10 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-min"
+   "live_price_cents": 60,
+   "edge_cents": 18,
+   "live_edge_cents": 22,
+   "peak": "9 PM\u201312 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-satx"
   },
   {
    "code": "DAL",
@@ -101,24 +101,24 @@
    "fair_pct": 36,
    "price_cents": 43,
    "live_fair_pct": 32,
-   "live_price_cents": 49,
+   "live_price_cents": 48,
    "edge_cents": 20,
    "live_edge_cents": 20,
    "peak": "9 PM\u201312 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-dal"
   },
   {
-   "code": "SATX",
-   "city": "San Antonio",
+   "code": "CHI",
+   "city": "Chicago",
    "side": "NO",
-   "fair_pct": 18,
-   "price_cents": 65,
-   "live_fair_pct": 18,
-   "live_price_cents": 63,
-   "edge_cents": 18,
-   "live_edge_cents": 18,
-   "peak": "9 PM\u201312 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-satx"
+   "fair_pct": 45,
+   "price_cents": 38,
+   "live_fair_pct": 36,
+   "live_price_cents": 45,
+   "edge_cents": 17,
+   "live_edge_cents": 19,
+   "peak": "11 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-chi"
   },
   {
    "code": "ORL",
@@ -127,9 +127,9 @@
    "fair_pct": 22,
    "price_cents": 41,
    "live_fair_pct": 22,
-   "live_price_cents": 68,
+   "live_price_cents": 63,
    "edge_cents": 38,
-   "live_edge_cents": 10,
+   "live_edge_cents": 16,
    "peak": "3 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-orl"
   },
@@ -140,9 +140,9 @@
    "fair_pct": 7,
    "price_cents": 81,
    "live_fair_pct": 14,
-   "live_price_cents": 81,
+   "live_price_cents": 79,
    "edge_cents": 12,
-   "live_edge_cents": 5,
+   "live_edge_cents": 7,
    "peak": "10 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-dtw"
   }
