@@ -1,65 +1,65 @@
 {
- "generated_at": 1797978389,
+ "generated_at": 1797980107,
  "entries": [
   {
    "rank": 1,
-   "title": "Sporting CP vs Estoril",
-   "money": 2181713.0737,
-   "link": "https://kalshi.com/markets/kxligaportugalgame/kxligaportugalgame-26dec22spoest"
-  },
-  {
-   "rank": 2,
    "title": "Toledo vs Georgia Southern",
-   "money": 1683629.2182,
+   "money": 2163073.3849,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22tolgaso"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Stony Brook vs Brown",
-   "money": 706798.6373000001,
+   "money": 1275737.6450999998,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stonbrwn"
   },
   {
+   "rank": 3,
+   "title": "Hawai'i vs Fresno St.",
+   "money": 498446.404,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22hawfres"
+  },
+  {
    "rank": 4,
-   "title": "Cal State Bakersfield vs San Diego",
-   "money": 221074.1679,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22csbusd"
+   "title": "Portland vs Long Beach St.",
+   "money": 355998.0279,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22portlbsu"
   },
   {
    "rank": 5,
-   "title": "Portland vs Long Beach St.",
-   "money": 211208.09879999998,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22portlbsu"
+   "title": "Cal State Bakersfield vs San Diego",
+   "money": 327704.0359,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22csbusd"
   },
   {
    "rank": 6,
    "title": "Presbyterian vs Wake Forest",
-   "money": 203010.5907,
+   "money": 208973.6587,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22prewake"
   },
   {
    "rank": 7,
-   "title": "Hawai'i vs Fresno St.",
-   "money": 193088.7788,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22hawfres"
+   "title": "New Zealand vs Bangladesh",
+   "money": 70493.4437,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec221700bannzl"
   },
   {
    "rank": 8,
-   "title": "Southern Miss vs Ole Miss: Spread",
-   "money": 134400.4016,
-   "link": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22usmmiss"
+   "title": "Toledo vs Georgia Southern: 1st Half Winner",
+   "money": 57799.6957,
+   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec22tolgaso"
   },
   {
    "rank": 9,
-   "title": "Dallas vs Golden State: Spread",
-   "money": 83385.38650000001,
-   "link": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec22dalgsw"
+   "title": "Southern Miss vs Ole Miss: Spread",
+   "money": 54383.15210000001,
+   "link": "https://kalshi.com/markets/kxncaambspread/kxncaambspread-26dec22usmmiss"
   },
   {
    "rank": 10,
-   "title": "Saint Mary's vs Boise St.",
-   "money": 68659.7862,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22smcbsu"
+   "title": "Southern Miss vs Ole Miss",
+   "money": 34816.7271,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22usmmiss"
   }
  ]
 }
