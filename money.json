@@ -1,65 +1,65 @@
 {
- "generated_at": 1797913620,
+ "generated_at": 1797915158,
  "entries": [
   {
    "rank": 1,
    "title": "Indiana vs Los Angeles L",
-   "money": 2253791.6700999998,
+   "money": 3903803.6422,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21indlal"
   },
   {
    "rank": 2,
-   "title": "Carolina vs Vegas",
-   "money": 345938.85780000006,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec21carvgk"
-  },
-  {
-   "rank": 3,
    "title": "Kent St. vs UTEP",
-   "money": 290103.59369999997,
+   "money": 774229.5873,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21kentutep"
   },
   {
-   "rank": 4,
-   "title": "Utah vs Vancouver",
-   "money": 227221.0824,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec21utavan"
+   "rank": 3,
+   "title": "Carolina vs Vegas",
+   "money": 515804.09729999996,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec21carvgk"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Melbourne Pirates vs Kerala Tigers",
-   "money": 18058.3073,
+   "money": 29454.072500000002,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec212145kertgrmelpir"
   },
   {
-   "rank": 6,
-   "title": "eSoccer: Spain (Nicol) vs United States (Alicia)",
-   "money": 4629.0424,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec212322nicoalic"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "Tirupur District vs Thiruvallur District",
-   "money": 2475.2641000000003,
+   "money": 3634.4202000000005,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec212300thvtpr"
   },
   {
+   "rank": 6,
+   "title": "eSoccer: Liverpool (Arkon) vs Newcastle Utd (Nyvex)",
+   "money": 3555.2622,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec212342arkonyve"
+  },
+  {
+   "rank": 7,
+   "title": "eSoccer: Portugal (Lexi) vs Spain (Nicol)",
+   "money": 3179.2256,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec212350lexinico"
+  },
+  {
    "rank": 8,
-   "title": "Aguilas de Mexicali vs Naranjeros de Hermosillo",
-   "money": 1682.7044,
-   "link": "https://kalshi.com/markets/kxlmpgame/kxlmpgame-26dec212130mxlhmo"
+   "title": "Tirunelveli District vs Ramanathapuram District",
+   "money": 2387.9735,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec212300rmdtnv"
   },
   {
    "rank": 9,
-   "title": "eSoccer: Freiburg (Danny) vs M\u00f6nchengladbach (Rooney)",
-   "money": 1165.0695,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec212323dannroon"
+   "title": "Aguilas de Mexicali vs Naranjeros de Hermosillo",
+   "money": 1892.7603,
+   "link": "https://kalshi.com/markets/kxlmpgame/kxlmpgame-26dec212130mxlhmo"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Denver Nuggets (Lonzo) vs Dallas Mavericks (Kyle)",
-   "money": 1091.0991,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec212326lonzkyle"
+   "title": "eFootball: Los Angeles (Sheerpy) vs Houston (Joshua)",
+   "money": 1538.4078,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec212343sheejosh"
   }
  ]
 }
