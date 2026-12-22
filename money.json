@@ -1,65 +1,65 @@
 {
- "generated_at": 1797924274,
+ "generated_at": 1797926192,
  "entries": [
   {
    "rank": 1,
-   "title": "Matsumoto vs Jadhav",
-   "money": 276580.831,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22matjad"
-  },
-  {
-   "rank": 2,
-   "title": "Patil vs Jakupovic",
-   "money": 173291.9622,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22patjak"
-  },
-  {
-   "rank": 3,
    "title": "Brisbane Bullets vs New Zealand Breakers",
-   "money": 140230.69710000002,
+   "money": 224025.4068,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec220130brinzb"
   },
   {
-   "rank": 4,
-   "title": "Fufygin vs Caravelli",
-   "money": 82473.6806,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22fufcar"
-  },
-  {
-   "rank": 5,
-   "title": "Gschiel vs Ugel",
-   "money": 35926.713599999995,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22gscuge"
-  },
-  {
-   "rank": 6,
+   "rank": 2,
    "title": "Brisbane Bullets vs New Zealand Breakers: Total Points",
-   "money": 18282.7274,
+   "money": 38280.652799999996,
    "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec220130brinzb"
   },
   {
+   "rank": 3,
+   "title": "eSoccer: Manchester Utd (Adri) vs Arsenal (Rose)",
+   "money": 30338.8358,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220245adrirose"
+  },
+  {
+   "rank": 4,
+   "title": "Rawalpindi Rams vs Hyderabad Hawks",
+   "money": 16189.950600000002,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130hydhwkrwlrms"
+  },
+  {
+   "rank": 5,
+   "title": "Brisbane Bullets vs New Zealand Breakers: Spread",
+   "money": 14314.9525,
+   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec220130brinzb"
+  },
+  {
+   "rank": 6,
+   "title": "Sialkot Bisons vs Lahore Eagles",
+   "money": 12502.7268,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130laheagslkbsn"
+  },
+  {
    "rank": 7,
-   "title": "Seidel vs Kuharenko",
-   "money": 13725.984100000001,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22seikuh"
+   "title": "Larkana Bulls vs Islamabad Leopards",
+   "money": 11386.601,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130islbulls"
   },
   {
    "rank": 8,
-   "title": "Tig vs Zelenska",
-   "money": 11888.5026,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22tigzel"
+   "title": "eBasketball: Golden State Warriors (Bryce) vs Brooklyn Nets (Jalen)",
+   "money": 11035.0407,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220248brycjale"
   },
   {
    "rank": 9,
-   "title": "eSoccer: Chelsea (Kate) vs Arsenal (Rose)",
-   "money": 11647.641000000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220217katerose"
+   "title": "eSoccer: Real Madrid (Kroupi) vs RCD Mallorca (Leo)",
+   "money": 5254.8144,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220246krouleo"
   },
   {
    "rank": 10,
-   "title": "Rawalpindi Rams vs Hyderabad Hawks",
-   "money": 10194.8025,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130hydhwkrwlrms"
+   "title": "eBasketball: Los Angeles Lakers (Tatum) vs New York Knicks (Conor)",
+   "money": 4808.5380000000005,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220248tatucono"
   }
  ]
 }
