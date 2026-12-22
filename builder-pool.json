@@ -1,6 +1,6 @@
 {
- "generated_at": 1797941386,
- "generated_label": "Tuesday Dec 22 \u00b7 7:09 AM ET",
+ "generated_at": 1797943239,
+ "generated_label": "Tuesday Dec 22 \u00b7 7:40 AM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -11,19 +11,37 @@
    "team": "DET",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 79,
+   "ask_cents": 80,
    "hits": 21,
    "sample": 22,
    "hit_pct": 95.5,
    "last5": "4/5",
-   "edge_points": 12.7,
+   "edge_points": 11.7,
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "caution: minutes trending down (last-3 vs season ratio 0.74)",
-   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five and +12.7 edge at the fresh 79\u00a2 ask, though his minutes are trending down (ratio 0.74)."
+   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five and +11.7 edge at the fresh 80\u00a2 ask, though his minutes are trending down (ratio 0.74)."
   }
  ],
  "bench": [
+  {
+   "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 89,
+   "hits": 26,
+   "sample": 28,
+   "hit_pct": 92.9,
+   "last5": "5/5",
+   "edge_points": 1.0,
+   "game": "DET @ OKC",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28 with 5/5 in his last five, but the edge is thin at +1.0.",
+   "bench": true
+  },
   {
    "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
    "player": "Duncan Robinson",
@@ -40,24 +58,6 @@
    "tip_label": "8:00 PM ET",
    "context": "clear",
    "note": "Duncan Robinson has hit 3PM 1+ in all 21, 5/5 in his last five, but the edge is thin at +0.7.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
-   "player": "Daniss Jenkins",
-   "team": "DET",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 90,
-   "hits": 26,
-   "sample": 28,
-   "hit_pct": 92.9,
-   "last5": "5/5",
-   "edge_points": 0.0,
-   "game": "DET @ OKC",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28 with 5/5 in his last five, but the edge is flat at +0.0.",
    "bench": true
   }
  ],
