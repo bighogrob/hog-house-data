@@ -1,5 +1,5 @@
 {
- "generated_at": 1797904586,
+ "generated_at": 1797906384,
  "et_date": "2026-12-21",
  "tally_line": "Rain Gauge all-time 46\u201383",
  "cities": [
@@ -62,7 +62,7 @@
    "fair_pct": 10,
    "price_cents": 73,
    "live_fair_pct": 14,
-   "live_price_cents": 94,
+   "live_price_cents": 95,
    "edge_cents": 18,
    "live_edge_cents": -8,
    "peak": "3\u20136 PM",
@@ -87,10 +87,10 @@
    "side": "NO",
    "fair_pct": 13,
    "price_cents": 76,
-   "live_fair_pct": 1,
+   "live_fair_pct": 0,
    "live_price_cents": 100,
    "edge_cents": 11,
-   "live_edge_cents": -1,
+   "live_edge_cents": 0,
    "peak": "6 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec21-sea"
   }
