@@ -1,6 +1,6 @@
 {
- "generated_at": 1797957656,
- "generated_label": "Tuesday Dec 22 \u00b7 11:39 AM ET",
+ "generated_at": 1797959363,
+ "generated_label": "Tuesday Dec 22 \u00b7 12:09 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -11,16 +11,16 @@
    "team": "DET",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 83,
+   "ask_cents": 84,
    "hits": 21,
    "sample": 22,
    "hit_pct": 95.5,
    "last5": "4/5",
-   "edge_points": 8.7,
+   "edge_points": 7.7,
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "caution: minutes trending down (last-3 vs season ratio 0.74)",
-   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five and +8.7 edge at the fresh 83\u00a2 ask, though his minutes are trending down (ratio 0.74).",
+   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five and +7.7 edge at the fresh 84\u00a2 ask, though his minutes are trending down (ratio 0.74).",
    "fair_cents": 91.7
   }
  ],
