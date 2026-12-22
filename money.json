@@ -1,65 +1,65 @@
 {
- "generated_at": 1797902769,
+ "generated_at": 1797904456,
  "entries": [
   {
    "rank": 1,
    "title": "New England vs Kansas City",
-   "money": 5716795.264699999,
+   "money": 8660348.575199999,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec21nekc"
   },
   {
    "rank": 2,
-   "title": "Philadelphia vs Charlotte",
-   "money": 1758101.0968,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21phicha"
-  },
-  {
-   "rank": 3,
    "title": "New York vs Cleveland",
-   "money": 1611774.2408000003,
+   "money": 1903203.9674,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21nykcle"
   },
   {
-   "rank": 4,
-   "title": "George Washington vs Utah St.",
-   "money": 976484.5748000001,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21gwusu"
+   "rank": 3,
+   "title": "Philadelphia vs Charlotte",
+   "money": 1625395.7558,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21phicha"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Texas Tech vs Duke",
-   "money": 938477.4665999999,
+   "money": 1407443.3963,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21ttuduke"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Chicago vs Miami",
-   "money": 548437.4047999999,
+   "money": 628640.4993,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21chimia"
+  },
+  {
+   "rank": 6,
+   "title": "Alabama vs Iowa",
+   "money": 525603.0691,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21alaiowa"
   },
   {
    "rank": 7,
    "title": "Milwaukee vs San Antonio",
-   "money": 371311.2408,
+   "money": 482891.27670000005,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21milsas"
   },
   {
    "rank": 8,
-   "title": "Sacramento vs Orlando",
-   "money": 359984.69109999994,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21sacorl"
+   "title": "Portland vs Brooklyn",
+   "money": 439930.1219,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21porbkn"
   },
   {
    "rank": 9,
-   "title": "Alabama vs Iowa",
-   "money": 357485.5693,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec21alaiowa"
+   "title": "Sacramento vs Orlando",
+   "money": 432167.0649,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21sacorl"
   },
   {
    "rank": 10,
-   "title": "Portland vs Brooklyn",
-   "money": 248033.75480000002,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21porbkn"
+   "title": "Phoenix vs Minnesota",
+   "money": 370208.9769,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec21phxmin"
   }
  ]
 }
