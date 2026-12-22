@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797963043,
-  "generated_label": "Tuesday Dec 22 \u00b7 1:10 PM ET",
+  "generated_at": 1797964798,
+  "generated_label": "Monday Dec 22 \u00b7 1:38 PM ET",
   "record_line": "Era 5 legs 58\u201319",
   "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
   "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -76,9 +76,9 @@
       "game": "DET @ OKC",
       "tip_label": "8:00 PM ET",
       "context": "clear",
-      "note": "Duncan Robinson has hit 3PM 1+ in all 21, 5/5 in his last five, but the edge is thin at +1.7.",
-      "bench": true,
-      "fair_cents": 95.7
+      "note": "Duncan Robinson is perfect at 3PM 1+ \u2014 21 of 21, 5/5 in his last five, but the 94\u00a2 ask leaves only +1.7 edge.",
+      "fair_cents": 95.7,
+      "bench": true
     },
     {
       "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
@@ -95,9 +95,9 @@
       "game": "DET @ OKC",
       "tip_label": "8:00 PM ET",
       "context": "clear",
-      "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28 with 5/5 in his last five, but the edge is thin at +1.0.",
-      "bench": true,
-      "fair_cents": 90.0
+      "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28, 5/5 in his last five, with +1.0 edge at 89\u00a2.",
+      "fair_cents": 90.0,
+      "bench": true
     }
   ],
   "risk": []
