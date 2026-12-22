@@ -1,9 +1,9 @@
 {
- "generated_at": 1797936022,
- "generated_label": "Tuesday Dec 22 \u00b7 5:40 AM ET",
- "record_line": "Era 5 legs 58\u201319",
- "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
- "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
+ "generated_at": 1797937777,
+ "generated_label": "Tuesday Dec 22 · 6:08 AM ET",
+ "record_line": "Era 5 legs 58–19",
+ "risk_record_line": "Risk tier · legs 8–5",
+ "nhl_record_line": "NHL points shelf · legs 8–4",
  "legs": [
   {
    "id": "KXNBAPRA-26DEC22DETOKC-DETPREED7-10",
@@ -11,37 +11,19 @@
    "team": "DET",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 79,
+   "ask_cents": 81,
    "hits": 21,
    "sample": 22,
    "hit_pct": 95.5,
    "last5": "4/5",
-   "edge_points": 12.7,
+   "edge_points": 10.7,
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "caution: minutes trending down (last-3 vs season ratio 0.74)",
-   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five and +12.7 edge at the fresh 79\u00a2 ask, though his minutes are trending down (ratio 0.74)."
+   "note": "Paul Reed keeps cashing — 21 of 22 at PRA 10+, 4/5 in his last five and +10.7 edge at the fresh 81¢ ask, though his minutes are trending down (ratio 0.74)."
   }
  ],
  "bench": [
-  {
-   "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 95,
-   "hits": 21,
-   "sample": 21,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 0.7,
-   "game": "DET @ OKC",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Duncan Robinson is perfect at 3PM 1+ \u2014 21 of 21, 5/5 in his last five, but the edge is thin at +0.7.",
-   "bench": true
-  },
   {
    "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
    "player": "Daniss Jenkins",
