@@ -1,10 +1,27 @@
 {
- "generated_at": 1797973826,
- "generated_label": "Tuesday Dec 22 \u00b7 4:10 PM ET",
- "record_line": "Era 5 legs 58\u201319",
- "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
- "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
+ "generated_at": 1797975705,
+ "generated_label": "Tuesday Dec 22 · 4:41 PM ET",
+ "record_line": "Era 5 legs 58–19",
+ "risk_record_line": "Risk tier · legs 8–5",
+ "nhl_record_line": "NHL points shelf · legs 8–4",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC22TORWAS-WASTYOUNG3-20",
+   "player": "Trae Young",
+   "team": "WAS",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 85,
+   "hits": 27,
+   "sample": 29,
+   "hit_pct": 93.1,
+   "last5": "5/5",
+   "edge_points": 5.3,
+   "game": "TOR @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "Twenty-seven of twenty-nine at this strike with all five of his last five cashing — the cleanest card on the board tonight, priced at eighty-five."
+  },
   {
    "id": "KXNHLPTS-26DEC22LAMIN-MINQHUGHES43-1",
    "player": "Quinn Hughes",
@@ -19,9 +36,9 @@
    "edge_points": 18.3,
    "game": "LA @ MIN",
    "tip": "8:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
+   "context": "caution — goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Eighty-seven and a half percent on the season and still priced like a coin flip \u2014 the market is asleep on this man, and the goalie across from him isn't even confirmed yet."
+   "note": "Quinn Hughes is hitting at 87.5% with a +18.3 edge, goalie unconfirmed or not — the number holds."
   },
   {
    "id": "KXNHLPTS-26DEC22WPGNSH-NSHSSTAMKOS91-1",
@@ -37,11 +54,66 @@
    "edge_points": 13.3,
    "game": "WPG @ NSH",
    "tip": "8:00 PM ET",
-   "context": "caution \u2014 goalie unconfirmed",
+   "context": "caution — goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Twenty-eight point nights in thirty-six games with four of his last five cashing \u2014 Stamkos keeps showing up, and an unconfirmed goalie only helps his case."
+   "note": "Steven Stamkos is hitting at 77.8% with a +13.3 edge, goalie unconfirmed or not — the number holds."
   }
  ],
- "bench": [],
+ "bench": [
+  {
+   "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 94,
+   "hits": 21,
+   "sample": 21,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 1.7,
+   "game": "DET @ OKC",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "A perfect twenty-one for twenty-one at one-plus threes — but at ninety-four cents the edge is a sliver, so he waits on the bench.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC22TORWAS-TORJWALTER14-1",
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 86,
+   "hits": 25,
+   "sample": 28,
+   "hit_pct": 89.3,
+   "last5": "4/5",
+   "edge_points": 0.7,
+   "game": "TOR @ WAS",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "Eighty-nine point three percent at the strike with four of his last five cashing — real form, but the eighty-six-cent price leaves almost no edge.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 90,
+   "hits": 26,
+   "sample": 28,
+   "hit_pct": 92.9,
+   "last5": "5/5",
+   "edge_points": 0.0,
+   "game": "DET @ OKC",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "Ninety-two point nine percent at the strike and five-for-five in form, yet the price eats the whole edge — bench, honestly labeled.",
+   "bench": true
+  }
+ ],
  "risk": []
 }
