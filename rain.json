@@ -1,8 +1,21 @@
 {
- "generated_at": 1797935197,
+ "generated_at": 1797936977,
  "et_date": "2026-12-22",
  "tally_line": "Rain Gauge all-time 49\u201387",
  "cities": [
+  {
+   "code": "CLL",
+   "city": "College Station",
+   "side": "NO",
+   "fair_pct": 45,
+   "price_cents": 1,
+   "live_fair_pct": 45,
+   "live_price_cents": 1,
+   "edge_cents": 54,
+   "live_edge_cents": 54,
+   "peak": "3\u20135 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-cll"
+  },
   {
    "code": "MKE",
    "city": "Milwaukee",
@@ -10,37 +23,11 @@
    "fair_pct": 22,
    "price_cents": 41,
    "live_fair_pct": 24,
-   "live_price_cents": 43,
+   "live_price_cents": 47,
    "edge_cents": 38,
-   "live_edge_cents": 34,
+   "live_edge_cents": 30,
    "peak": "5 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-mke"
-  },
-  {
-   "code": "CLL",
-   "city": "College Station",
-   "side": "NO",
-   "fair_pct": 45,
-   "price_cents": 29,
-   "live_fair_pct": 45,
-   "live_price_cents": 24,
-   "edge_cents": 26,
-   "live_edge_cents": 31,
-   "peak": "3\u20135 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-cll"
-  },
-  {
-   "code": "ATL",
-   "city": "Atlanta",
-   "side": "NO",
-   "fair_pct": 45,
-   "price_cents": 6,
-   "live_fair_pct": 46,
-   "live_price_cents": 24,
-   "edge_cents": 49,
-   "live_edge_cents": 30,
-   "peak": "11 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-atl"
   },
   {
    "code": "AUS",
@@ -69,6 +56,19 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-tpa"
   },
   {
+   "code": "ATL",
+   "city": "Atlanta",
+   "side": "NO",
+   "fair_pct": 45,
+   "price_cents": 6,
+   "live_fair_pct": 46,
+   "live_price_cents": 26,
+   "edge_cents": 49,
+   "live_edge_cents": 28,
+   "peak": "11 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-atl"
+  },
+  {
    "code": "DAL",
    "city": "Dallas",
    "side": "NO",
@@ -95,6 +95,19 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-min"
   },
   {
+   "code": "ORL",
+   "city": "Orlando",
+   "side": "NO",
+   "fair_pct": 22,
+   "price_cents": 41,
+   "live_fair_pct": 22,
+   "live_price_cents": 58,
+   "edge_cents": 38,
+   "live_edge_cents": 20,
+   "peak": "3 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-orl"
+  },
+  {
    "code": "CHI",
    "city": "Chicago",
    "side": "NO",
@@ -106,19 +119,6 @@
    "live_edge_cents": 19,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-chi"
-  },
-  {
-   "code": "ORL",
-   "city": "Orlando",
-   "side": "NO",
-   "fair_pct": 22,
-   "price_cents": 41,
-   "live_fair_pct": 22,
-   "live_price_cents": 59,
-   "edge_cents": 38,
-   "live_edge_cents": 19,
-   "peak": "3 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-orl"
   },
   {
    "code": "SATX",
