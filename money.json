@@ -1,65 +1,65 @@
 {
- "generated_at": 1797949536,
+ "generated_at": 1797951436,
  "entries": [
   {
    "rank": 1,
    "title": "India vs Sri Lanka",
-   "money": 500811.64119999995,
+   "money": 590193.7095,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220830sriind"
   },
   {
    "rank": 2,
-   "title": "Ngijol Carre vs Chimedza",
-   "money": 429775.152,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22ngichi"
-  },
-  {
-   "rank": 3,
-   "title": "Salvestre vs Collignon",
-   "money": 427429.5756,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22salcol"
-  },
-  {
-   "rank": 4,
-   "title": "Persijap Jepara vs Persija",
-   "money": 359741.68970000005,
-   "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec22pjepej"
-  },
-  {
-   "rank": 5,
-   "title": "South Africa vs India",
-   "money": 109921.77359999999,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec220700indrsa"
-  },
-  {
-   "rank": 6,
-   "title": "Majees Titans vs Royal Oman Stallions",
-   "money": 109854.0595,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220530romstamajtit"
-  },
-  {
-   "rank": 7,
    "title": "Kolninov / Savelov vs Shylov / Stepanov",
-   "money": 74911.7709,
+   "money": 243942.3078,
    "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec22kolsavshyste"
   },
   {
-   "rank": 8,
+   "rank": 3,
+   "title": "Olszakowski vs Coppi",
+   "money": 182451.8684,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22olscop"
+  },
+  {
+   "rank": 4,
+   "title": "Majees Titans vs Royal Oman Stallions",
+   "money": 143374.5512,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220530romstamajtit"
+  },
+  {
+   "rank": 5,
    "title": "Goa vs Mohun Bagan",
-   "money": 59786.86230000001,
+   "money": 139213.599,
    "link": "https://kalshi.com/markets/kxindslgame/kxindslgame-26dec22goamoh"
   },
   {
+   "rank": 6,
+   "title": "chetouane vs Altukhov",
+   "money": 134849.2492,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22chealt"
+  },
+  {
+   "rank": 7,
+   "title": "South Africa vs India",
+   "money": 128135.8758,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec220700indrsa"
+  },
+  {
+   "rank": 8,
+   "title": "Schliemann vs Ritzer",
+   "money": 89560.18670000002,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22schrit"
+  },
+  {
    "rank": 9,
-   "title": "Dogan / Numanoglu vs Garnevska / Ulueren",
-   "money": 37617.7371,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22dognumgarulu"
+   "title": "Chen / Ren vs Iancu / Lavinia Puiac",
+   "money": 73169.06,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22cherenianlav"
   },
   {
    "rank": 10,
-   "title": "Olszakowski vs Coppi",
-   "money": 36316.372,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22olscop"
+   "title": "Gschiel / Sotikovs vs Kypriotis / Mashtakov",
+   "money": 50720.9801,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec22gscsotkypmas"
   }
  ]
 }
