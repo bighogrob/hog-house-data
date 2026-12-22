@@ -1,6 +1,33 @@
 {
- "generated_at": 1797918986,
+ "generated_at": 1797920789,
  "et_date": "2026-12-22",
  "tally_line": "Rain Gauge all-time 49\u201387",
- "cities": []
+ "cities": [
+  {
+   "code": "TPA",
+   "city": "Tampa",
+   "side": "NO",
+   "fair_pct": 34,
+   "price_cents": 18,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 48,
+   "live_edge_cents": null,
+   "peak": "11 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-tpa"
+  },
+  {
+   "code": "DTW",
+   "city": "Detroit",
+   "side": "NO",
+   "fair_pct": 7,
+   "price_cents": 81,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 12,
+   "live_edge_cents": null,
+   "peak": "10 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec22-dtw"
+  }
+ ]
 }
