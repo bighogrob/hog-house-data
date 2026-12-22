@@ -1,65 +1,65 @@
 {
- "generated_at": 1797938816,
+ "generated_at": 1797940503,
  "entries": [
   {
    "rank": 1,
-   "title": "Sydney Sixers vs Melbourne Renegades",
-   "money": 695444.9298999999,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220315mrss"
-  },
-  {
-   "rank": 2,
-   "title": "Shabanpour vs Volosova",
-   "money": 559808.4968,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22shavol"
-  },
-  {
-   "rank": 3,
-   "title": "Gia Lai vs Ha Tinh FC",
-   "money": 163254.97,
-   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec22laihon"
-  },
-  {
-   "rank": 4,
-   "title": "GLITCH vs. Nice Try",
-   "money": 134299.08020000003,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec220400gltnic"
-  },
-  {
-   "rank": 5,
-   "title": "Mobis Phoebus vs Samsung Thunders",
-   "money": 126704.29319999999,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec220500phothu"
-  },
-  {
-   "rank": 6,
    "title": "Prisacariu vs Kenzhibayeva",
-   "money": 90226.16880000001,
+   "money": 186036.201,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22priken"
   },
   {
-   "rank": 7,
+   "rank": 2,
+   "title": "Mobis Phoebus vs Samsung Thunders",
+   "money": 156330.30310000002,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec220500phothu"
+  },
+  {
+   "rank": 3,
+   "title": "GLITCH vs. Nice Try",
+   "money": 144292.26929999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec220400gltnic"
+  },
+  {
+   "rank": 4,
    "title": "Oh vs Cora--Bruneton",
-   "money": 48985.2704,
+   "money": 139350.8476,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22ohxcor"
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "title": "Petrovic vs Madaras",
+   "money": 129206.94989999999,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22petmad"
+  },
+  {
+   "rank": 6,
    "title": "Reusch / Seidel vs Shinde / Yamazaki",
-   "money": 35180.108700000004,
+   "money": 123512.1342,
    "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22reuseishiyam"
   },
   {
+   "rank": 7,
+   "title": "Bendhia vs Iozzi",
+   "money": 121561.0116,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22benioz"
+  },
+  {
+   "rank": 8,
+   "title": "Vaja vs Lekomtseva",
+   "money": 65637.1536,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22vajlek"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: Los Angeles Lakers (Dirk) vs New York Knicks (Jalen)",
-   "money": 28454.493000000002,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220604dirkjale"
+   "title": "Wagner vs Kypriotis",
+   "money": 64933.774099999995,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22wagkyp"
   },
   {
    "rank": 10,
-   "title": "Wagner vs Kypriotis",
-   "money": 26625.7269,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22wagkyp"
+   "title": "Choi vs Horacek",
+   "money": 64016.7868,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22chohor"
   }
  ]
 }
