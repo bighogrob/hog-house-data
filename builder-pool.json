@@ -1,10 +1,28 @@
 {
- "generated_at": 1797916259,
- "generated_label": "Tuesday Dec 22 \u00b7 12:10 AM ET",
+ "generated_at": 1797917993,
+ "generated_label": "Tuesday Dec 22 \u00b7 12:39 AM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 6\u20134",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC22DETOKC-DETPREED7-10",
+   "player": "Paul Reed",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 84,
+   "hits": 21,
+   "sample": 22,
+   "hit_pct": 95.5,
+   "last5": "4/5",
+   "edge_points": 7.7,
+   "game": "DET @ OKC",
+   "tip_label": "8:00 PM ET",
+   "context": "caution: minutes trending down (last-3 vs season ratio 0.74)",
+   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five and +7.7 edge, though his minutes are trending down (ratio 0.74).",
+   "fair_cents": 91.7
+  },
   {
    "id": "KXNHLPTS-26DEC21CARVGK-CARSAHO20-1",
    "player": "Sebastian Aho",
@@ -21,7 +39,7 @@
    "tip": "10:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Sebastian Aho keeps cashing \u2014 27 point games in 35, 4/5 in his last five and +12.7 edge, with the other crease still unconfirmed."
+   "note": "Aho's cashing in 27 of 35 with 4 of his last 5 on the board \u2014 at 63 cents with a +12.7 edge, that's a man finding the scoresheet, goalie or no goalie."
   },
   {
    "id": "KXNHLPTS-26DEC21UTAVAN-UTALCOOLEY92-1",
@@ -39,9 +57,29 @@
    "tip": "9:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Logan Cooley keeps cashing \u2014 24 point games in 33, 4/5 in his last five and +5.4 edge, with the other crease still unconfirmed."
+   "note": "Cooley's hit in 24 of 33 and 4 of his last 5 \u2014 66 cents against a +5.4 edge is a young gun doing exactly what he does, even with the netminder a question mark."
   }
  ],
- "bench": [],
+ "bench": [
+  {
+   "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 95,
+   "hits": 21,
+   "sample": 21,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 0.7,
+   "game": "DET @ OKC",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "Duncan Robinson is perfect at 3PM 1+ \u2014 21 of 21, 5/5 in his last five, but the edge is thin at +0.7.",
+   "bench": true,
+   "fair_cents": 95.7
+  }
+ ],
  "risk": []
 }
