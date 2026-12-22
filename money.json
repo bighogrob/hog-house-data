@@ -1,65 +1,65 @@
 {
- "generated_at": 1797933398,
+ "generated_at": 1797935193,
  "entries": [
   {
    "rank": 1,
    "title": "Sydney Sixers vs Melbourne Renegades",
-   "money": 433439.5625,
+   "money": 481860.693,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220315mrss"
   },
   {
    "rank": 2,
-   "title": "Axinie vs Strykova",
-   "money": 239454.749,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22axistr"
-  },
-  {
-   "rank": 3,
    "title": "Puiac vs Zabolotnaia",
-   "money": 132977.1595,
+   "money": 193824.4594,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22puizab"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Shabanpour vs Volosova",
-   "money": 108417.139,
+   "money": 134505.3037,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22shavol"
   },
   {
-   "rank": 5,
-   "title": "GLITCH vs. Nice Try",
-   "money": 68641.4656,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec220400gltnic"
+   "rank": 4,
+   "title": "Stepanov vs Rios Perez",
+   "money": 115738.0301,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sterio"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Dewa United vs Bali United",
-   "money": 61385.5202,
+   "money": 100907.6345,
    "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec22dewbau"
   },
   {
+   "rank": 6,
+   "title": "Mobis Phoebus vs Samsung Thunders",
+   "money": 96828.97880000001,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec220500phothu"
+  },
+  {
    "rank": 7,
-   "title": "Karadzhaeva vs Dogan",
-   "money": 48089.422999999995,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22kardog"
+   "title": "GLITCH vs. Nice Try",
+   "money": 95367.6495,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec220400gltnic"
   },
   {
    "rank": 8,
-   "title": "Nepliy / Yuldasheva vs Dileep Nitture / Sadiq",
-   "money": 44848.7,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22nepyuldilsad"
+   "title": "Karadzhaeva vs Dogan",
+   "money": 84053.57430000001,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22kardog"
   },
   {
    "rank": 9,
-   "title": "Dera Murad Jamali Ibexes vs Quetta Bears",
-   "money": 36835.3726,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130qtabrsdmjibx"
+   "title": "Gia Lai vs Ha Tinh FC",
+   "money": 82943.2796,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec22laihon"
   },
   {
    "rank": 10,
-   "title": "GLITCH vs. Nice Try: Map 1 Winner",
-   "money": 28266.673000000003,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec220400gltnic-1"
+   "title": "Nepliy / Yuldasheva vs Dileep Nitture / Sadiq",
+   "money": 80015.4094,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec22nepyuldilsad"
   }
  ]
 }
