@@ -1,6 +1,6 @@
 {
- "generated_at": 1797971966,
- "generated_label": "Tuesday Dec 22 \u00b7 3:39 PM ET",
+ "generated_at": 1797973826,
+ "generated_label": "Tuesday Dec 22 \u00b7 4:10 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -42,45 +42,6 @@
    "note": "Twenty-eight point nights in thirty-six games with four of his last five cashing \u2014 Stamkos keeps showing up, and an unconfirmed goalie only helps his case."
   }
  ],
- "bench": [
-  {
-   "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 94,
-   "hits": 21,
-   "sample": 21,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 1.7,
-   "game": "DET @ OKC",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Duncan Robinson is perfect at 3PM 1+ \u2014 21 of 21, 5/5 in his last five, but the 94\u00a2 ask leaves only +1.7 edge.",
-   "fair_cents": 95.7,
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC22DETOKC-DETDJENKINS24-1",
-   "player": "Daniss Jenkins",
-   "team": "DET",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 90,
-   "hits": 26,
-   "sample": 28,
-   "hit_pct": 92.9,
-   "last5": "5/5",
-   "edge_points": 0.0,
-   "game": "DET @ OKC",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28 with 5/5 in his last five \u2014 at 90\u00a2 the edge is exactly 0.0, priced to perfection.",
-   "fair_cents": 90.0,
-   "bench": true
-  }
- ],
+ "bench": [],
  "risk": []
 }
