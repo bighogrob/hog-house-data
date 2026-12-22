@@ -1,16 +1,16 @@
 {
- "generated_at": 1797909999,
- "generated_label": "Mon Dec 21 \u00b7 10:26 PM ET",
+ "generated_at": 1797911801,
+ "generated_label": "Mon Dec 21 \u00b7 10:56 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 17\u201312 \u00b7 Legs 55\u201316",
-   "pnl": "+7.86u"
+   "line": "Slips 17\u201313 \u00b7 Legs 57\u201317",
+   "pnl": "+6.86u"
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1520\u2013557 \u00b7 73%",
-   "pnl": "hypo \u221226.97u"
+   "line": "1522\u2013557 \u00b7 73%",
+   "pnl": "hypo \u221226.14u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -297,6 +297,35 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-21",
+   "date": "2026-12-21",
+   "sport": "NBA",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Davion Mitchell",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 81,
+     "result": "W"
+    },
+    {
+     "player": "Tre Jones",
+     "market": "PRA",
+     "line": 14.5,
+     "price": 75,
+     "result": "W"
+    },
+    {
+     "player": "Jonathan Kuminga",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 78,
+     "result": "L"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-20",
    "date": "2026-12-20",
    "sport": "NBA",
@@ -431,35 +460,6 @@
      "line": 9.5,
      "price": 59,
      "result": "L"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-14",
-   "date": "2026-12-14",
-   "sport": "NBA",
-   "result": "MISS",
-   "legs": [
-    {
-     "player": "LeBron James",
-     "market": "PRA",
-     "line": 24.5,
-     "price": 71,
-     "result": "L"
-    },
-    {
-     "player": "Tyrese Maxey",
-     "market": "PRA",
-     "line": 24.5,
-     "price": 80,
-     "result": "L"
-    },
-    {
-     "player": "Boston",
-     "market": "WIN",
-     "line": 0,
-     "price": 81,
-     "result": "W"
     }
    ]
   }
