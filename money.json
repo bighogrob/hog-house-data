@@ -1,65 +1,65 @@
 {
- "generated_at": 1797929710,
+ "generated_at": 1797931447,
  "entries": [
   {
    "rank": 1,
    "title": "Sydney Sixers vs Melbourne Renegades",
-   "money": 295049.9512,
+   "money": 375047.1601,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220315mrss"
   },
   {
    "rank": 2,
-   "title": "Rawalpindi Rams vs Hyderabad Hawks",
-   "money": 35468.541900000004,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130hydhwkrwlrms"
+   "title": "GLITCH vs. Nice Try",
+   "money": 52256.595,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec220400gltnic"
   },
   {
    "rank": 3,
-   "title": "Sialkot Bisons vs Lahore Eagles",
-   "money": 20276.5939,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130laheagslkbsn"
+   "title": "Rawalpindi Rams vs Hyderabad Hawks",
+   "money": 42704.702600000004,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130hydhwkrwlrms"
   },
   {
    "rank": 4,
    "title": "Larkana Bulls vs Islamabad Leopards",
-   "money": 19809.5763,
+   "money": 26681.600300000002,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130islbulls"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Bryce)",
-   "money": 15929.3648,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220344dirkbryc"
+   "title": "Sialkot Bisons vs Lahore Eagles",
+   "money": 24622.3603,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130laheagslkbsn"
   },
   {
    "rank": 6,
-   "title": "eSoccer: Montpellier (Trinity) vs Olympique de Marseille (Gigi)",
-   "money": 14582.643,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220343tringigi"
+   "title": "eBasketball: Dallas Mavericks (Tatum) vs Denver Nuggets (Conor)",
+   "money": 16110.408800000001,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec220412tatucono"
   },
   {
    "rank": 7,
-   "title": "4Pirates vs. Monaspa: Map 1 Winner",
-   "money": 10479.997200000002,
-   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec2203004pmnsp-1"
-  },
-  {
-   "rank": 8,
-   "title": "4Pirates vs. Monaspa",
-   "money": 9582.676800000001,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec2203004pmnsp"
-  },
-  {
-   "rank": 9,
    "title": "Dera Murad Jamali Ibexes vs Quetta Bears",
-   "money": 8463.2616,
+   "money": 14431.402300000002,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130qtabrsdmjibx"
   },
   {
+   "rank": 8,
+   "title": "GLITCH vs. Nice Try: Map 1 Winner",
+   "money": 11340.129799999999,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec220400gltnic-1"
+  },
+  {
+   "rank": 9,
+   "title": "Passion Academy vs. VOIT",
+   "money": 10718.5451,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec220400psnavoi"
+  },
+  {
    "rank": 10,
-   "title": "Bendigo Spirit vs Adelaide Lightning",
-   "money": 6174.092599999999,
-   "link": "https://kalshi.com/markets/kxwnblgame/kxwnblgame-26dec220300benlig"
+   "title": "4Pirates vs. Monaspa",
+   "money": 10592.0519,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec2203004pmnsp"
   }
  ]
 }
