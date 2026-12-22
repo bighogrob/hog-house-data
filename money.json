@@ -1,65 +1,65 @@
 {
- "generated_at": 1797960412,
+ "generated_at": 1797962111,
  "entries": [
   {
    "rank": 1,
    "title": "South Africa vs India",
-   "money": 627655.0244999999,
+   "money": 631260.1448000001,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec220700indrsa"
   },
   {
    "rank": 2,
    "title": "UMass Lowell vs Northeastern",
-   "money": 518358.03549999994,
+   "money": 604536.0877,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22masslne"
   },
   {
    "rank": 3,
-   "title": "Charleston Southern vs IU Indy",
-   "money": 176713.5925,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22chsoiuin"
-  },
-  {
-   "rank": 4,
-   "title": "Eternal Fire vs. BBL Esports",
-   "money": 153763.7988,
-   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec221000efbbl"
-  },
-  {
-   "rank": 5,
-   "title": "Campbell vs Richmond",
-   "money": 145523.6491,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22camprich"
-  },
-  {
-   "rank": 6,
    "title": "Western Kentucky vs Tulane",
-   "money": 128220.6164,
+   "money": 332529.95180000004,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22wkutuln"
   },
   {
-   "rank": 7,
-   "title": "Alshati / chetouane vs Dubinin / Serazhetdinov",
-   "money": 127328.102,
-   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec22alschedubser"
+   "rank": 4,
+   "title": "Charleston Southern vs IU Indy",
+   "money": 314425.3491,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22chsoiuin"
   },
   {
-   "rank": 8,
+   "rank": 5,
    "title": "Coastal Carolina vs William & Mary",
-   "money": 121381.6858,
+   "money": 221308.9934,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ccarwm"
   },
   {
-   "rank": 9,
+   "rank": 6,
    "title": "Western Michigan vs Purdue",
-   "money": 71160.3986,
+   "money": 206752.7321,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22wmupur"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Eternal Fire vs. BBL Esports",
+   "money": 175408.07239999998,
+   "link": "https://kalshi.com/markets/kxvalorantgame/kxvalorantgame-26dec221000efbbl"
+  },
+  {
+   "rank": 8,
+   "title": "Fenerbahce Istanbul vs Besiktas JK",
+   "money": 75645.4154,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec221200fenbjk"
+  },
+  {
+   "rank": 9,
    "title": "Fenerbahce Istanbul vs Besiktas JK: Spread",
-   "money": 49075.7867,
+   "money": 61097.26390000001,
    "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec221200fenbjk"
+  },
+  {
+   "rank": 10,
+   "title": "Georgia Southern vs James Madison",
+   "money": 58201.6783,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22gasojmu"
   }
  ]
 }
