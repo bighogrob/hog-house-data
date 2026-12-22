@@ -1,65 +1,65 @@
 {
- "generated_at": 1797972890,
+ "generated_at": 1797974781,
  "entries": [
   {
    "rank": 1,
    "title": "Delaware vs Miami (OH)",
-   "money": 4353609.2126,
+   "money": 6776427.267900001,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22delmoh"
   },
   {
    "rank": 2,
-   "title": "Tennessee-Martin vs Davidson",
-   "money": 1089962.4361,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22utmdav"
-  },
-  {
-   "rank": 3,
-   "title": "Colgate vs Clemson",
-   "money": 611101.6081,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22colgclem"
-  },
-  {
-   "rank": 4,
    "title": "Texas Southern vs Rice",
-   "money": 172216.85940000002,
+   "money": 1283653.9452,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22txsorice"
   },
   {
-   "rank": 5,
-   "title": "FC Barcelona vs ASVEL Lyon-Villeurbanne",
-   "money": 96225.164,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec221400fcbasv"
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "title": "Jackson St. vs Louisiana Tech",
-   "money": 91254.852,
+   "money": 180176.4854,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22jkstlt"
   },
   {
+   "rank": 4,
+   "title": "Stony Brook vs Brown",
+   "money": 119791.9774,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stonbrwn"
+  },
+  {
+   "rank": 5,
+   "title": "Real Madrid vs Virtus Bologna",
+   "money": 90883.8721,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec221430rmavib"
+  },
+  {
+   "rank": 6,
+   "title": "Presbyterian vs Wake Forest",
+   "money": 80472.814,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22prewake"
+  },
+  {
    "rank": 7,
-   "title": "eBasketball: New Orleans Pelicans (Mick) vs Indiana Pacers (Shaq)",
-   "money": 74407.6073,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec221526mickshaq"
-  },
-  {
-   "rank": 8,
-   "title": "KK Partizan Belgrade vs Hapoel Tel-Aviv",
-   "money": 59799.170099999996,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec221345kpbhta"
-  },
-  {
-   "rank": 9,
    "title": "North Dakota vs Colorado",
-   "money": 55687.372299999995,
+   "money": 58361.6872,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22undcolo"
   },
   {
+   "rank": 8,
+   "title": "Cal State Bakersfield vs San Diego",
+   "money": 37106.6943,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22csbusd"
+  },
+  {
+   "rank": 9,
+   "title": "Coppin St. vs James Madison",
+   "money": 35947.9391,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22coppjmu"
+  },
+  {
    "rank": 10,
-   "title": "Real Madrid vs Virtus Bologna",
-   "money": 46544.0432,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec221430rmavib"
+   "title": "Southern Miss vs Ole Miss",
+   "money": 34174.1375,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22usmmiss"
   }
  ]
 }
