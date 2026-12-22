@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797930765,
-  "generated_label": "Tuesday Dec 22 \u00b7 4:09 AM ET",
+  "generated_at": 1797932361,
+  "generated_label": "Tuesday Dec 22 \u00b7 4:39 AM ET",
   "record_line": "Era 5 legs 58\u201319",
   "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
   "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -30,16 +30,16 @@
       "team": "DET",
       "sport": "NBA",
       "market": "3PM 1+",
-      "ask_cents": 94,
+      "ask_cents": 95,
       "hits": 21,
       "sample": 21,
       "hit_pct": 100.0,
       "last5": "5/5",
-      "edge_points": 1.7,
+      "edge_points": 0.7,
       "game": "DET @ OKC",
       "tip_label": "8:00 PM ET",
       "context": "clear",
-      "note": "Duncan Robinson is perfect at 3PM 1+ \u2014 21 of 21, 5/5 in his last five, but the edge is thin at +1.7.",
+      "note": "Duncan Robinson is perfect at 3PM 1+ \u2014 21 of 21, 5/5 in his last five, but the edge is thin at +0.7.",
       "bench": true
     },
     {
