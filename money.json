@@ -1,65 +1,65 @@
 {
- "generated_at": 1797922552,
+ "generated_at": 1797924274,
  "entries": [
   {
    "rank": 1,
-   "title": "Desai vs Milovanova",
-   "money": 2282782.2207,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec21desmil"
-  },
-  {
-   "rank": 2,
    "title": "Matsumoto vs Jadhav",
-   "money": 169224.9043,
+   "money": 276580.831,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22matjad"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Patil vs Jakupovic",
-   "money": 104301.746,
+   "money": 173291.9622,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22patjak"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Brisbane Bullets vs New Zealand Breakers",
-   "money": 77635.22200000001,
+   "money": 140230.69710000002,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec220130brinzb"
   },
   {
+   "rank": 4,
+   "title": "Fufygin vs Caravelli",
+   "money": 82473.6806,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22fufcar"
+  },
+  {
    "rank": 5,
-   "title": "Tirupur District vs Thiruvallur District",
-   "money": 44104.636900000005,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec212300thvtpr"
+   "title": "Gschiel vs Ugel",
+   "money": 35926.713599999995,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22gscuge"
   },
   {
    "rank": 6,
-   "title": "Bianchi vs Sribna",
-   "money": 28101.303799999998,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22biasri"
-  },
-  {
-   "rank": 7,
-   "title": "Tirunelveli District vs Ramanathapuram District",
-   "money": 26710.5776,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec212300rmdtnv"
-  },
-  {
-   "rank": 8,
-   "title": "eSoccer: Nantes (Elmatador) vs Stade Brestois 29 (Mantis)",
-   "money": 23292.814500000004,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220140elmamant"
-  },
-  {
-   "rank": 9,
    "title": "Brisbane Bullets vs New Zealand Breakers: Total Points",
-   "money": 11718.5211,
+   "money": 18282.7274,
    "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec220130brinzb"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "title": "Seidel vs Kuharenko",
+   "money": 13725.984100000001,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22seikuh"
+  },
+  {
+   "rank": 8,
    "title": "Tig vs Zelenska",
-   "money": 11253.419000000002,
+   "money": 11888.5026,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22tigzel"
+  },
+  {
+   "rank": 9,
+   "title": "eSoccer: Chelsea (Kate) vs Arsenal (Rose)",
+   "money": 11647.641000000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec220217katerose"
+  },
+  {
+   "rank": 10,
+   "title": "Rawalpindi Rams vs Hyderabad Hawks",
+   "money": 10194.8025,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec220130hydhwkrwlrms"
   }
  ]
 }
