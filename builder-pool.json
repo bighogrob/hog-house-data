@@ -1,6 +1,6 @@
 {
- "generated_at": 1797966705,
- "generated_label": "Tuesday Dec 22 \u00b7 2:11 PM ET",
+ "generated_at": 1797968484,
+ "generated_label": "Tuesday Dec 22 \u00b7 2:41 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -21,7 +21,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Hughes has a point in 28 of 32 with an 18.3 edge at 67 cents, and even with the goalie unconfirmed that number does the talking."
+   "note": "Hughes has a point in 28 of 32 and 4 of his last 5 \u2014 at 67 cents with an 18.3-point edge, that's a man producing every night, goalie or no goalie."
   },
   {
    "id": "KXNHLPTS-26DEC22WPGNSH-NSHSSTAMKOS91-1",
@@ -39,7 +39,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Stamkos has a point in 28 of 36 with a 13.3 edge at 63 cents, and the goalie caution does not dull that edge."
+   "note": "Stamkos has cashed a point in 28 of 36 with 4 of his last 5 \u2014 63 cents against a 13.3-point edge is the old sniper still doing sniper things."
   }
  ],
  "bench": [
@@ -68,36 +68,17 @@
    "team": "DET",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 89,
+   "ask_cents": 90,
    "hits": 26,
    "sample": 28,
    "hit_pct": 92.9,
    "last5": "5/5",
-   "edge_points": 1.0,
+   "edge_points": 0.0,
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28, 5/5 in his last five, with +1.0 edge at 89\u00a2.",
+   "note": "Daniss Jenkins has hit 3PM 1+ in 26 of 28, 5/5 in his last five, but at 90\u00a2 his edge is flat (+0.0).",
    "fair_cents": 90.0,
-   "bench": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC22DETOKC-DETPREED7-10",
-   "player": "Paul Reed",
-   "team": "DET",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 91,
-   "hits": 21,
-   "sample": 22,
-   "hit_pct": 95.5,
-   "last5": "4/5",
-   "edge_points": 0.7,
-   "game": "DET @ OKC",
-   "tip_label": "8:00 PM ET",
-   "context": "caution: minutes trending down (last-3 vs season ratio 0.74)",
-   "note": "Paul Reed keeps cashing \u2014 21 of 22 at PRA 10+, 4/5 in his last five, but the ask ran to 91\u00a2 and squeezed his edge to +0.7; his minutes are also trending down (ratio 0.74).",
-   "fair_cents": 91.7,
    "bench": true
   }
  ],
