@@ -1,6 +1,6 @@
 {
- "generated_at": 1798063835,
- "generated_label": "Wednesday Dec 23 \u00b7 5:08 PM ET",
+ "generated_at": 1798066073,
+ "generated_label": "Wednesday Dec 23 \u00b7 5:47 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -23,6 +23,23 @@
    "note": "Perfect 14-for-14 at REC 10+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 84\u00a2."
   },
   {
+   "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 81,
+   "hits": 25,
+   "sample": 27,
+   "hit_pct": 92.6,
+   "last5": "5/5",
+   "edge_points": 8.7,
+   "game": "CHA @ ORL",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 81\u00a2 ask."
+  },
+  {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
    "player": "Tank Dell",
    "team": "HOU",
@@ -37,45 +54,27 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "caution: listed Questionable on the build-time injury report",
-   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 81\u00a2."
+   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 82\u00a2."
   },
-  {
-   "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 82,
-   "hits": 25,
-   "sample": 27,
-   "hit_pct": 92.6,
-   "last5": "5/5",
-   "edge_points": 7.7,
-   "game": "CHA @ ORL",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 82\u00a2 ask."
-  }
- ],
- "bench": [
   {
    "id": "KXNFLPASSYDS-26DEC24HOUPHI-HOUCSTROUD7-150",
    "player": "C.J. Stroud",
    "team": "HOU",
    "sport": "NFL",
    "market": "PASS 150+",
-   "ask_cents": 89,
+   "ask_cents": 88,
    "hits": 14,
    "sample": 14,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 4.8,
+   "edge_points": 5.8,
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "14-for-14 over 150 passing yards this season \u2014 a 93.8 fair priced at 89\u00a2, just under the +5 edge gate.",
-   "bench": true
-  },
+   "note": "Perfect 14-for-14 at PASS 150+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 88\u00a2."
+  }
+ ],
+ "bench": [
   {
    "id": "KXNBA3PT-26DEC23DENLAL-DENCJOHNSON23-1",
    "player": "Cameron Johnson",
@@ -118,12 +117,12 @@
    "team": "ORL",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 94,
+   "ask_cents": 93,
    "hits": 26,
    "sample": 26,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 2.4,
+   "edge_points": 3.4,
    "game": "CHA @ ORL",
    "tip_label": "7:00 PM ET",
    "context": "clear",
@@ -147,7 +146,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "caution: minutes trending down: last-3 avg 17.0 min vs season avg 21.3 (ratio 0.80)",
-   "note": "20 of 25 at PRA 10+ \u2014 the cheap 58\u00a2 end of the risk band under a 77.8 fair.",
+   "note": "Carried risk leg \u2014 fresh ask 59\u00a2, recomputed edge +18.8, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
@@ -165,7 +164,7 @@
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "caution: top-2 usage teammate Tyler Herro listed Out tonight; conditioned sample could not be reliably verified this run (thin conditioned sample)",
-   "note": "27 of 28 at PRA 20+ this season \u2014 a 93.3 fair at a risk-band price.",
+   "note": "Carried risk leg \u2014 fresh ask 77\u00a2, recomputed edge +16.3, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
@@ -183,7 +182,7 @@
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "25 of 29 at PRA 15+ with a perfect last five \u2014 75\u00a2 against an 83.9 fair.",
+   "note": "Carried risk leg \u2014 fresh ask 76\u00a2, recomputed edge +7.9, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
@@ -201,7 +200,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "clear",
-   "note": "20 of 24 at PRA 15+ \u2014 the 76\u00a2 ask sits under an 80.8 fair in the risk band.",
+   "note": "Carried risk leg \u2014 fresh ask 75\u00a2, recomputed edge +5.8, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
@@ -215,11 +214,11 @@
    "sample": 14,
    "hit_pct": 85.7,
    "last5": "4/5",
-   "edge_points": 3.3,
+   "edge_points": 3.2,
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "12 of 14 at REC 10+ \u2014 the cheap 78\u00a2 end of the risk band under an 81.3 fair.",
+   "note": "12 of 14 at REC 10+ this season, 4 of his last 5 \u2014 an 81.2 fair priced at 78\u00a2 in the risk band.",
    "risk": true
   }
  ]
