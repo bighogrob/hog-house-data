@@ -1,5 +1,5 @@
 {
- "generated_at": 1798043211,
+ "generated_at": 1798045029,
  "et_date": "2026-12-23",
  "tally_line": "Rain Gauge all-time 56\u201396",
  "cities": [
@@ -23,24 +23,11 @@
    "fair_pct": 44,
    "price_cents": 8,
    "live_fair_pct": 45,
-   "live_price_cents": 16,
+   "live_price_cents": 28,
    "edge_cents": 48,
-   "live_edge_cents": 39,
+   "live_edge_cents": 27,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-ttn"
-  },
-  {
-   "code": "TPA",
-   "city": "Tampa",
-   "side": "NO",
-   "fair_pct": 26,
-   "price_cents": 63,
-   "live_fair_pct": 20,
-   "live_price_cents": 74,
-   "edge_cents": 12,
-   "live_edge_cents": 6,
-   "peak": "4\u20137 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-tpa"
   },
   {
    "code": "ORL",
@@ -49,9 +36,9 @@
    "fair_pct": 40,
    "price_cents": 47,
    "live_fair_pct": 39,
-   "live_price_cents": 56,
+   "live_price_cents": 76,
    "edge_cents": 13,
-   "live_edge_cents": 5,
+   "live_edge_cents": -15,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-orl"
   },
@@ -75,9 +62,9 @@
    "fair_pct": 40,
    "price_cents": 28,
    "live_fair_pct": 32,
-   "live_price_cents": 72,
+   "live_price_cents": 65,
    "edge_cents": 32,
-   "live_edge_cents": -4,
+   "live_edge_cents": 3,
    "peak": "10 PM\u20131 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-nyc"
   },
@@ -93,6 +80,19 @@
    "live_edge_cents": -2,
    "peak": "6\u20139 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-okc"
+  },
+  {
+   "code": "TPA",
+   "city": "Tampa",
+   "side": "NO",
+   "fair_pct": 26,
+   "price_cents": 63,
+   "live_fair_pct": 20,
+   "live_price_cents": 83,
+   "edge_cents": 12,
+   "live_edge_cents": -2,
+   "peak": "4\u20137 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-tpa"
   }
  ]
 }
