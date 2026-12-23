@@ -1,65 +1,65 @@
 {
- "generated_at": 1798068424,
+ "generated_at": 1798070187,
  "entries": [
   {
    "rank": 1,
    "title": "UTSA vs Air Force",
-   "money": 2311013.6425999994,
+   "money": 3275061.0291999998,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23utsaafa"
   },
   {
    "rank": 2,
    "title": "Oregon St. vs Santa Clara",
-   "money": 388286.5736,
+   "money": 1065802.0274,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23orstscu"
   },
   {
    "rank": 3,
    "title": "Marquette vs Butler",
-   "money": 160781.2144,
+   "money": 351406.9172,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23marqbut"
   },
   {
    "rank": 4,
    "title": "Cruzeiro Basquete vs CA Paulistano SP",
-   "money": 33039.5288,
+   "money": 38295.0033,
    "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec231730crupau"
   },
   {
    "rank": 5,
    "title": "Mogi das Cruzes vs EC Uniao Corinthians",
-   "money": 18590.3085,
+   "money": 20592.3892,
    "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec231730mogunic"
   },
   {
    "rank": 6,
-   "title": "Basquete Osasco vs Botafogo",
-   "money": 10086.731600000001,
-   "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec231800osabot"
+   "title": "eBasketball: Los Angeles Lakers (Zach) vs New York Knicks (Jason)",
+   "money": 20114.7701,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231848zachjaso"
   },
   {
    "rank": 7,
-   "title": "eFootball: Detroit (Mace) vs Denver (Speed)",
-   "money": 6482.785500000001,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec231822macespee"
+   "title": "Basquete Osasco vs Botafogo",
+   "money": 10556.3862,
+   "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec231800osabot"
   },
   {
    "rank": 8,
-   "title": "eBasketball: Indiana Pacers (IceKimi) vs New Orleans Pelicans (Zach)",
-   "money": 4378.1012,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231820icekzach"
+   "title": "eSoccer: Universitario (Nate) vs Flamengo (Rendeto)",
+   "money": 10067.6032,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231845naterend"
   },
   {
    "rank": 9,
    "title": "Minas Tenis Clube MG vs SC Corinthians Paulista",
-   "money": 4147.99,
+   "money": 9056.6738,
    "link": "https://kalshi.com/markets/kxnbbgame/kxnbbgame-26dec231800mitcop"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Dallas Mavericks (Ray) vs Denver Nuggets (Gavi)",
-   "money": 2884.7650999999996,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231820raygavi"
+   "title": "eBasketball: Golden State Warriors (Gavi) vs Brooklyn Nets (Miles)",
+   "money": 7907.2738,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231848gavimile"
   }
  ]
 }
