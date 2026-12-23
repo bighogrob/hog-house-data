@@ -1,5 +1,5 @@
 {
- "generated_at": 1798039582,
+ "generated_at": 1798041395,
  "et_date": "2026-12-23",
  "tally_line": "Rain Gauge all-time 56\u201396",
  "cities": [
@@ -10,7 +10,7 @@
    "fair_pct": 34,
    "price_cents": 2,
    "live_fair_pct": 34,
-   "live_price_cents": 2,
+   "live_price_cents": 1,
    "edge_cents": 64,
    "live_edge_cents": 64,
    "peak": "10 PM\u20131 AM",
@@ -30,30 +30,30 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-ttn"
   },
   {
-   "code": "ORL",
-   "city": "Orlando",
-   "side": "NO",
-   "fair_pct": 40,
-   "price_cents": 47,
-   "live_fair_pct": 36,
-   "live_price_cents": 50,
-   "edge_cents": 13,
-   "live_edge_cents": 14,
-   "peak": "6 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-orl"
-  },
-  {
    "code": "NYC",
    "city": "New York City",
    "side": "NO",
    "fair_pct": 40,
    "price_cents": 28,
    "live_fair_pct": 32,
-   "live_price_cents": 60,
+   "live_price_cents": 59,
    "edge_cents": 32,
-   "live_edge_cents": 8,
+   "live_edge_cents": 10,
    "peak": "10 PM\u20131 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-nyc"
+  },
+  {
+   "code": "ORL",
+   "city": "Orlando",
+   "side": "NO",
+   "fair_pct": 40,
+   "price_cents": 47,
+   "live_fair_pct": 36,
+   "live_price_cents": 59,
+   "edge_cents": 13,
+   "live_edge_cents": 6,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-orl"
   },
   {
    "code": "HOU",
@@ -69,6 +69,19 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-hou"
   },
   {
+   "code": "OKC",
+   "city": "Oklahoma City",
+   "side": "NO",
+   "fair_pct": 14,
+   "price_cents": 72,
+   "live_fair_pct": 6,
+   "live_price_cents": 96,
+   "edge_cents": 14,
+   "live_edge_cents": -2,
+   "peak": "6\u20139 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-okc"
+  },
+  {
    "code": "TPA",
    "city": "Tampa",
    "side": "NO",
@@ -80,19 +93,6 @@
    "live_edge_cents": 2,
    "peak": "4\u20137 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-tpa"
-  },
-  {
-   "code": "OKC",
-   "city": "Oklahoma City",
-   "side": "NO",
-   "fair_pct": 14,
-   "price_cents": 72,
-   "live_fair_pct": 6,
-   "live_price_cents": 94,
-   "edge_cents": 14,
-   "live_edge_cents": 0,
-   "peak": "6\u20139 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-okc"
   }
  ]
 }
