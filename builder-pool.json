@@ -1,6 +1,6 @@
 {
- "generated_at": 1798022362,
- "generated_label": "Wednesday Dec 23 \u00b7 5:39 AM ET",
+ "generated_at": 1798024181,
+ "generated_label": "Wednesday Dec 23 \u00b7 6:09 AM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -24,24 +24,6 @@
    "fair_cents": 93.8
   },
   {
-   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
-   "player": "Tank Dell",
-   "team": "HOU",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 81,
-   "hits": 8,
-   "sample": 8,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 9.0,
-   "game": "HOU @ PHI",
-   "tip_label": "8:15 PM ET",
-   "context": "caution: player listed Questionable on the ESPN injury report",
-   "note": "8-for-8 at 10+ with +9.0 edge \u2014 but he's carrying a Questionable tag, so mind the injury report.",
-   "fair_cents": 90.0
-  },
-  {
    "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
    "player": "Desmond Bane",
    "team": "ORL",
@@ -58,6 +40,24 @@
    "context": "clear",
    "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +7.7 at 82\u00a2.",
    "fair_cents": 89.7
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 82,
+   "hits": 8,
+   "sample": 8,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 8.0,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "caution: player listed Questionable on the ESPN injury report",
+   "note": "8-for-8 at 10+ with +9.0 edge \u2014 but he's carrying a Questionable tag, so mind the injury report.",
+   "fair_cents": 90.0
   }
  ],
  "bench": [
@@ -124,12 +124,12 @@
    "team": "ORL",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 94,
+   "ask_cents": 93,
    "hits": 26,
    "sample": 26,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 2.4,
+   "edge_points": 3.4,
    "game": "26DEC23CHAORL",
    "tip_label": "",
    "context": "clear",
