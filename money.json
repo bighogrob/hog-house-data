@@ -1,65 +1,65 @@
 {
- "generated_at": 1798019756,
+ "generated_at": 1798021407,
  "entries": [
   {
    "rank": 1,
-   "title": "Chen vs Dotsenko",
-   "money": 660397.6792,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23chedot"
-  },
-  {
-   "rank": 2,
-   "title": "Sakellaridi vs Pawelska",
-   "money": 479438.45070000004,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23sakpaw"
-  },
-  {
-   "rank": 3,
-   "title": "Adelaide Strikers vs Sydney Thunder",
-   "money": 220951.33200000002,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec230315stads"
-  },
-  {
-   "rank": 4,
-   "title": "Ren vs Kumru",
-   "money": 169843.80920000002,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23renkum"
-  },
-  {
-   "rank": 5,
    "title": "Omarkhanov vs Grasso",
-   "money": 128097.24549999999,
+   "money": 376547.8529,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23omagra"
   },
   {
-   "rank": 6,
+   "rank": 2,
+   "title": "Adelaide Strikers vs Sydney Thunder",
+   "money": 298029.98209999996,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec230315stads"
+  },
+  {
+   "rank": 3,
+   "title": "Ren vs Kumru",
+   "money": 251835.3662,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23renkum"
+  },
+  {
+   "rank": 4,
    "title": "Ksandinov vs Boehner",
-   "money": 122003.02840000001,
+   "money": 175885.1168,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23ksaboe"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "title": "Madura United vs Persita",
-   "money": 108222.9616,
+   "money": 145232.71120000002,
    "link": "https://kalshi.com/markets/kxidnslgame/kxidnslgame-26dec23maupta"
   },
   {
+   "rank": 6,
+   "title": "Kartsev vs Gasanov",
+   "money": 127882.25289999999,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23kargas"
+  },
+  {
+   "rank": 7,
+   "title": "Zick vs Tepmahc",
+   "money": 126116.2342,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23zictep"
+  },
+  {
    "rank": 8,
-   "title": "RuoXi vs Ngijol Carre",
-   "money": 107408.36579999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23ruongi"
+   "title": "Peliwo vs Dolzhenkov",
+   "money": 120310.9344,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22peldol"
   },
   {
    "rank": 9,
    "title": "NAVI Junior vs. Fire Flux Esports",
-   "money": 78709.71040000001,
+   "money": 86670.8383,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230400navijfire"
   },
   {
    "rank": 10,
-   "title": "Peliwo vs Dolzhenkov",
-   "money": 69269.92229999999,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22peldol"
+   "title": "Pawlak vs Zyryanova",
+   "money": 75446.8509,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23pawzyr"
   }
  ]
 }
