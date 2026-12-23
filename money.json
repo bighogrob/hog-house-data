@@ -1,65 +1,65 @@
 {
- "generated_at": 1798055856,
+ "generated_at": 1798057527,
  "entries": [
   {
    "rank": 1,
    "title": "Louisiana vs Jacksonville St.",
-   "money": 1734508.1218000003,
+   "money": 2219287.219,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23ulljvst"
   },
   {
    "rank": 2,
-   "title": "NJIT vs Wagner",
-   "money": 995572.03,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23njitwag"
-  },
-  {
-   "rank": 3,
-   "title": "Colorado St. vs Loyola Chicago",
-   "money": 608132.5293,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23csulchi"
-  },
-  {
-   "rank": 4,
-   "title": "Olympiacos vs AEK Athens",
-   "money": 600484.9362000001,
-   "link": "https://kalshi.com/markets/kxslgreecegame/kxslgreecegame-26dec23olyaek"
-  },
-  {
-   "rank": 5,
-   "title": "Zamalek vs El Gaish",
-   "money": 385894.3408,
-   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec23zamgai"
-  },
-  {
-   "rank": 6,
    "title": "Ohio vs Robert Morris",
-   "money": 372454.41390000004,
+   "money": 709981.2057,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23ohiormu"
   },
   {
+   "rank": 3,
+   "title": "Georgetown vs UConn",
+   "money": 277566.1119,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23gtwnconn"
+  },
+  {
+   "rank": 4,
+   "title": "Louisiana vs Jacksonville St.: 1st Half Winner",
+   "money": 159234.63619999998,
+   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec23ulljvst"
+  },
+  {
+   "rank": 5,
+   "title": "Anadolu Efes SK vs Maccabi Tel-Aviv",
+   "money": 101680.4063,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231405efsmta"
+  },
+  {
+   "rank": 6,
+   "title": "Baskonia Vitoria-Gasteiz vs KK Crvena zvezda Belgrade",
+   "money": 59055.734899999996,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231400bvgczv"
+  },
+  {
    "rank": 7,
-   "title": "Incarnate Word vs SMU",
-   "money": 310817.9823,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23iwsmu"
+   "title": "Arbroath vs Inverness",
+   "money": 51280.4206,
+   "link": "https://kalshi.com/markets/kxscochampgame/kxscochampgame-26dec23arbinv"
   },
   {
    "rank": 8,
-   "title": "Valencia Basket vs BC Zalgiris Kaunas",
-   "money": 173112.71619999997,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231300valzal"
+   "title": "Paris Basketball vs Olimpia Milano",
+   "money": 50122.0968,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231430parolm"
   },
   {
    "rank": 9,
-   "title": "Smouha vs Pyramids",
-   "money": 133333.2525,
-   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec23smopyr"
+   "title": "Ayr vs Greenock",
+   "money": 34434.3808,
+   "link": "https://kalshi.com/markets/kxscochampgame/kxscochampgame-26dec23ayrmor"
   },
   {
    "rank": 10,
-   "title": "Louisiana vs Jacksonville St.: 1st Half Winner",
-   "money": 101548.3637,
-   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec23ulljvst"
+   "title": "eBasketball: Golden State Warriors (Clyde) vs Brooklyn Nets (Mick)",
+   "money": 33039.62070000001,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231459clydmick"
   }
  ]
 }
