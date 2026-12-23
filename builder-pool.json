@@ -1,6 +1,6 @@
 {
- "generated_at": 1798054955,
- "generated_label": "Wednesday Dec 23 \u00b7 2:42 PM ET",
+ "generated_at": 1798056620,
+ "generated_label": "Wednesday Dec 23 \u00b7 3:10 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -24,24 +24,6 @@
    "fair_cents": 93.8
   },
   {
-   "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 80,
-   "hits": 25,
-   "sample": 27,
-   "hit_pct": 92.6,
-   "last5": "5/5",
-   "edge_points": 9.7,
-   "game": "CHA @ ORL",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 82\u00a2 ask.",
-   "fair_cents": 89.7
-  },
-  {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
    "player": "Tank Dell",
    "team": "HOU",
@@ -58,6 +40,24 @@
    "context": "caution: listed Questionable on the build-time injury report",
    "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 81\u00a2.",
    "fair_cents": 90.0
+  },
+  {
+   "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 81,
+   "hits": 25,
+   "sample": 27,
+   "hit_pct": 92.6,
+   "last5": "5/5",
+   "edge_points": 8.7,
+   "game": "CHA @ ORL",
+   "tip_label": "7:00 PM ET",
+   "context": "clear",
+   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 82\u00a2 ask.",
+   "fair_cents": 89.7
   }
  ],
  "bench": [
