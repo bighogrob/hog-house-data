@@ -1,65 +1,65 @@
 {
- "generated_at": 1798048641,
+ "generated_at": 1798050278,
  "entries": [
   {
    "rank": 1,
-   "title": "Panathinaikos BC vs Dubai Basketball",
-   "money": 497822.8548999999,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231100pandub"
-  },
-  {
-   "rank": 2,
    "title": "Xavier vs Seton Hall",
-   "money": 387170.8593,
+   "money": 759148.5418,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23xavhall"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Norfolk St. vs High Point",
-   "money": 361684.5969,
+   "money": 680539.6453,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23norfhp"
+  },
+  {
+   "rank": 3,
+   "title": "Olympiacos vs AEK Athens",
+   "money": 279230.1712,
+   "link": "https://kalshi.com/markets/kxslgreecegame/kxslgreecegame-26dec23olyaek"
   },
   {
    "rank": 4,
    "title": "Providence vs Georgetown",
-   "money": 178892.6695,
+   "money": 259469.65540000002,
    "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23provgtwn"
   },
   {
    "rank": 5,
-   "title": "Yalla Shabab Giants vs Majees Titans",
-   "money": 122562.14189999999,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec231000majtityshgia"
+   "title": "NJIT vs Wagner",
+   "money": 246591.97129999998,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23njitwag"
   },
   {
    "rank": 6,
-   "title": "Team Shadowkek vs. Team VladRagovsky",
-   "money": 85903.3713,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230700shadowkekvla"
+   "title": "UConn vs Villanova",
+   "money": 152481.2388,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23connvill"
   },
   {
    "rank": 7,
-   "title": "Panathinaikos BC vs Dubai Basketball: Spread",
-   "money": 56752.88139999999,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec231100pandub"
+   "title": "Yalla Shabab Giants vs Majees Titans",
+   "money": 144724.8117,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec231000majtityshgia"
   },
   {
    "rank": 8,
-   "title": "potn9ki vs. Eclipse",
-   "money": 44470.4891,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec231000pecp"
-  },
-  {
-   "rank": 9,
    "title": "Turk Telekom vs BC Siauliai",
-   "money": 34723.6888,
+   "money": 77118.45319999999,
    "link": "https://kalshi.com/markets/kxeurocupgame/kxeurocupgame-26dec231130ttssia"
   },
   {
+   "rank": 9,
+   "title": "Smouha vs Pyramids",
+   "money": 71809.784,
+   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec23smopyr"
+  },
+  {
    "rank": 10,
-   "title": "eBasketball: Dallas Mavericks (Clyde) vs Denver Nuggets (Shaq)",
-   "money": 33586.1492,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231240clydshaq"
+   "title": "potn9ki vs. Eclipse",
+   "money": 56838.3888,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec231000pecp"
   }
  ]
 }
