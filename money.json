@@ -1,65 +1,65 @@
 {
- "generated_at": 1797989205,
+ "generated_at": 1797990902,
  "entries": [
   {
    "rank": 1,
-   "title": "Toledo vs Georgia Southern",
-   "money": 5705921.736,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22tolgaso"
-  },
-  {
-   "rank": 2,
    "title": "Toronto vs Washington",
-   "money": 2043607.6478999997,
+   "money": 2452414.5812999997,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22torwas"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Providence vs Villanova",
-   "money": 1335944.7578,
+   "money": 1549978.2004,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22provvill"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Detroit vs Oklahoma City",
-   "money": 819465.044,
+   "money": 1240657.1346,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22detokc"
   },
   {
+   "rank": 4,
+   "title": "Arizona St. vs Washington",
+   "money": 1057945.3465,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22asuwash"
+  },
+  {
    "rank": 5,
-   "title": "UC Santa Barbara vs Fresno St.",
-   "money": 207621.96800000002,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsbfres"
-  },
-  {
-   "rank": 6,
-   "title": "New Jersey vs New York R",
-   "money": 197460.92680000002,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22njnyr"
-  },
-  {
-   "rank": 7,
-   "title": "St. Louis vs Tampa Bay",
-   "money": 179628.655,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22stltb"
-  },
-  {
-   "rank": 8,
    "title": "Stonehill vs Boston College",
-   "money": 172669.2806,
+   "money": 976980.4559999999,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22stnhbc"
   },
   {
+   "rank": 6,
+   "title": "South Florida vs Charleston",
+   "money": 328557.24,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22usfcofc"
+  },
+  {
+   "rank": 7,
+   "title": "Saint Joseph's vs Penn St.",
+   "money": 256930.6792,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22joespsu"
+  },
+  {
+   "rank": 8,
+   "title": "UC Santa Barbara vs Fresno St.",
+   "money": 248695.18550000002,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucsbfres"
+  },
+  {
    "rank": 9,
-   "title": "Boston vs New York I",
-   "money": 170507.11199999996,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22bosnyi"
+   "title": "Temple vs Princeton",
+   "money": 213643.4342,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22temprin"
   },
   {
    "rank": 10,
-   "title": "South Florida vs Charleston",
-   "money": 154971.3686,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22usfcofc"
+   "title": "New Jersey vs New York R",
+   "money": 213081.03629999998,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22njnyr"
   }
  ]
 }
