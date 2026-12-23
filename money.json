@@ -1,65 +1,65 @@
 {
- "generated_at": 1798030533,
+ "generated_at": 1798032349,
  "entries": [
   {
    "rank": 1,
-   "title": "Ryukyu Golden Kings Okinawa vs Hong Kong Eastern",
-   "money": 122797.5692,
-   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230710golhon"
-  },
-  {
-   "rank": 2,
-   "title": "Shenzhen Leopards vs Tianjin Pioneers",
-   "money": 95071.8321,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635leotia"
-  },
-  {
-   "rank": 3,
    "title": "Zhejiang Lions vs Guangzhou Loong Lions",
-   "money": 81671.6872,
+   "money": 248770.1658,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635zhegll"
   },
   {
-   "rank": 4,
-   "title": "Alvark Tokyo vs South Gobi Broncos",
-   "money": 45280.8953,
-   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230610altbro"
+   "rank": 2,
+   "title": "Ryukyu Golden Kings Okinawa vs Hong Kong Eastern",
+   "money": 121092.31760000001,
+   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230710golhon"
   },
   {
-   "rank": 5,
+   "rank": 3,
+   "title": "Shenzhen Leopards vs Tianjin Pioneers",
+   "money": 105385.95680000001,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635leotia"
+  },
+  {
+   "rank": 4,
    "title": "Guangdong Southern Tigers vs Xinjiang Flying Tigers",
-   "money": 36148.3766,
+   "money": 53984.581,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230700gstxin"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Elimai Esports vs. DNK",
-   "money": 29704.3928,
+   "money": 42626.0248,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230545elidnk"
+  },
+  {
+   "rank": 6,
+   "title": "Invicta vs. VOIT",
+   "money": 40318.4812,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230630invvoi"
   },
   {
    "rank": 7,
    "title": "Shanxi Loongs vs Nanjing Monkey Kings",
-   "money": 26777.2541,
+   "money": 38092.0943,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635shaxnan"
   },
   {
    "rank": 8,
    "title": "Zhejiang Golden Bulls vs Ningbo Rockets",
-   "money": 18006.591000000004,
+   "money": 26726.0005,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635zgbnin"
   },
   {
    "rank": 9,
    "title": "Shenzhen Leopards vs Tianjin Pioneers: Spread",
-   "money": 13172.415200000001,
+   "money": 12897.8761,
    "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec230635leotia"
   },
   {
    "rank": 10,
-   "title": "Shanxi Loongs vs Nanjing Monkey Kings: Total Points",
-   "money": 12824.7899,
-   "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec230635shaxnan"
+   "title": "Fujian Sturgeons vs Liaoning Flying Leopards",
+   "money": 10002.255,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635fstlia"
   }
  ]
 }
