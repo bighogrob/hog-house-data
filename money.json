@@ -1,65 +1,65 @@
 {
- "generated_at": 1798041357,
+ "generated_at": 1798043197,
  "entries": [
   {
    "rank": 1,
    "title": "Al Masry vs El Gouna",
-   "money": 257857.78979999997,
+   "money": 358151.9049,
    "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec23masgou"
   },
   {
    "rank": 2,
-   "title": "MODUS vs. Inner Circle",
-   "money": 83135.7069,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec230800modusic"
+   "title": "Panathinaikos BC vs Dubai Basketball",
+   "money": 141696.446,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231100pandub"
   },
   {
    "rank": 3,
-   "title": "Ajman vs Al Wasl",
-   "money": 60985.0893,
-   "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec23ajmwas"
+   "title": "MODUS vs. Inner Circle",
+   "money": 137384.6259,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec230800modusic"
   },
   {
    "rank": 4,
-   "title": "OFI Crete vs Asteras Tripolis",
-   "money": 49942.4408,
-   "link": "https://kalshi.com/markets/kxgrecupadvance/kxgrecupadvance-26dec23ofiast"
+   "title": "Ajman vs Al Wasl",
+   "money": 135412.519,
+   "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec23ajmwas"
   },
   {
    "rank": 5,
-   "title": "Elimai Esports vs. Young27",
-   "money": 41516.2895,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230850eliyou"
+   "title": "OFI Crete vs Asteras Tripolis",
+   "money": 79084.07549999999,
+   "link": "https://kalshi.com/markets/kxgrecupadvance/kxgrecupadvance-26dec23ofiast"
   },
   {
    "rank": 6,
-   "title": "eBasketball: Golden State Warriors (Barry) vs Brooklyn Nets (Melo)",
-   "money": 22575.5396,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231048barrmelo"
+   "title": "Elimai Esports vs. Young27",
+   "money": 65720.7117,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230850eliyou"
   },
   {
    "rank": 7,
-   "title": "KK Kolubara LA 2003 vs OKK Beograd",
-   "money": 20935.7314,
-   "link": "https://kalshi.com/markets/kxklsgame/kxklsgame-26dec230930kolokk"
-  },
-  {
-   "rank": 8,
    "title": "OFI Crete vs Asteras Tripolis: Regulation Time Moneyline",
-   "money": 17279.7098,
+   "money": 41246.362400000005,
    "link": "https://kalshi.com/markets/kxgrecupgame/kxgrecupgame-26dec23ofiast"
   },
   {
+   "rank": 8,
+   "title": "KK Kolubara LA 2003 vs OKK Beograd",
+   "money": 33173.2513,
+   "link": "https://kalshi.com/markets/kxklsgame/kxklsgame-26dec230930kolokk"
+  },
+  {
    "rank": 9,
-   "title": "Yalla Shabab Giants vs Majees Titans",
-   "money": 16427.8241,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec231000majtityshgia"
+   "title": "Panathinaikos BC vs Dubai Basketball: Spread",
+   "money": 29219.2743,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec231100pandub"
   },
   {
    "rank": 10,
-   "title": "Traktor Chelyabinsk vs Metallurg Magnitogorsk",
-   "money": 16389.5636,
-   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec230900tramet"
+   "title": "Kifisia vs Kalamata",
+   "money": 24047.0415,
+   "link": "https://kalshi.com/markets/kxgrecupadvance/kxgrecupadvance-26dec23kifkal"
   }
  ]
 }
