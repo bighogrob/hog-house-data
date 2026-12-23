@@ -1,28 +1,10 @@
 {
- "generated_at": 1798033182,
- "generated_label": "Wednesday Dec 23 \u00b7 8:39 AM ET",
+ "generated_at": 1798035002,
+ "generated_label": "Wednesday Dec 23 \u00b7 9:08 AM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
-  {
-   "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 79,
-   "hits": 25,
-   "sample": 27,
-   "hit_pct": 92.6,
-   "last5": "5/5",
-   "edge_points": 10.7,
-   "game": "26DEC23CHAORL",
-   "tip_label": "",
-   "context": "clear",
-   "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +7.7 at 82\u00a2.",
-   "fair_cents": 89.7
-  },
   {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
    "player": "Tank Dell",
@@ -58,6 +40,24 @@
    "context": "clear",
    "note": "Perfect 14-for-14 at 10+ this season, 5-for-5 lately, and the market still leaves +10.8 of edge on the table.",
    "fair_cents": 93.8
+  },
+  {
+   "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 80,
+   "hits": 25,
+   "sample": 27,
+   "hit_pct": 92.6,
+   "last5": "5/5",
+   "edge_points": 9.7,
+   "game": "26DEC23CHAORL",
+   "tip_label": "",
+   "context": "clear",
+   "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +7.7 at 82\u00a2.",
+   "fair_cents": 89.7
   }
  ],
  "bench": [
@@ -81,6 +81,25 @@
    "bench": true
   },
   {
+   "id": "KXNBA3PT-26DEC23DENLAL-DENCJOHNSON23-1",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 85,
+   "hits": 22,
+   "sample": 24,
+   "hit_pct": 91.7,
+   "last5": "5/5",
+   "edge_points": 3.5,
+   "game": "26DEC23DENLAL",
+   "tip_label": "",
+   "context": "clear",
+   "note": "Cameron Johnson is 22-for-24 at this number (91.7%), last 5 5/5, edge +4.5 at 84\u00a2.",
+   "fair_cents": 88.5,
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC23CHAORL-ORLTDASILVA23-1",
    "player": "Tristan da Silva",
    "team": "ORL",
@@ -97,25 +116,6 @@
    "context": "clear",
    "note": "Tristan da Silva is 26-for-26 at this number (100.0%), last 5 5/5, edge +3.4 at 93\u00a2.",
    "fair_cents": 96.4,
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC23DENLAL-DENCJOHNSON23-1",
-   "player": "Cameron Johnson",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 86,
-   "hits": 22,
-   "sample": 24,
-   "hit_pct": 91.7,
-   "last5": "5/5",
-   "edge_points": 2.5,
-   "game": "26DEC23DENLAL",
-   "tip_label": "",
-   "context": "clear",
-   "note": "Cameron Johnson is 22-for-24 at this number (91.7%), last 5 5/5, edge +4.5 at 84\u00a2.",
-   "fair_cents": 88.5,
    "bench": true
   }
  ],
@@ -159,25 +159,6 @@
    "risk": true
   },
   {
-   "id": "KXNBA3PT-26DEC23DENLAL-DENNJOKIC15-1",
-   "player": "Nikola Joki\u0107",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 73,
-   "hits": 23,
-   "sample": 27,
-   "hit_pct": 85.2,
-   "last5": "4/5",
-   "edge_points": 9.8,
-   "game": "26DEC23DENLAL",
-   "tip_label": "",
-   "context": "clear",
-   "note": "Nikola Joki\u0107 is 23-for-27 at this number (85.2%), last 5 4/5, edge +7.8 at 75\u00a2.",
-   "fair_cents": 82.8,
-   "risk": true
-  },
-  {
    "id": "KXNBAPRA-26DEC23CHIMIA-CHITJONES30-15",
    "player": "Tre Jones",
    "team": "CHI",
@@ -194,6 +175,25 @@
    "context": "clear",
    "note": "Tre Jones is 25-for-29 at this number (86.2%), last 5 5/5, edge +8.9 at 75\u00a2.",
    "fair_cents": 83.9,
+   "risk": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC23DENLAL-DENNJOKIC15-1",
+   "player": "Nikola Joki\u0107",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 74,
+   "hits": 23,
+   "sample": 27,
+   "hit_pct": 85.2,
+   "last5": "4/5",
+   "edge_points": 8.8,
+   "game": "26DEC23DENLAL",
+   "tip_label": "",
+   "context": "clear",
+   "note": "Nikola Joki\u0107 is 23-for-27 at this number (85.2%), last 5 4/5, edge +7.8 at 75\u00a2.",
+   "fair_cents": 82.8,
    "risk": true
   },
   {
