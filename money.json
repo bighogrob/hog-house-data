@@ -1,59 +1,65 @@
 {
- "generated_at": 1798064653,
+ "generated_at": 1798066537,
  "entries": [
   {
    "rank": 1,
-   "title": "New Mexico vs Boise St.",
-   "money": 1766712.7928,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23unmbsu"
+   "title": "UTSA vs Air Force",
+   "money": 1117463.4298,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23utsaafa"
   },
   {
    "rank": 2,
    "title": "Stray Club vs. Rostikfacekid Club",
-   "money": 17646.4695,
+   "money": 41640.283,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec231400strros"
   },
   {
    "rank": 3,
-   "title": "eSoccer: Real Sociedad (Zaroth) vs Sevilla FC (Nyvex)",
-   "money": 13492.491800000002,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231713zaronyve"
+   "title": "eFootball: Philadelphia (Cooper) vs Buffalo (Speed)",
+   "money": 16418.4647,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec231738coopspee"
   },
   {
    "rank": 4,
-   "title": "eFootball: Baltimore (Mace) vs Buffalo (Speed)",
-   "money": 7830.7975,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec231714macespee"
+   "title": "eBasketball: Dallas Mavericks (Ray) vs Denver Nuggets (Miles)",
+   "money": 9386.7888,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231752raymile"
   },
   {
    "rank": 5,
-   "title": "eSoccer: Manchester Utd (Florie) vs Arsenal (Mia)",
-   "money": 3528.1382000000003,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231721flormia"
+   "title": "eSoccer: Chelsea (Olive) vs Manchester Utd (Florie)",
+   "money": 9012.5798,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231749olivflor"
   },
   {
    "rank": 6,
-   "title": "KK Borac WWIN vs KK Sencur",
-   "money": 1596.0539,
-   "link": "https://kalshi.com/markets/kxaba2game/kxaba2game-26dec231200borsen"
+   "title": "eSoccer: Real Sociedad (Skillz) vs RCD Mallorca (Nyvex)",
+   "money": 4058.9769,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231740skilnyve"
   },
   {
    "rank": 7,
-   "title": "eSoccer: Universitario (Paolo) vs Palmeiras (Frost)",
-   "money": 932.0694,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231722paolfros"
+   "title": "eSoccer: Universitario (Nate) vs River Plate (Thiago)",
+   "money": 3969.9643999999994,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231750natethia"
   },
   {
    "rank": 8,
-   "title": "Stray Club vs. Rostikfacekid Club: Total Maps",
-   "money": 439.1962,
-   "link": "https://kalshi.com/markets/kxdota2totalmaps/kxdota2totalmaps-26dec231400strros"
+   "title": "eSoccer: Palmeiras (Paolo) vs Boca Juniors (Ousmane)",
+   "money": 3803.3822000000005,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231750paolousm"
   },
   {
    "rank": 9,
-   "title": "eSoccer: Flamengo (Nate) vs Boca Juniors (Rendeto)",
-   "money": 387.4064,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec231722naterend"
+   "title": "eBasketball: Indiana Pacers (IceKimi) vs New Orleans Pelicans (Jason)",
+   "money": 1656.0783999999999,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231752icekjaso"
+  },
+  {
+   "rank": 10,
+   "title": "KK Borac WWIN vs KK Sencur",
+   "money": 1596.0539,
+   "link": "https://kalshi.com/markets/kxaba2game/kxaba2game-26dec231200borsen"
   }
  ]
 }
