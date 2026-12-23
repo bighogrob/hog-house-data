@@ -1,65 +1,65 @@
 {
- "generated_at": 1798032349,
+ "generated_at": 1798034163,
  "entries": [
   {
    "rank": 1,
-   "title": "Zhejiang Lions vs Guangzhou Loong Lions",
-   "money": 248770.1658,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635zhegll"
+   "title": "Gschiel vs Radjenovic",
+   "money": 1091632.7219999998,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23gscrad"
   },
   {
    "rank": 2,
    "title": "Ryukyu Golden Kings Okinawa vs Hong Kong Eastern",
-   "money": 121092.31760000001,
+   "money": 139968.8167,
    "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230710golhon"
   },
   {
    "rank": 3,
-   "title": "Shenzhen Leopards vs Tianjin Pioneers",
-   "money": 105385.95680000001,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635leotia"
+   "title": "Johor Darul Ta'zim vs Selangor FC",
+   "money": 74229.4393,
+   "link": "https://kalshi.com/markets/kxmyslgame/kxmyslgame-26dec23johsel"
   },
   {
    "rank": 4,
-   "title": "Guangdong Southern Tigers vs Xinjiang Flying Tigers",
-   "money": 53984.581,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230700gstxin"
-  },
-  {
-   "rank": 5,
-   "title": "Elimai Esports vs. DNK",
-   "money": 42626.0248,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230545elidnk"
-  },
-  {
-   "rank": 6,
    "title": "Invicta vs. VOIT",
-   "money": 40318.4812,
+   "money": 57562.92480000001,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230630invvoi"
   },
   {
+   "rank": 5,
+   "title": "Olszakowski vs Nordquist",
+   "money": 39662.7208,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23olsnor"
+  },
+  {
+   "rank": 6,
+   "title": "WW Team vs. DEPO",
+   "money": 12784.835799999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230715wwdep"
+  },
+  {
    "rank": 7,
-   "title": "Shanxi Loongs vs Nanjing Monkey Kings",
-   "money": 38092.0943,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635shaxnan"
+   "title": "Terengganu vs Kuching City",
+   "money": 12082.727299999999,
+   "link": "https://kalshi.com/markets/kxmyslgame/kxmyslgame-26dec23terkuc"
   },
   {
    "rank": 8,
-   "title": "Zhejiang Golden Bulls vs Ningbo Rockets",
-   "money": 26726.0005,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635zgbnin"
+   "title": "eBasketball: Denver Nuggets (Dirk) vs Dallas Mavericks (Jalen)",
+   "money": 9390.4303,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec230850dirkjale"
   },
   {
    "rank": 9,
-   "title": "Shenzhen Leopards vs Tianjin Pioneers: Spread",
-   "money": 12897.8761,
-   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec230635leotia"
+   "title": "Invicta vs. VOIT: Map 2 Winner",
+   "money": 8358.956600000001,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec230630invvoi-2"
   },
   {
    "rank": 10,
-   "title": "Fujian Sturgeons vs Liaoning Flying Leopards",
-   "money": 10002.255,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635fstlia"
+   "title": "ggsel vs. Level UP",
+   "money": 8010.088,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec230600ggslvlup"
   }
  ]
 }
