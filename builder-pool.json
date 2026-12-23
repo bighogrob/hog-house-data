@@ -1,29 +1,85 @@
 {
- "generated_at": 1798052978,
- "generated_label": "Wednesday Dec 23 \u00b7 2:09 PM ET",
+ "generated_at": 1798054955,
+ "generated_label": "Wednesday Dec 23 \u00b7 2:42 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
+  {
+   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUXHUTCHINSON19-10",
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 84,
+   "hits": 14,
+   "sample": 14,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 9.8,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "Perfect 14-for-14 at REC 10+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 84\u00a2.",
+   "fair_cents": 93.8
+  },
   {
    "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
    "player": "Desmond Bane",
    "team": "ORL",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 81,
+   "ask_cents": 80,
    "hits": 25,
    "sample": 27,
    "hit_pct": 92.6,
    "last5": "5/5",
-   "edge_points": 8.7,
+   "edge_points": 9.7,
    "game": "CHA @ ORL",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 82\u00a2 ask."
+   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 82\u00a2 ask.",
+   "fair_cents": 89.7
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 81,
+   "hits": 8,
+   "sample": 8,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 9.0,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "caution: listed Questionable on the build-time injury report",
+   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 81\u00a2.",
+   "fair_cents": 90.0
   }
  ],
  "bench": [
+  {
+   "id": "KXNFLPASSYDS-26DEC24HOUPHI-HOUCSTROUD7-150",
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "PASS 150+",
+   "ask_cents": 89,
+   "hits": 14,
+   "sample": 14,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 4.8,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "14-for-14 over 150 passing yards this season \u2014 a 93.8 fair priced at 89\u00a2, just under the +5 edge gate.",
+   "fair_cents": 93.8,
+   "bench": true
+  },
   {
    "id": "KXNBA3PT-26DEC23DENLAL-DENCJOHNSON23-1",
    "player": "Cameron Johnson",
@@ -40,6 +96,7 @@
    "tip_label": "10:00 PM ET",
    "context": "clear",
    "note": "22 of 24 with a made three this season \u2014 an 88.5 fair against 85\u00a2.",
+   "fair_cents": 88.5,
    "bench": true
   },
   {
@@ -58,6 +115,7 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "25 of 27 with 2+ threes \u2014 bench depth at an 85\u00a2 ask under an 89.7 fair.",
+   "fair_cents": 89.7,
    "bench": true
   },
   {
@@ -76,6 +134,7 @@
    "tip_label": "7:00 PM ET",
    "context": "clear",
    "note": "A made three in all 26 games this season \u2014 the 93\u00a2 ask sits under a 96.4 fair.",
+   "fair_cents": 96.4,
    "bench": true
   }
  ],
@@ -96,6 +155,7 @@
    "tip_label": "10:00 PM ET",
    "context": "caution: minutes trending down: last-3 avg 17.0 min vs season avg 21.3 (ratio 0.80)",
    "note": "20 of 25 at PRA 10+ \u2014 the cheap 58\u00a2 end of the risk band under a 77.8 fair.",
+   "fair_cents": 77.8,
    "risk": true
   },
   {
@@ -114,6 +174,7 @@
    "tip_label": "7:30 PM ET",
    "context": "caution: top-2 usage teammate Tyler Herro listed Out tonight; conditioned sample could not be reliably verified this run (thin conditioned sample)",
    "note": "27 of 28 at PRA 20+ this season \u2014 a 93.3 fair at a risk-band price.",
+   "fair_cents": 93.3,
    "risk": true
   },
   {
@@ -132,6 +193,7 @@
    "tip_label": "7:30 PM ET",
    "context": "clear",
    "note": "25 of 29 at PRA 15+ with a perfect last five \u2014 75\u00a2 against an 83.9 fair.",
+   "fair_cents": 83.9,
    "risk": true
   },
   {
@@ -150,6 +212,26 @@
    "tip_label": "10:00 PM ET",
    "context": "clear",
    "note": "20 of 24 at PRA 15+ \u2014 the 76\u00a2 ask sits under an 80.8 fair in the risk band.",
+   "fair_cents": 80.8,
+   "risk": true
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUDSCHULTZ86-10",
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 78,
+   "hits": 12,
+   "sample": 14,
+   "hit_pct": 85.7,
+   "last5": "4/5",
+   "edge_points": 3.3,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "clear",
+   "note": "12 of 14 at REC 10+ \u2014 the cheap 78\u00a2 end of the risk band under an 81.3 fair.",
+   "fair_cents": 81.3,
    "risk": true
   }
  ]
