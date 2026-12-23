@@ -1,6 +1,6 @@
 {
- "generated_at": 1797997240,
- "generated_label": "Tuesday Dec 22 \u00b7 10:40 PM ET",
+ "generated_at": 1797999036,
+ "generated_label": "Tuesday Dec 22 \u00b7 11:10 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
@@ -39,7 +39,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Hughes is humming at 87.5% with a +18.3 edge \u2014 the blue line is driving the bus tonight, caution and all."
+   "note": "Hughes has a point in 28 of 32 with 4 of his last 5, an 18.3 edge at 67 cents even with the goalie unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC22WPGNSH-NSHSSTAMKOS91-1",
@@ -57,7 +57,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Stamkos at 77.8% and +13.3 edge with 4 of his last 5 on the sheet \u2014 the old sniper still finds a point, caution and all."
+   "note": "Stamkos has a point in 28 of 36 with 4 of his last 5, a 13.3 edge at 63 cents even with the goalie unconfirmed."
   }
  ],
  "bench": [
@@ -81,6 +81,25 @@
    "bench": true
   },
   {
+   "id": "KXNBAPRA-26DEC23CHAORL-ORLWCARTER34-15",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "sport": "NBA",
+   "market": "PRA 15+",
+   "ask_cents": 85,
+   "hits": 25,
+   "sample": 27,
+   "hit_pct": 92.6,
+   "last5": "4/5",
+   "edge_points": 4.7,
+   "game": "26DEC23CHAORL",
+   "tip_label": "",
+   "context": "clear",
+   "note": "Wendell Carter Jr. is 25-for-27 at this number (92.6%), last 5 4/5, edge +3.7 at 86\u00a2.",
+   "fair_cents": 89.7,
+   "bench": true
+  },
+  {
    "id": "KXNBA3PT-26DEC23DENLAL-DENCJOHNSON23-1",
    "player": "Cameron Johnson",
    "team": "DEN",
@@ -97,44 +116,6 @@
    "context": "clear",
    "note": "Cameron Johnson is 22-for-24 at this number (91.7%), last 5 5/5, edge +4.5 at 84\u00a2.",
    "fair_cents": 88.5,
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC23DENLAL-DENRHACHIMURA28-1",
-   "player": "Rui Hachimura",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 88,
-   "hits": 23,
-   "sample": 24,
-   "hit_pct": 95.8,
-   "last5": "5/5",
-   "edge_points": 4.3,
-   "game": "26DEC23DENLAL",
-   "tip_label": "",
-   "context": "clear",
-   "note": "Rui Hachimura is 23-for-24 at this number (95.8%), last 5 5/5, edge +4.3 at 88\u00a2.",
-   "fair_cents": 92.3,
-   "bench": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC23CHAORL-ORLWCARTER34-15",
-   "player": "Wendell Carter Jr.",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 86,
-   "hits": 25,
-   "sample": 27,
-   "hit_pct": 92.6,
-   "last5": "4/5",
-   "edge_points": 3.7,
-   "game": "26DEC23CHAORL",
-   "tip_label": "",
-   "context": "clear",
-   "note": "Wendell Carter Jr. is 25-for-27 at this number (92.6%), last 5 4/5, edge +3.7 at 86\u00a2.",
-   "fair_cents": 89.7,
    "bench": true
   },
   {
@@ -202,12 +183,12 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 75,
+   "ask_cents": 76,
    "hits": 27,
    "sample": 28,
    "hit_pct": 96.4,
    "last5": "5/5",
-   "edge_points": 18.3,
+   "edge_points": 17.3,
    "game": "26DEC23CHIMIA",
    "tip_label": "",
    "context": "caution: top-2 teammate Tyler Herro listed Out \u2014 conditioned sample could not be reliably verified this run",
