@@ -1,65 +1,65 @@
 {
- "generated_at": 1798023238,
+ "generated_at": 1798025048,
  "entries": [
   {
    "rank": 1,
-   "title": "Omarkhanov vs Grasso",
-   "money": 398037.0078,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23omagra"
-  },
-  {
-   "rank": 2,
-   "title": "Kartsev vs Gasanov",
-   "money": 372928.39599999995,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23kargas"
-  },
-  {
-   "rank": 3,
-   "title": "Ren vs Kumru",
-   "money": 370181.1528,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23renkum"
-  },
-  {
-   "rank": 4,
    "title": "Adelaide Strikers vs Sydney Thunder",
-   "money": 335153.6704,
+   "money": 385448.3574999999,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec230315stads"
   },
   {
-   "rank": 5,
-   "title": "Zick vs Tepmahc",
-   "money": 248780.7154,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23zictep"
-  },
-  {
-   "rank": 6,
+   "rank": 2,
    "title": "Ksandinov vs Boehner",
-   "money": 247346.7157,
+   "money": 368103.18460000004,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23ksaboe"
   },
   {
-   "rank": 7,
-   "title": "Pawlak vs Zyryanova",
-   "money": 106634.71169999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23pawzyr"
+   "rank": 3,
+   "title": "Rasisalai United vs Prachuap FC",
+   "money": 105866.7684,
+   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec23raspra"
   },
   {
-   "rank": 8,
-   "title": "Cairns Taipans vs Melbourne United",
-   "money": 95658.723,
-   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec230400carmel"
-  },
-  {
-   "rank": 9,
+   "rank": 4,
    "title": "NAVI Junior vs. Fire Flux Esports",
-   "money": 91480.6455,
+   "money": 94418.7024,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230400navijfire"
   },
   {
-   "rank": 10,
+   "rank": 5,
+   "title": "Di Vita vs Miletich",
+   "money": 85308.2381,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23divmil"
+  },
+  {
+   "rank": 6,
    "title": "Morozov vs Azkara",
-   "money": 56537.279,
+   "money": 75076.1439,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23morazk"
+  },
+  {
+   "rank": 7,
+   "title": "Soetebier vs Stepanov",
+   "money": 73862.6374,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23soeste"
+  },
+  {
+   "rank": 8,
+   "title": "Dournes vs Zabolotnaia",
+   "money": 73567.8017,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23douzab"
+  },
+  {
+   "rank": 9,
+   "title": "Ogunsakin vs chetouane",
+   "money": 72389.4282,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23oguche"
+  },
+  {
+   "rank": 10,
+   "title": "Mura vs Chetverikov",
+   "money": 48462.275,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23murche"
   }
  ]
 }
