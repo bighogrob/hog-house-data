@@ -1,65 +1,65 @@
 {
- "generated_at": 1798001689,
+ "generated_at": 1798003501,
  "entries": [
   {
    "rank": 1,
-   "title": "Arizona St. vs Washington",
-   "money": 5382507.0492,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22asuwash"
-  },
-  {
-   "rank": 2,
    "title": "Dallas vs Golden State",
-   "money": 4075363.6684,
+   "money": 5807543.154700001,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22dalgsw"
   },
   {
-   "rank": 3,
-   "title": "Dallas vs Golden State: Spread",
-   "money": 1009689.1802000002,
-   "link": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec22dalgsw"
-  },
-  {
-   "rank": 4,
-   "title": "Cal Poly vs UNLV",
-   "money": 902615.3332,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22cpunlv"
-  },
-  {
-   "rank": 5,
-   "title": "Pacific vs Sacramento St.",
-   "money": 634356.8062000001,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22pacsac"
-  },
-  {
-   "rank": 6,
-   "title": "UC Davis vs Seattle",
-   "money": 624056.4598999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucdsea"
-  },
-  {
-   "rank": 7,
+   "rank": 2,
    "title": "San Jose vs Seattle",
-   "money": 397396.60620000004,
+   "money": 548112.5332,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22sjsea"
   },
   {
-   "rank": 8,
-   "title": "Dallas vs Golden State: 1st Half Spread",
-   "money": 395813.57259999996,
-   "link": "https://kalshi.com/markets/kxnba1hspread/kxnba1hspread-26dec22dalgsw"
+   "rank": 3,
+   "title": "Alabama St. vs Hawai'i",
+   "money": 461694.8518,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23alsthaw"
   },
   {
-   "rank": 9,
+   "rank": 4,
    "title": "Sornlaksup vs Funk",
-   "money": 392062.91280000005,
+   "money": 411237.301,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sorfun"
   },
   {
+   "rank": 5,
+   "title": "Chaudhari vs Kuwata",
+   "money": 349171.88169999997,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22chakuw"
+  },
+  {
+   "rank": 6,
+   "title": "Ozeki vs Bhamidipaty",
+   "money": 206275.25400000002,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22ozebha"
+  },
+  {
+   "rank": 7,
+   "title": "Tzeng vs Yashina",
+   "money": 202451.38360000003,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22tzeyas"
+  },
+  {
+   "rank": 8,
+   "title": "Western Michigan vs USC",
+   "money": 57270.92050000001,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22wmuusc"
+  },
+  {
+   "rank": 9,
+   "title": "Alabama St. vs Hawai'i: 1st Half Winner",
+   "money": 50792.7446,
+   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec22alsthaw"
+  },
+  {
    "rank": 10,
-   "title": "Vegas vs Anaheim",
-   "money": 376806.6715,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22vgkana"
+   "title": "Dallas vs Golden State: 3rd Quarter Winner",
+   "money": 28796.596400000002,
+   "link": "https://kalshi.com/markets/kxnba3q/kxnba3q-26dec22dalgsw"
   }
  ]
 }
