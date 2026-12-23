@@ -1,24 +1,10 @@
 {
- "generated_at": 1798001818,
- "et_date": "2026-12-22",
+ "generated_at": 1798003579,
+ "et_date": "2026-12-23",
  "pick_record": "19\u20134",
  "lean_record": "15\u20131",
  "pick_pnl_flat1u": "+3.45u",
  "lean_pnl_flat1u": "+5.50u",
- "pick": {
-  "headline": "New Jersey Devils moneyline at New York Rangers",
-  "price_text": "61\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "New Jersey is 27\u201310\u20130 \u2014 the best record on today's NHL board, rolling into Madison Square Garden.",
-  "et_date": "2026-12-22"
- },
- "lean": {
-  "headline": "Oklahoma City Thunder moneyline vs Detroit Pistons",
-  "price_text": "54\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Detroit walks in without Cade Cunningham and Jalen Duren, both out \u2014 that's the Pistons' engine and their rim in the shop.",
-  "et_date": "2026-12-22"
- }
+ "pick": null,
+ "lean": null
 }
