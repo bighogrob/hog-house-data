@@ -1,65 +1,65 @@
 {
- "generated_at": 1797992782,
+ "generated_at": 1797994661,
  "entries": [
   {
    "rank": 1,
-   "title": "Toronto vs Washington",
-   "money": 4268402.017,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22torwas"
-  },
-  {
-   "rank": 2,
    "title": "Arizona St. vs Washington",
-   "money": 2246825.8197,
+   "money": 3045631.269,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22asuwash"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Detroit vs Oklahoma City",
-   "money": 1477418.8591,
+   "money": 2501057.2927,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22detokc"
   },
   {
-   "rank": 4,
-   "title": "New Jersey vs New York R",
-   "money": 314064.5458,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22njnyr"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "title": "St. Louis vs Tampa Bay",
-   "money": 225036.6377,
+   "money": 440152.42110000004,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22stltb"
   },
   {
+   "rank": 4,
+   "title": "Creighton vs Xavier",
+   "money": 433619.4384,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22creixav"
+  },
+  {
+   "rank": 5,
+   "title": "Oklahoma vs SMU",
+   "money": 362750.77,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu"
+  },
+  {
    "rank": 6,
-   "title": "Buffalo vs Pittsburgh",
-   "money": 197606.838,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22bufpit"
-  },
-  {
-   "rank": 7,
-   "title": "Chicago St. vs Missouri",
-   "money": 187024.6488,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22chsmizz"
-  },
-  {
-   "rank": 8,
    "title": "Taguchi vs Sarksian",
-   "money": 181486.5706,
+   "money": 353073.2873,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22tagsar"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "title": "Los Angeles vs Minnesota",
-   "money": 180212.47730000003,
+   "money": 219337.54950000002,
    "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22lamin"
   },
   {
+   "rank": 8,
+   "title": "Sornlaksup vs Funk",
+   "money": 207402.9335,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sorfun"
+  },
+  {
+   "rank": 9,
+   "title": "Houston Christian vs TCU",
+   "money": 160697.9612,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22hcutcu"
+  },
+  {
    "rank": 10,
-   "title": "Boston vs New York I",
-   "money": 179647.826,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22bosnyi"
+   "title": "St. Thomas vs Stanford",
+   "money": 148923.50980000003,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22uststan"
   }
  ]
 }
