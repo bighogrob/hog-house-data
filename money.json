@@ -1,65 +1,65 @@
 {
- "generated_at": 1798034163,
+ "generated_at": 1798035961,
  "entries": [
   {
    "rank": 1,
-   "title": "Gschiel vs Radjenovic",
-   "money": 1091632.7219999998,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23gscrad"
+   "title": "Ittihad Kalba vs Baniyas",
+   "money": 118475.8171,
+   "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec23ittbny"
   },
   {
    "rank": 2,
-   "title": "Ryukyu Golden Kings Okinawa vs Hong Kong Eastern",
-   "money": 139968.8167,
-   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230710golhon"
-  },
-  {
-   "rank": 3,
-   "title": "Johor Darul Ta'zim vs Selangor FC",
-   "money": 74229.4393,
-   "link": "https://kalshi.com/markets/kxmyslgame/kxmyslgame-26dec23johsel"
-  },
-  {
-   "rank": 4,
    "title": "Invicta vs. VOIT",
-   "money": 57562.92480000001,
+   "money": 96962.5348,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230630invvoi"
   },
   {
-   "rank": 5,
-   "title": "Olszakowski vs Nordquist",
-   "money": 39662.7208,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23olsnor"
-  },
-  {
-   "rank": 6,
-   "title": "WW Team vs. DEPO",
-   "money": 12784.835799999999,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230715wwdep"
-  },
-  {
-   "rank": 7,
+   "rank": 3,
    "title": "Terengganu vs Kuching City",
-   "money": 12082.727299999999,
+   "money": 42769.142,
    "link": "https://kalshi.com/markets/kxmyslgame/kxmyslgame-26dec23terkuc"
   },
   {
+   "rank": 4,
+   "title": "Aris Thessaloniki vs Niki Volou: Regulation Time Moneyline",
+   "money": 41877.614799999996,
+   "link": "https://kalshi.com/markets/kxgrecupgame/kxgrecupgame-26dec23arisnvo"
+  },
+  {
+   "rank": 5,
+   "title": "WW Team vs. DEPO",
+   "money": 28843.4994,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230715wwdep"
+  },
+  {
+   "rank": 6,
+   "title": "eSoccer: Leverkusen (Ryft) vs Hoffenheim (Kovboj)",
+   "money": 13975.394499999999,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec230913ryftkovb"
+  },
+  {
+   "rank": 7,
+   "title": "ggsel vs. Level UP",
+   "money": 11139.2119,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec230600ggslvlup"
+  },
+  {
    "rank": 8,
-   "title": "eBasketball: Denver Nuggets (Dirk) vs Dallas Mavericks (Jalen)",
-   "money": 9390.4303,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec230850dirkjale"
+   "title": "Aris Thessaloniki vs Niki Volou",
+   "money": 6579.342,
+   "link": "https://kalshi.com/markets/kxgrecupadvance/kxgrecupadvance-26dec23arisnvo"
   },
   {
    "rank": 9,
-   "title": "Invicta vs. VOIT: Map 2 Winner",
-   "money": 8358.956600000001,
-   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec230630invvoi-2"
+   "title": "Admiral Vladivostok vs Sibir Novosibirsk",
+   "money": 6199.148900000001,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec230730admsib"
   },
   {
    "rank": 10,
-   "title": "ggsel vs. Level UP",
-   "money": 8010.088,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec230600ggslvlup"
+   "title": "Legends Gaming vs. Team Lynx: Map 2 Winner",
+   "money": 5815.466,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec230700leglynx-2"
   }
  ]
 }
