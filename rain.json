@@ -1,5 +1,5 @@
 {
- "generated_at": 1798059440,
+ "generated_at": 1798061179,
  "et_date": "2026-12-23",
  "tally_line": "Rain Gauge all-time 56\u201396",
  "cities": [
@@ -22,25 +22,12 @@
    "side": "NO",
    "fair_pct": 44,
    "price_cents": 8,
-   "live_fair_pct": 45,
-   "live_price_cents": 18,
+   "live_fair_pct": 50,
+   "live_price_cents": 17,
    "edge_cents": 48,
-   "live_edge_cents": 37,
+   "live_edge_cents": 33,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-ttn"
-  },
-  {
-   "code": "ORL",
-   "city": "Orlando",
-   "side": "NO",
-   "fair_pct": 40,
-   "price_cents": 47,
-   "live_fair_pct": 36,
-   "live_price_cents": 92,
-   "edge_cents": 13,
-   "live_edge_cents": -28,
-   "peak": "6 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-orl"
   },
   {
    "code": "TPA",
@@ -48,25 +35,25 @@
    "side": "NO",
    "fair_pct": 26,
    "price_cents": 63,
-   "live_fair_pct": 32,
-   "live_price_cents": 90,
+   "live_fair_pct": 36,
+   "live_price_cents": 88,
    "edge_cents": 12,
-   "live_edge_cents": -22,
+   "live_edge_cents": -24,
    "peak": "4\u20137 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-tpa"
   },
   {
-   "code": "NYC",
-   "city": "New York City",
+   "code": "ORL",
+   "city": "Orlando",
    "side": "NO",
    "fair_pct": 40,
-   "price_cents": 28,
-   "live_fair_pct": 42,
-   "live_price_cents": 53,
-   "edge_cents": 32,
-   "live_edge_cents": 5,
-   "peak": "10 PM\u20131 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-nyc"
+   "price_cents": 47,
+   "live_fair_pct": 30,
+   "live_price_cents": 92,
+   "edge_cents": 13,
+   "live_edge_cents": -22,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-orl"
   },
   {
    "code": "HOU",
@@ -93,6 +80,19 @@
    "live_edge_cents": -3,
    "peak": "6\u20139 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-okc"
+  },
+  {
+   "code": "NYC",
+   "city": "New York City",
+   "side": "NO",
+   "fair_pct": 40,
+   "price_cents": 28,
+   "live_fair_pct": 43,
+   "live_price_cents": 57,
+   "edge_cents": 32,
+   "live_edge_cents": 0,
+   "peak": "10 PM\u20131 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-nyc"
   }
  ]
 }
