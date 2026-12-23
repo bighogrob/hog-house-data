@@ -1,65 +1,65 @@
 {
- "generated_at": 1797983709,
+ "generated_at": 1797985616,
  "entries": [
   {
    "rank": 1,
    "title": "Toledo vs Georgia Southern",
-   "money": 3063748.2308999994,
+   "money": 4183108.3828999996,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22tolgaso"
   },
   {
    "rank": 2,
-   "title": "Portland vs Long Beach St.",
-   "money": 1023975.6423999999,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22portlbsu"
+   "title": "Toronto vs Washington",
+   "money": 895366.2326000001,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22torwas"
   },
   {
    "rank": 3,
-   "title": "Loyola Marymount vs Nevada",
-   "money": 465622.9391,
-   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22lmunev"
-  },
-  {
-   "rank": 4,
    "title": "Providence vs Villanova",
-   "money": 318312.2269,
+   "money": 578405.1399,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22provvill"
   },
   {
-   "rank": 5,
-   "title": "American vs Penn",
-   "money": 265994.36899999995,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22amerpenn"
-  },
-  {
-   "rank": 6,
-   "title": "Louisiana vs LSU",
-   "money": 226945.3857,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ulllsu"
-  },
-  {
-   "rank": 7,
-   "title": "Northeastern vs California",
-   "money": 175826.3626,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22necal"
-  },
-  {
-   "rank": 8,
+   "rank": 4,
    "title": "Wyoming vs Loyola Marymount",
-   "money": 138242.0844,
+   "money": 322924.3469,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22wyolmu"
   },
   {
+   "rank": 5,
+   "title": "Bethune-Cookman vs Florida St.",
+   "money": 315944.8506,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22cookfsu"
+  },
+  {
+   "rank": 6,
+   "title": "American vs Penn",
+   "money": 312294.8484,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22amerpenn"
+  },
+  {
+   "rank": 7,
+   "title": "Louisiana vs LSU",
+   "money": 265234.4746,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ulllsu"
+  },
+  {
+   "rank": 8,
+   "title": "Northeastern vs California",
+   "money": 209751.021,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22necal"
+  },
+  {
    "rank": 9,
-   "title": "LIU vs San Diego St.",
-   "money": 123275.19260000001,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22liusdsu"
+   "title": "New Jersey vs New York R",
+   "money": 172114.6475,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22njnyr"
   },
   {
    "rank": 10,
-   "title": "Bethune-Cookman vs Florida St.",
-   "money": 108676.6044,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22cookfsu"
+   "title": "Butler vs Creighton",
+   "money": 156578.3178,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec22butcrei"
   }
  ]
 }
