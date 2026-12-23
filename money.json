@@ -1,65 +1,65 @@
 {
- "generated_at": 1798045007,
+ "generated_at": 1798046804,
  "entries": [
   {
    "rank": 1,
-   "title": "Al Masry vs El Gouna",
-   "money": 528997.3882,
-   "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec23masgou"
-  },
-  {
-   "rank": 2,
    "title": "Ajman vs Al Wasl",
-   "money": 238279.3019,
+   "money": 882418.8031999998,
    "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec23ajmwas"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Panathinaikos BC vs Dubai Basketball",
-   "money": 213278.1827,
+   "money": 319625.9316,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231100pandub"
   },
   {
+   "rank": 3,
+   "title": "Norfolk St. vs High Point",
+   "money": 108743.74079999999,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23norfhp"
+  },
+  {
    "rank": 4,
-   "title": "Kifisia vs Kalamata",
-   "money": 65637.9346,
-   "link": "https://kalshi.com/markets/kxgrecupadvance/kxgrecupadvance-26dec23kifkal"
+   "title": "Yalla Shabab Giants vs Majees Titans",
+   "money": 93000.8265,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec231000majtityshgia"
   },
   {
    "rank": 5,
-   "title": "Kifisia vs Kalamata: Regulation Time Moneyline",
-   "money": 59389.196599999996,
-   "link": "https://kalshi.com/markets/kxgrecupgame/kxgrecupgame-26dec23kifkal"
+   "title": "Xavier vs Seton Hall",
+   "money": 85324.71370000001,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23xavhall"
   },
   {
    "rank": 6,
-   "title": "Team Shadowkek vs. Team VladRagovsky",
-   "money": 52000.2807,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230700shadowkekvla"
+   "title": "Providence vs Georgetown",
+   "money": 77987.23079999999,
+   "link": "https://kalshi.com/markets/kxncaawbgame/kxncaawbgame-26dec23provgtwn"
   },
   {
    "rank": 7,
-   "title": "Panathinaikos BC vs Dubai Basketball: Spread",
-   "money": 43165.69270000001,
-   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec231100pandub"
+   "title": "Team Shadowkek vs. Team VladRagovsky",
+   "money": 76289.4994,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230700shadowkekvla"
   },
   {
    "rank": 8,
-   "title": "Yalla Shabab Giants vs Majees Titans",
-   "money": 39784.7501,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec231000majtityshgia"
+   "title": "Panathinaikos BC vs Dubai Basketball: Spread",
+   "money": 37439.91860000001,
+   "link": "https://kalshi.com/markets/kxeuroleaguespread/kxeuroleaguespread-26dec231100pandub"
   },
   {
    "rank": 9,
    "title": "Panathinaikos BC vs Dubai Basketball: Total Points",
-   "money": 22120.6446,
+   "money": 28919.533599999995,
    "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec231100pandub"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Golden State Warriors (Steph) vs Brooklyn Nets (Barry)",
-   "money": 15550.4734,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231144stepbarr"
+   "title": "eBasketball: Indiana Pacers (Barry) vs New Orleans Pelicans (Melo)",
+   "money": 23188.699699999997,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231212barrmelo"
   }
  ]
 }
