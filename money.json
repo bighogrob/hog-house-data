@@ -1,65 +1,65 @@
 {
- "generated_at": 1798059337,
+ "generated_at": 1798061222,
  "entries": [
   {
    "rank": 1,
    "title": "Louisiana vs Jacksonville St.",
-   "money": 2418599.6525,
+   "money": 2945353.4301,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23ulljvst"
   },
   {
    "rank": 2,
-   "title": "Ohio vs Robert Morris",
-   "money": 922007.5266,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23ohiormu"
+   "title": "New Mexico vs Boise St.",
+   "money": 599630.1456,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23unmbsu"
   },
   {
    "rank": 3,
    "title": "Georgetown vs UConn",
-   "money": 432890.9655,
+   "money": 450270.7417,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23gtwnconn"
   },
   {
    "rank": 4,
-   "title": "New Mexico vs Boise St.",
-   "money": 302789.4131,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23unmbsu"
-  },
-  {
-   "rank": 5,
-   "title": "Anadolu Efes SK vs Maccabi Tel-Aviv",
-   "money": 172263.0312,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231405efsmta"
-  },
-  {
-   "rank": 6,
-   "title": "Arbroath vs Inverness",
-   "money": 79738.5194,
-   "link": "https://kalshi.com/markets/kxscochampgame/kxscochampgame-26dec23arbinv"
-  },
-  {
-   "rank": 7,
-   "title": "Paris Basketball vs Olimpia Milano",
-   "money": 78159.88200000001,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231430parolm"
-  },
-  {
-   "rank": 8,
-   "title": "eBasketball: New Orleans Pelicans (Mick) vs Indiana Pacers (Shaq)",
-   "money": 56505.172,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231526mickshaq"
-  },
-  {
-   "rank": 9,
    "title": "Ayr vs Greenock",
-   "money": 50527.626599999996,
+   "money": 140870.1194,
    "link": "https://kalshi.com/markets/kxscochampgame/kxscochampgame-26dec23ayrmor"
   },
   {
-   "rank": 10,
+   "rank": 5,
+   "title": "Paris Basketball vs Olimpia Milano",
+   "money": 122201.8919,
+   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231430parolm"
+  },
+  {
+   "rank": 6,
+   "title": "U-BT Cluj-Napoca vs London Lions",
+   "money": 100539.4224,
+   "link": "https://kalshi.com/markets/kxeurocupgame/kxeurocupgame-26dec231430unclio"
+  },
+  {
+   "rank": 7,
    "title": "Team chopper vs. Team VladRagovsky",
-   "money": 32904.07920000001,
+   "money": 54765.3557,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec231330chovla"
+  },
+  {
+   "rank": 8,
+   "title": "Paris Basketball vs Olimpia Milano: Total Points",
+   "money": 45875.5075,
+   "link": "https://kalshi.com/markets/kxeuroleaguetotal/kxeuroleaguetotal-26dec231430parolm"
+  },
+  {
+   "rank": 9,
+   "title": "BC Juventus Utena vs CB Malaga",
+   "money": 43655.638600000006,
+   "link": "https://kalshi.com/markets/kxfibachampgame/kxfibachampgame-26dec231430juvmal"
+  },
+  {
+   "rank": 10,
+   "title": "Louisiana vs Jacksonville St.: 3rd Quarter Winner",
+   "money": 33627.7324,
+   "link": "https://kalshi.com/markets/kxncaaf3q/kxncaaf3q-26dec23ulljvst"
   }
  ]
 }
