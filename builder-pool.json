@@ -1,9 +1,9 @@
 {
- "generated_at": 1798040791,
- "generated_label": "Wednesday Dec 23 · 10:46 AM ET",
- "record_line": "Era 5 legs 58–19",
- "risk_record_line": "Risk tier · legs 8–5",
- "nhl_record_line": "NHL points shelf · legs 9–5",
+ "generated_at": 1798042215,
+ "generated_label": "Wednesday Dec 23 \u00b7 11:10 AM ET",
+ "record_line": "Era 5 legs 58\u201319",
+ "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
   {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
@@ -20,7 +20,7 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "caution: listed Questionable on the build-time injury report",
-   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five — a 90.0 fair priced at 80¢.",
+   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 80\u00a2.",
    "fair_cents": 90.0
   },
   {
@@ -38,7 +38,7 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "14-for-14 at REC 10+ on the season and 5-for-5 lately — a 93.8 fair against an 84¢ ask.",
+   "note": "14-for-14 at REC 10+ on the season and 5-for-5 lately \u2014 a 93.8 fair against an 84\u00a2 ask.",
    "fair_cents": 93.8
   },
   {
@@ -56,7 +56,7 @@
    "game": "CHA @ ORL",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "25 of 27 at PRA 20+ this season, perfect in his last five — an 89.7 fair against an 82¢ ask.",
+   "note": "25 of 27 at PRA 20+ this season, perfect in his last five \u2014 an 89.7 fair against an 82\u00a2 ask.",
    "fair_cents": 89.7
   }
  ],
@@ -76,7 +76,7 @@
    "game": "CHA @ ORL",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "25 of 27 with 2+ threes — bench depth at an 85¢ ask under an 89.7 fair.",
+   "note": "25 of 27 with 2+ threes \u2014 bench depth at an 85\u00a2 ask under an 89.7 fair.",
    "fair_cents": 89.7,
    "bench": true
   },
@@ -95,7 +95,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "clear",
-   "note": "22 of 24 with a made three this season — an 88.5 fair against 85¢.",
+   "note": "22 of 24 with a made three this season \u2014 an 88.5 fair against 85\u00a2.",
    "fair_cents": 88.5,
    "bench": true
   },
@@ -114,7 +114,7 @@
    "game": "CHA @ ORL",
    "tip_label": "7:00 PM ET",
    "context": "clear",
-   "note": "A made three in all 26 games this season — the 93¢ ask sits under a 96.4 fair.",
+   "note": "A made three in all 26 games this season \u2014 the 93\u00a2 ask sits under a 96.4 fair.",
    "fair_cents": 96.4,
    "bench": true
   }
@@ -135,7 +135,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "caution: minutes trending down: last-3 avg 17.0 min vs season avg 21.3 (ratio 0.80)",
-   "note": "20 of 25 at PRA 10+ — the cheap 58¢ end of the risk band under a 77.8 fair.",
+   "note": "20 of 25 at PRA 10+ \u2014 the cheap 58\u00a2 end of the risk band under a 77.8 fair.",
    "fair_cents": 77.8,
    "risk": true
   },
@@ -154,7 +154,7 @@
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "caution: top-2 usage teammate Tyler Herro listed Out tonight; conditioned sample could not be reliably verified this run (thin conditioned sample)",
-   "note": "27 of 28 at PRA 20+ this season — a 93.3 fair at a risk-band price.",
+   "note": "27 of 28 at PRA 20+ this season \u2014 a 93.3 fair at a risk-band price.",
    "fair_cents": 93.3,
    "risk": true
   },
@@ -173,7 +173,7 @@
    "game": "CHI @ MIA",
    "tip_label": "7:30 PM ET",
    "context": "clear",
-   "note": "25 of 29 at PRA 15+ with a perfect last five — 75¢ against an 83.9 fair.",
+   "note": "25 of 29 at PRA 15+ with a perfect last five \u2014 75\u00a2 against an 83.9 fair.",
    "fair_cents": 83.9,
    "risk": true
   },
@@ -192,7 +192,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "clear",
-   "note": "20 of 24 at PRA 15+ — the 76¢ ask sits under an 80.8 fair in the risk band.",
+   "note": "20 of 24 at PRA 15+ \u2014 the 76\u00a2 ask sits under an 80.8 fair in the risk band.",
    "fair_cents": 80.8,
    "risk": true
   },
@@ -211,7 +211,7 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "12 of 14 at REC 10+ with 4 of his last 5 — the 78¢ price sits in the risk band under an 81.2 fair.",
+   "note": "12 of 14 at REC 10+ with 4 of his last 5 \u2014 the 78\u00a2 price sits in the risk band under an 81.2 fair.",
    "fair_cents": 81.2,
    "risk": true
   }
