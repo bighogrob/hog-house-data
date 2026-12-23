@@ -1,65 +1,65 @@
 {
- "generated_at": 1797996344,
+ "generated_at": 1797998180,
  "entries": [
   {
    "rank": 1,
    "title": "Arizona St. vs Washington",
-   "money": 3437522.4356,
+   "money": 3769184.1606,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22asuwash"
   },
   {
    "rank": 2,
-   "title": "Detroit vs Oklahoma City",
-   "money": 3416606.9479,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22detokc"
+   "title": "Dallas vs Golden State",
+   "money": 2241115.3899,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22dalgsw"
   },
   {
    "rank": 3,
-   "title": "Oklahoma vs SMU",
-   "money": 603516.5115,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22oklasmu"
-  },
-  {
-   "rank": 4,
    "title": "Creighton vs Xavier",
-   "money": 573494.1989999999,
+   "money": 1002139.298,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22creixav"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Dallas vs Golden State: Spread",
-   "money": 340527.3098,
+   "money": 624838.3759000003,
    "link": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec22dalgsw"
   },
   {
-   "rank": 6,
-   "title": "Los Angeles vs Minnesota",
-   "money": 230462.3736,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22lamin"
-  },
-  {
-   "rank": 7,
-   "title": "Weber vs Delage",
-   "money": 203924.8932,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22webdel"
-  },
-  {
-   "rank": 8,
-   "title": "Vegas vs Anaheim",
-   "money": 203196.5096,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22vgkana"
-  },
-  {
-   "rank": 9,
+   "rank": 5,
    "title": "Southern Utah vs Utah",
-   "money": 176314.5699,
+   "money": 387153.96520000004,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22suuutah"
   },
   {
+   "rank": 6,
+   "title": "Sornlaksup vs Funk",
+   "money": 318783.2409,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sorfun"
+  },
+  {
+   "rank": 7,
+   "title": "Vegas vs Anaheim",
+   "money": 298912.088,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22vgkana"
+  },
+  {
+   "rank": 8,
+   "title": "UC Davis vs Seattle",
+   "money": 290283.57019999996,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucdsea"
+  },
+  {
+   "rank": 9,
+   "title": "San Jose vs Seattle",
+   "money": 224745.499,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22sjsea"
+  },
+  {
    "rank": 10,
-   "title": "Winnipeg vs Nashville",
-   "money": 176051.7876,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22wpgnsh"
+   "title": "Weber vs Delage",
+   "money": 217841.28000000003,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22webdel"
   }
  ]
 }
