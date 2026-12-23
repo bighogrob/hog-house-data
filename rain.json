@@ -1,5 +1,5 @@
 {
- "generated_at": 1798034181,
+ "generated_at": 1798035997,
  "et_date": "2026-12-23",
  "tally_line": "Rain Gauge all-time 56\u201396",
  "cities": [
@@ -9,25 +9,12 @@
    "side": "NO",
    "fair_pct": 44,
    "price_cents": 8,
-   "live_fair_pct": 63,
-   "live_price_cents": 16,
+   "live_fair_pct": 47,
+   "live_price_cents": 15,
    "edge_cents": 48,
-   "live_edge_cents": 21,
+   "live_edge_cents": 38,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-ttn"
-  },
-  {
-   "code": "OKC",
-   "city": "Oklahoma City",
-   "side": "NO",
-   "fair_pct": 14,
-   "price_cents": 72,
-   "live_fair_pct": 20,
-   "live_price_cents": 94,
-   "edge_cents": 14,
-   "live_edge_cents": -14,
-   "peak": "6\u20139 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-okc"
   },
   {
    "code": "ORL",
@@ -35,10 +22,10 @@
    "side": "NO",
    "fair_pct": 40,
    "price_cents": 47,
-   "live_fair_pct": null,
-   "live_price_cents": null,
+   "live_fair_pct": 35,
+   "live_price_cents": 45,
    "edge_cents": 13,
-   "live_edge_cents": null,
+   "live_edge_cents": 20,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-orl"
   },
@@ -48,12 +35,51 @@
    "side": "NO",
    "fair_pct": 40,
    "price_cents": 28,
-   "live_fair_pct": 50,
-   "live_price_cents": 42,
+   "live_fair_pct": 34,
+   "live_price_cents": 48,
    "edge_cents": 32,
-   "live_edge_cents": 8,
+   "live_edge_cents": 18,
    "peak": "10 PM\u20131 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-nyc"
+  },
+  {
+   "code": "TPA",
+   "city": "Tampa",
+   "side": "NO",
+   "fair_pct": 26,
+   "price_cents": 63,
+   "live_fair_pct": 20,
+   "live_price_cents": 70,
+   "edge_cents": 12,
+   "live_edge_cents": 10,
+   "peak": "4\u20137 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-tpa"
+  },
+  {
+   "code": "EWR",
+   "city": "Newark",
+   "side": "NO",
+   "fair_pct": 42,
+   "price_cents": 24,
+   "live_fair_pct": 36,
+   "live_price_cents": 56,
+   "edge_cents": 34,
+   "live_edge_cents": 8,
+   "peak": "10 PM\u20131 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-ewr"
+  },
+  {
+   "code": "OKC",
+   "city": "Oklahoma City",
+   "side": "NO",
+   "fair_pct": 14,
+   "price_cents": 72,
+   "live_fair_pct": 10,
+   "live_price_cents": 98,
+   "edge_cents": 14,
+   "live_edge_cents": -8,
+   "peak": "6\u20139 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-okc"
   },
   {
    "code": "HOU",
@@ -67,32 +93,6 @@
    "live_edge_cents": 4,
    "peak": "4 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-hou"
-  },
-  {
-   "code": "TPA",
-   "city": "Tampa",
-   "side": "NO",
-   "fair_pct": 26,
-   "price_cents": 63,
-   "live_fair_pct": 28,
-   "live_price_cents": 71,
-   "edge_cents": 12,
-   "live_edge_cents": 1,
-   "peak": "4\u20137 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-tpa"
-  },
-  {
-   "code": "EWR",
-   "city": "Newark",
-   "side": "NO",
-   "fair_pct": 42,
-   "price_cents": 24,
-   "live_fair_pct": 54,
-   "live_price_cents": 46,
-   "edge_cents": 34,
-   "live_edge_cents": 0,
-   "peak": "10 PM\u20131 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec23-ewr"
   }
  ]
 }
