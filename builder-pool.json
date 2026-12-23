@@ -1,9 +1,9 @@
 {
- "generated_at": 1798011579,
- "generated_label": "Wednesday Dec 23 \u00b7 2:39 AM ET",
- "record_line": "Era 5 legs 58\u201319",
- "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
- "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
+ "generated_at": 1798013418,
+ "generated_label": "Wednesday Dec 23 · 3:10 AM ET",
+ "record_line": "Era 5 legs 58–19",
+ "risk_record_line": "Risk tier · legs 8–5",
+ "nhl_record_line": "NHL points shelf · legs 9–5",
  "legs": [
   {
    "id": "KXNBAPRA-26DEC23CHAORL-ORLDBANE3-20",
@@ -20,7 +20,7 @@
    "game": "26DEC23CHAORL",
    "tip_label": "",
    "context": "clear",
-   "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +7.7 at 82\u00a2."
+   "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +7.7 at 82¢."
   }
  ],
  "bench": [
@@ -39,7 +39,25 @@
    "game": "26DEC23CHAORL",
    "tip_label": "",
    "context": "clear",
-   "note": "Wendell Carter Jr. is 25-for-27 at this number (92.6%), last 5 4/5, edge +3.7 at 86\u00a2.",
+   "note": "Wendell Carter Jr. is 25-for-27 at this number (92.6%), last 5 4/5, edge +3.7 at 86¢.",
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC23CHIMIA-MIADMITCHELL2-1",
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 82,
+   "hits": 25,
+   "sample": 28,
+   "hit_pct": 89.3,
+   "last5": "4/5",
+   "edge_points": 4.7,
+   "game": "26DEC23CHIMIA",
+   "tip_label": "",
+   "context": "clear",
+   "note": "Davion Mitchell is 25-for-28 at this number (89.3%), last 5 4/5, edge +3.7 at 83¢.",
    "bench": true
   },
   {
@@ -57,7 +75,7 @@
    "game": "26DEC23CHAORL",
    "tip_label": "",
    "context": "clear",
-   "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +4.7 at 85\u00a2.",
+   "note": "Desmond Bane is 25-for-27 at this number (92.6%), last 5 5/5, edge +4.7 at 85¢.",
    "bench": true
   },
   {
@@ -75,7 +93,7 @@
    "game": "26DEC23DENLAL",
    "tip_label": "",
    "context": "clear",
-   "note": "Cameron Johnson is 22-for-24 at this number (91.7%), last 5 5/5, edge +4.5 at 84\u00a2.",
+   "note": "Cameron Johnson is 22-for-24 at this number (91.7%), last 5 5/5, edge +4.5 at 84¢.",
    "bench": true
   },
   {
@@ -84,16 +102,16 @@
    "team": "ORL",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 93,
+   "ask_cents": 94,
    "hits": 26,
    "sample": 26,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 3.4,
+   "edge_points": 2.4,
    "game": "26DEC23CHAORL",
    "tip_label": "",
    "context": "clear",
-   "note": "Tristan da Silva is 26-for-26 at this number (100.0%), last 5 5/5, edge +3.4 at 93\u00a2.",
+   "note": "Tristan da Silva is 26-for-26 at this number (100.0%), last 5 5/5, edge +3.4 at 93¢.",
    "bench": true
   }
  ],
@@ -112,8 +130,8 @@
    "edge_points": 21.8,
    "game": "26DEC23DENLAL",
    "tip_label": "",
-   "context": "caution: minutes trending down \u2014 last-3 avg 17.0 vs season 21.3 (ratio 0.80)",
-   "note": "DeMar DeRozan is 20-for-25 at this number (80.0%), last 5 4/5, edge +21.8 at 56\u00a2.",
+   "context": "caution: minutes trending down — last-3 avg 17.0 vs season 21.3 (ratio 0.80)",
+   "note": "DeMar DeRozan is 20-for-25 at this number (80.0%), last 5 4/5, edge +21.8 at 56¢.",
    "risk": true
   },
   {
@@ -130,8 +148,8 @@
    "edge_points": 16.3,
    "game": "26DEC23CHIMIA",
    "tip_label": "",
-   "context": "caution: top-2 teammate Tyler Herro listed Out \u2014 conditioned sample could not be reliably verified this run",
-   "note": "Davion Mitchell is 27-for-28 at this number (96.4%), last 5 5/5, edge +18.3 at 75\u00a2.",
+   "context": "caution: top-2 teammate Tyler Herro listed Out — conditioned sample could not be reliably verified this run",
+   "note": "Davion Mitchell is 27-for-28 at this number (96.4%), last 5 5/5, edge +18.3 at 75¢.",
    "risk": true
   },
   {
@@ -149,12 +167,12 @@
    "game": "26DEC23CHIMIA",
    "tip_label": "",
    "context": "clear",
-   "note": "Tre Jones is 25-for-29 at this number (86.2%), last 5 5/5, edge +8.9 at 75\u00a2.",
+   "note": "Tre Jones is 25-for-29 at this number (86.2%), last 5 5/5, edge +8.9 at 75¢.",
    "risk": true
   },
   {
    "id": "KXNBA3PT-26DEC23DENLAL-DENNJOKIC15-1",
-   "player": "Nikola Joki\u0107",
+   "player": "Nikola Jokić",
    "team": "DEN",
    "sport": "NBA",
    "market": "3PM 1+",
@@ -167,7 +185,7 @@
    "game": "26DEC23DENLAL",
    "tip_label": "",
    "context": "clear",
-   "note": "Nikola Joki\u0107 is 23-for-27 at this number (85.2%), last 5 4/5, edge +7.8 at 75\u00a2.",
+   "note": "Nikola Jokić is 23-for-27 at this number (85.2%), last 5 4/5, edge +7.8 at 75¢.",
    "risk": true
   },
   {
@@ -185,7 +203,7 @@
    "game": "26DEC23DENLAL",
    "tip_label": "",
    "context": "clear",
-   "note": "Rui Hachimura is 20-for-24 at this number (83.3%), last 5 4/5, edge +4.8 at 76\u00a2.",
+   "note": "Rui Hachimura is 20-for-24 at this number (83.3%), last 5 4/5, edge +4.8 at 76¢.",
    "risk": true
   }
  ]
