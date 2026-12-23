@@ -1,65 +1,65 @@
 {
- "generated_at": 1798057527,
+ "generated_at": 1798059337,
  "entries": [
   {
    "rank": 1,
    "title": "Louisiana vs Jacksonville St.",
-   "money": 2219287.219,
+   "money": 2418599.6525,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23ulljvst"
   },
   {
    "rank": 2,
    "title": "Ohio vs Robert Morris",
-   "money": 709981.2057,
+   "money": 922007.5266,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23ohiormu"
   },
   {
    "rank": 3,
    "title": "Georgetown vs UConn",
-   "money": 277566.1119,
+   "money": 432890.9655,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23gtwnconn"
   },
   {
    "rank": 4,
-   "title": "Louisiana vs Jacksonville St.: 1st Half Winner",
-   "money": 159234.63619999998,
-   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec23ulljvst"
+   "title": "New Mexico vs Boise St.",
+   "money": 302789.4131,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23unmbsu"
   },
   {
    "rank": 5,
    "title": "Anadolu Efes SK vs Maccabi Tel-Aviv",
-   "money": 101680.4063,
+   "money": 172263.0312,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231405efsmta"
   },
   {
    "rank": 6,
-   "title": "Baskonia Vitoria-Gasteiz vs KK Crvena zvezda Belgrade",
-   "money": 59055.734899999996,
-   "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231400bvgczv"
-  },
-  {
-   "rank": 7,
    "title": "Arbroath vs Inverness",
-   "money": 51280.4206,
+   "money": 79738.5194,
    "link": "https://kalshi.com/markets/kxscochampgame/kxscochampgame-26dec23arbinv"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Paris Basketball vs Olimpia Milano",
-   "money": 50122.0968,
+   "money": 78159.88200000001,
    "link": "https://kalshi.com/markets/kxeuroleaguegame/kxeuroleaguegame-26dec231430parolm"
+  },
+  {
+   "rank": 8,
+   "title": "eBasketball: New Orleans Pelicans (Mick) vs Indiana Pacers (Shaq)",
+   "money": 56505.172,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231526mickshaq"
   },
   {
    "rank": 9,
    "title": "Ayr vs Greenock",
-   "money": 34434.3808,
+   "money": 50527.626599999996,
    "link": "https://kalshi.com/markets/kxscochampgame/kxscochampgame-26dec23ayrmor"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Golden State Warriors (Clyde) vs Brooklyn Nets (Mick)",
-   "money": 33039.62070000001,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec231459clydmick"
+   "title": "Team chopper vs. Team VladRagovsky",
+   "money": 32904.07920000001,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec231330chovla"
   }
  ]
 }
