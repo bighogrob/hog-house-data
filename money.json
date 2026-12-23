@@ -1,65 +1,65 @@
 {
- "generated_at": 1798026918,
+ "generated_at": 1798028642,
  "entries": [
   {
    "rank": 1,
-   "title": "Ksandinov vs Boehner",
-   "money": 514586.27320000005,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23ksaboe"
+   "title": "Ryukyu Golden Kings Okinawa vs Hong Kong Eastern",
+   "money": 116757.8626,
+   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230710golhon"
   },
   {
    "rank": 2,
-   "title": "Di Vita vs Miletich",
-   "money": 405517.6946,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23divmil"
-  },
-  {
-   "rank": 3,
-   "title": "Rasisalai United vs Prachuap FC",
-   "money": 117252.22839999999,
-   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec23raspra"
-  },
-  {
-   "rank": 4,
    "title": "NAVI Junior vs. Fire Flux Esports",
-   "money": 102805.0334,
+   "money": 110623.5084,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230400navijfire"
   },
   {
-   "rank": 5,
-   "title": "Daegu Pegasus vs Goyang Skygunners",
-   "money": 62245.9856,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec230500daegoy"
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "title": "Shenzhen Leopards vs Tianjin Pioneers",
-   "money": 50580.5793,
+   "money": 84280.6797,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635leotia"
   },
   {
+   "rank": 4,
+   "title": "Zhejiang Lions vs Guangzhou Loong Lions",
+   "money": 47114.4861,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230635zhegll"
+  },
+  {
+   "rank": 5,
+   "title": "Alvark Tokyo vs South Gobi Broncos",
+   "money": 47057.7443,
+   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230610altbro"
+  },
+  {
+   "rank": 6,
+   "title": "eBasketball: Golden State Warriors (Tim) vs Brooklyn Nets (Tatum)",
+   "money": 31174.6656,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec230659timtatu"
+  },
+  {
    "rank": 7,
-   "title": "Gschiel vs Radjenovic",
-   "money": 50120.3875,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23gscrad"
+   "title": "Guangdong Southern Tigers vs Xinjiang Flying Tigers",
+   "money": 22320.9866,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec230700gstxin"
   },
   {
    "rank": 8,
-   "title": "Legends Gaming vs. Spirit Academy",
-   "money": 44772.9043,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec230300legspiritac"
+   "title": "NAVI Junior vs. Fire Flux Esports: Map 3 Winner",
+   "money": 21348.901899999997,
+   "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec230400navijfire-3"
   },
   {
    "rank": 9,
-   "title": "Daegu Pegasus vs Goyang Skygunners: Total Points",
-   "money": 42355.2476,
-   "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec230500daegoy"
+   "title": "eBasketball: Los Angeles Lakers (Dirk) vs New York Knicks (Jalen)",
+   "money": 17246.628300000004,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec230659dirkjale"
   },
   {
    "rank": 10,
-   "title": "Alvark Tokyo vs South Gobi Broncos",
-   "money": 41718.8621,
-   "link": "https://kalshi.com/markets/kxeaslgame/kxeaslgame-26dec230610altbro"
+   "title": "Shanxi Loongs vs Nanjing Monkey Kings: Total Points",
+   "money": 12397.1631,
+   "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec230635shaxnan"
   }
  ]
 }
