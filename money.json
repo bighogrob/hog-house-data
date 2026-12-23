@@ -1,65 +1,65 @@
 {
- "generated_at": 1798000040,
+ "generated_at": 1798001689,
  "entries": [
   {
    "rank": 1,
    "title": "Arizona St. vs Washington",
-   "money": 4775973.039000001,
+   "money": 5382507.0492,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec22asuwash"
   },
   {
    "rank": 2,
    "title": "Dallas vs Golden State",
-   "money": 3412382.1039,
+   "money": 4075363.6684,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22dalgsw"
   },
   {
    "rank": 3,
    "title": "Dallas vs Golden State: Spread",
-   "money": 810852.3981,
+   "money": 1009689.1802000002,
    "link": "https://kalshi.com/markets/kxnbaspread/kxnbaspread-26dec22dalgsw"
   },
   {
    "rank": 4,
-   "title": "UC Davis vs Seattle",
-   "money": 413564.9381,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucdsea"
-  },
-  {
-   "rank": 5,
-   "title": "San Jose vs Seattle",
-   "money": 352092.9495,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22sjsea"
-  },
-  {
-   "rank": 6,
-   "title": "Vegas vs Anaheim",
-   "money": 350307.4639,
-   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22vgkana"
-  },
-  {
-   "rank": 7,
-   "title": "Pacific vs Sacramento St.",
-   "money": 341991.8862,
-   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22pacsac"
-  },
-  {
-   "rank": 8,
-   "title": "Sornlaksup vs Funk",
-   "money": 341203.47359999997,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sorfun"
-  },
-  {
-   "rank": 9,
    "title": "Cal Poly vs UNLV",
-   "money": 309183.2536,
+   "money": 902615.3332,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22cpunlv"
   },
   {
+   "rank": 5,
+   "title": "Pacific vs Sacramento St.",
+   "money": 634356.8062000001,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22pacsac"
+  },
+  {
+   "rank": 6,
+   "title": "UC Davis vs Seattle",
+   "money": 624056.4598999999,
+   "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec22ucdsea"
+  },
+  {
+   "rank": 7,
+   "title": "San Jose vs Seattle",
+   "money": 397396.60620000004,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22sjsea"
+  },
+  {
+   "rank": 8,
+   "title": "Dallas vs Golden State: 1st Half Spread",
+   "money": 395813.57259999996,
+   "link": "https://kalshi.com/markets/kxnba1hspread/kxnba1hspread-26dec22dalgsw"
+  },
+  {
+   "rank": 9,
+   "title": "Sornlaksup vs Funk",
+   "money": 392062.91280000005,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sorfun"
+  },
+  {
    "rank": 10,
-   "title": "Dallas vs Golden State: 1st Quarter Spread",
-   "money": 221720.8086,
-   "link": "https://kalshi.com/markets/kxnba1qspread/kxnba1qspread-26dec22dalgsw"
+   "title": "Vegas vs Anaheim",
+   "money": 376806.6715,
+   "link": "https://kalshi.com/markets/kxnhlgame/kxnhlgame-26dec22vgkana"
   }
  ]
 }
