@@ -1,10 +1,27 @@
 {
- "generated_at": 1797981191,
- "generated_label": "Tuesday Dec 22 \u00b7 6:13 PM ET",
+ "generated_at": 1797984635,
+ "generated_label": "Tuesday Dec 22 \u00b7 7:09 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 8\u20134",
  "legs": [
+  {
+   "id": "KXNBAPRA-26DEC22DETOKC-DETPREED7-10",
+   "player": "Paul Reed",
+   "team": "DET",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 86,
+   "hits": 21,
+   "sample": 22,
+   "hit_pct": 95.5,
+   "last5": "4/5",
+   "edge_points": 5.7,
+   "game": "DET @ OKC",
+   "tip_label": "8:00 PM ET",
+   "context": "caution: minutes trending down",
+   "note": "Paul Reed is clearing PRA 10+ at 95.5% (21 of 22) with a +5.7 edge \u2014 minutes trending down lately, so the caution rides with it."
+  },
   {
    "id": "KXNHLPTS-26DEC22LAMIN-MINQHUGHES43-1",
    "player": "Quinn Hughes",
@@ -21,7 +38,7 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Quinn Hughes is hitting at 87.5% with a +18.3 edge, goalie unconfirmed or not \u2014 the number holds."
+   "note": "Hughes is cashing at 87.5% with an 18.3-point edge \u2014 the blue line is printing, goalie still unconfirmed or not."
   },
   {
    "id": "KXNHLPTS-26DEC22WPGNSH-NSHSSTAMKOS91-1",
@@ -39,46 +56,10 @@
    "tip": "8:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Steven Stamkos is hitting at 77.8% with a +13.3 edge, goalie unconfirmed or not \u2014 the number holds."
+   "note": "Stamkos at 77.8% with a 13.3-point edge and 4 of his last 5 on the sheet \u2014 the old sniper still finds the scoresheet, goalie unconfirmed."
   }
  ],
  "bench": [
-  {
-   "id": "KXNBAPRA-26DEC22TORWAS-WASTYOUNG3-20",
-   "player": "Trae Young",
-   "team": "WAS",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 86,
-   "hits": 27,
-   "sample": 29,
-   "hit_pct": 93.1,
-   "last5": "5/5",
-   "edge_points": 4.3,
-   "game": "TOR @ WAS",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "Trae Young is clearing PRA 20+ at 93.1% (27 of 29) with a perfect last five \u2014 the edge is +4.3, a whisker under the main gate.",
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC22TORWAS-TORJWALTER14-1",
-   "player": "Ja'Kobe Walter",
-   "team": "TOR",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 83,
-   "hits": 25,
-   "sample": 28,
-   "hit_pct": 89.3,
-   "last5": "4/5",
-   "edge_points": 3.7,
-   "game": "TOR @ WAS",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "Ja'Kobe Walter has made a three in 25 of 28 (89.3%), 4 of his last 5 \u2014 edge +3.7 keeps him on the bench, not the slip.",
-   "bench": true
-  },
   {
    "id": "KXNBA3PT-26DEC22DETOKC-DETDROBINSON55-1",
    "player": "Duncan Robinson",
@@ -94,7 +75,7 @@
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Duncan Robinson is a perfect 21 of 21 on 1+ threes \u2014 but at 94\u00a2 the edge is only +1.7, so he waits on the bench.",
+   "note": "Duncan Robinson is perfect on 3PM 1+ this season (21 of 21) \u2014 the edge is only +1.7, a whisker under the main gate.",
    "bench": true
   },
   {
@@ -112,7 +93,7 @@
    "game": "DET @ OKC",
    "tip_label": "8:00 PM ET",
    "context": "clear",
-   "note": "Daniss Jenkins has hit a three in 26 of 28 (92.9%), last five perfect \u2014 at 90\u00a2 the edge is dead even, bench only.",
+   "note": "Daniss Jenkins is hitting 3PM 1+ at 92.9% (26 of 28) with a perfect last five \u2014 the edge sits at 0.0, under the main gate.",
    "bench": true
   }
  ],
