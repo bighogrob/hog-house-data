@@ -1,65 +1,65 @@
 {
- "generated_at": 1798005327,
+ "generated_at": 1798007185,
  "entries": [
   {
    "rank": 1,
-   "title": "Dallas vs Golden State",
-   "money": 7911982.6854,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec22dalgsw"
-  },
-  {
-   "rank": 2,
-   "title": "Chaudhari vs Kuwata",
-   "money": 652828.2520000001,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec22chakuw"
-  },
-  {
-   "rank": 3,
    "title": "Alabama St. vs Hawai'i",
-   "money": 454033.7477,
+   "money": 662735.4497,
    "link": "https://kalshi.com/markets/kxncaambgame/kxncaambgame-26dec23alsthaw"
   },
   {
-   "rank": 4,
+   "rank": 2,
    "title": "Sornlaksup vs Funk",
-   "money": 433089.8101,
+   "money": 601843.7907,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22sorfun"
+  },
+  {
+   "rank": 3,
+   "title": "Arifullina vs Pawlikowska",
+   "money": 294620.5878,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23aripaw"
+  },
+  {
+   "rank": 4,
+   "title": "Weber vs Delage",
+   "money": 260161.3115,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22webdel"
   },
   {
    "rank": 5,
    "title": "Mundhe vs Nepliy",
-   "money": 62265.909,
+   "money": 134416.05010000002,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23munnep"
   },
   {
    "rank": 6,
-   "title": "Alabama St. vs Hawai'i: 1st Half Winner",
-   "money": 56714.9773,
-   "link": "https://kalshi.com/markets/kxncaamb1h/kxncaamb1h-26dec22alsthaw"
+   "title": "Reguer vs Bednarz",
+   "money": 77847.2936,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23regbed"
   },
   {
    "rank": 7,
-   "title": "Dallas vs Golden State: 2nd Half Winner",
-   "money": 22911.5291,
-   "link": "https://kalshi.com/markets/kxnba2h/kxnba2h-26dec22dalgsw"
-  },
-  {
-   "rank": 8,
-   "title": "Dallas vs Golden State: 4th Quarter Winner",
-   "money": 21695.0697,
-   "link": "https://kalshi.com/markets/kxnba4q/kxnba4q-26dec22dalgsw"
-  },
-  {
-   "rank": 9,
    "title": "Chhattisgarh Women vs Madhya Pradesh Women",
-   "money": 19355.341500000002,
+   "money": 27856.5924,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec222230mpwmnchhw"
   },
   {
+   "rank": 8,
+   "title": "DNK vs. alienn academy",
+   "money": 26850.3879,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230100dnkaa"
+  },
+  {
+   "rank": 9,
+   "title": "Bax vs Ryan Ziegann",
+   "money": 21638.5248,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec22baxrya"
+  },
+  {
    "rank": 10,
-   "title": "eBasketball: Denver Nuggets (Gavi) vs Dallas Mavericks (Miles)",
-   "money": 14088.3582,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec230050gavimile"
+   "title": "Chaos Enforcers vs. DEPO",
+   "money": 18536.049199999998,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec230100cedep"
   }
  ]
 }
