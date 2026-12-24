@@ -1,65 +1,65 @@
 {
- "generated_at": 1798088213,
+ "generated_at": 1798089881,
  "entries": [
   {
    "rank": 1,
    "title": "Liberty vs New Mexico",
-   "money": 5191538.4798,
+   "money": 6071456.416900001,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23libunm"
   },
   {
    "rank": 2,
    "title": "Denver vs Los Angeles L",
-   "money": 4749221.334799999,
+   "money": 5391240.8565,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23denlal"
   },
   {
    "rank": 3,
    "title": "Golden State vs Los Angeles C",
-   "money": 2095283.4644,
+   "money": 2873381.3536,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac"
   },
   {
    "rank": 4,
    "title": "Dallas vs Sacramento",
-   "money": 1744166.9194999998,
+   "money": 2845963.1989,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23dalsac"
   },
   {
    "rank": 5,
-   "title": "Tyagi vs Fitriadi",
-   "money": 569266.131,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23tyafit"
+   "title": "Yamalapalli vs Bartone",
+   "money": 467066.8871,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23yambar"
   },
   {
    "rank": 6,
-   "title": "Super Strikers (THA) vs Firebirds",
-   "money": 84338.2622,
-   "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec232100frbrdssprstr"
+   "title": "Seidel vs Yamazaki",
+   "money": 112764.99089999999,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23seiyam"
   },
   {
    "rank": 7,
-   "title": "Denver vs Los Angeles L: 3rd Quarter Winner",
-   "money": 51559.958999999995,
-   "link": "https://kalshi.com/markets/kxnba3q/kxnba3q-26dec23denlal"
-  },
-  {
-   "rank": 8,
    "title": "Funk vs Boogaard",
-   "money": 46275.3238,
+   "money": 110172.7384,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23funboo"
   },
   {
+   "rank": 8,
+   "title": "Bhamidipaty vs Jakupovic",
+   "money": 102930.01269999999,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23bhajak"
+  },
+  {
    "rank": 9,
-   "title": "Pearl Panthers vs Wolf Wonders",
-   "money": 40883.6282,
-   "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec232100wlfwndprlpnt"
+   "title": "Uchijima vs Milovanova",
+   "money": 28498.6954,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23uchmil"
   },
   {
    "rank": 10,
-   "title": "Golden State vs Los Angeles C: 1st Half Winner",
-   "money": 33164.035,
-   "link": "https://kalshi.com/markets/kxnba1h/kxnba1h-26dec23gswlac"
+   "title": "Golden State vs Los Angeles C: 3rd Quarter Winner",
+   "money": 27791.397,
+   "link": "https://kalshi.com/markets/kxnba3q/kxnba3q-26dec23gswlac"
   }
  ]
 }
