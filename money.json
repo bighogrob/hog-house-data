@@ -1,65 +1,65 @@
 {
- "generated_at": 1798124088,
+ "generated_at": 1798125930,
  "entries": [
   {
    "rank": 1,
    "title": "India vs Sri Lanka",
-   "money": 837989.7382,
+   "money": 1068877.8476,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec240830sriind"
   },
   {
    "rank": 2,
-   "title": "Sakellaridi vs Banks",
-   "money": 120405.064,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24sakban"
-  },
-  {
-   "rank": 3,
    "title": "Jones vs Zick",
-   "money": 100812.9565,
+   "money": 236474.9814,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24jonzic"
   },
   {
-   "rank": 4,
-   "title": "LUNTIKI vs. Young27",
-   "money": 66943.59670000001,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec240700lunyou"
+   "rank": 3,
+   "title": "Sakellaridi vs Banks",
+   "money": 229943.60580000002,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24sakban"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "RuoXi vs Chen",
-   "money": 49721.263600000006,
+   "money": 121700.6771,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24ruoche"
   },
   {
+   "rank": 5,
+   "title": "LUNTIKI vs. Young27",
+   "money": 79815.20300000001,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec240700lunyou"
+  },
+  {
    "rank": 6,
-   "title": "Spirit Academy vs. Team Lynx",
-   "money": 30032.8384,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec240700spiritaclynx"
+   "title": "Elamin vs Iakubenko",
+   "money": 63039.6093,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24elaiak"
   },
   {
    "rank": 7,
-   "title": "Sapfo Sakellaridi vs Amarni Banks: Set 1 Winner",
-   "money": 24523.545299999998,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24sakban-1"
+   "title": "Spirit Academy vs. Team Lynx",
+   "money": 35067.849200000004,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec240700spiritaclynx"
   },
   {
    "rank": 8,
    "title": "Yellow Submarine vs. LEGION",
-   "money": 19886.382400000002,
+   "money": 28414.7109,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec240800yesleg"
   },
   {
    "rank": 9,
-   "title": "eSoccer: Chelsea (Kate) vs Manchester Utd (Adri)",
-   "money": 10684.600800000002,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec240949kateadri"
+   "title": "Smiej vs Makhlouf",
+   "money": 25081.986099999995,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24smimak"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Dallas Mavericks (Dirk) vs Denver Nuggets (Jalen)",
-   "money": 10460.2335,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec240952dirkjale"
+   "title": "chetouane vs Nordquist",
+   "money": 24228.8637,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24chenor"
   }
  ]
 }
