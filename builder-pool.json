@@ -1,27 +1,10 @@
 {
- "generated_at": 1798081793,
- "generated_label": "Wednesday Dec 23 \u00b7 10:08 PM ET",
+ "generated_at": 1798083574,
+ "generated_label": "Wednesday Dec 23 \u00b7 10:38 PM ET",
  "record_line": "Era 5 legs 58\u201319",
- "risk_record_line": "Risk tier \u00b7 legs 9\u20135",
+ "risk_record_line": "Risk tier \u00b7 legs 10\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
-  {
-   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
-   "player": "Tank Dell",
-   "team": "HOU",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 79,
-   "hits": 8,
-   "sample": 8,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 11.0,
-   "game": "HOU @ PHI",
-   "tip_label": "8:15 PM ET",
-   "context": "caution: listed Questionable on the build-time injury report",
-   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 79\u00a2."
-  },
   {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUXHUTCHINSON19-10",
    "player": "Xavier Hutchinson",
@@ -38,6 +21,23 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "Perfect 14-for-14 at REC 10+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 84\u00a2."
+  },
+  {
+   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 81,
+   "hits": 8,
+   "sample": 8,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 9.0,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "caution: listed Questionable on the build-time injury report",
+   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 81\u00a2."
   },
   {
    "id": "KXNFLPASSYDS-26DEC24HOUPHI-HOUCSTROUD7-150",
