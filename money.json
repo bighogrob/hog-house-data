@@ -1,65 +1,65 @@
 {
- "generated_at": 1798089881,
+ "generated_at": 1798091715,
  "entries": [
   {
    "rank": 1,
-   "title": "Liberty vs New Mexico",
-   "money": 6071456.416900001,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23libunm"
-  },
-  {
-   "rank": 2,
-   "title": "Denver vs Los Angeles L",
-   "money": 5391240.8565,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23denlal"
-  },
-  {
-   "rank": 3,
    "title": "Golden State vs Los Angeles C",
-   "money": 2873381.3536,
+   "money": 5133016.377900001,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac"
   },
   {
-   "rank": 4,
-   "title": "Dallas vs Sacramento",
-   "money": 2845963.1989,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23dalsac"
-  },
-  {
-   "rank": 5,
+   "rank": 2,
    "title": "Yamalapalli vs Bartone",
-   "money": 467066.8871,
+   "money": 583929.468,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23yambar"
   },
   {
-   "rank": 6,
-   "title": "Seidel vs Yamazaki",
-   "money": 112764.99089999999,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23seiyam"
-  },
-  {
-   "rank": 7,
-   "title": "Funk vs Boogaard",
-   "money": 110172.7384,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23funboo"
-  },
-  {
-   "rank": 8,
+   "rank": 3,
    "title": "Bhamidipaty vs Jakupovic",
-   "money": 102930.01269999999,
+   "money": 492482.98620000004,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23bhajak"
   },
   {
-   "rank": 9,
+   "rank": 4,
+   "title": "Seidel vs Yamazaki",
+   "money": 240713.9193,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23seiyam"
+  },
+  {
+   "rank": 5,
    "title": "Uchijima vs Milovanova",
-   "money": 28498.6954,
+   "money": 73161.53,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23uchmil"
   },
   {
+   "rank": 6,
+   "title": "Sheng Koay / Sornlaksup vs Mehrotra / Statham",
+   "money": 26179.8134,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec23shesormehsta"
+  },
+  {
+   "rank": 7,
+   "title": "Uttar Pradesh vs Assam",
+   "money": 17219.477899999998,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215assamup"
+  },
+  {
+   "rank": 8,
+   "title": "Sahaja Yamalapalli vs Kamilla Bartone: Set 2 Winner",
+   "money": 14178.0725,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec23yambar-2"
+  },
+  {
+   "rank": 9,
+   "title": "Golden State vs Los Angeles C: 4th Quarter Winner",
+   "money": 13167.1452,
+   "link": "https://kalshi.com/markets/kxnba4q/kxnba4q-26dec23gswlac"
+  },
+  {
    "rank": 10,
-   "title": "Golden State vs Los Angeles C: 3rd Quarter Winner",
-   "money": 27791.397,
-   "link": "https://kalshi.com/markets/kxnba3q/kxnba3q-26dec23gswlac"
+   "title": "Shrivalli Rashmikaa Bhamidipaty vs Dalila Jakupovic: Set 2 Winner",
+   "money": 12404.029,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec23bhajak-2"
   }
  ]
 }
