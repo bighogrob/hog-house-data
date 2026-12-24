@@ -1,4 +1,65 @@
 {
- "generated_at": 1798100704,
- "entries": []
+ "generated_at": 1798102595,
+ "entries": [
+  {
+   "rank": 1,
+   "title": "Melbourne Renegades vs Hobart Hurricanes",
+   "money": 82438.2065,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec240315hhumr"
+  },
+  {
+   "rank": 2,
+   "title": "Uttar Pradesh vs Assam",
+   "money": 43272.6752,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215assamup"
+  },
+  {
+   "rank": 3,
+   "title": "Tripura vs Odisha",
+   "money": 21443.3425,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215odshtpura"
+  },
+  {
+   "rank": 4,
+   "title": "Peshawar Markhors vs Hyderabad Hawks",
+   "money": 21233.894,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec240130hydhwkpshmrk"
+  },
+  {
+   "rank": 5,
+   "title": "eBasketball: Los Angeles Lakers (Tyler) vs New York Knicks (Walt)",
+   "money": 19612.1279,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec240248tylewalt"
+  },
+  {
+   "rank": 6,
+   "title": "Gujarat vs Jharkhand",
+   "money": 15876.8912,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230jkandguj"
+  },
+  {
+   "rank": 7,
+   "title": "Perth Wildcats vs Adelaide 36ers",
+   "money": 15357.144399999997,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec240300pera36"
+  },
+  {
+   "rank": 8,
+   "title": "Bengal vs Kerala",
+   "money": 13629.6728,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215kerbeng"
+  },
+  {
+   "rank": 9,
+   "title": "Perth Wildcats vs Adelaide 36ers: Spread",
+   "money": 12813.8075,
+   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec240300pera36"
+  },
+  {
+   "rank": 10,
+   "title": "eSoccer: RC Lens (Nicol) vs OL Lyonnes (Alicia)",
+   "money": 12651.2616,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec240245nicoalic"
+  }
+ ]
 }
