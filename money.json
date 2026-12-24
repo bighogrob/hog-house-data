@@ -1,65 +1,65 @@
 {
- "generated_at": 1798111461,
+ "generated_at": 1798113313,
  "entries": [
   {
    "rank": 1,
-   "title": "Stepanov vs Di Vita",
-   "money": 513554.1502,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24stediv"
-  },
-  {
-   "rank": 2,
-   "title": "Melbourne Renegades vs Hobart Hurricanes",
-   "money": 464179.0624,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec240315hhumr"
-  },
-  {
-   "rank": 3,
-   "title": "Gschiel vs Azkara",
-   "money": 86087.028,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24gscazk"
-  },
-  {
-   "rank": 4,
-   "title": "Gujarat vs Jharkhand",
-   "money": 77972.8632,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230jkandguj"
-  },
-  {
-   "rank": 5,
    "title": "Wonju DB Promy vs KCC Egis",
-   "money": 75792.3933,
+   "money": 160370.6606,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec240500wonegi"
   },
   {
-   "rank": 6,
-   "title": "Gasanov vs Mashtakov",
-   "money": 57896.1263,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24gasmas"
-  },
-  {
-   "rank": 7,
-   "title": "Goa vs Maharashtra",
-   "money": 38918.4305,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230mahagoa"
-  },
-  {
-   "rank": 8,
+   "rank": 2,
    "title": "Anyang Jungkwanjang Red Boosters vs KT Sonicboom",
-   "money": 35969.1578,
+   "money": 54829.991299999994,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec240500anyson"
   },
   {
-   "rank": 9,
+   "rank": 3,
    "title": "Pattani FC vs Chonburi",
-   "money": 32174.595299999997,
+   "money": 47650.0727,
    "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec24patcho"
   },
   {
+   "rank": 4,
+   "title": "Andhra vs Vidarbha",
+   "money": 31292.476,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230vidarap"
+  },
+  {
+   "rank": 5,
+   "title": "Qingdao Eagles vs Beijing Royal Fighters",
+   "money": 24085.5192,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec240635qinbrf"
+  },
+  {
+   "rank": 6,
+   "title": "4Pirates vs. Spirit Academy",
+   "money": 19769.331899999997,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec2403004pspiritac"
+  },
+  {
+   "rank": 7,
+   "title": "KOMANDA vs. Bad Beavers",
+   "money": 16760.8518,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec240400kombbv"
+  },
+  {
+   "rank": 8,
+   "title": "Wonju DB Promy vs KCC Egis: Total Points",
+   "money": 15309.136,
+   "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec240500wonegi"
+  },
+  {
+   "rank": 9,
+   "title": "Bengal vs Kerala",
+   "money": 14718.8082,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215kerbeng"
+  },
+  {
    "rank": 10,
-   "title": "eBasketball: Golden State Warriors (Larry) vs Brooklyn Nets (Walt)",
-   "money": 22619.299,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec240604larrwalt"
+   "title": "WW Team vs. Elimai Esports",
+   "money": 10171.1072,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec240400wweli"
   }
  ]
 }
