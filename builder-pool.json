@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798141167,
-  "generated_label": "Friday Dec 25 \u00b7 6:38 AM ET",
+  "generated_at": 1798142972,
+  "generated_label": "Friday Dec 25 \u00b7 7:08 AM ET",
   "record_line": "Era 5 legs 59\u201320",
   "risk_record_line": "Risk tier \u00b7 legs 12\u20136",
   "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -20,8 +20,7 @@
       "game": "GB @ CHI",
       "tip_label": "1:00 PM ET",
       "context": "clear",
-      "note": "Perfect 14-for-14 at 25+ this season, 5-for-5 in his last five.",
-      "fair_cents": 93.8
+      "note": "Perfect 14-for-14 at 25+ this season, 5-for-5 in his last five."
     },
     {
       "id": "KXNBAPRA-26DEC25SASNYK-SASDVASSELL24-10",
@@ -38,8 +37,7 @@
       "game": "SA @ NY",
       "tip_label": "12:00 PM ET",
       "context": "clear",
-      "note": "Perfect 30-for-30 at 10+ this season \u2014 the ask eased to 89c and the edge finally showed up; he rides the Christmas slip.",
-      "fair_cents": 96.9
+      "note": "Perfect 30-for-30 at 10+ this season \u2014 the ask eased to 89c and the edge finally showed up; he rides the Christmas slip."
     },
     {
       "id": "KXNFLRECYDS-26DEC25GBCHI-CHILBURDEN10-25",
@@ -56,8 +54,7 @@
       "game": "GB @ CHI",
       "tip_label": "1:00 PM ET",
       "context": "clear",
-      "note": "13 of 14 at 25+ \u2014 the ask eased to 81c and his edge is back over the gate.",
-      "fair_cents": 87.5
+      "note": "13 of 14 at 25+ \u2014 the ask eased to 81c and his edge is back over the gate."
     },
     {
       "id": "KXNFLRECYDS-26DEC25GBCHI-GBCWATSON9-30",
@@ -74,8 +71,7 @@
       "game": "GB @ CHI",
       "tip_label": "1:00 PM ET",
       "context": "caution: Questionable",
-      "note": "Perfect 14-for-14 at 30+ this season, 5-for-5 lately \u2014 listed Questionable, so the caution rides with him.",
-      "fair_cents": 93.8
+      "note": "Perfect 14-for-14 at 30+ this season, 5-for-5 lately \u2014 listed Questionable, so the caution rides with him."
     },
     {
       "id": "KXNBA3PT-26DEC25SASNYK-NYKOANUNOBY8-1",
@@ -92,8 +88,7 @@
       "game": "SA @ NY",
       "tip_label": "12:00 PM ET",
       "context": "clear",
-      "note": "23 of 24 at 1+ \u2014 the ask eased to 86c and he cleared the edge gate this run.",
-      "fair_cents": 92.3
+      "note": "23 of 24 at 1+ \u2014 the ask eased to 86c and he cleared the edge gate this run."
     }
   ],
   "bench": [
@@ -113,7 +108,6 @@
       "tip_label": "10:30 PM ET",
       "context": "clear",
       "note": "24 of 25 at 1+ \u2014 strong rate, thin edge at 89c.",
-      "fair_cents": 92.6,
       "bench": true
     },
     {
@@ -122,17 +116,16 @@
       "team": "LAR",
       "sport": "NFL",
       "market": "PASS 125+",
-      "ask_cents": 91,
+      "ask_cents": 89,
       "hits": 14,
       "sample": 14,
       "hit_pct": 100.0,
       "last5": "5/5",
-      "edge_points": 2.8,
+      "edge_points": 4.8,
       "game": "LAR @ SEA",
       "tip_label": "8:15 PM ET",
       "context": "clear",
       "note": "Perfect at 125+ this season; the 90c ask leaves almost no edge.",
-      "fair_cents": 93.8,
       "bench": true
     }
   ],
@@ -153,7 +146,6 @@
       "tip_label": "2:30 PM ET",
       "context": "clear",
       "note": "28 of 29 at the strike and a perfect last five \u2014 the strongest number on the Christmas board.",
-      "fair_cents": 93.5,
       "risk": true
     },
     {
@@ -172,7 +164,6 @@
       "tip_label": "8:15 PM ET",
       "context": "clear",
       "note": "12 of 14 at 10+ \u2014 a low floor he clears most weeks.",
-      "fair_cents": 81.2,
       "risk": true
     },
     {
@@ -191,7 +182,6 @@
       "tip_label": "8:00 PM ET",
       "context": "clear",
       "note": "26 of 30 at 1+ with 4 of his last 5 \u2014 cheap price, honest hit rate.",
-      "fair_cents": 84.4,
       "risk": true
     },
     {
@@ -210,7 +200,6 @@
       "tip_label": "8:15 PM ET",
       "context": "clear",
       "note": "12 of 14 at 10+ and perfect in his last five.",
-      "fair_cents": 81.2,
       "risk": true
     }
   ]
