@@ -1,6 +1,6 @@
 {
- "generated_at": 1798071014,
- "generated_label": "Wed, Dec 23 \u00b7 7:08 PM ET",
+ "generated_at": 1798072797,
+ "generated_label": "Wed, Dec 23 \u00b7 7:39 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -54,7 +54,7 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect 14-for-14 at PASS 150+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 88\u00a2."
+   "note": "Perfect 14-for-14 at PASS 150+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 87\u00a2."
   }
  ],
  "bench": [
@@ -73,7 +73,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "clear",
-   "note": "22 of 24 with a made three this season \u2014 an 88.5 fair against 85\u00a2.",
+   "note": "22 of 24 with a made three this season \u2014 an 88.5 fair against 84\u00a2.",
    "bench": true
   }
  ],
@@ -94,42 +94,6 @@
    "tip_label": "10:00 PM ET",
    "context": "caution: minutes trending down: last-3 avg 17.0 min vs season avg 21.3 (ratio 0.80)",
    "note": "Carried risk leg \u2014 fresh ask 57\u00a2, recomputed edge +20.8, still in the 55\u201379\u00a2 risk band.",
-   "risk": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC23CHIMIA-MIADMITCHELL2-20",
-   "player": "Davion Mitchell",
-   "team": "MIA",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 77,
-   "hits": 27,
-   "sample": 28,
-   "hit_pct": 96.4,
-   "last5": "5/5",
-   "edge_points": 16.3,
-   "game": "CHI @ MIA",
-   "tip_label": "7:30 PM ET",
-   "context": "caution: top-2 usage teammate Tyler Herro listed Out tonight; conditioned sample could not be reliably verified this run (thin conditioned sample)",
-   "note": "Carried risk leg \u2014 fresh ask 77\u00a2, recomputed edge +16.3, still in the 55\u201379\u00a2 risk band.",
-   "risk": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC23CHIMIA-CHITJONES30-15",
-   "player": "Tre Jones",
-   "team": "CHI",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 76,
-   "hits": 25,
-   "sample": 29,
-   "hit_pct": 86.2,
-   "last5": "5/5",
-   "edge_points": 7.9,
-   "game": "CHI @ MIA",
-   "tip_label": "7:30 PM ET",
-   "context": "clear",
-   "note": "Carried risk leg \u2014 fresh ask 76\u00a2, recomputed edge +7.9, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
