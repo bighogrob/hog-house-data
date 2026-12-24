@@ -1,24 +1,10 @@
 {
- "generated_at": 1798088197,
- "et_date": "2026-12-23",
+ "generated_at": 1798089993,
+ "et_date": "2026-12-24",
  "pick_record": "19\u20135",
  "lean_record": "15\u20132",
  "pick_pnl_flat1u": "+2.45u",
  "lean_pnl_flat1u": "+4.50u",
- "pick": {
-  "headline": "Miami Heat moneyline vs Chicago Bulls",
-  "price_text": "76\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Miami is 20\u20139 with a clean injury report, in its own building.",
-  "et_date": "2026-12-23"
- },
- "lean": {
-  "headline": "Air Force Falcons moneyline vs UTSA Roadrunners",
-  "price_text": "75\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Air Force draws UTSA in today's bowl, and the books hang the Falcons -10 \u2014 the biggest favorite on the college football board.",
-  "et_date": "2026-12-23"
- }
+ "pick": null,
+ "lean": null
 }
