@@ -1,65 +1,65 @@
 {
- "generated_at": 1798093510,
+ "generated_at": 1798095356,
  "entries": [
   {
    "rank": 1,
-   "title": "Seidel vs Yamazaki",
-   "money": 468704.4664,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23seiyam"
-  },
-  {
-   "rank": 2,
-   "title": "Uchijima vs Milovanova",
-   "money": 233039.75540000002,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec23uchmil"
-  },
-  {
-   "rank": 3,
-   "title": "Sheng Koay / Sornlaksup vs Mehrotra / Statham",
-   "money": 108717.47050000001,
-   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec23shesormehsta"
-  },
-  {
-   "rank": 4,
-   "title": "Chaudhari vs Bednarz",
-   "money": 90198.5936,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24chabed"
-  },
-  {
-   "rank": 5,
    "title": "Matsumoto vs Arifullina",
-   "money": 45693.4176,
+   "money": 356688.7307,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24matari"
   },
   {
-   "rank": 6,
-   "title": "Ella Seidel vs Ikumi Yamazaki: Set 2 Winner",
-   "money": 30350.495799999997,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec23seiyam-2"
+   "rank": 2,
+   "title": "Chaudhari vs Bednarz",
+   "money": 345757.9831,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24chabed"
   },
   {
-   "rank": 7,
+   "rank": 3,
+   "title": "Goto vs Nepliy",
+   "money": 78140.58899999999,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24gotnep"
+  },
+  {
+   "rank": 4,
+   "title": "Sziedat vs Tzeng",
+   "money": 61939.808399999994,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24szitze"
+  },
+  {
+   "rank": 5,
+   "title": "Yuka Matsumoto vs Arina Arifullina: Set 1 Winner",
+   "money": 41470.5988,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24matari-1"
+  },
+  {
+   "rank": 6,
    "title": "Uttar Pradesh vs Assam",
-   "money": 29522.174,
+   "money": 29355.8996,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215assamup"
   },
   {
+   "rank": 7,
+   "title": "eFootball: Philadelphia (Marlon) vs Buffalo (Charlie)",
+   "money": 25116.3152,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec240138marlchar"
+  },
+  {
    "rank": 8,
-   "title": "eSoccer: Toulouse FC (Mordor) vs Nantes (Elmatador)",
-   "money": 29235.0703,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec240113mordelma"
+   "title": "eSoccer: Chelsea (Lexi) vs Manchester Utd (Nicol)",
+   "money": 21976.1386,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec240149lexinico"
   },
   {
    "rank": 9,
-   "title": "Maiko Uchijima vs Victoria Milovanova: Set 2 Winner",
-   "money": 21634.8406,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec23uchmil-2"
+   "title": "Gujarat vs Jharkhand",
+   "money": 12843.352899999998,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230jkandguj"
   },
   {
    "rank": 10,
-   "title": "eFootball: Baltimore (Fred) vs Buffalo (Charlie)",
-   "money": 16017.597399999999,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec240114fredchar"
+   "title": "Bengal vs Kerala",
+   "money": 12253.743800000002,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215kerbeng"
   }
  ]
 }
