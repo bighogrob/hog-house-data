@@ -1,8 +1,21 @@
 {
- "generated_at": 1798140406,
+ "generated_at": 1798142213,
  "et_date": "2026-12-24",
  "tally_line": "Rain Gauge all-time 60\u201399",
  "cities": [
+  {
+   "code": "SDF",
+   "city": "Louisville",
+   "side": "YES",
+   "fair_pct": 20,
+   "price_cents": 8,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 12,
+   "live_edge_cents": null,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sdf"
+  },
   {
    "code": "LEX",
    "city": "Lexington",
@@ -10,24 +23,11 @@
    "fair_pct": 17,
    "price_cents": 5,
    "live_fair_pct": 17,
-   "live_price_cents": 6,
+   "live_price_cents": 7,
    "edge_cents": 12,
-   "live_edge_cents": 11,
+   "live_edge_cents": 10,
    "peak": "9 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-lex"
-  },
-  {
-   "code": "IND",
-   "city": "Indianapolis",
-   "side": "YES",
-   "fair_pct": 19,
-   "price_cents": 7,
-   "live_fair_pct": 15,
-   "live_price_cents": 11,
-   "edge_cents": 12,
-   "live_edge_cents": 4,
-   "peak": "9 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-ind"
   },
   {
    "code": "SGF",
@@ -41,6 +41,19 @@
    "live_edge_cents": -2,
    "peak": "4\u20136 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sgf"
+  },
+  {
+   "code": "IND",
+   "city": "Indianapolis",
+   "side": "YES",
+   "fair_pct": 19,
+   "price_cents": 7,
+   "live_fair_pct": 15,
+   "live_price_cents": 15,
+   "edge_cents": 12,
+   "live_edge_cents": 0,
+   "peak": "9 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-ind"
   }
  ]
 }
