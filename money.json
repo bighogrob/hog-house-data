@@ -1,65 +1,65 @@
 {
- "generated_at": 1798143986,
+ "generated_at": 1798145818,
  "entries": [
   {
    "rank": 1,
    "title": "Wyoming vs Tulane",
-   "money": 3857203.4167,
+   "money": 5277228.0204,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec24wyotuln"
   },
   {
    "rank": 2,
-   "title": "Bosio vs Collignon",
-   "money": 1873069.4407,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24boscol"
-  },
-  {
-   "rank": 3,
    "title": "Wyoming vs Tulane: 1st Half Winner",
-   "money": 171782.4232,
+   "money": 235735.7077,
    "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec24wyotuln"
   },
   {
-   "rank": 4,
-   "title": "eBasketball: Golden State Warriors (Tim) vs Brooklyn Nets (Tatum)",
-   "money": 71092.82549999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241459timtatu"
-  },
-  {
-   "rank": 5,
-   "title": "eBasketball: Los Angeles Lakers (Dirk) vs New York Knicks (Bryce)",
-   "money": 67228.10549999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241459dirkbryc"
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "title": "Team OverDrive vs. Team chopper",
-   "money": 40068.9899,
+   "money": 53395.5337,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec241300overdrivecho"
   },
   {
-   "rank": 7,
+   "rank": 4,
    "title": "Troll Division vs. Eclipse",
-   "money": 33410.321899999995,
+   "money": 36677.8765,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241300troecp"
   },
   {
+   "rank": 5,
+   "title": "CyberHero vs. Natus Vincere",
+   "money": 29588.075399999998,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241400chnavi"
+  },
+  {
+   "rank": 6,
+   "title": "Wyoming vs Tulane: 2nd Quarter Winner",
+   "money": 22722.7723,
+   "link": "https://kalshi.com/markets/kxncaaf2q/kxncaaf2q-26dec24wyotuln"
+  },
+  {
+   "rank": 7,
+   "title": "eSoccer: Portugal (Kate) vs Spain (Adri)",
+   "money": 14762.5642,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241551kateadri"
+  },
+  {
    "rank": 8,
-   "title": "NS Club vs. Cooman Club",
-   "money": 31701.743899999998,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241100nsccoo"
+   "title": "eBasketball: Denver Nuggets (Dirk) vs Dallas Mavericks (Jalen)",
+   "money": 13366.787800000002,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241554dirkjale"
   },
   {
    "rank": 9,
-   "title": "Troll Division vs. Eclipse: Map 2 Winner",
-   "money": 28172.620399999996,
-   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec241300troecp-2"
+   "title": "eBasketball: New Orleans Pelicans (Tim) vs Indiana Pacers (Conor)",
+   "money": 8457.398700000002,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241554timcono"
   },
   {
    "rank": 10,
-   "title": "CyberHero vs. Natus Vincere",
-   "money": 22205.7621,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241400chnavi"
+   "title": "CyberHero vs. Natus Vincere: Map 2 Winner",
+   "money": 4909.2831,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec241400chnavi-2"
   }
  ]
 }
