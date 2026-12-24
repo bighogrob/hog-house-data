@@ -1,6 +1,6 @@
 {
- "generated_at": 1798148377,
- "generated_label": "Thursday Dec 24 \u00b7 4:38 PM ET",
+ "generated_at": 1798150274,
+ "generated_label": "Thursday Dec 24 \u00b7 5:11 PM ET",
  "record_line": "Era 5 legs 59\u201320",
  "risk_record_line": "Risk tier \u00b7 legs 12\u20136",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -28,16 +28,16 @@
    "team": "SAS",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 89,
+   "ask_cents": 88,
    "hits": 30,
    "sample": 30,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 7.9,
+   "edge_points": 8.9,
    "game": "SA @ NY",
    "tip_label": "12:00 PM ET",
    "context": "clear",
-   "note": "Perfect 30-for-30 at 10+ this season \u2014 the ask eased to 89c and the edge finally showed up; he rides the Christmas slip."
+   "note": "Perfect 30-for-30 at 10+ this season \u2014 the ask eased to 88c this run; he rides the Christmas slip."
   },
   {
    "id": "KXNFLRECYDS-26DEC25GBCHI-GBCWATSON9-30",
@@ -71,7 +71,7 @@
    "game": "GB @ CHI",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "13 of 14 at 25+ \u2014 the ask eased to 81c and his edge is back over the gate."
+   "note": "13 of 14 at 25+ \u2014 back to 81c this run, edge back over the gate."
   },
   {
    "id": "KXNBA3PT-26DEC25SASNYK-NYKOANUNOBY8-1",
@@ -88,7 +88,7 @@
    "game": "SA @ NY",
    "tip_label": "12:00 PM ET",
    "context": "clear",
-   "note": "23 of 24 at 1+ \u2014 the ask eased to 86c and he cleared the edge gate this run."
+   "note": "23 of 24 at 1+ \u2014 ask unchanged at 86c, edge still clear of the gate."
   }
  ],
  "bench": [
@@ -107,7 +107,7 @@
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect at 125+ this season; the 90c ask leaves almost no edge.",
+   "note": "Perfect at 125+ this season; the 91c ask leaves almost no edge.",
    "bench": true
   }
  ],
@@ -118,12 +118,12 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 69,
+   "ask_cents": 70,
    "hits": 28,
    "sample": 29,
    "hit_pct": 96.6,
    "last5": "5/5",
-   "edge_points": 24.5,
+   "edge_points": 23.5,
    "game": "MIA @ BOS",
    "tip_label": "2:30 PM ET",
    "context": "clear",
@@ -146,24 +146,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "12 of 14 at 10+ \u2014 a low floor he clears most weeks.",
-   "risk": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC25OKCMIN-OKCKWILLIAMSSF-1",
-   "player": "Kenrich Williams",
-   "team": "OKC",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 77,
-   "hits": 26,
-   "sample": 30,
-   "hit_pct": 86.7,
-   "last5": "4/5",
-   "edge_points": 7.4,
-   "game": "OKC @ MIN",
-   "tip_label": "8:00 PM ET",
-   "context": "clear",
-   "note": "26 of 30 at 1+ with 4 of his last 5 \u2014 cheap price, honest hit rate.",
    "risk": true
   },
   {
