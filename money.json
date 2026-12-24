@@ -1,65 +1,65 @@
 {
- "generated_at": 1798097178,
+ "generated_at": 1798099004,
  "entries": [
   {
    "rank": 1,
-   "title": "Chaudhari vs Bednarz",
-   "money": 576522.3756,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24chabed"
-  },
-  {
-   "rank": 2,
-   "title": "Matsumoto vs Arifullina",
-   "money": 564366.9069,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24matari"
-  },
-  {
-   "rank": 3,
-   "title": "Sziedat vs Tzeng",
-   "money": 160658.71289999998,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24szitze"
-  },
-  {
-   "rank": 4,
    "title": "Goto vs Nepliy",
-   "money": 152265.7216,
+   "money": 327868.7432,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24gotnep"
   },
   {
+   "rank": 2,
+   "title": "Sziedat vs Tzeng",
+   "money": 306555.5085,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24szitze"
+  },
+  {
+   "rank": 3,
+   "title": "Yazdani vs Sancilio",
+   "money": 112311.6234,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24yazsan"
+  },
+  {
+   "rank": 4,
+   "title": "Lacinova vs Agureeva",
+   "money": 105396.3059,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24lacagu"
+  },
+  {
    "rank": 5,
-   "title": "Vaidehee Chaudhari vs Zuzanna Bednarz: Set 2 Winner",
-   "money": 67827.2849,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24chabed-2"
+   "title": "Akan vs Yoruk",
+   "money": 48900.6243,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24akayor"
   },
   {
    "rank": 6,
    "title": "Uttar Pradesh vs Assam",
-   "money": 38815.8885,
+   "money": 43872.2016,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215assamup"
   },
   {
    "rank": 7,
-   "title": "Akan vs Yoruk",
-   "money": 33710.8174,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24akayor"
+   "title": "Prisacariu vs Kartseva",
+   "money": 26118.6582,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24prikar"
   },
   {
    "rank": 8,
-   "title": "Franziska Sziedat vs Mu Jie Tzeng: Set 1 Winner",
-   "money": 23215.7475,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24szitze-1"
+   "title": "Balan vs Lekomtseva",
+   "money": 23897.141700000004,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24ballek"
   },
   {
    "rank": 9,
-   "title": "Yazdani vs Sancilio",
-   "money": 22363.726000000002,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24yazsan"
+   "title": "Peshawar Markhors vs Hyderabad Hawks",
+   "money": 20329.2262,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec240130hydhwkpshmrk"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Chelsea (Lexi) vs Arsenal (Alicia)",
-   "money": 17390.2417,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec240217lexialic"
+   "title": "Ali Yazdani vs Roman Sancilio: Set 1 Winner",
+   "money": 19837.861,
+   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24yazsan-1"
   }
  ]
 }
