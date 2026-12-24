@@ -1,18 +1,31 @@
 {
- "generated_at": 1798134988,
+ "generated_at": 1798136787,
  "et_date": "2026-12-24",
  "tally_line": "Rain Gauge all-time 60\u201399",
  "cities": [
+  {
+   "code": "LEX",
+   "city": "Lexington",
+   "side": "YES",
+   "fair_pct": 17,
+   "price_cents": 5,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 12,
+   "live_edge_cents": null,
+   "peak": "9 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-lex"
+  },
   {
    "code": "IND",
    "city": "Indianapolis",
    "side": "YES",
    "fair_pct": 19,
    "price_cents": 7,
-   "live_fair_pct": 24,
-   "live_price_cents": 12,
+   "live_fair_pct": 15,
+   "live_price_cents": 18,
    "edge_cents": 12,
-   "live_edge_cents": 12,
+   "live_edge_cents": -3,
    "peak": "9 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-ind"
   },
