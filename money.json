@@ -1,65 +1,65 @@
 {
- "generated_at": 1798117049,
+ "generated_at": 1798118776,
  "entries": [
   {
    "rank": 1,
    "title": "Qingdao Eagles vs Beijing Royal Fighters",
-   "money": 145167.1764,
+   "money": 215364.38530000002,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec240635qinbrf"
   },
   {
    "rank": 2,
-   "title": "Pattani FC vs Chonburi",
-   "money": 114571.0708,
-   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec24patcho"
-  },
-  {
-   "rank": 3,
    "title": "Lamphun Warriors vs Ratchaburi",
-   "money": 55160.004,
+   "money": 162848.6349,
    "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec24lamrat"
   },
   {
+   "rank": 3,
+   "title": "Al-Nasr vs Khor Fakkan",
+   "money": 75748.35859999999,
+   "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec24andkhf"
+  },
+  {
    "rank": 4,
-   "title": "Andhra vs Vidarbha",
-   "money": 31296.2776,
-   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230vidarap"
+   "title": "Efe Tufekci / Kayra Tuna vs Gschiel / Sotikovs",
+   "money": 52615.4559,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec24efekaygscsot"
   },
   {
    "rank": 5,
    "title": "Qingdao Eagles vs Beijing Royal Fighters: Total Points",
-   "money": 26768.487,
+   "money": 34765.1568,
    "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec240635qinbrf"
   },
   {
    "rank": 6,
    "title": "LUNTIKI vs. Young27",
-   "money": 19982.3396,
+   "money": 31452.2218,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec240700lunyou"
   },
   {
    "rank": 7,
+   "title": "Qingdao Eagles vs Beijing Royal Fighters: Spread",
+   "money": 31352.237,
+   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec240635qinbrf"
+  },
+  {
+   "rank": 8,
+   "title": "Andhra vs Vidarbha",
+   "money": 31296.2776,
+   "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230vidarap"
+  },
+  {
+   "rank": 9,
    "title": "Bengal vs Kerala",
    "money": 15291.1273,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215kerbeng"
   },
   {
-   "rank": 8,
-   "title": "Wuhan Shengfan Huanghe vs Sichuan Yuanda Meile",
-   "money": 12317.686,
-   "link": "https://kalshi.com/markets/kxwcbagame/kxwcbagame-26dec240630wuhsic"
-  },
-  {
-   "rank": 9,
-   "title": "Dogan / Numanoglu vs Boehner / Yoruk",
-   "money": 10535.307700000001,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec24dognumboeyor"
-  },
-  {
    "rank": 10,
-   "title": "Guangdong Opter vs Jiangsu Nangang",
-   "money": 8287.194,
-   "link": "https://kalshi.com/markets/kxwcbagame/kxwcbagame-26dec240630guajia"
+   "title": "Spirit Academy vs. Team Lynx",
+   "money": 10376.7152,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec240700spiritaclynx"
   }
  ]
 }
