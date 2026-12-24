@@ -1,65 +1,65 @@
 {
- "generated_at": 1798140390,
+ "generated_at": 1798142245,
  "entries": [
   {
    "rank": 1,
-   "title": "Boussaffir vs Ezzat",
-   "money": 1621287.575,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24bouezz"
+   "title": "Wyoming vs Tulane",
+   "money": 2950074.8568,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec24wyotuln"
   },
   {
    "rank": 2,
    "title": "Bosio vs Collignon",
-   "money": 485403.58900000004,
+   "money": 1230598.1825,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24boscol"
   },
   {
    "rank": 3,
    "title": "Ceramica Cleopatra vs Al Ahly (EGY)",
-   "money": 394338.8994,
+   "money": 512506.1392,
    "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec24cerahl"
   },
   {
    "rank": 4,
-   "title": "Nesterov vs Hamza Reguig",
-   "money": 267617.5674,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24nesham"
-  },
-  {
-   "rank": 5,
-   "title": "Karwan vs Alif Pharma",
-   "money": 178234.01440000001,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec241100alifphkwn"
-  },
-  {
-   "rank": 6,
    "title": "Petrojet vs Modern",
-   "money": 157428.7085,
+   "money": 302724.66789999994,
    "link": "https://kalshi.com/markets/kxegyplgame/kxegyplgame-26dec24petmod"
   },
   {
+   "rank": 5,
+   "title": "Wyoming vs Tulane: 1st Half Winner",
+   "money": 131651.615,
+   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec24wyotuln"
+  },
+  {
+   "rank": 6,
+   "title": "Gabriele Bosio vs Kylian Collignon: Set 2 Winner",
+   "money": 38169.0808,
+   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24boscol-2"
+  },
+  {
    "rank": 7,
-   "title": "Sarah Boussaffir vs Yasmin Ezzat: Set 2 Winner",
-   "money": 95262.1272,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24bouezz-2"
+   "title": "Wyoming vs Tulane: 1st Quarter Winner",
+   "money": 33792.222,
+   "link": "https://kalshi.com/markets/kxncaaf1q/kxncaaf1q-26dec24wyotuln"
   },
   {
    "rank": 8,
-   "title": "eBasketball: Golden State Warriors (Tim) vs Brooklyn Nets (Conor)",
-   "money": 81236.5248,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241404timcono"
+   "title": "Troll Division vs. Eclipse",
+   "money": 28682.201999999997,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241300troecp"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Los Angeles Lakers (Dirk) vs New York Knicks (Jalen)",
-   "money": 42417.40119999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241404dirkjale"
+   "title": "Team OverDrive vs. Team chopper",
+   "money": 23935.0587,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec241300overdrivecho"
   },
   {
    "rank": 10,
-   "title": "Pyotr Nesterov vs Samir Hamza Reguig: Set 2 Winner",
-   "money": 23060.419200000004,
-   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24nesham-2"
+   "title": "NS Club vs. Cooman Club",
+   "money": 21857.7695,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241100nsccoo"
   }
  ]
 }
