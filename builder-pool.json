@@ -1,6 +1,6 @@
 {
- "generated_at": 1798076380,
- "generated_label": "Wed, Dec 23 \u00b7 8:38 PM ET",
+ "generated_at": 1798078253,
+ "generated_label": "Wed, Dec 23 \u00b7 9:10 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 8\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -20,7 +20,7 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "caution: listed Questionable on the build-time injury report",
-   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 82\u00a2."
+   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 80\u00a2."
   },
   {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUXHUTCHINSON19-10",
@@ -54,7 +54,7 @@
    "game": "HOU @ PHI",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect 14-for-14 at PASS 150+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 86\u00a2."
+   "note": "Perfect 14-for-14 at PASS 150+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 87\u00a2."
   }
  ],
  "bench": [
@@ -93,7 +93,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "caution: minutes trending down: last-3 avg 17.0 min vs season avg 21.3 (ratio 0.80)",
-   "note": "Carried risk leg \u2014 fresh ask 57\u00a2, recomputed edge +20.8, still in the 55\u201379\u00a2 risk band.",
+   "note": "Carried risk leg \u2014 fresh ask 59\u00a2, recomputed edge +18.8, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
@@ -111,7 +111,7 @@
    "game": "DEN @ LAL",
    "tip_label": "10:00 PM ET",
    "context": "clear",
-   "note": "Carried risk leg \u2014 fresh ask 74\u00a2, recomputed edge +6.8, still in the 55\u201379\u00a2 risk band.",
+   "note": "Carried risk leg \u2014 fresh ask 75\u00a2, recomputed edge +5.8, still in the 55\u201379\u00a2 risk band.",
    "risk": true
   },
   {
