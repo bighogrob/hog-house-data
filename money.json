@@ -1,65 +1,65 @@
 {
- "generated_at": 1798084505,
+ "generated_at": 1798086365,
  "entries": [
   {
    "rank": 1,
-   "title": "Stanford vs Oregon St.",
-   "money": 4899831.886700001,
-   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23stanorst"
-  },
-  {
-   "rank": 2,
    "title": "Denver vs Los Angeles L",
-   "money": 2732012.7154,
+   "money": 3990603.6212,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23denlal"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "title": "Liberty vs New Mexico",
-   "money": 2704585.9198000003,
+   "money": 3867934.3302999996,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23libunm"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Indiana vs Phoenix",
-   "money": 1723903.6726,
+   "money": 1829643.5744999999,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23indphx"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Golden State vs Los Angeles C",
-   "money": 697175.7342,
+   "money": 1297955.2677000002,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23gswlac"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Dallas vs Sacramento",
-   "money": 696568.0155,
+   "money": 1089483.1298,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23dalsac"
   },
   {
-   "rank": 7,
-   "title": "Takahata vs Prihodko",
-   "money": 659373.7368,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23takpri"
-  },
-  {
-   "rank": 8,
+   "rank": 6,
    "title": "Tyagi vs Fitriadi",
-   "money": 104256.09349999999,
+   "money": 245207.0265,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23tyafit"
   },
   {
+   "rank": 7,
+   "title": "Peliwo vs Mukund",
+   "money": 99711.0179,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec23pelmuk"
+  },
+  {
+   "rank": 8,
+   "title": "KUAN LAI / Sarksian vs Alam / Susanto",
+   "money": 79248.98800000001,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec23kuasaralasus"
+  },
+  {
    "rank": 9,
-   "title": "Denver vs Los Angeles L: 1st Quarter Winner",
-   "money": 96443.53250000002,
-   "link": "https://kalshi.com/markets/kxnba1q/kxnba1q-26dec23denlal"
+   "title": "Super Strikers (THA) vs Firebirds",
+   "money": 69737.8715,
+   "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec232100frbrdssprstr"
   },
   {
    "rank": 10,
-   "title": "Super Strikers (THA) vs Firebirds",
-   "money": 56236.270399999994,
-   "link": "https://kalshi.com/markets/kxwt20match/kxwt20match-26dec232100frbrdssprstr"
+   "title": "Denver vs Los Angeles L: 1st Half Winner",
+   "money": 50754.0162,
+   "link": "https://kalshi.com/markets/kxnba1h/kxnba1h-26dec23denlal"
   }
  ]
 }
