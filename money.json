@@ -1,65 +1,65 @@
 {
- "generated_at": 1798077447,
+ "generated_at": 1798079104,
  "entries": [
   {
    "rank": 1,
    "title": "Stanford vs Oregon St.",
-   "money": 2731889.3304,
+   "money": 3288552.6828,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23stanorst"
   },
   {
    "rank": 2,
    "title": "San Antonio vs Brooklyn",
-   "money": 1864429.8150000002,
+   "money": 2077272.1275,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23sasbkn"
   },
   {
    "rank": 3,
-   "title": "Detroit vs Atlanta",
-   "money": 1386087.7303,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23detatl"
-  },
-  {
-   "rank": 4,
    "title": "Charlotte vs Orlando",
-   "money": 1229621.7969999998,
+   "money": 1753048.2864,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23chaorl"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "Cleveland vs Washington",
-   "money": 1196202.8425,
+   "money": 1513831.6918,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23clewas"
   },
   {
+   "rank": 5,
+   "title": "Detroit vs Atlanta",
+   "money": 1435840.0797000001,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23detatl"
+  },
+  {
    "rank": 6,
-   "title": "Utah vs New York",
-   "money": 997075.2299,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23utanyk"
+   "title": "Portland vs Boston",
+   "money": 1429502.9244000001,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos"
   },
   {
    "rank": 7,
-   "title": "Portland vs Boston",
-   "money": 833853.8461,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23porbos"
+   "title": "Utah vs New York",
+   "money": 1390894.7491000001,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23utanyk"
   },
   {
    "rank": 8,
    "title": "Chicago vs Miami",
-   "money": 796287.6272,
+   "money": 1174248.9433999998,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23chimia"
   },
   {
    "rank": 9,
    "title": "Houston vs Philadelphia",
-   "money": 733999.8409999999,
+   "money": 900638.5715000001,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23houphi"
   },
   {
    "rank": 10,
-   "title": "Oklahoma City vs New Orleans",
-   "money": 487984.4567,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec23okcnop"
+   "title": "Liberty vs New Mexico",
+   "money": 828491.8515999999,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec23libunm"
   }
  ]
 }
