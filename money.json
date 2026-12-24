@@ -1,65 +1,65 @@
 {
- "generated_at": 1798115059,
+ "generated_at": 1798117049,
  "entries": [
   {
    "rank": 1,
    "title": "Qingdao Eagles vs Beijing Royal Fighters",
-   "money": 60748.7292,
+   "money": 145167.1764,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec240635qinbrf"
   },
   {
    "rank": 2,
    "title": "Pattani FC vs Chonburi",
-   "money": 56720.638499999994,
+   "money": 114571.0708,
    "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec24patcho"
   },
   {
    "rank": 3,
-   "title": "eBasketball: Los Angeles Lakers (Josh) vs New York Knicks (Jimmy)",
-   "money": 53210.972200000004,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec240659joshjimm"
+   "title": "Lamphun Warriors vs Ratchaburi",
+   "money": 55160.004,
+   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec24lamrat"
   },
   {
    "rank": 4,
-   "title": "eBasketball: Golden State Warriors (Larry) vs Brooklyn Nets (Tyler)",
-   "money": 51996.8749,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec240659larrtyle"
-  },
-  {
-   "rank": 5,
    "title": "Andhra vs Vidarbha",
    "money": 31296.2776,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232230vidarap"
   },
   {
-   "rank": 6,
-   "title": "Lamphun Warriors vs Ratchaburi",
-   "money": 25951.1732,
-   "link": "https://kalshi.com/markets/kxthail1game/kxthail1game-26dec24lamrat"
-  },
-  {
-   "rank": 7,
-   "title": "4Pirates vs. Spirit Academy",
-   "money": 19921.479600000002,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec2403004pspiritac"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "title": "Qingdao Eagles vs Beijing Royal Fighters: Total Points",
-   "money": 19612.641799999998,
+   "money": 26768.487,
    "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec240635qinbrf"
   },
   {
-   "rank": 9,
+   "rank": 6,
+   "title": "LUNTIKI vs. Young27",
+   "money": 19982.3396,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec240700lunyou"
+  },
+  {
+   "rank": 7,
    "title": "Bengal vs Kerala",
-   "money": 14718.8082,
+   "money": 15291.1273,
    "link": "https://kalshi.com/markets/kxodimatch/kxodimatch-26dec232215kerbeng"
   },
   {
+   "rank": 8,
+   "title": "Wuhan Shengfan Huanghe vs Sichuan Yuanda Meile",
+   "money": 12317.686,
+   "link": "https://kalshi.com/markets/kxwcbagame/kxwcbagame-26dec240630wuhsic"
+  },
+  {
+   "rank": 9,
+   "title": "Dogan / Numanoglu vs Boehner / Yoruk",
+   "money": 10535.307700000001,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec24dognumboeyor"
+  },
+  {
    "rank": 10,
-   "title": "Kartseva / Zyryanova vs Soke / Turkmen",
-   "money": 13902.2914,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec24karzyrsoktur"
+   "title": "Guangdong Opter vs Jiangsu Nangang",
+   "money": 8287.194,
+   "link": "https://kalshi.com/markets/kxwcbagame/kxwcbagame-26dec240630guajia"
   }
  ]
 }
