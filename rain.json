@@ -1,46 +1,20 @@
 {
- "generated_at": 1798142213,
+ "generated_at": 1798143984,
  "et_date": "2026-12-24",
  "tally_line": "Rain Gauge all-time 60\u201399",
  "cities": [
-  {
-   "code": "SDF",
-   "city": "Louisville",
-   "side": "YES",
-   "fair_pct": 20,
-   "price_cents": 8,
-   "live_fair_pct": null,
-   "live_price_cents": null,
-   "edge_cents": 12,
-   "live_edge_cents": null,
-   "peak": "6 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sdf"
-  },
   {
    "code": "LEX",
    "city": "Lexington",
    "side": "YES",
    "fair_pct": 17,
    "price_cents": 5,
-   "live_fair_pct": 17,
-   "live_price_cents": 7,
+   "live_fair_pct": 25,
+   "live_price_cents": 9,
    "edge_cents": 12,
-   "live_edge_cents": 10,
+   "live_edge_cents": 16,
    "peak": "9 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-lex"
-  },
-  {
-   "code": "SGF",
-   "city": "Springfield",
-   "side": "YES",
-   "fair_pct": 15,
-   "price_cents": 1,
-   "live_fair_pct": 3,
-   "live_price_cents": 5,
-   "edge_cents": 14,
-   "live_edge_cents": -2,
-   "peak": "4\u20136 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sgf"
   },
   {
    "code": "IND",
@@ -49,11 +23,37 @@
    "fair_pct": 19,
    "price_cents": 7,
    "live_fair_pct": 15,
-   "live_price_cents": 15,
+   "live_price_cents": 4,
    "edge_cents": 12,
-   "live_edge_cents": 0,
+   "live_edge_cents": 11,
    "peak": "9 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-ind"
+  },
+  {
+   "code": "SDF",
+   "city": "Louisville",
+   "side": "YES",
+   "fair_pct": 20,
+   "price_cents": 8,
+   "live_fair_pct": 18,
+   "live_price_cents": 8,
+   "edge_cents": 12,
+   "live_edge_cents": 10,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sdf"
+  },
+  {
+   "code": "SGF",
+   "city": "Springfield",
+   "side": "YES",
+   "fair_pct": 15,
+   "price_cents": 1,
+   "live_fair_pct": 3,
+   "live_price_cents": 2,
+   "edge_cents": 14,
+   "live_edge_cents": 1,
+   "peak": "4\u20136 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sgf"
   }
  ]
 }
