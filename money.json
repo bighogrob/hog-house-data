@@ -1,65 +1,65 @@
 {
- "generated_at": 1798129479,
+ "generated_at": 1798131339,
  "entries": [
   {
    "rank": 1,
    "title": "India vs Sri Lanka",
-   "money": 2018967.6941999998,
+   "money": 2535375.5874,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec240830sriind"
   },
   {
    "rank": 2,
    "title": "Yellow Submarine vs. LEGION",
-   "money": 89994.0998,
+   "money": 97964.5829,
    "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec240800yesleg"
   },
   {
    "rank": 3,
    "title": "Team Shadowkek vs. Team Aunkere",
-   "money": 31774.801099999997,
+   "money": 58259.1168,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec241000shadowkekaunk"
   },
   {
    "rank": 4,
-   "title": "eSoccer: Chelsea (Kate) vs Manchester Utd (Adri)",
-   "money": 26588.811,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241113kateadri"
+   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Bryce)",
+   "money": 18793.8128,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241144dirkbryc"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Jalen)",
-   "money": 16286.388099999998,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241116dirkjale"
+   "title": "Team Shadowkek vs. Team Aunkere: Total Maps",
+   "money": 15879.9861,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec241000shadowkekaunk"
   },
   {
    "rank": 6,
-   "title": "eBasketball: Los Angeles Lakers (Tim) vs New York Knicks (Conor)",
-   "money": 13584.708600000002,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241116timcono"
-  },
-  {
-   "rank": 7,
    "title": "Karwan vs Alif Pharma",
-   "money": 9993.597,
+   "money": 15131.032900000002,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec241100alifphkwn"
   },
   {
+   "rank": 7,
+   "title": "eBasketball: Los Angeles Lakers (Tim) vs New York Knicks (Tatum)",
+   "money": 13712.783800000001,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241144timtatu"
+  },
+  {
    "rank": 8,
-   "title": "eSoccer: Crystal Palace (Andres) vs Manchester City (Francesco)",
-   "money": 6607.957399999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241114andrfran"
+   "title": "eSoccer: Paris Saint-Germain (Kate) vs OL Lyonnes (Rose)",
+   "money": 10298.667000000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241141katerose"
   },
   {
    "rank": 9,
-   "title": "eFootball: Seattle (Knox) vs Denver (Joshua)",
-   "money": 6528.4553000000005,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec241055knoxjosh"
+   "title": "Kalmychata vs. Froglings",
+   "money": 7306.2756,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec241100kalmyfro"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Spurs (Kitana) vs Everton (Moana)",
-   "money": 6287.968999999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241115kitamoan"
+   "title": "eSoccer: RB Leipzig (Echo) vs M\u00f6nchengladbach (Ryft)",
+   "money": 7039.7488,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241146echoryft"
   }
  ]
 }
