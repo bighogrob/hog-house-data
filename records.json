@@ -1,16 +1,16 @@
 {
- "generated_at": 1798089993,
- "generated_label": "Thu Dec 24 \u00b7 12:26 AM ET",
+ "generated_at": 1798091782,
+ "generated_label": "Thu Dec 24 \u00b7 12:56 AM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 17\u201314 \u00b7 Legs 58\u201319",
-   "pnl": "+5.86u"
+   "line": "Slips 17\u201315 \u00b7 Legs 59\u201320",
+   "pnl": "+4.86u"
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1669\u2013608 \u00b7 73%",
-   "pnl": "hypo \u221227.64u"
+   "line": "1671\u2013608 \u00b7 73%",
+   "pnl": "hypo \u221227.09u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
@@ -297,6 +297,28 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-23",
+   "date": "2026-12-23",
+   "sport": "NBA",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Davion Mitchell",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 75,
+     "result": "W"
+    },
+    {
+     "player": "DeMar DeRozan",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 56,
+     "result": "L"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-20-nfl-2",
    "date": "2026-12-20",
    "sport": "NFL",
@@ -444,28 +466,6 @@
      "market": "PRA",
      "line": 19.5,
      "price": 72,
-     "result": "W"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-15",
-   "date": "2026-12-15",
-   "sport": "NBA",
-   "result": "HIT",
-   "legs": [
-    {
-     "player": "Julian Strawther",
-     "market": "PRA",
-     "line": 9.5,
-     "price": 68,
-     "result": "W"
-    },
-    {
-     "player": "Christian Braun",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 73,
      "result": "W"
     }
    ]
