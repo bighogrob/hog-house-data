@@ -1,6 +1,6 @@
 {
- "generated_at": 1798150274,
- "generated_label": "Thursday Dec 24 \u00b7 5:11 PM ET",
+ "generated_at": 1798152172,
+ "generated_label": "Thursday Dec 24 \u00b7 5:38 PM ET",
  "record_line": "Era 5 legs 59\u201320",
  "risk_record_line": "Risk tier \u00b7 legs 12\u20136",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -28,16 +28,16 @@
    "team": "SAS",
    "sport": "NBA",
    "market": "PRA 10+",
-   "ask_cents": 88,
+   "ask_cents": 89,
    "hits": 30,
    "sample": 30,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 8.9,
+   "edge_points": 7.9,
    "game": "SA @ NY",
    "tip_label": "12:00 PM ET",
    "context": "clear",
-   "note": "Perfect 30-for-30 at 10+ this season \u2014 the ask eased to 88c this run; he rides the Christmas slip."
+   "note": "Perfect 30-for-30 at 10+ this season \u2014 he rides the Christmas slip at 89c."
   },
   {
    "id": "KXNFLRECYDS-26DEC25GBCHI-GBCWATSON9-30",
@@ -89,28 +89,26 @@
    "tip_label": "12:00 PM ET",
    "context": "clear",
    "note": "23 of 24 at 1+ \u2014 ask unchanged at 86c, edge still clear of the gate."
-  }
- ],
- "bench": [
+  },
   {
    "id": "KXNFLPASSYDS-26DEC25LARSEA-LARMSTAFFORD9-125",
    "player": "Matthew Stafford",
    "team": "LAR",
    "sport": "NFL",
    "market": "PASS 125+",
-   "ask_cents": 91,
+   "ask_cents": 88,
    "hits": 14,
    "sample": 14,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 2.8,
+   "edge_points": 5.8,
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect at 125+ this season; the 91c ask leaves almost no edge.",
-   "bench": true
+   "note": "Perfect 14-for-14 at 125+ this season \u2014 the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
   }
  ],
+ "bench": [],
  "risk": [
   {
    "id": "KXNBAPRA-26DEC25MIABOS-MIADMITCHELL2-20",
@@ -154,12 +152,12 @@
    "team": "SEA",
    "sport": "NFL",
    "market": "REC 10+",
-   "ask_cents": 74,
+   "ask_cents": 73,
    "hits": 12,
    "sample": 14,
    "hit_pct": 85.7,
    "last5": "5/5",
-   "edge_points": 7.2,
+   "edge_points": 8.2,
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
