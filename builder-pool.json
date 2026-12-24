@@ -1,10 +1,27 @@
 {
- "generated_at": 1798080123,
- "generated_label": "Wednesday Dec 23 \u00b7 9:42 PM ET",
+ "generated_at": 1798081793,
+ "generated_label": "Wednesday Dec 23 \u00b7 10:08 PM ET",
  "record_line": "Era 5 legs 58\u201319",
  "risk_record_line": "Risk tier \u00b7 legs 9\u20135",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
+  {
+   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "sport": "NFL",
+   "market": "REC 10+",
+   "ask_cents": 79,
+   "hits": 8,
+   "sample": 8,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 11.0,
+   "game": "HOU @ PHI",
+   "tip_label": "8:15 PM ET",
+   "context": "caution: listed Questionable on the build-time injury report",
+   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 79\u00a2."
+  },
   {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUXHUTCHINSON19-10",
    "player": "Xavier Hutchinson",
@@ -21,23 +38,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "Perfect 14-for-14 at REC 10+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 84\u00a2."
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUTDELL1-10",
-   "player": "Tank Dell",
-   "team": "HOU",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 82,
-   "hits": 8,
-   "sample": 8,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 8.0,
-   "game": "HOU @ PHI",
-   "tip_label": "8:15 PM ET",
-   "context": "caution: listed Questionable on the build-time injury report",
-   "note": "Perfect 8-for-8 at REC 10+ this season, 5-for-5 in his last five \u2014 a 90.0 fair priced at 82\u00a2."
   },
   {
    "id": "KXNFLPASSYDS-26DEC24HOUPHI-HOUCSTROUD7-150",
@@ -57,63 +57,8 @@
    "note": "Perfect 14-for-14 at PASS 150+ this season, 5-for-5 in his last five \u2014 a 93.8 fair priced at 87\u00a2."
   }
  ],
- "bench": [
-  {
-   "id": "KXNBA3PT-26DEC23DENLAL-DENCJOHNSON23-1",
-   "player": "Cameron Johnson",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 84,
-   "hits": 22,
-   "sample": 24,
-   "hit_pct": 91.7,
-   "last5": "5/5",
-   "edge_points": 4.5,
-   "game": "DEN @ LAL",
-   "tip_label": "10:00 PM ET",
-   "context": "clear",
-   "note": "Carried bench leg \u2014 fresh ask 84\u00a2, recomputed edge +4.5, still in the [0,+5) bench band.",
-   "bench": true
-  }
- ],
+ "bench": [],
  "risk": [
-  {
-   "id": "KXNBAPRA-26DEC23DENLAL-DENDDEROZAN10-10",
-   "player": "DeMar DeRozan",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 60,
-   "hits": 20,
-   "sample": 25,
-   "hit_pct": 80.0,
-   "last5": "4/5",
-   "edge_points": 17.8,
-   "game": "DEN @ LAL",
-   "tip_label": "10:00 PM ET",
-   "context": "caution: minutes trending down: last-3 avg 17.0 min vs season avg 21.3 (ratio 0.80)",
-   "note": "Carried risk leg \u2014 fresh ask 60\u00a2, recomputed edge +17.8, still in the 55\u201379\u00a2 risk band.",
-   "risk": true
-  },
-  {
-   "id": "KXNBAPRA-26DEC23DENLAL-DENRHACHIMURA28-15",
-   "player": "Rui Hachimura",
-   "team": "DEN",
-   "sport": "NBA",
-   "market": "PRA 15+",
-   "ask_cents": 76,
-   "hits": 20,
-   "sample": 24,
-   "hit_pct": 83.3,
-   "last5": "5/5",
-   "edge_points": 4.8,
-   "game": "DEN @ LAL",
-   "tip_label": "10:00 PM ET",
-   "context": "clear",
-   "note": "Carried risk leg \u2014 fresh ask 76\u00a2, recomputed edge +4.8, still in the 55\u201379\u00a2 risk band.",
-   "risk": true
-  },
   {
    "id": "KXNFLRECYDS-26DEC24HOUPHI-HOUDSCHULTZ86-10",
    "player": "Dalton Schultz",
