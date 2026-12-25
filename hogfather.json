@@ -1,17 +1,10 @@
 {
- "generated_at": 1798174584,
- "et_date": "2026-12-24",
+ "generated_at": 1798176395,
+ "et_date": "2026-12-25",
  "pick_record": "19\u20136",
  "lean_record": "16\u20132",
  "pick_pnl_flat1u": "+1.45u",
  "lean_pnl_flat1u": "+4.83u",
- "pick": {
-  "headline": "Houston Texans moneyline at Philadelphia Eagles",
-  "price_text": "75\u00a2 on Kalshi",
-  "status": "pending",
-  "result_note": "",
-  "note": "Houston is a 7-point road favorite \u2014 the biggest favorite on today's whole board.",
-  "et_date": "2026-12-24"
- },
+ "pick": null,
  "lean": null
 }
