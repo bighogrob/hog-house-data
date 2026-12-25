@@ -1,65 +1,65 @@
 {
- "generated_at": 1798206950,
+ "generated_at": 1798208764,
  "entries": [
   {
    "rank": 1,
-   "title": "CONG AN vs Bac Ninh",
-   "money": 175227.30499999996,
-   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec25conbac"
-  },
-  {
-   "rank": 2,
-   "title": "Jiangsu Dragons vs Ningbo Rockets",
-   "money": 142166.73510000002,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250635jianin"
-  },
-  {
-   "rank": 3,
-   "title": "Boehner / Yoruk vs Soke / Turkmen",
-   "money": 140095.4052,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec25boeyorsoktur"
-  },
-  {
-   "rank": 4,
-   "title": "Al Jazira vs Al Dhafra",
-   "money": 88207.6979,
-   "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec25jazald"
-  },
-  {
-   "rank": 5,
-   "title": "LUNTIKI vs. WW Team",
-   "money": 63907.6581,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250700lunww"
-  },
-  {
-   "rank": 6,
-   "title": "Fujian Sturgeons vs Xinjiang Flying Tigers",
-   "money": 61943.1286,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250700fstxin"
-  },
-  {
-   "rank": 7,
-   "title": "Tianjin Pioneers vs Liaoning Flying Leopards",
-   "money": 44967.69640000001,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250700tialia"
-  },
-  {
-   "rank": 8,
    "title": "Walton vs Blue Star",
-   "money": 41840.8306,
+   "money": 88865.0944,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250430blustrwalt"
   },
   {
-   "rank": 9,
+   "rank": 2,
+   "title": "LUNTIKI vs. WW Team",
+   "money": 81168.191,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250700lunww"
+  },
+  {
+   "rank": 3,
    "title": "LUNTIKI vs. WW Team: Map 1 Winner",
-   "money": 26856.9156,
+   "money": 35939.0927,
    "link": "https://kalshi.com/markets/kxcs2map/kxcs2map-26dec250700lunww-1"
   },
   {
+   "rank": 4,
+   "title": "eSoccer: Leverkusen (Echo) vs Hoffenheim (SilentShooter)",
+   "money": 18730.483099999998,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250913echosile"
+  },
+  {
+   "rank": 5,
+   "title": "Yellow Submarine vs. V",
+   "money": 11810.497800000001,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec250500yesv"
+  },
+  {
+   "rank": 6,
+   "title": "Shandong Kirin vs Shanghai Sharks: Total Points",
+   "money": 9968.0371,
+   "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec250635shashad"
+  },
+  {
+   "rank": 7,
+   "title": "eSoccer: Everton (Moana) vs Manchester City (Rachel)",
+   "money": 9326.949500000002,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250923moanrach"
+  },
+  {
+   "rank": 8,
+   "title": "eFootball: Baltimore (Knox) vs Buffalo (Sheerpy)",
+   "money": 8612.4754,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec250914knoxshee"
+  },
+  {
+   "rank": 9,
+   "title": "Legends Gaming vs. Spirit Academy: Map 2 Winner",
+   "money": 8191.458199999999,
+   "link": "https://kalshi.com/markets/kxdota2map/kxdota2map-26dec250700legspiritac-2"
+  },
+  {
    "rank": 10,
-   "title": "eBasketball: New Orleans Pelicans (Tyler) vs Indiana Pacers (Walt)",
-   "money": 15775.487,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250850tylewalt"
+   "title": "Legends Gaming vs. Spirit Academy",
+   "money": 6130.6539999999995,
+   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec250700legspiritac"
   }
  ]
 }
