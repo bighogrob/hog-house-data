@@ -1,65 +1,65 @@
 {
- "generated_at": 1798160245,
+ "generated_at": 1798161908,
  "entries": [
   {
    "rank": 1,
    "title": "San Diego St. vs UNLV",
-   "money": 2676206.0331,
+   "money": 4083528.8631,
    "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec24sdsuunlv"
   },
   {
    "rank": 2,
-   "title": "San Diego St. vs UNLV: 1st Half Winner",
-   "money": 112717.50240000003,
-   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec24sdsuunlv"
+   "title": "Houston vs Philadelphia",
+   "money": 3367206.6856,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
   },
   {
    "rank": 3,
-   "title": "eSoccer: Getafe CF (Nyvex) vs CA Osasuna (Zaroth)",
-   "money": 36214.2929,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241946nyvezaro"
+   "title": "San Diego St. vs UNLV: 1st Half Winner",
+   "money": 235108.0593,
+   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec24sdsuunlv"
   },
   {
    "rank": 4,
-   "title": "eBasketball: Los Angeles Lakers (Shaq) vs New York Knicks (Mick)",
-   "money": 30477.9137,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241944shaqmick"
+   "title": "eBasketball: Indiana Pacers (Barry) vs New Orleans Pelicans (Melo)",
+   "money": 33375.848099999996,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242012barrmelo"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Golden State Warriors (Steph) vs Brooklyn Nets (Barry)",
-   "money": 16576.1295,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241944stepbarr"
+   "title": "eBasketball: Dallas Mavericks (Mick) vs Denver Nuggets (Clyde)",
+   "money": 18094.4859,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242012mickclyd"
   },
   {
    "rank": 6,
-   "title": "eSoccer: Paris Saint-Germain (Olive) vs RC Lens (Florie)",
-   "money": 9037.1377,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241954olivflor"
-  },
-  {
-   "rank": 7,
    "title": "San Diego St. vs UNLV: 2nd Quarter Winner",
-   "money": 8447.5425,
+   "money": 12069.7032,
    "link": "https://kalshi.com/markets/kxncaaf2q/kxncaaf2q-26dec24sdsuunlv"
   },
   {
+   "rank": 7,
+   "title": "eSoccer: Paris Saint-Germain (Olive) vs OL Lyonnes (Mia)",
+   "money": 9193.2933,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec242022olivmia"
+  },
+  {
    "rank": 8,
-   "title": "eSoccer: Montpellier (Mei) vs Olympique de Marseille (Annie)",
-   "money": 1420.7898,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241956meianni"
+   "title": "eFootball: New England (Speed) vs Kansas City (Cooper)",
+   "money": 7404.8965,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec242022speecoop"
   },
   {
    "rank": 9,
-   "title": "San Diego St. vs UNLV: 2nd Half Winner",
-   "money": 879.9534,
-   "link": "https://kalshi.com/markets/kxncaaf2h/kxncaaf2h-26dec24sdsuunlv"
+   "title": "eSoccer: Estudiantes (Frost) vs Botafogo (Ousmane)",
+   "money": 1787.6316,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec242023frosousm"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Universitario (Nate) vs Flamengo (Thiago)",
-   "money": 865.692,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241955natethia"
+   "title": "San Diego St. vs UNLV: 2nd Half Winner",
+   "money": 1314.102,
+   "link": "https://kalshi.com/markets/kxncaaf2h/kxncaaf2h-26dec24sdsuunlv"
   }
  ]
 }
