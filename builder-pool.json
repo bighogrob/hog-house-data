@@ -1,6 +1,6 @@
 {
- "generated_at": 1798211394,
- "generated_label": "Friday Dec 25 \u00b7 10:09 AM ET",
+ "generated_at": 1798213182,
+ "generated_label": "Friday Dec 25 \u00b7 10:39 AM ET",
  "record_line": "Era 5 legs 59\u201320",
  "risk_record_line": "Risk tier \u00b7 legs 12\u20137",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -23,6 +23,23 @@
    "note": "Perfect 14-for-14 at 25+ this season, 5-for-5 in his last five."
   },
   {
+   "id": "KXNBAPRA-26DEC25SASNYK-SASDVASSELL24-10",
+   "player": "Devin Vassell",
+   "team": "SAS",
+   "sport": "NBA",
+   "market": "PRA 10+",
+   "ask_cents": 90,
+   "hits": 30,
+   "sample": 30,
+   "hit_pct": 100.0,
+   "last5": "5/5",
+   "edge_points": 6.9,
+   "game": "SA @ NY",
+   "tip_label": "12:00 PM ET",
+   "context": "clear",
+   "note": "Perfect 30-for-30 at 10+ this season \u2014 he rides the Christmas slip at 89c."
+  },
+  {
    "id": "KXNFLPASSYDS-26DEC25LARSEA-LARMSTAFFORD9-125",
    "player": "Matthew Stafford",
    "team": "LAR",
@@ -38,23 +55,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "Perfect 14-for-14 at 125+ this season \u2014 the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
-  },
-  {
-   "id": "KXNBAPRA-26DEC25SASNYK-SASDVASSELL24-10",
-   "player": "Devin Vassell",
-   "team": "SAS",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 91,
-   "hits": 30,
-   "sample": 30,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 5.9,
-   "game": "SA @ NY",
-   "tip_label": "12:00 PM ET",
-   "context": "clear",
-   "note": "Perfect 30-for-30 at 10+ this season \u2014 he rides the Christmas slip at 89c."
   },
   {
    "id": "KXNBA3PT-26DEC25SASNYK-NYKOANUNOBY8-1",
