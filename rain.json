@@ -1,5 +1,5 @@
 {
- "generated_at": 1798223182,
+ "generated_at": 1798224985,
  "et_date": "2026-12-25",
  "tally_line": "Rain Gauge all-time 60\u2013106",
  "cities": [
@@ -35,8 +35,8 @@
    "side": "NO",
    "fair_pct": 40,
    "price_cents": 42,
-   "live_fair_pct": 34,
-   "live_price_cents": 61,
+   "live_fair_pct": 27,
+   "live_price_cents": 68,
    "edge_cents": 18,
    "live_edge_cents": 5,
    "peak": "5\u20138 PM",
