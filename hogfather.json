@@ -1,10 +1,24 @@
 {
- "generated_at": 1798208787,
+ "generated_at": 1798210607,
  "et_date": "2026-12-25",
- "pick_record": "19\u20136",
+ "pick_record": "20\u20136",
  "lean_record": "16\u20132",
- "pick_pnl_flat1u": "+1.45u",
+ "pick_pnl_flat1u": "+1.78u",
  "lean_pnl_flat1u": "+4.83u",
- "pick": null,
- "lean": null
+ "pick": {
+  "headline": "Seattle Seahawks moneyline vs Los Angeles Rams",
+  "price_text": "65\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Seattle is 9\u20135, home and rested, winners of three straight \u2014 the last one a 25\u201317 win in Philadelphia.",
+  "et_date": "2026-12-25"
+ },
+ "lean": {
+  "headline": "Boston Celtics moneyline vs Miami Heat",
+  "price_text": "68\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Boston is 22\u20138 with a clean injury report, in its own building on Christmas Day.",
+  "et_date": "2026-12-25"
+ }
 }
