@@ -1,9 +1,9 @@
 {
- "generated_at": 1798175414,
- "generated_label": "Friday Dec 25 · 12:08 AM ET",
- "record_line": "Era 5 legs 59–20",
- "risk_record_line": "Risk tier · legs 12–7",
- "nhl_record_line": "NHL points shelf · legs 9–5",
+ "generated_at": 1798177143,
+ "generated_label": "Friday Dec 25 \u00b7 12:38 AM ET",
+ "record_line": "Era 5 legs 59\u201320",
+ "risk_record_line": "Risk tier \u00b7 legs 12\u20137",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
   {
    "id": "KXNFLRECYDS-26DEC25GBCHI-CHIRODUNZE15-25",
@@ -37,7 +37,7 @@
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect 14-for-14 at 125+ this season — the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
+   "note": "Perfect 14-for-14 at 125+ this season \u2014 the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
   },
   {
    "id": "KXNFLRECYDS-26DEC25GBCHI-CHILBURDEN10-25",
@@ -54,7 +54,7 @@
    "game": "GB @ CHI",
    "tip_label": "1:00 PM ET",
    "context": "clear",
-   "note": "13 of 14 at 25+ — back to 81c this run, edge back over the gate."
+   "note": "13 of 14 at 25+ \u2014 back to 81c this run, edge back over the gate."
   },
   {
    "id": "KXNBA3PT-26DEC25SASNYK-NYKOANUNOBY8-1",
@@ -71,7 +71,7 @@
    "game": "SA @ NY",
    "tip_label": "12:00 PM ET",
    "context": "clear",
-   "note": "23 of 24 at 1+ — ask unchanged at 86c, edge still clear of the gate."
+   "note": "23 of 24 at 1+ \u2014 ask unchanged at 86c, edge still clear of the gate."
   },
   {
    "id": "KXNBAPRA-26DEC25SASNYK-SASDVASSELL24-10",
@@ -88,7 +88,7 @@
    "game": "SA @ NY",
    "tip_label": "12:00 PM ET",
    "context": "clear",
-   "note": "Perfect 30-for-30 at 10+ this season — he rides the Christmas slip at 89c."
+   "note": "Perfect 30-for-30 at 10+ this season \u2014 he rides the Christmas slip at 89c."
   }
  ],
  "bench": [],
@@ -99,16 +99,16 @@
    "team": "MIA",
    "sport": "NBA",
    "market": "PRA 20+",
-   "ask_cents": 69,
+   "ask_cents": 70,
    "hits": 28,
    "sample": 29,
    "hit_pct": 96.6,
    "last5": "5/5",
-   "edge_points": 24.5,
+   "edge_points": 23.5,
    "game": "MIA @ BOS",
    "tip_label": "2:30 PM ET",
    "context": "clear",
-   "note": "28 of 29 at the strike and a perfect last five — the strongest number on the Christmas board.",
+   "note": "28 of 29 at the strike and a perfect last five \u2014 the strongest number on the Christmas board.",
    "risk": true
   },
   {
@@ -126,7 +126,7 @@
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "12 of 14 at 10+ — a low floor he clears most weeks.",
+   "note": "12 of 14 at 10+ \u2014 a low floor he clears most weeks.",
    "risk": true
   },
   {
