@@ -1,4 +1,65 @@
 {
- "generated_at": 1798163771,
- "entries": []
+ "generated_at": 1798165484,
+ "entries": [
+  {
+   "rank": 1,
+   "title": "Houston vs Philadelphia",
+   "money": 6419523.022399999,
+   "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec24houphi"
+  },
+  {
+   "rank": 2,
+   "title": "San Diego St. vs UNLV",
+   "money": 5931203.9558,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec24sdsuunlv"
+  },
+  {
+   "rank": 3,
+   "title": "Houston vs Philadelphia: 1st Half Winner",
+   "money": 207450.39069999996,
+   "link": "https://kalshi.com/markets/kxnfl1h/kxnfl1h-26dec24houphi"
+  },
+  {
+   "rank": 4,
+   "title": "eBasketball: Dallas Mavericks (Shaq) vs Denver Nuggets (Mick)",
+   "money": 29062.0731,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242108shaqmick"
+  },
+  {
+   "rank": 5,
+   "title": "eBasketball: Indiana Pacers (Steph) vs New Orleans Pelicans (Barry)",
+   "money": 28262.3227,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242108stepbarr"
+  },
+  {
+   "rank": 6,
+   "title": "Houston vs Philadelphia: Race to 10 Points",
+   "money": 22434.0015,
+   "link": "https://kalshi.com/markets/kxnflrace/kxnflrace-26dec24houphi-10"
+  },
+  {
+   "rank": 7,
+   "title": "Houston vs Philadelphia: 1st Half / Fulltime Result",
+   "money": 16828.254,
+   "link": "https://kalshi.com/markets/kxnfl1hft/kxnfl1hft-26dec24houphi"
+  },
+  {
+   "rank": 8,
+   "title": "Houston vs Philadelphia: Race to 14 Points",
+   "money": 15751.308599999998,
+   "link": "https://kalshi.com/markets/kxnflrace/kxnflrace-26dec24houphi-14"
+  },
+  {
+   "rank": 9,
+   "title": "Houston vs Philadelphia: 2nd Quarter Winner",
+   "money": 15102.855099999999,
+   "link": "https://kalshi.com/markets/kxnfl2q/kxnfl2q-26dec24houphi"
+  },
+  {
+   "rank": 10,
+   "title": "eSoccer: Montpellier (Mei) vs Olympique de Marseille (Annie)",
+   "money": 9445.8217,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec242118meianni"
+  }
+ ]
 }
