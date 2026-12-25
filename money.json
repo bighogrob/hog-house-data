@@ -1,65 +1,65 @@
 {
- "generated_at": 1798194383,
+ "generated_at": 1798196078,
  "entries": [
   {
    "rank": 1,
-   "title": "Illawarra Hawks vs Sydney Kings",
-   "money": 262405.7125,
-   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec250330illasyd"
+   "title": "Lacinova vs Soke",
+   "money": 441959.0564,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25lacsok"
   },
   {
    "rank": 2,
-   "title": "Lacinova vs Soke",
-   "money": 220539.4118,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25lacsok"
+   "title": "Collignon vs Nesterov",
+   "money": 186808.33140000002,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25colnes"
   },
   {
    "rank": 3,
    "title": "Morningstar vs. Kaleido",
-   "money": 126831.2178,
+   "money": 153680.018,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250200morkal"
   },
   {
    "rank": 4,
-   "title": "Collignon vs Nesterov",
-   "money": 71547.3265,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25colnes"
-  },
-  {
-   "rank": 5,
    "title": "Ivanovic vs Hays",
-   "money": 70110.63,
+   "money": 106850.1057,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25ivahay"
   },
   {
+   "rank": 5,
+   "title": "van Wyk vs Elamin",
+   "money": 67647.3869,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25vanela"
+  },
+  {
    "rank": 6,
-   "title": "Jakupovic / Yashina vs Rashmikaa Bhamidipaty / Chaudhari",
-   "money": 45186.3938,
-   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec25jakyasrascha"
-  },
-  {
-   "rank": 7,
-   "title": "Illawarra Hawks vs Sydney Kings: Total Points",
-   "money": 37035.39200000001,
-   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec250330illasyd"
-  },
-  {
-   "rank": 8,
    "title": "Biolay vs Boussaffir",
-   "money": 37014.325600000004,
+   "money": 61782.1982,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25biobou"
   },
   {
+   "rank": 7,
+   "title": "Banks vs RuoXi",
+   "money": 50115.723600000005,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25banruo"
+  },
+  {
+   "rank": 8,
+   "title": "Omarkhanov vs Jones",
+   "money": 49626.3658,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25omajon"
+  },
+  {
    "rank": 9,
-   "title": "eBasketball: Indiana Pacers (Josh) vs New Orleans Pelicans (Devin)",
-   "money": 34663.718,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250508joshdevi"
+   "title": "Artemeva vs Kumru",
+   "money": 47559.2686,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25artkum"
   },
   {
    "rank": 10,
-   "title": "Omarkhanov vs Jones",
-   "money": 32432.795000000002,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25omajon"
+   "title": "eBasketball: Golden State Warriors (Tyler) vs Brooklyn Nets (Walt)",
+   "money": 32218.6944,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250536tylewalt"
   }
  ]
 }
