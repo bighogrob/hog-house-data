@@ -1,65 +1,65 @@
 {
- "generated_at": 1798181817,
+ "generated_at": 1798183487,
  "entries": [
   {
    "rank": 1,
    "title": "Sziedat vs Arifullina",
-   "money": 462566.9569,
+   "money": 736418.5848000001,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25sziari"
   },
   {
    "rank": 2,
-   "title": "Mobis Phoebus vs Goyang Skygunners",
-   "money": 229903.04809999999,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000phogoy"
-  },
-  {
-   "rank": 3,
-   "title": "Daegu Pegasus vs LG Sakers",
-   "money": 205007.69430000003,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000daesak"
-  },
-  {
-   "rank": 4,
    "title": "Kerala Women vs Rajasthan Women",
-   "money": 129545.32690000001,
+   "money": 145558.8702,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
   },
   {
-   "rank": 5,
+   "rank": 3,
+   "title": "Shylov vs Stepanov",
+   "money": 94041.5085,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25shyste"
+  },
+  {
+   "rank": 4,
    "title": "CONG AN vs Bac Ninh",
-   "money": 81427.8152,
+   "money": 81845.666,
    "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec25conbac"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "Beast Gaming vs. 5star",
-   "money": 77304.28469999999,
+   "money": 79826.1675,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250000bgsta"
   },
   {
-   "rank": 7,
-   "title": "Franziska Sziedat vs Arina Arifullina: Set 1 Winner",
-   "money": 55963.5131,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec25sziari-1"
+   "rank": 6,
+   "title": "Bednarz vs Milovanova",
+   "money": 58325.01239999999,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25bedmil"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "title": "Thailand vs Uzbekistan",
-   "money": 51500.0055,
+   "money": 56638.83870000001,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130uzbtha"
   },
   {
+   "rank": 8,
+   "title": "Franziska Sziedat vs Arina Arifullina: Set 2 Winner",
+   "money": 40643.2421,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec25sziari-2"
+  },
+  {
    "rank": 9,
-   "title": "Daegu Pegasus vs LG Sakers: Spread",
-   "money": 29122.813700000002,
-   "link": "https://kalshi.com/markets/kxkblspread/kxkblspread-26dec250000daesak"
+   "title": "Islamabad Leopards vs Peshawar Panthers",
+   "money": 31520.8775,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130pshpntisl"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Chelsea (Lexi) vs Manchester Utd (Nicol)",
-   "money": 25592.3265,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250149lexinico"
+   "title": "Sheng Koay / Sornlaksup vs Matsuda / Taguchi",
+   "money": 30247.6575,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec24shesormattag"
   }
  ]
 }
