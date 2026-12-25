@@ -1,65 +1,65 @@
 {
- "generated_at": 1798226811,
+ "generated_at": 1798228515,
  "entries": [
   {
    "rank": 1,
    "title": "Green Bay vs Chicago",
-   "money": 9289921.464499999,
+   "money": 11843718.539299998,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec25gbchi"
   },
   {
    "rank": 2,
-   "title": "San Antonio vs New York",
-   "money": 5468247.0326000005,
-   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec25sasnyk"
+   "title": "Miami vs Boston",
+   "money": 609856.9439000001,
+   "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec25miabos"
   },
   {
    "rank": 3,
-   "title": "Green Bay vs Chicago: 1st Half Winner",
-   "money": 296723.2042,
-   "link": "https://kalshi.com/markets/kxnfl1h/kxnfl1h-26dec25gbchi"
-  },
-  {
-   "rank": 4,
-   "title": "Young27 vs. Team Nemesis",
-   "money": 103306.4938,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec251000younem"
-  },
-  {
-   "rank": 5,
    "title": "UAE-GHK Properties vs Dubai Royals",
-   "money": 72760.28270000001,
+   "money": 73183.6135,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec251100dubroyghkp"
   },
   {
+   "rank": 4,
+   "title": "Miami vs Boston: 1st Quarter Winner",
+   "money": 30809.4608,
+   "link": "https://kalshi.com/markets/kxnba1q/kxnba1q-26dec25miabos"
+  },
+  {
+   "rank": 5,
+   "title": "eSoccer: Spain (Kate) vs United States (Adri)",
+   "money": 30702.722,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251441kateadri"
+  },
+  {
    "rank": 6,
-   "title": "eBasketball: Golden State Warriors (Conor) vs Brooklyn Nets (Tim)",
-   "money": 49230.54819999999,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251404conotim"
+   "title": "Green Bay vs Chicago: 2nd Half Winner",
+   "money": 17513.5241,
+   "link": "https://kalshi.com/markets/kxnfl2h/kxnfl2h-26dec25gbchi"
   },
   {
    "rank": 7,
-   "title": "eSoccer: Portugal (Alicia) vs United States (Adri)",
-   "money": 35545.13159999999,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251413alicadri"
+   "title": "Miami vs Boston: 1st Half Winner",
+   "money": 13075.8144,
+   "link": "https://kalshi.com/markets/kxnba1h/kxnba1h-26dec25miabos"
   },
   {
    "rank": 8,
-   "title": "Green Bay vs Chicago: 2nd Quarter Winner",
-   "money": 15989.685699999998,
-   "link": "https://kalshi.com/markets/kxnfl2q/kxnfl2q-26dec25gbchi"
+   "title": "eSoccer: England (Moana) vs France (Rachel)",
+   "money": 11783.2608,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251443moanrach"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Los Angeles Lakers (Dirk) vs New York Knicks (Jalen)",
-   "money": 15043.2157,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251404dirkjale"
+   "title": "Green Bay vs Chicago: 3rd Quarter Winner",
+   "money": 11466.6365,
+   "link": "https://kalshi.com/markets/kxnfl3q/kxnfl3q-26dec25gbchi"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Brighton (Castle) vs Aston Villa (Bradley)",
-   "money": 14808.588200000002,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251414castbrad"
+   "title": "eFootball: Green Bay (Knox) vs Pittsburgh (Sheerpy)",
+   "money": 8916.7351,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec251434knoxshee"
   }
  ]
 }
