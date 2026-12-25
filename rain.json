@@ -1,5 +1,5 @@
 {
- "generated_at": 1798232199,
+ "generated_at": 1798233991,
  "et_date": "2026-12-25",
  "tally_line": "Rain Gauge all-time 60\u2013106",
  "cities": [
@@ -17,6 +17,32 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-slc"
   },
   {
+   "code": "PIT",
+   "city": "Pittsburgh",
+   "side": "NO",
+   "fair_pct": 7,
+   "price_cents": 74,
+   "live_fair_pct": 8,
+   "live_price_cents": 99,
+   "edge_cents": 19,
+   "live_edge_cents": -7,
+   "peak": "4 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-pit"
+  },
+  {
+   "code": "CLE",
+   "city": "Cleveland",
+   "side": "YES",
+   "fair_pct": 13,
+   "price_cents": 2,
+   "live_fair_pct": 6,
+   "live_price_cents": 1,
+   "edge_cents": 11,
+   "live_edge_cents": 5,
+   "peak": "10 AM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-cle"
+  },
+  {
    "code": "DEN",
    "city": "Denver",
    "side": "YES",
@@ -28,32 +54,6 @@
    "live_edge_cents": 5,
    "peak": "11 PM\u20133 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-den"
-  },
-  {
-   "code": "PIT",
-   "city": "Pittsburgh",
-   "side": "NO",
-   "fair_pct": 7,
-   "price_cents": 74,
-   "live_fair_pct": 5,
-   "live_price_cents": 99,
-   "edge_cents": 19,
-   "live_edge_cents": -4,
-   "peak": "4 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-pit"
-  },
-  {
-   "code": "CLE",
-   "city": "Cleveland",
-   "side": "YES",
-   "fair_pct": 13,
-   "price_cents": 2,
-   "live_fair_pct": 4,
-   "live_price_cents": 1,
-   "edge_cents": 11,
-   "live_edge_cents": 3,
-   "peak": "10 AM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-cle"
   }
  ]
 }
