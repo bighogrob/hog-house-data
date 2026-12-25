@@ -1,5 +1,5 @@
 {
- "generated_at": 1798169201,
+ "generated_at": 1798171004,
  "et_date": "2026-12-24",
  "tally_line": "Rain Gauge all-time 60\u201399",
  "cities": [
@@ -10,9 +10,9 @@
    "fair_pct": 26,
    "price_cents": 2,
    "live_fair_pct": 13,
-   "live_price_cents": 3,
+   "live_price_cents": 2,
    "edge_cents": 24,
-   "live_edge_cents": 10,
+   "live_edge_cents": 11,
    "peak": "9 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-lex"
   },
@@ -28,19 +28,6 @@
    "live_edge_cents": 9,
    "peak": "4\u20137 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-mke"
-  },
-  {
-   "code": "CHI",
-   "city": "Chicago",
-   "side": "YES",
-   "fair_pct": 57,
-   "price_cents": 13,
-   "live_fair_pct": 9,
-   "live_price_cents": 2,
-   "edge_cents": 44,
-   "live_edge_cents": 7,
-   "peak": "4 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-chi"
   },
   {
    "code": "IND",
@@ -67,6 +54,19 @@
    "live_edge_cents": 6,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sdf"
+  },
+  {
+   "code": "CHI",
+   "city": "Chicago",
+   "side": "YES",
+   "fair_pct": 57,
+   "price_cents": 13,
+   "live_fair_pct": 9,
+   "live_price_cents": 4,
+   "edge_cents": 44,
+   "live_edge_cents": 5,
+   "peak": "4 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-chi"
   },
   {
    "code": "SGF",
