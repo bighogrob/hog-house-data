@@ -1,65 +1,65 @@
 {
- "generated_at": 1798241089,
+ "generated_at": 1798242936,
  "entries": [
   {
    "rank": 1,
    "title": "Buffalo vs Denver",
-   "money": 12354552.9813,
+   "money": 17291257.170700002,
    "link": "https://kalshi.com/markets/kxnflgame/kxnflgame-26dec25bufden"
   },
   {
    "rank": 2,
    "title": "Philadelphia vs Los Angeles L",
-   "money": 4821024.119600001,
+   "money": 5655913.3179,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec25philal"
   },
   {
    "rank": 3,
-   "title": "Philadelphia vs Los Angeles L: 1st Half Winner",
-   "money": 241285.8283,
-   "link": "https://kalshi.com/markets/kxnba1h/kxnba1h-26dec25philal"
+   "title": "Buffalo vs Denver: 3rd Quarter Winner",
+   "money": 93837.0159,
+   "link": "https://kalshi.com/markets/kxnfl3q/kxnfl3q-26dec25bufden"
   },
   {
    "rank": 4,
-   "title": "Philadelphia vs Los Angeles L: 2nd Quarter Winner",
-   "money": 16283.5868,
-   "link": "https://kalshi.com/markets/kxnba2q/kxnba2q-26dec25philal"
+   "title": "Philadelphia vs Los Angeles L: 3rd Quarter Winner",
+   "money": 32258.533199999998,
+   "link": "https://kalshi.com/markets/kxnba3q/kxnba3q-26dec25philal"
   },
   {
    "rank": 5,
-   "title": "eSoccer: Spurs (Mei) vs Manchester City (Annie)",
-   "money": 13962.329899999997,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251818meianni"
+   "title": "eSoccer: Manchester Utd (Florie) vs Arsenal (Mia)",
+   "money": 18044.313400000003,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251844flormia"
   },
   {
    "rank": 6,
-   "title": "eSoccer: Chelsea (Olive) vs Arsenal (Mia)",
-   "money": 12810.6468,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251816olivmia"
+   "title": "Buffalo vs Denver: 2nd Half Winner",
+   "money": 17687.062000000005,
+   "link": "https://kalshi.com/markets/kxnfl2h/kxnfl2h-26dec25bufden"
   },
   {
    "rank": 7,
-   "title": "eSoccer: Flamengo (Ricardo) vs River Plate (Francesco)",
-   "money": 5229.821800000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251817ricafran"
+   "title": "eSoccer: Palmeiras (Kroupi) vs River Plate (Nazario)",
+   "money": 9840.1958,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251845krounaza"
   },
   {
    "rank": 8,
-   "title": "Philadelphia vs Los Angeles L: 2nd Half Winner",
-   "money": 3905.6041,
-   "link": "https://kalshi.com/markets/kxnba2h/kxnba2h-26dec25philal"
+   "title": "Buffalo vs Denver: 4th Quarter Winner",
+   "money": 9414.640599999999,
+   "link": "https://kalshi.com/markets/kxnfl4q/kxnfl4q-26dec25bufden"
   },
   {
    "rank": 9,
-   "title": "eFootball: Detroit (Mace) vs Denver (Pablo)",
-   "money": 3341.9988999999996,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec251818macepabl"
+   "title": "eSoccer: Spurs (Mei) vs Manchester City (Annie)",
+   "money": 9240.415199999998,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251846meianni"
   },
   {
    "rank": 10,
-   "title": "eBasketball: Indiana Pacers (Clyde) vs New Orleans Pelicans (Mick)",
-   "money": 2820.8064,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251820clydmick"
+   "title": "Buffalo vs Denver: Race to 35 Points",
+   "money": 8201.471800000001,
+   "link": "https://kalshi.com/markets/kxnflrace/kxnflrace-26dec25bufden-35"
   }
  ]
 }
