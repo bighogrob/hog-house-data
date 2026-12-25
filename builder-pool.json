@@ -1,8 +1,8 @@
 {
- "generated_at": 1798236712,
- "generated_label": "Friday Dec 25 \u00b7 5:11 PM ET",
+ "generated_at": 1798238398,
+ "generated_label": "Saturday Dec 26 \u00b7 9:38 AM ET",
  "record_line": "Era 5 legs 59\u201320",
- "risk_record_line": "Risk tier \u00b7 legs 12\u20137",
+ "risk_record_line": "Risk tier \u00b7 legs 12\u20138",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
   {
@@ -20,8 +20,7 @@
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect 14-for-14 at 125+ this season \u2014 the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip.",
-   "fair_cents": 93.8
+   "note": "Perfect 14-for-14 at 125+ this season \u2014 the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
   }
  ],
  "bench": [],
@@ -42,7 +41,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "12 of 14 at 10+ and perfect in his last five.",
-   "fair_cents": 81.2,
    "risk": true
   },
   {
@@ -61,7 +59,6 @@
    "tip_label": "8:15 PM ET",
    "context": "clear",
    "note": "12 of 14 at 10+ \u2014 a low floor he clears most weeks.",
-   "fair_cents": 81.2,
    "risk": true
   }
  ]
