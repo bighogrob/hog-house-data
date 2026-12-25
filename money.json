@@ -1,65 +1,65 @@
 {
- "generated_at": 1798172704,
+ "generated_at": 1798174576,
  "entries": [
   {
    "rank": 1,
    "title": "Matsuda vs Fitriadi",
-   "money": 909478.1928000001,
+   "money": 2417089.7363,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24matfit"
   },
   {
    "rank": 2,
-   "title": "Taguchi vs Boogaard",
-   "money": 512502.9895,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24tagboo"
-  },
-  {
-   "rank": 3,
    "title": "Weber vs Prihodko",
-   "money": 94563.2648,
+   "money": 559622.9062999999,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24webpri"
   },
   {
+   "rank": 3,
+   "title": "Seidel vs Goto",
+   "money": 235897.8678,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24seigot"
+  },
+  {
    "rank": 4,
-   "title": "eBasketball: Los Angeles Lakers (Steph) vs New York Knicks (Barry)",
-   "money": 68064.6519,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242259stepbarr"
+   "title": "eBasketball: Denver Nuggets (Barry) vs Dallas Mavericks (Melo)",
+   "money": 137478.68349999998,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242326barrmelo"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Golden State Warriors (Shaq) vs Brooklyn Nets (Mick)",
-   "money": 52901.3543,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242259shaqmick"
-  },
-  {
-   "rank": 6,
-   "title": "Ryotaro Taguchi vs Thijs Boogaard: Set 2 Winner",
-   "money": 39464.095799999996,
-   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24tagboo-2"
-  },
-  {
-   "rank": 7,
    "title": "Kerala Women vs Rajasthan Women",
-   "money": 32599.5739,
+   "money": 47456.9195,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
   },
   {
+   "rank": 6,
+   "title": "Arthur Weber vs Oleg Prihodko: Set 2 Winner",
+   "money": 33279.2755,
+   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24webpri-2"
+  },
+  {
+   "rank": 7,
+   "title": "Yamalapalli vs Bhamidipaty",
+   "money": 29438.925099999997,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24yambha"
+  },
+  {
    "rank": 8,
-   "title": "eSoccer: Newcastle Utd (Skillz) vs Manchester Utd (Zaroth)",
-   "money": 18907.131,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec242314skilzaro"
+   "title": "Ella Seidel vs Reina Goto: Set 1 Winner",
+   "money": 22425.202,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24seigot-1"
   },
   {
    "rank": 9,
    "title": "DQZS vs. Lynn Vision",
-   "money": 18434.6496,
+   "money": 21428.584399999996,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec242200dqzslvg"
   },
   {
    "rank": 10,
-   "title": "Arthur Weber vs Oleg Prihodko: Set 1 Winner",
-   "money": 14097.9088,
-   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24webpri-1"
+   "title": "eSoccer: Liverpool (Nyvex) vs Newcastle Utd (Zaroth)",
+   "money": 20107.956100000003,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec242342nyvezaro"
   }
  ]
 }
