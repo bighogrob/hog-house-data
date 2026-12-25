@@ -1,5 +1,5 @@
 {
- "generated_at": 1798219587,
+ "generated_at": 1798221399,
  "et_date": "2026-12-25",
  "tally_line": "Rain Gauge all-time 60\u2013106",
  "cities": [
@@ -10,24 +10,11 @@
    "fair_pct": 7,
    "price_cents": 74,
    "live_fair_pct": 12,
-   "live_price_cents": 98,
+   "live_price_cents": 97,
    "edge_cents": 19,
-   "live_edge_cents": -10,
+   "live_edge_cents": -9,
    "peak": "4 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-pit"
-  },
-  {
-   "code": "SLC",
-   "city": "Salt Lake City",
-   "side": "NO",
-   "fair_pct": 40,
-   "price_cents": 42,
-   "live_fair_pct": 36,
-   "live_price_cents": 55,
-   "edge_cents": 18,
-   "live_edge_cents": 9,
-   "peak": "5\u20138 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-slc"
   },
   {
    "code": "CLE",
@@ -54,6 +41,19 @@
    "live_edge_cents": 6,
    "peak": "11 PM\u20133 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-den"
+  },
+  {
+   "code": "SLC",
+   "city": "Salt Lake City",
+   "side": "NO",
+   "fair_pct": 40,
+   "price_cents": 42,
+   "live_fair_pct": 36,
+   "live_price_cents": 66,
+   "edge_cents": 18,
+   "live_edge_cents": -2,
+   "peak": "5\u20138 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-slc"
   }
  ]
 }
