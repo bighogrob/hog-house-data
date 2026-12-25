@@ -1,65 +1,65 @@
 {
- "generated_at": 1798214236,
+ "generated_at": 1798215992,
  "entries": [
   {
    "rank": 1,
-   "title": "LUNTIKI vs. WW Team",
-   "money": 117093.9308,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250700lunww"
-  },
-  {
-   "rank": 2,
    "title": "MBA Moscow vs Parma Permsky Kray",
-   "money": 58939.37699999999,
+   "money": 101028.01819999999,
    "link": "https://kalshi.com/markets/kxvtbgame/kxvtbgame-26dec250930mbappk"
   },
   {
+   "rank": 2,
+   "title": "Knani / Omarkhanov vs Elamin / van Wyk",
+   "money": 81361.9581,
+   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec25knaomaelavan"
+  },
+  {
    "rank": 3,
-   "title": "eFootball: Detroit (Knox) vs Denver (Sheerpy)",
-   "money": 28578.4164,
-   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec251026knoxshee"
+   "title": "eBasketball: Los Angeles Lakers (Conor) vs New York Knicks (Tim)",
+   "money": 41442.106499999994,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251116conotim"
   },
   {
    "rank": 4,
-   "title": "BC Akhaltsikhe vs BC Kutaisi",
-   "money": 21045.4085,
-   "link": "https://kalshi.com/markets/kxgeoslgame/kxgeoslgame-26dec250930akhkut"
+   "title": "eSoccer: Chelsea (Alicia) vs Manchester Utd (Kate)",
+   "money": 29686.584499999997,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251113alickate"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Los Angeles Lakers (Tatum) vs New York Knicks (Tim)",
-   "money": 17241.828,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251048tatutim"
+   "title": "BC Akhaltsikhe vs BC Kutaisi",
+   "money": 23976.6427,
+   "link": "https://kalshi.com/markets/kxgeoslgame/kxgeoslgame-26dec250930akhkut"
   },
   {
    "rank": 6,
-   "title": "HK Avangard Omsk vs Metallurg Magnitogorsk",
-   "money": 16067.0398,
-   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec250900hkamet"
-  },
-  {
-   "rank": 7,
    "title": "Traktor Chelyabinsk vs HC Barys",
-   "money": 15641.2333,
+   "money": 18498.663699999997,
    "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec250930trahcb"
   },
   {
+   "rank": 7,
+   "title": "HK Avangard Omsk vs Metallurg Magnitogorsk",
+   "money": 16913.8973,
+   "link": "https://kalshi.com/markets/kxkhlgame/kxkhlgame-26dec250900hkamet"
+  },
+  {
    "rank": 8,
-   "title": "eBasketball: Golden State Warriors (Bryce) vs Brooklyn Nets (Jalen)",
-   "money": 13735.130399999998,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251048brycjale"
+   "title": "eBasketball: Golden State Warriors (Dirk) vs Brooklyn Nets (Jalen)",
+   "money": 14920.9843,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251116dirkjale"
   },
   {
    "rank": 9,
-   "title": "Shandong Kirin vs Shanghai Sharks: Total Points",
-   "money": 10396.370499999999,
-   "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec250635shashad"
+   "title": "Young27 vs. Team Nemesis",
+   "money": 11401.6027,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec251000younem"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Everton (Moana) vs Manchester City (Rachel)",
-   "money": 9307.9801,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251047moanrach"
+   "title": "Shandong Kirin vs Shanghai Sharks: Total Points",
+   "money": 10396.370499999999,
+   "link": "https://kalshi.com/markets/kxcbatotal/kxcbatotal-26dec250635shashad"
   }
  ]
 }
