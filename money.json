@@ -1,65 +1,65 @@
 {
- "generated_at": 1798174576,
+ "generated_at": 1798176250,
  "entries": [
   {
    "rank": 1,
-   "title": "Matsuda vs Fitriadi",
-   "money": 2417089.7363,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24matfit"
-  },
-  {
-   "rank": 2,
-   "title": "Weber vs Prihodko",
-   "money": 559622.9062999999,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec24webpri"
-  },
-  {
-   "rank": 3,
    "title": "Seidel vs Goto",
-   "money": 235897.8678,
+   "money": 455679.8694,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24seigot"
   },
   {
-   "rank": 4,
-   "title": "eBasketball: Denver Nuggets (Barry) vs Dallas Mavericks (Melo)",
-   "money": 137478.68349999998,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec242326barrmelo"
-  },
-  {
-   "rank": 5,
-   "title": "Kerala Women vs Rajasthan Women",
-   "money": 47456.9195,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
-  },
-  {
-   "rank": 6,
-   "title": "Arthur Weber vs Oleg Prihodko: Set 2 Winner",
-   "money": 33279.2755,
-   "link": "https://kalshi.com/markets/kxitfsetwinner/kxitfsetwinner-26dec24webpri-2"
-  },
-  {
-   "rank": 7,
+   "rank": 2,
    "title": "Yamalapalli vs Bhamidipaty",
-   "money": 29438.925099999997,
+   "money": 115542.3269,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24yambha"
   },
   {
-   "rank": 8,
+   "rank": 3,
+   "title": "Kerala Women vs Rajasthan Women",
+   "money": 76260.97520000002,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
+  },
+  {
+   "rank": 4,
    "title": "Ella Seidel vs Reina Goto: Set 1 Winner",
-   "money": 22425.202,
+   "money": 66710.84210000001,
    "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24seigot-1"
   },
   {
+   "rank": 5,
+   "title": "Daegu Pegasus vs LG Sakers",
+   "money": 26100.272999999997,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000daesak"
+  },
+  {
+   "rank": 6,
+   "title": "Mobis Phoebus vs Goyang Skygunners",
+   "money": 25894.0914,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000phogoy"
+  },
+  {
+   "rank": 7,
+   "title": "Beast Gaming vs. 5star",
+   "money": 25522.2917,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250000bgsta"
+  },
+  {
+   "rank": 8,
+   "title": "Thailand vs Uzbekistan",
+   "money": 21345.990299999998,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130uzbtha"
+  },
+  {
    "rank": 9,
-   "title": "DQZS vs. Lynn Vision",
-   "money": 21428.584399999996,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec242200dqzslvg"
+   "title": "Sahaja Yamalapalli vs Shrivalli Rashmikaa Bhamidipaty: Set 1 Winner",
+   "money": 21122.0201,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24yambha-1"
   },
   {
    "rank": 10,
-   "title": "eSoccer: Liverpool (Nyvex) vs Newcastle Utd (Zaroth)",
-   "money": 20107.956100000003,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec242342nyvezaro"
+   "title": "eSoccer: Portugal (Olive) vs United States (Mia)",
+   "money": 19175.5836,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250018olivmia"
   }
  ]
 }
