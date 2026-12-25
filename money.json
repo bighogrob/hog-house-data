@@ -1,65 +1,65 @@
 {
- "generated_at": 1798187075,
+ "generated_at": 1798188960,
  "entries": [
   {
    "rank": 1,
-   "title": "Sziedat vs Arifullina",
-   "money": 1177164.5987999998,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25sziari"
-  },
-  {
-   "rank": 2,
-   "title": "Shylov vs Stepanov",
-   "money": 389885.568,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25shyste"
-  },
-  {
-   "rank": 3,
    "title": "Kerala Women vs Rajasthan Women",
-   "money": 201850.4576,
+   "money": 236870.2153,
    "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
   },
   {
-   "rank": 4,
-   "title": "Yazdani vs Mashtakov",
-   "money": 106957.6641,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25yazmas"
-  },
-  {
-   "rank": 5,
+   "rank": 2,
    "title": "Thailand vs Uzbekistan",
-   "money": 91146.2413,
+   "money": 86177.9486,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130uzbtha"
   },
   {
-   "rank": 6,
-   "title": "CONG AN vs Bac Ninh",
-   "money": 88465.7868,
-   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec25conbac"
-  },
-  {
-   "rank": 7,
-   "title": "Prisacariu vs Pawlak",
-   "money": 72733.3572,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25pripaw"
-  },
-  {
-   "rank": 8,
+   "rank": 3,
    "title": "Morningstar vs. Kaleido",
-   "money": 49303.5732,
+   "money": 63868.1037,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250200morkal"
   },
   {
+   "rank": 4,
+   "title": "Samsung Thunders vs Seoul SK Knights",
+   "money": 61687.39220000001,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250230thukni"
+  },
+  {
+   "rank": 5,
+   "title": "Shinhan Bank S-Birds vs Samsung Life Blueminx",
+   "money": 52997.4497,
+   "link": "https://kalshi.com/markets/kxwkblgame/kxwkblgame-26dec250200shiblu"
+  },
+  {
+   "rank": 6,
+   "title": "Islamabad Leopards vs Peshawar Panthers",
+   "money": 50177.298800000004,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130pshpntisl"
+  },
+  {
+   "rank": 7,
+   "title": "eSoccer: Paris Saint-Germain (Lexi) vs OL Lyonnes (Alicia)",
+   "money": 38543.11490000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250341lexialic"
+  },
+  {
+   "rank": 8,
+   "title": "Samsung Thunders vs Seoul SK Knights: Total Points",
+   "money": 26183.7789,
+   "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec250230thukni"
+  },
+  {
    "rank": 9,
-   "title": "Spasova vs Yoruk",
-   "money": 43507.6422,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25spayor"
+   "title": "Peshawar Markhors vs FATA Cheetas",
+   "money": 20847.2112,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130fatacpshmrk"
   },
   {
    "rank": 10,
-   "title": "Islamabad Leopards vs Peshawar Panthers",
-   "money": 41010.931899999996,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130pshpntisl"
+   "title": "eBasketball: Los Angeles Lakers (Larry) vs New York Knicks (Tyler)",
+   "money": 16335.2055,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250344larrtyle"
   }
  ]
 }
