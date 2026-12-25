@@ -1,65 +1,65 @@
 {
- "generated_at": 1798178109,
+ "generated_at": 1798179957,
  "entries": [
   {
    "rank": 1,
-   "title": "Seidel vs Goto",
-   "money": 717571.6826,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24seigot"
-  },
-  {
-   "rank": 2,
    "title": "Yamalapalli vs Bhamidipaty",
-   "money": 320430.897,
+   "money": 620000.1910000001,
    "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec24yambha"
   },
   {
+   "rank": 2,
+   "title": "Mobis Phoebus vs Goyang Skygunners",
+   "money": 150872.3908,
+   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000phogoy"
+  },
+  {
    "rank": 3,
-   "title": "Kerala Women vs Rajasthan Women",
-   "money": 84327.9019,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
+   "title": "Sziedat vs Arifullina",
+   "money": 130677.8639,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25sziari"
   },
   {
    "rank": 4,
-   "title": "Mobis Phoebus vs Goyang Skygunners",
-   "money": 82659.0736,
-   "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000phogoy"
+   "title": "Kerala Women vs Rajasthan Women",
+   "money": 120499.6315,
+   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
   },
   {
    "rank": 5,
    "title": "Daegu Pegasus vs LG Sakers",
-   "money": 62861.2049,
+   "money": 119857.0881,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250000daesak"
   },
   {
    "rank": 6,
-   "title": "Sahaja Yamalapalli vs Shrivalli Rashmikaa Bhamidipaty: Set 1 Winner",
-   "money": 61241.6624,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24yambha-1"
-  },
-  {
-   "rank": 7,
    "title": "Beast Gaming vs. 5star",
-   "money": 49131.9069,
+   "money": 57625.40900000001,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250000bgsta"
   },
   {
+   "rank": 7,
+   "title": "eFootball: Baltimore (Marlon) vs Buffalo (Fred)",
+   "money": 24564.908199999998,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec250114marlfred"
+  },
+  {
    "rank": 8,
-   "title": "Chang / Mukund vs KUAN LAI / Sarksian",
-   "money": 32162.080100000006,
-   "link": "https://kalshi.com/markets/kxitfdoubles/kxitfdoubles-26dec24chamukkuasar"
+   "title": "eSoccer: Toulouse FC (NINJA) vs Nantes (Mordor)",
+   "money": 18960.4993,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250113ninjmord"
   },
   {
    "rank": 9,
-   "title": "eBasketball: Denver Nuggets (Barry) vs Dallas Mavericks (Melo)",
-   "money": 25590.4922,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250050barrmelo"
+   "title": "Franziska Sziedat vs Arina Arifullina: Set 1 Winner",
+   "money": 14820.810000000001,
+   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec25sziari-1"
   },
   {
    "rank": 10,
-   "title": "Ella Seidel vs Reina Goto: Set 2 Winner",
-   "money": 25118.814,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec24seigot-2"
+   "title": "Mobis Phoebus vs Goyang Skygunners: Spread",
+   "money": 14672.4755,
+   "link": "https://kalshi.com/markets/kxkblspread/kxkblspread-26dec250000phogoy"
   }
  ]
 }
