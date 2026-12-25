@@ -1,33 +1,33 @@
 {
- "generated_at": 1798190803,
+ "generated_at": 1798192611,
  "et_date": "2026-12-25",
  "tally_line": "Rain Gauge all-time 60\u2013106",
  "cities": [
-  {
-   "code": "SLC",
-   "city": "Salt Lake City",
-   "side": "NO",
-   "fair_pct": 40,
-   "price_cents": 42,
-   "live_fair_pct": null,
-   "live_price_cents": null,
-   "edge_cents": 18,
-   "live_edge_cents": null,
-   "peak": "5\u20138 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-slc"
-  },
   {
    "code": "PIT",
    "city": "Pittsburgh",
    "side": "NO",
    "fair_pct": 7,
    "price_cents": 74,
-   "live_fair_pct": 20,
-   "live_price_cents": 73,
+   "live_fair_pct": 36,
+   "live_price_cents": 79,
    "edge_cents": 19,
-   "live_edge_cents": 7,
+   "live_edge_cents": -15,
    "peak": "4 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-pit"
+  },
+  {
+   "code": "SLC",
+   "city": "Salt Lake City",
+   "side": "NO",
+   "fair_pct": 40,
+   "price_cents": 42,
+   "live_fair_pct": 40,
+   "live_price_cents": 59,
+   "edge_cents": 18,
+   "live_edge_cents": 1,
+   "peak": "5\u20138 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec25-slc"
   }
  ]
 }
