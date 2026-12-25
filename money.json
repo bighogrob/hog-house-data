@@ -1,47 +1,65 @@
 {
- "generated_at": 1798156614,
+ "generated_at": 1798158412,
  "entries": [
   {
    "rank": 1,
-   "title": "eSoccer: Manchester Utd (Florie) vs Arsenal (Mia)",
-   "money": 41122.0453,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241844flormia"
+   "title": "San Diego St. vs UNLV",
+   "money": 2053824.2269,
+   "link": "https://kalshi.com/markets/kxncaafgame/kxncaafgame-26dec24sdsuunlv"
   },
   {
    "rank": 2,
-   "title": "eBasketball: Golden State Warriors (Barry) vs Brooklyn Nets (Melo)",
-   "money": 30110.019400000005,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241848barrmelo"
+   "title": "San Diego St. vs UNLV: 1st Half Winner",
+   "money": 95341.7088,
+   "link": "https://kalshi.com/markets/kxncaaf1h/kxncaaf1h-26dec24sdsuunlv"
   },
   {
    "rank": 3,
-   "title": "eSoccer: Spurs (Mei) vs Manchester City (Annie)",
-   "money": 24777.740500000004,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241846meianni"
+   "title": "San Diego St. vs UNLV: 1st Quarter Winner",
+   "money": 62591.1542,
+   "link": "https://kalshi.com/markets/kxncaaf1q/kxncaaf1q-26dec24sdsuunlv"
   },
   {
    "rank": 4,
-   "title": "eSoccer: Palmeiras (Paolo) vs River Plate (Frost)",
-   "money": 11971.642,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241845paolfros"
+   "title": "eBasketball: Los Angeles Lakers (Shaq) vs New York Knicks (Clyde)",
+   "money": 31246.045700000002,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241916shaqclyd"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Los Angeles Lakers (Mick) vs New York Knicks (Clyde)",
-   "money": 11691.9365,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241848mickclyd"
+   "title": "eBasketball: Golden State Warriors (Steph) vs Brooklyn Nets (Melo)",
+   "money": 27108.081700000002,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec241916stepmelo"
   },
   {
    "rank": 6,
-   "title": "eSoccer: Universitario (Nate) vs Flamengo (Rendeto)",
-   "money": 7693.1787,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241845naterend"
+   "title": "eSoccer: Estudiantes (Paolo) vs Botafogo (Ousmane)",
+   "money": 15777.272799999999,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241913paolousm"
   },
   {
    "rank": 7,
-   "title": "eSoccer: RC Celta (Skillz) vs Girona (Nyvex)",
-   "money": 4289.9804,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241850skilnyve"
+   "title": "eSoccer: Getafe CF (Skillz) vs RC Celta (Zaroth)",
+   "money": 12488.764799999999,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241918skilzaro"
+  },
+  {
+   "rank": 8,
+   "title": "eFootball: San Francisco (Speed) vs Cincinnati (Cooper)",
+   "money": 9047.155999999999,
+   "link": "https://kalshi.com/markets/kxefootballgame/kxefootballgame-26dec241921speecoop"
+  },
+  {
+   "rank": 9,
+   "title": "eSoccer: RC Lens (Florie) vs OL Lyonnes (Mia)",
+   "money": 6997.6932,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec241926flormia"
+  },
+  {
+   "rank": 10,
+   "title": "San Diego St. vs UNLV: 2nd Quarter Winner",
+   "money": 964.4099999999999,
+   "link": "https://kalshi.com/markets/kxncaaf2q/kxncaaf2q-26dec24sdsuunlv"
   }
  ]
 }
