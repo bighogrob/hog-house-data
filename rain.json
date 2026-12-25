@@ -1,5 +1,5 @@
 {
- "generated_at": 1798162003,
+ "generated_at": 1798163784,
  "et_date": "2026-12-24",
  "tally_line": "Rain Gauge all-time 60\u201399",
  "cities": [
@@ -9,10 +9,10 @@
    "side": "YES",
    "fair_pct": 38,
    "price_cents": 19,
-   "live_fair_pct": 28,
+   "live_fair_pct": 29,
    "live_price_cents": 4,
    "edge_cents": 19,
-   "live_edge_cents": 24,
+   "live_edge_cents": 25,
    "peak": "4\u20137 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-mke"
   },
@@ -30,30 +30,43 @@
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-chi"
   },
   {
-   "code": "LEX",
-   "city": "Lexington",
-   "side": "YES",
-   "fair_pct": 26,
-   "price_cents": 2,
-   "live_fair_pct": 15,
-   "live_price_cents": 4,
-   "edge_cents": 24,
-   "live_edge_cents": 11,
-   "peak": "9 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-lex"
-  },
-  {
    "code": "IND",
    "city": "Indianapolis",
    "side": "YES",
    "fair_pct": 19,
    "price_cents": 7,
    "live_fair_pct": 11,
-   "live_price_cents": 3,
+   "live_price_cents": 2,
    "edge_cents": 12,
-   "live_edge_cents": 8,
+   "live_edge_cents": 9,
    "peak": "9 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-ind"
+  },
+  {
+   "code": "LEX",
+   "city": "Lexington",
+   "side": "YES",
+   "fair_pct": 26,
+   "price_cents": 2,
+   "live_fair_pct": 15,
+   "live_price_cents": 9,
+   "edge_cents": 24,
+   "live_edge_cents": 6,
+   "peak": "9 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-lex"
+  },
+  {
+   "code": "SDF",
+   "city": "Louisville",
+   "side": "YES",
+   "fair_pct": 27,
+   "price_cents": 5,
+   "live_fair_pct": 10,
+   "live_price_cents": 4,
+   "edge_cents": 22,
+   "live_edge_cents": 6,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sdf"
   },
   {
    "code": "SGF",
@@ -67,19 +80,6 @@
    "live_edge_cents": 2,
    "peak": "4\u20136 AM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sgf"
-  },
-  {
-   "code": "SDF",
-   "city": "Louisville",
-   "side": "YES",
-   "fair_pct": 27,
-   "price_cents": 5,
-   "live_fair_pct": 10,
-   "live_price_cents": 11,
-   "edge_cents": 22,
-   "live_edge_cents": -1,
-   "peak": "6 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec24-sdf"
   }
  ]
 }
