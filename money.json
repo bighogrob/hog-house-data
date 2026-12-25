@@ -1,65 +1,65 @@
 {
- "generated_at": 1798188960,
+ "generated_at": 1798190678,
  "entries": [
   {
    "rank": 1,
-   "title": "Kerala Women vs Rajasthan Women",
-   "money": 236870.2153,
-   "link": "https://kalshi.com/markets/kxwodimatch/kxwodimatch-26dec242230rajwmkerwm"
-  },
-  {
-   "rank": 2,
-   "title": "Thailand vs Uzbekistan",
-   "money": 86177.9486,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130uzbtha"
-  },
-  {
-   "rank": 3,
-   "title": "Morningstar vs. Kaleido",
-   "money": 63868.1037,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250200morkal"
-  },
-  {
-   "rank": 4,
    "title": "Samsung Thunders vs Seoul SK Knights",
-   "money": 61687.39220000001,
+   "money": 143712.0862,
    "link": "https://kalshi.com/markets/kxkblgame/kxkblgame-26dec250230thukni"
   },
   {
-   "rank": 5,
-   "title": "Shinhan Bank S-Birds vs Samsung Life Blueminx",
-   "money": 52997.4497,
-   "link": "https://kalshi.com/markets/kxwkblgame/kxwkblgame-26dec250200shiblu"
+   "rank": 2,
+   "title": "Morningstar vs. Kaleido",
+   "money": 84028.57669999999,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250200morkal"
   },
   {
-   "rank": 6,
+   "rank": 3,
+   "title": "Illawarra Hawks vs Sydney Kings",
+   "money": 75699.198,
+   "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec250330illasyd"
+  },
+  {
+   "rank": 4,
    "title": "Islamabad Leopards vs Peshawar Panthers",
-   "money": 50177.298800000004,
+   "money": 61713.0805,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130pshpntisl"
   },
   {
-   "rank": 7,
-   "title": "eSoccer: Paris Saint-Germain (Lexi) vs OL Lyonnes (Alicia)",
-   "money": 38543.11490000001,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250341lexialic"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "title": "Samsung Thunders vs Seoul SK Knights: Total Points",
-   "money": 26183.7789,
+   "money": 40990.5922,
    "link": "https://kalshi.com/markets/kxkbltotal/kxkbltotal-26dec250230thukni"
   },
   {
-   "rank": 9,
+   "rank": 6,
+   "title": "Illawarra Hawks vs Sydney Kings: Spread",
+   "money": 32221.219399999998,
+   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec250330illasyd"
+  },
+  {
+   "rank": 7,
+   "title": "eBasketball: Dallas Mavericks (Tyler) vs Denver Nuggets (Walt)",
+   "money": 28500.3812,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250412tylewalt"
+  },
+  {
+   "rank": 8,
    "title": "Peshawar Markhors vs FATA Cheetas",
-   "money": 20847.2112,
+   "money": 26627.557299999997,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130fatacpshmrk"
   },
   {
+   "rank": 9,
+   "title": "Illawarra Hawks vs Sydney Kings: Total Points",
+   "money": 25458.9814,
+   "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec250330illasyd"
+  },
+  {
    "rank": 10,
-   "title": "eBasketball: Los Angeles Lakers (Larry) vs New York Knicks (Tyler)",
-   "money": 16335.2055,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250344larrtyle"
+   "title": "Morningstar vs. Kaleido: Total Maps",
+   "money": 13197.8652,
+   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec250200morkal"
   }
  ]
 }
