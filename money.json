@@ -1,65 +1,65 @@
 {
- "generated_at": 1798201457,
+ "generated_at": 1798203325,
  "entries": [
   {
    "rank": 1,
-   "title": "Collignon vs Nesterov",
-   "money": 557803.8833999999,
-   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25colnes"
-  },
-  {
-   "rank": 2,
-   "title": "Artemeva vs Kumru",
-   "money": 557504.2664,
-   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25artkum"
-  },
-  {
-   "rank": 3,
    "title": "van Wyk vs Elamin",
-   "money": 333675.27949999995,
+   "money": 568490.0203999999,
    "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25vanela"
   },
   {
-   "rank": 4,
-   "title": "eBasketball: Golden State Warriors (Larry) vs Brooklyn Nets (Tyler)",
-   "money": 45136.557199999996,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250659larrtyle"
+   "rank": 2,
+   "title": "CONG AN vs Bac Ninh",
+   "money": 153708.41360000003,
+   "link": "https://kalshi.com/markets/kxvleague1game/kxvleague1game-26dec25conbac"
   },
   {
-   "rank": 5,
+   "rank": 3,
+   "title": "El Sayed / Tian vs Garakani / Semenistaja",
+   "money": 91930.45,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec25elstiagarsem"
+  },
+  {
+   "rank": 4,
    "title": "Zhejiang Lions vs Shenzhen Leopards",
-   "money": 43906.8501,
+   "money": 61509.1126,
    "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250635zheleo"
   },
   {
+   "rank": 5,
+   "title": "eBasketball: Denver Nuggets (Jimmy) vs Dallas Mavericks (Devin)",
+   "money": 52024.6275,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250726jimmdevi"
+  },
+  {
    "rank": 6,
-   "title": "eBasketball: Los Angeles Lakers (Josh) vs New York Knicks (Jimmy)",
-   "money": 35466.877499999995,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250659joshjimm"
-  },
-  {
-   "rank": 7,
-   "title": "Valeriia Artemeva vs Ada Kumru: Set 2 Winner",
-   "money": 23919.2943,
-   "link": "https://kalshi.com/markets/kxitfwsetwinner/kxitfwsetwinner-26dec25artkum-2"
-  },
-  {
-   "rank": 8,
    "title": "LUNTIKI vs. WW Team",
-   "money": 21790.7244,
+   "money": 37395.5021,
    "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250700lunww"
   },
   {
+   "rank": 7,
+   "title": "Zhejiang Golden Bulls vs Nanjing Monkey Kings",
+   "money": 27456.9348,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250635zgbnan"
+  },
+  {
+   "rank": 8,
+   "title": "Shandong Kirin vs Shanghai Sharks",
+   "money": 23641.8861,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250635shashad"
+  },
+  {
    "rank": 9,
-   "title": "Zhejiang Lions vs Shenzhen Leopards: Spread",
-   "money": 15323.2228,
-   "link": "https://kalshi.com/markets/kxcbaspread/kxcbaspread-26dec250635zheleo"
+   "title": "Guangzhou Loong Lions vs Sichuan Blue Whales",
+   "money": 22117.2425,
+   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250635gllsbw"
   },
   {
    "rank": 10,
-   "title": "Jiangsu Dragons vs Ningbo Rockets",
-   "money": 12746.4277,
-   "link": "https://kalshi.com/markets/kxcbagame/kxcbagame-26dec250635jianin"
+   "title": "Walton vs Blue Star",
+   "money": 19929.0102,
+   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250430blustrwalt"
   }
  ]
 }
