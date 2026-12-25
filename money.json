@@ -1,65 +1,65 @@
 {
- "generated_at": 1798219549,
+ "generated_at": 1798221283,
  "entries": [
   {
    "rank": 1,
    "title": "San Antonio vs New York",
-   "money": 1846314.2276,
+   "money": 2564642.7491,
    "link": "https://kalshi.com/markets/kxnbagame/kxnbagame-26dec25sasnyk"
   },
   {
    "rank": 2,
-   "title": "Shabab Al-Ahli vs Al Wahda",
-   "money": 535205.0772,
-   "link": "https://kalshi.com/markets/kxuaeplgame/kxuaeplgame-26dec25sahalw"
-  },
-  {
-   "rank": 3,
    "title": "Dal / Ezzat vs Artemeva / Zabolotnaia",
-   "money": 219151.69449999998,
+   "money": 309041.9456,
    "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec25dalezzartzab"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "San Antonio vs New York: 1st Quarter Winner",
-   "money": 114969.3059,
+   "money": 206550.3268,
    "link": "https://kalshi.com/markets/kxnba1q/kxnba1q-26dec25sasnyk"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "title": "San Antonio vs New York: 1st Half Winner",
-   "money": 69257.0806,
+   "money": 123609.0523,
    "link": "https://kalshi.com/markets/kxnba1h/kxnba1h-26dec25sasnyk"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "title": "UAE-GHK Properties vs Dubai Royals",
-   "money": 32593.5072,
+   "money": 36150.7878,
    "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec251100dubroyghkp"
   },
   {
+   "rank": 6,
+   "title": "Young27 vs. Team Nemesis",
+   "money": 30025.9441,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec251000younem"
+  },
+  {
    "rank": 7,
-   "title": "eBasketball: Indiana Pacers (Bryce) vs New Orleans Pelicans (Jalen)",
-   "money": 25165.528700000003,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251212brycjale"
+   "title": "eBasketball: Dallas Mavericks (Conor) vs Denver Nuggets (Tim)",
+   "money": 23873.219199999996,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251240conotim"
   },
   {
    "rank": 8,
-   "title": "eBasketball: Dallas Mavericks (Tatum) vs Denver Nuggets (Tim)",
-   "money": 22132.1625,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251212tatutim"
+   "title": "eBasketball: Indiana Pacers (Dirk) vs New Orleans Pelicans (Jalen)",
+   "money": 14648.356499999998,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec251240dirkjale"
   },
   {
    "rank": 9,
-   "title": "San Antonio vs New York: Race to 10 Points",
-   "money": 22013.6676,
-   "link": "https://kalshi.com/markets/kxnbarace/kxnbarace-26dec25sasnyk-10"
+   "title": "San Antonio vs New York: 2nd Quarter Winner",
+   "money": 14609.6359,
+   "link": "https://kalshi.com/markets/kxnba2q/kxnba2q-26dec25sasnyk"
   },
   {
    "rank": 10,
-   "title": "Young27 vs. Team Nemesis",
-   "money": 20784.1232,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec251000younem"
+   "title": "eSoccer: Hoffenheim (Echo) vs Werder Bremen (Dzen)",
+   "money": 13139.164200000001,
+   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec251243echodzen"
   }
  ]
 }
