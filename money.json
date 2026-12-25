@@ -1,65 +1,65 @@
 {
- "generated_at": 1798192548,
+ "generated_at": 1798194383,
  "entries": [
   {
    "rank": 1,
-   "title": "Morningstar vs. Kaleido",
-   "money": 112218.9978,
-   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250200morkal"
-  },
-  {
-   "rank": 2,
    "title": "Illawarra Hawks vs Sydney Kings",
-   "money": 110404.7454,
+   "money": 262405.7125,
    "link": "https://kalshi.com/markets/kxnblgame/kxnblgame-26dec250330illasyd"
   },
   {
+   "rank": 2,
+   "title": "Lacinova vs Soke",
+   "money": 220539.4118,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25lacsok"
+  },
+  {
    "rank": 3,
-   "title": "Islamabad Leopards vs Peshawar Panthers",
-   "money": 83436.2129,
-   "link": "https://kalshi.com/markets/kxt20match/kxt20match-26dec250130pshpntisl"
+   "title": "Morningstar vs. Kaleido",
+   "money": 126831.2178,
+   "link": "https://kalshi.com/markets/kxcs2game/kxcs2game-26dec250200morkal"
   },
   {
    "rank": 4,
-   "title": "Illawarra Hawks vs Sydney Kings: Spread",
-   "money": 60117.6349,
-   "link": "https://kalshi.com/markets/kxnblspread/kxnblspread-26dec250330illasyd"
+   "title": "Collignon vs Nesterov",
+   "money": 71547.3265,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25colnes"
   },
   {
    "rank": 5,
-   "title": "eBasketball: Dallas Mavericks (Larry) vs Denver Nuggets (Walt)",
-   "money": 22144.921000000002,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250440larrwalt"
+   "title": "Ivanovic vs Hays",
+   "money": 70110.63,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25ivahay"
   },
   {
    "rank": 6,
-   "title": "Morningstar vs. Kaleido: Total Maps",
-   "money": 19477.358999999997,
-   "link": "https://kalshi.com/markets/kxcs2totalmaps/kxcs2totalmaps-26dec250200morkal"
+   "title": "Jakupovic / Yashina vs Rashmikaa Bhamidipaty / Chaudhari",
+   "money": 45186.3938,
+   "link": "https://kalshi.com/markets/kxitfwdoubles/kxitfwdoubles-26dec25jakyasrascha"
   },
   {
    "rank": 7,
-   "title": "eBasketball: Indiana Pacers (Brandon) vs New Orleans Pelicans (Josh)",
-   "money": 16361.342400000001,
-   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250440branjosh"
-  },
-  {
-   "rank": 8,
    "title": "Illawarra Hawks vs Sydney Kings: Total Points",
-   "money": 10568.3197,
+   "money": 37035.39200000001,
    "link": "https://kalshi.com/markets/kxnbltotal/kxnbltotal-26dec250330illasyd"
   },
   {
+   "rank": 8,
+   "title": "Biolay vs Boussaffir",
+   "money": 37014.325600000004,
+   "link": "https://kalshi.com/markets/kxitfwmatch/kxitfwmatch-26dec25biobou"
+  },
+  {
    "rank": 9,
-   "title": "ggsel vs. Spirit Academy",
-   "money": 8208.720800000001,
-   "link": "https://kalshi.com/markets/kxdota2game/kxdota2game-26dec250300ggsspiritac"
+   "title": "eBasketball: Indiana Pacers (Josh) vs New Orleans Pelicans (Devin)",
+   "money": 34663.718,
+   "link": "https://kalshi.com/markets/kxebasketballgame/kxebasketballgame-26dec250508joshdevi"
   },
   {
    "rank": 10,
-   "title": "eSoccer: RC Lens (Nicol) vs OL Lyonnes (Alicia)",
-   "money": 5714.753,
-   "link": "https://kalshi.com/markets/kxesoccergame/kxesoccergame-26dec250451nicoalic"
+   "title": "Omarkhanov vs Jones",
+   "money": 32432.795000000002,
+   "link": "https://kalshi.com/markets/kxitfmatch/kxitfmatch-26dec25omajon"
   }
  ]
 }
