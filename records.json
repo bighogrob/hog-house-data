@@ -1,20 +1,20 @@
 {
- "generated_at": 1798255589,
- "generated_label": "Fri Dec 25 \u00b7 10:26 PM ET",
+ "generated_at": 1798262824,
+ "generated_label": "Sat Dec 26 \u00b7 12:27 AM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 17\u201315 \u00b7 Legs 59\u201320",
-   "pnl": "+4.86u"
+   "line": "Slips 17\u201317 \u00b7 Legs 63\u201323",
+   "pnl": "+2.86u"
   },
   {
    "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1806\u2013655 \u00b7 73%",
-   "pnl": "hypo \u221226.89u"
+   "line": "1814\u2013655 \u00b7 73%",
+   "pnl": "hypo \u221225.07u"
   },
   {
    "name": "The Bluff \u2014 disagreements",
-   "line": "220\u2013654"
+   "line": "220\u2013656"
   },
   {
    "name": "\ud83d\udd12 LOCK Alerts",
@@ -292,6 +292,71 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-25-nfl",
+   "date": "2026-12-25",
+   "sport": "NFL",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Rome Odunze",
+     "market": "REC_YDS",
+     "line": 24.5,
+     "price": 84,
+     "result": "L"
+    },
+    {
+     "player": "Christian Watson",
+     "market": "REC_YDS",
+     "line": 29.5,
+     "price": 87,
+     "result": "W"
+    },
+    {
+     "player": "Matthew Stafford",
+     "market": "PASS_YDS",
+     "line": 124.5,
+     "price": 88,
+     "result": "W"
+    },
+    {
+     "player": "Cooper Kupp",
+     "market": "REC_YDS",
+     "line": 9.5,
+     "price": 73,
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "key": "settle-2026-12-25",
+   "date": "2026-12-25",
+   "sport": "NBA",
+   "result": "MISS",
+   "legs": [
+    {
+     "player": "Devin Vassell",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 89,
+     "result": "W"
+    },
+    {
+     "player": "Davion Mitchell",
+     "market": "PRA",
+     "line": 19.5,
+     "price": 70,
+     "result": "L"
+    },
+    {
+     "player": "Kenrich Williams",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 76,
+     "result": "L"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-23",
    "date": "2026-12-23",
    "sport": "NBA",
@@ -396,71 +461,6 @@
      "market": "3PM",
      "line": 0.5,
      "price": 86,
-     "result": "W"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-17",
-   "date": "2026-12-17",
-   "sport": "NBA",
-   "result": "HIT",
-   "legs": [
-    {
-     "player": "Trae Young",
-     "market": "PRA",
-     "line": 19.5,
-     "price": 84,
-     "result": "W"
-    },
-    {
-     "player": "Saddiq Bey",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 78,
-     "result": "W"
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "market": "3PM",
-     "line": 1.5,
-     "price": 80,
-     "result": "W"
-    },
-    {
-     "player": "Miami",
-     "market": "WIN",
-     "line": 0,
-     "price": 79,
-     "result": "W"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-16",
-   "date": "2026-12-16",
-   "sport": "NBA",
-   "result": "HIT",
-   "legs": [
-    {
-     "player": "Keaton Wagler",
-     "market": "PRA",
-     "line": 9.5,
-     "price": 73,
-     "result": "W"
-    },
-    {
-     "player": "Darius Garland",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 87,
-     "result": "W"
-    },
-    {
-     "player": "Davion Mitchell",
-     "market": "PRA",
-     "line": 19.5,
-     "price": 72,
      "result": "W"
     }
    ]
