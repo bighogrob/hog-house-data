@@ -1,10 +1,24 @@
 {
- "generated_at": 1798291598,
+ "generated_at": 1798298824,
  "et_date": "2026-12-26",
- "pick_record": "20\u20136",
- "lean_record": "16\u20132",
- "pick_pnl_flat1u": "+1.78u",
- "lean_pnl_flat1u": "+4.83u",
- "pick": null,
- "lean": null
+ "pick_record": "21\u20136",
+ "lean_record": "17\u20132",
+ "pick_pnl_flat1u": "+2.32u",
+ "lean_pnl_flat1u": "+5.30u",
+ "pick": {
+  "headline": "Calgary Flames moneyline vs Vancouver Canucks",
+  "price_text": "62\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Vancouver is 8\u201329\u20132, the worst record in hockey, and walks in without Elias Pettersson, Jake DeBrusk and Thatcher Demko \u2014 that's not a lineup, that's a damn garage sale.",
+  "et_date": "2026-12-26"
+ },
+ "lean": {
+  "headline": "Memphis Grizzlies moneyline at LA Clippers",
+  "price_text": "77\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Memphis is 21\u201311 and gets a new victim this time \u2014 the 6\u201323 Clippers, not the Pelicans from Monday's lean; the opponent changed, the read didn't.",
+  "et_date": "2026-12-26"
+ }
 }
