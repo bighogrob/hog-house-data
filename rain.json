@@ -1,5 +1,5 @@
 {
- "generated_at": 1798320395,
+ "generated_at": 1798327610,
  "et_date": "2026-12-26",
  "tally_line": "Rain Gauge all-time 62\u2013108",
  "cities": [
@@ -22,10 +22,10 @@
    "side": "NO",
    "fair_pct": 11,
    "price_cents": 76,
-   "live_fair_pct": 11,
-   "live_price_cents": 65,
+   "live_fair_pct": 42,
+   "live_price_cents": 94,
    "edge_cents": 13,
-   "live_edge_cents": 24,
+   "live_edge_cents": -36,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-nola"
   },
@@ -35,10 +35,10 @@
    "side": "NO",
    "fair_pct": 22,
    "price_cents": 63,
-   "live_fair_pct": 30,
-   "live_price_cents": 46,
+   "live_fair_pct": 34,
+   "live_price_cents": 52,
    "edge_cents": 15,
-   "live_edge_cents": 24,
+   "live_edge_cents": 14,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-sgf"
   },
@@ -49,9 +49,9 @@
    "fair_pct": 40,
    "price_cents": 31,
    "live_fair_pct": 36,
-   "live_price_cents": 42,
+   "live_price_cents": 59,
    "edge_cents": 29,
-   "live_edge_cents": 22,
+   "live_edge_cents": 5,
    "peak": "8 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-mci"
   },
@@ -61,10 +61,10 @@
    "side": "NO",
    "fair_pct": 7,
    "price_cents": 82,
-   "live_fair_pct": 7,
-   "live_price_cents": 96,
+   "live_fair_pct": 5,
+   "live_price_cents": 99,
    "edge_cents": 11,
-   "live_edge_cents": -3,
+   "live_edge_cents": -4,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-hou"
   }
