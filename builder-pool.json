@@ -1,9 +1,9 @@
 {
- "generated_at": 1798242014,
- "generated_label": "Friday Dec 25 · 6:40 PM ET",
- "record_line": "Era 5 legs 59–20",
- "risk_record_line": "Risk tier · legs 12–8",
- "nhl_record_line": "NHL points shelf · legs 9–5",
+ "generated_at": 1798243868,
+ "generated_label": "Friday Dec 25 \u00b7 7:11 PM ET",
+ "record_line": "Era 5 legs 59\u201320",
+ "risk_record_line": "Risk tier \u00b7 legs 12\u20138",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
  "legs": [
   {
    "id": "KXNFLPASSYDS-26DEC25LARSEA-LARMSTAFFORD9-125",
@@ -11,16 +11,16 @@
    "team": "LAR",
    "sport": "NFL",
    "market": "PASS 125+",
-   "ask_cents": 85,
+   "ask_cents": 86,
    "hits": 14,
    "sample": 14,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 8.8,
+   "edge_points": 7.8,
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "Perfect 14-for-14 at 125+ this season — the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
+   "note": "Perfect 14-for-14 at 125+ this season \u2014 the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
   }
  ],
  "bench": [],
@@ -58,7 +58,7 @@
    "game": "LAR @ SEA",
    "tip_label": "8:15 PM ET",
    "context": "clear",
-   "note": "12 of 14 at 10+ — a low floor he clears most weeks.",
+   "note": "12 of 14 at 10+ \u2014 a low floor he clears most weeks.",
    "risk": true
   }
  ]
