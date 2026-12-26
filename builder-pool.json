@@ -1,65 +1,10 @@
 {
- "generated_at": 1798247421,
- "generated_label": "Friday Dec 25 · 8:10 PM ET",
- "record_line": "Era 5 legs 59–20",
- "risk_record_line": "Risk tier · legs 12–8",
- "nhl_record_line": "NHL points shelf · legs 9–5",
- "legs": [
-  {
-   "id": "KXNFLPASSYDS-26DEC25LARSEA-LARMSTAFFORD9-125",
-   "player": "Matthew Stafford",
-   "team": "LAR",
-   "sport": "NFL",
-   "market": "PASS 125+",
-   "ask_cents": 86,
-   "hits": 14,
-   "sample": 14,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 7.8,
-   "game": "LAR @ SEA",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "Perfect 14-for-14 at 125+ this season — the ask eased to 88c, the edge cleared the gate, and he completes the Christmas NFL slip."
-  }
- ],
+ "generated_at": 1798249195,
+ "generated_label": "Friday Dec 25 \u00b7 8:39 PM ET",
+ "record_line": "Era 5 legs 59\u201320",
+ "risk_record_line": "Risk tier \u00b7 legs 12\u20138",
+ "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
+ "legs": [],
  "bench": [],
- "risk": [
-  {
-   "id": "KXNFLRECYDS-26DEC25LARSEA-SEAABARNER88-10",
-   "player": "AJ Barner",
-   "team": "SEA",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 71,
-   "hits": 12,
-   "sample": 14,
-   "hit_pct": 85.7,
-   "last5": "5/5",
-   "edge_points": 10.2,
-   "game": "LAR @ SEA",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "12 of 14 at 10+ and perfect in his last five.",
-   "risk": true
-  },
-  {
-   "id": "KXNFLRECYDS-26DEC25LARSEA-SEACKUPP10-10",
-   "player": "Cooper Kupp",
-   "team": "SEA",
-   "sport": "NFL",
-   "market": "REC 10+",
-   "ask_cents": 74,
-   "hits": 12,
-   "sample": 14,
-   "hit_pct": 85.7,
-   "last5": "4/5",
-   "edge_points": 7.2,
-   "game": "LAR @ SEA",
-   "tip_label": "8:15 PM ET",
-   "context": "clear",
-   "note": "12 of 14 at 10+ — a low floor he clears most weeks.",
-   "risk": true
-  }
- ]
+ "risk": []
 }
