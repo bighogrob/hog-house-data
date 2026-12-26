@@ -1,6 +1,33 @@
 {
- "generated_at": 1798262823,
+ "generated_at": 1798270009,
  "et_date": "2026-12-26",
  "tally_line": "Rain Gauge all-time 62\u2013108",
- "cities": []
+ "cities": [
+  {
+   "code": "SGF",
+   "city": "Springfield",
+   "side": "NO",
+   "fair_pct": 22,
+   "price_cents": 63,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 15,
+   "live_edge_cents": null,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-sgf"
+  },
+  {
+   "code": "NOLA",
+   "city": "New Orleans",
+   "side": "NO",
+   "fair_pct": 11,
+   "price_cents": 76,
+   "live_fair_pct": null,
+   "live_price_cents": null,
+   "edge_cents": 13,
+   "live_edge_cents": null,
+   "peak": "11 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-nola"
+  }
+ ]
 }
