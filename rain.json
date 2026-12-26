@@ -1,5 +1,5 @@
 {
- "generated_at": 1798305990,
+ "generated_at": 1798313202,
  "et_date": "2026-12-26",
  "tally_line": "Rain Gauge all-time 62\u2013108",
  "cities": [
@@ -22,12 +22,25 @@
    "side": "NO",
    "fair_pct": 40,
    "price_cents": 31,
-   "live_fair_pct": 36,
-   "live_price_cents": 29,
+   "live_fair_pct": 38,
+   "live_price_cents": 39,
    "edge_cents": 29,
-   "live_edge_cents": 35,
+   "live_edge_cents": 23,
    "peak": "8 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-mci"
+  },
+  {
+   "code": "SGF",
+   "city": "Springfield",
+   "side": "NO",
+   "fair_pct": 22,
+   "price_cents": 63,
+   "live_fair_pct": 26,
+   "live_price_cents": 65,
+   "edge_cents": 15,
+   "live_edge_cents": 10,
+   "peak": "6 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-sgf"
   },
   {
    "code": "NOLA",
@@ -35,10 +48,10 @@
    "side": "NO",
    "fair_pct": 11,
    "price_cents": 76,
-   "live_fair_pct": 9,
+   "live_fair_pct": 13,
    "live_price_cents": 78,
    "edge_cents": 13,
-   "live_edge_cents": 13,
+   "live_edge_cents": 9,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-nola"
   },
@@ -48,25 +61,12 @@
    "side": "NO",
    "fair_pct": 7,
    "price_cents": 82,
-   "live_fair_pct": 8,
-   "live_price_cents": 83,
+   "live_fair_pct": 13,
+   "live_price_cents": 93,
    "edge_cents": 11,
-   "live_edge_cents": 9,
+   "live_edge_cents": -6,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-hou"
-  },
-  {
-   "code": "SGF",
-   "city": "Springfield",
-   "side": "NO",
-   "fair_pct": 22,
-   "price_cents": 63,
-   "live_fair_pct": 23,
-   "live_price_cents": 71,
-   "edge_cents": 15,
-   "live_edge_cents": 6,
-   "peak": "6 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-sgf"
   }
  ]
 }
