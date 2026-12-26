@@ -1,5 +1,5 @@
 {
- "generated_at": 1798284392,
+ "generated_at": 1798291598,
  "et_date": "2026-12-26",
  "tally_line": "Rain Gauge all-time 62\u2013108",
  "cities": [
@@ -9,10 +9,10 @@
    "side": "NO",
    "fair_pct": 42,
    "price_cents": 41,
-   "live_fair_pct": null,
-   "live_price_cents": null,
+   "live_fair_pct": 38,
+   "live_price_cents": 40,
    "edge_cents": 17,
-   "live_edge_cents": null,
+   "live_edge_cents": 22,
    "peak": "9 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-mci"
   },
@@ -22,12 +22,25 @@
    "side": "NO",
    "fair_pct": 22,
    "price_cents": 63,
-   "live_fair_pct": 19,
-   "live_price_cents": 64,
+   "live_fair_pct": 21,
+   "live_price_cents": 62,
    "edge_cents": 15,
    "live_edge_cents": 17,
    "peak": "6 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-sgf"
+  },
+  {
+   "code": "CHI",
+   "city": "Chicago",
+   "side": "NO",
+   "fair_pct": 20,
+   "price_cents": 68,
+   "live_fair_pct": 19,
+   "live_price_cents": 72,
+   "edge_cents": 12,
+   "live_edge_cents": 9,
+   "peak": "10 PM",
+   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-chi"
   },
   {
    "code": "NOLA",
@@ -36,24 +49,11 @@
    "fair_pct": 11,
    "price_cents": 76,
    "live_fair_pct": 9,
-   "live_price_cents": 78,
+   "live_price_cents": 82,
    "edge_cents": 13,
-   "live_edge_cents": 13,
+   "live_edge_cents": 9,
    "peak": "11 PM",
    "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-nola"
-  },
-  {
-   "code": "CHI",
-   "city": "Chicago",
-   "side": "NO",
-   "fair_pct": 20,
-   "price_cents": 68,
-   "live_fair_pct": 21,
-   "live_price_cents": 75,
-   "edge_cents": 12,
-   "live_edge_cents": 4,
-   "peak": "10 PM",
-   "url": "https://kalshi.com/markets/kxrain/kxrain-26dec26-chi"
   }
  ]
 }
