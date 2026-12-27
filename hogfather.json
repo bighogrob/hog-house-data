@@ -1,10 +1,24 @@
 {
- "generated_at": 1798378010,
+ "generated_at": 1798385192,
  "et_date": "2026-12-27",
- "pick_record": "21\u20136",
- "lean_record": "17\u20132",
- "pick_pnl_flat1u": "+2.32u",
- "lean_pnl_flat1u": "+5.30u",
- "pick": null,
- "lean": null
+ "pick_record": "22\u20136",
+ "lean_record": "18\u20132",
+ "pick_pnl_flat1u": "+2.94u",
+ "lean_pnl_flat1u": "+5.60u",
+ "pick": {
+  "headline": "Edmonton Oilers moneyline at Columbus Blue Jackets",
+  "price_text": "63\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Edmonton is 27\u20138\u20134, the best record on today's board \u2014 a new shape from last week's home cash: the wagon rolls into Columbus this time, rested since December 21.",
+  "et_date": "2026-12-27"
+ },
+ "lean": {
+  "headline": "Arsenal moneyline at Crystal Palace",
+  "price_text": "72\u00a2 on Kalshi",
+  "status": "pending",
+  "result_note": "",
+  "note": "Arsenal sit top of the table on 37 points; Palace sit 19th on 12, with three wins all season.",
+  "et_date": "2026-12-27"
+ }
 }
