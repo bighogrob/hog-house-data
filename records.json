@@ -1,6 +1,6 @@
 {
- "generated_at": 1798370801,
- "generated_label": "Sun Dec 27 \u00b7 6:26 AM ET",
+ "generated_at": 1798378011,
+ "generated_label": "Sun Dec 27 \u00b7 8:26 AM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
@@ -9,8 +9,8 @@
   },
   {
    "name": "The Tell \u2014 Measured Distance era",
-   "line": "5\u20133 \u00b7 62%",
-   "pnl": "hypo \u22122.03u"
+   "line": "7\u20133 \u00b7 70%",
+   "pnl": "hypo \u22121.45u"
   },
   {
    "name": "The Tell \u2014 composite era (to Dec 27)",
@@ -19,12 +19,12 @@
   },
   {
    "name": "\ud83d\udc7b Composite (shadow, since the promotion)",
-   "line": "23\u201321",
-   "pnl": "hypo \u221215.13u"
+   "line": "29\u201323",
+   "pnl": "hypo \u221215.54u"
   },
   {
    "name": "The Bluff \u2014 disagreements (vs promoted Tell)",
-   "line": "3\u20134"
+   "line": "4\u20136"
   },
   {
    "name": "The Bluff \u2014 disagreements (composite era)",
@@ -32,7 +32,7 @@
   },
   {
    "name": "\ud83d\udd12 LOCK Alerts",
-   "line": "10\u20131 since Dec 14"
+   "line": "11\u20131 since Dec 14"
   },
   {
    "name": "Prime Calls \u2014 grading quietly",
