@@ -1,6 +1,6 @@
 {
- "generated_at": 1798355677,
- "generated_label": "Sunday Dec 27 \u00b7 2:14 AM ET",
+ "generated_at": 1798362825,
+ "generated_label": "Sunday Dec 27 \u00b7 4:13 AM ET",
  "record_line": "Era 5 legs 66\u201323",
  "risk_record_line": "Risk tier \u00b7 legs 14\u201310",
  "nhl_record_line": "NHL points shelf \u00b7 legs 11\u20135",
@@ -40,6 +40,24 @@
    "context": "clear",
    "note": "14/14 at 30+ receiving yards, 5/5 in his last five \u2014 edge +8.8 at 85\u00a2.",
    "fair_cents": 93.8
+  },
+  {
+   "id": "KXNBAPRA-26DEC27MINGSW-GSWBPODZIEMSKI2-20",
+   "player": "Brandin Podziemski",
+   "team": "GSW",
+   "sport": "NBA",
+   "market": "PRA 20+",
+   "ask_cents": 74,
+   "hits": 24,
+   "sample": 29,
+   "hit_pct": 82.8,
+   "last5": "5/5",
+   "edge_points": 6.6,
+   "game": "MIN @ GSW",
+   "tip_label": "8:30 PM ET",
+   "context": "caution: thin minutes margin \u2014 needs ~25.2 min at his median pace vs ~35.0 last-5 avg minutes (ratio 0.72)",
+   "note": "24/29 at 20+ PRA, 5/5 in his last five \u2014 edge +6.6 at 74\u00a2. With Jimmy Butler III out, his without-Butler split is 24/29 (82.8%) \u2014 the sample was compiled in tonight's condition. \u26a0\ufe0f context: thin minutes margin (ratio 0.72).",
+   "fair_cents": 80.6
   },
   {
    "id": "KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-175",
@@ -98,6 +116,25 @@
  ],
  "bench": [
   {
+   "id": "KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-1",
+   "player": "Jalen Brunson",
+   "team": "NYK",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 89,
+   "hits": 29,
+   "sample": 30,
+   "hit_pct": 96.7,
+   "last5": "5/5",
+   "edge_points": 4.8,
+   "game": "BKN @ NYK",
+   "tip_label": "6:00 PM ET",
+   "context": "clear",
+   "note": "29/30 at 1+ made threes, 5/5 in his last five \u2014 edge +4.8 at 89\u00a2.",
+   "fair_cents": 93.8,
+   "bench": true
+  },
+  {
    "id": "KXNFLPASSYDS-26DEC27SFKC-SFBPURDY13-175",
    "player": "Brock Purdy",
    "team": "SF",
@@ -114,25 +151,6 @@
    "context": "clear",
    "note": "13/13 at 175+ passing yards, 5/5 in his last five \u2014 edge +4.3 at 89\u00a2.",
    "fair_cents": 93.3,
-   "bench": true
-  },
-  {
-   "id": "KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-1",
-   "player": "Jalen Brunson",
-   "team": "NYK",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 90,
-   "hits": 29,
-   "sample": 30,
-   "hit_pct": 96.7,
-   "last5": "5/5",
-   "edge_points": 3.8,
-   "game": "BKN @ NYK",
-   "tip_label": "6:00 PM ET",
-   "context": "clear",
-   "note": "29/30 at 1+ made threes, 5/5 in his last five \u2014 edge +3.8 at 90\u00a2.",
-   "fair_cents": 93.8,
    "bench": true
   },
   {
@@ -155,41 +173,41 @@
    "bench": true
   },
   {
-   "id": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-30",
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
-   "sport": "NFL",
-   "market": "REC 30+",
-   "ask_cents": 86,
-   "hits": 13,
-   "sample": 14,
-   "hit_pct": 92.9,
-   "last5": "5/5",
-   "edge_points": 1.5,
-   "game": "CAR @ PIT",
-   "tip_label": "1:00 PM ET",
-   "context": "clear",
-   "note": "13/14 at 30+ receiving yards, 5/5 in his last five \u2014 edge +1.5 at 86\u00a2.",
-   "fair_cents": 87.5,
-   "bench": true
-  },
-  {
    "id": "KXNBA3PT-26DEC27BKNNYK-NYKKTOWNS32-1",
    "player": "Karl-Anthony Towns",
    "team": "NYK",
    "sport": "NBA",
    "market": "3PM 1+",
-   "ask_cents": 83,
+   "ask_cents": 82,
    "hits": 25,
    "sample": 29,
    "hit_pct": 86.2,
    "last5": "4/5",
-   "edge_points": 0.9,
+   "edge_points": 1.9,
    "game": "BKN @ NYK",
    "tip_label": "6:00 PM ET",
    "context": "clear",
-   "note": "25/29 at 1+ made threes, 4/5 in his last five \u2014 edge +0.9 at 83\u00a2.",
+   "note": "25/29 at 1+ made threes, 4/5 in his last five \u2014 edge +1.9 at 82\u00a2.",
    "fair_cents": 83.9,
+   "bench": true
+  },
+  {
+   "id": "KXNBA3PT-26DEC27INDDEN-DENCJOHNSON23-1",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 88,
+   "hits": 24,
+   "sample": 26,
+   "hit_pct": 92.3,
+   "last5": "5/5",
+   "edge_points": 1.3,
+   "game": "IND @ DEN",
+   "tip_label": "8:00 PM ET",
+   "context": "clear",
+   "note": "24/26 at 1+ made threes, 5/5 in his last five \u2014 edge +1.3 at 88\u00a2.",
+   "fair_cents": 89.3,
    "bench": true
   },
   {
@@ -212,5 +230,25 @@
    "bench": true
   }
  ],
- "risk": []
+ "risk": [
+  {
+   "id": "KXNBA3PT-26DEC27MINGSW-GSWYLENDEBORG1-1",
+   "player": "Yaxel Lendeborg",
+   "team": "GSW",
+   "sport": "NBA",
+   "market": "3PM 1+",
+   "ask_cents": 74,
+   "hits": 25,
+   "sample": 31,
+   "hit_pct": 80.6,
+   "last5": "4/5",
+   "edge_points": 4.8,
+   "game": "MIN @ GSW",
+   "tip_label": "8:30 PM ET",
+   "context": "clear",
+   "note": "25/31 at 1+ made threes, 4/5 in his last five \u2014 edge +4.8 at 74\u00a2.",
+   "fair_cents": 78.8,
+   "risk": true
+  }
+ ]
 }
