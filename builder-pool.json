@@ -1,6 +1,6 @@
 {
- "generated_at": 1798326672,
- "generated_label": "Saturday Dec 26 \u00b7 6:11 PM ET",
+ "generated_at": 1798333833,
+ "generated_label": "Saturday Dec 26 \u00b7 8:10 PM ET",
  "record_line": "Era 5 legs 63\u201323",
  "risk_record_line": "Risk tier \u00b7 legs 14\u20139",
  "nhl_record_line": "NHL points shelf \u00b7 legs 9\u20135",
@@ -24,24 +24,6 @@
    "fair_cents": 93.3
   },
   {
-   "id": "KXNBA3PT-26DEC26NOPBKN-NOPSBEY41-1",
-   "player": "Saddiq Bey",
-   "team": "NOP",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 79,
-   "hits": 29,
-   "sample": 32,
-   "hit_pct": 90.6,
-   "last5": "5/5",
-   "edge_points": 9.2,
-   "game": "NO @ BKN",
-   "tip_label": "6:00 PM ET",
-   "context": "clear",
-   "note": "29 of 32 at the strike, perfect over his last 5, priced 79 against an 88.2 smoothed fair.",
-   "fair_cents": 88.2
-  },
-  {
    "id": "KXNFLRECYDS-26DEC27ARINO-ARITMCBRIDE85-30",
    "player": "Trey McBride",
    "team": "ARI",
@@ -60,35 +42,17 @@
    "fair_cents": 93.8
   },
   {
-   "id": "KXNBAPRA-26DEC26NOPBKN-NOPSBEY41-10",
-   "player": "Saddiq Bey",
-   "team": "NOP",
-   "sport": "NBA",
-   "market": "PRA 10+",
-   "ask_cents": 83,
-   "hits": 30,
-   "sample": 32,
-   "hit_pct": 93.8,
-   "last5": "5/5",
-   "edge_points": 8.2,
-   "game": "NO @ BKN",
-   "tip_label": "6:00 PM ET",
-   "context": "clear",
-   "note": "30 of 32 at 10+ PRA with a perfect last 5 \u2014 a second Bey leg from the same game, distinct profile from his 3PM leg.",
-   "fair_cents": 91.2
-  },
-  {
    "id": "KXNFLRECYDS-26DEC26WASMIN-WASSDIGGS3-15",
    "player": "Stefon Diggs",
    "team": "WAS",
    "sport": "NFL",
    "market": "REC 15+",
-   "ask_cents": 87,
+   "ask_cents": 85,
    "hits": 13,
    "sample": 13,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 6.3,
+   "edge_points": 8.3,
    "game": "WAS @ MIN",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -96,35 +60,17 @@
    "fair_cents": 93.3
   },
   {
-   "id": "KXNBAPRA-26DEC26TORORL-ORLDBANE3-20",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "PRA 20+",
-   "ask_cents": 84,
-   "hits": 26,
-   "sample": 28,
-   "hit_pct": 92.9,
-   "last5": "5/5",
-   "edge_points": 6.0,
-   "game": "TOR @ ORL",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "26 of 28 at 20+ PRA with a clean last 5 \u2014 the ask eased to 83c this run, edge +7.0.",
-   "fair_cents": 90.0
-  },
-  {
    "id": "KXNFLRECYDS-26DEC26WASMIN-WASAWILLIAMS14-15",
    "player": "Antonio Williams",
    "team": "WAS",
    "sport": "NFL",
    "market": "REC 15+",
-   "ask_cents": 87,
+   "ask_cents": 85,
    "hits": 12,
    "sample": 12,
    "hit_pct": 100.0,
    "last5": "5/5",
-   "edge_points": 5.9,
+   "edge_points": 7.9,
    "game": "WAS @ MIN",
    "tip_label": "8:00 PM ET",
    "context": "clear",
@@ -147,7 +93,7 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Hughes is humming at 87.9% with a point in 5/5 \u2014 the edge is real, just mind the unconfirmed netminder."
+   "note": "Hughes is running white-hot \u2014 29 points nights in 33 games and a perfect 5-for-5 lately, with the goalie picture still unconfirmed."
   },
   {
    "id": "KXNHLPTS-26DEC26DETNSH-NSHFFORSBERG9-1",
@@ -165,29 +111,10 @@
    "tip": "7:00 PM ET",
    "context": "caution \u2014 goalie unconfirmed",
    "shelf": "nhl",
-   "note": "Forsberg is humming at 73.0% with a point in 4/5 \u2014 the edge is real, just mind the unconfirmed netminder."
+   "note": "Forsberg has a point in 27 of 37 and 4 of his last 5 \u2014 steady production, goalie still unconfirmed on the other side."
   }
  ],
  "bench": [
-  {
-   "id": "KXNBA3PT-26DEC26TORORL-ORLTDASILVA23-1",
-   "player": "Tristan da Silva",
-   "team": "ORL",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 93,
-   "hits": 27,
-   "sample": 27,
-   "hit_pct": 100.0,
-   "last5": "5/5",
-   "edge_points": 3.6,
-   "game": "TOR @ ORL",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "Perfect 27 for 27 at the strike \u2014 the 93c price leaves only +3.6 of edge.",
-   "bench": true,
-   "fair_cents": 96.6
-  },
   {
    "id": "KXNBA3PT-26DEC26MEMLAC-MEMCSPENCER24-1",
    "player": "Cam Spencer",
@@ -206,25 +133,6 @@
    "note": "31 of 32 at the strike \u2014 the 91c price leaves only +3.1 of edge.",
    "bench": true,
    "fair_cents": 94.1
-  },
-  {
-   "id": "KXNBA3PT-26DEC26TORORL-TORJWALTER14-1",
-   "player": "Ja'Kobe Walter",
-   "team": "TOR",
-   "sport": "NBA",
-   "market": "3PM 1+",
-   "ask_cents": 86,
-   "hits": 27,
-   "sample": 30,
-   "hit_pct": 90.0,
-   "last5": "5/5",
-   "edge_points": 1.5,
-   "game": "TOR @ ORL",
-   "tip_label": "7:00 PM ET",
-   "context": "clear",
-   "note": "27 of 30 at the strike with a clean last 5 \u2014 edge +3.5 is bench-band.",
-   "bench": true,
-   "fair_cents": 87.5
   }
  ],
  "risk": []
