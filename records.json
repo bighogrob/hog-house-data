@@ -1,16 +1,16 @@
 {
- "generated_at": 1798334816,
- "generated_label": "Sat Dec 26 \u00b7 8:26 PM ET",
+ "generated_at": 1798342011,
+ "generated_label": "Sat Dec 26 \u00b7 10:26 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
-   "line": "Slips 17\u201317 \u00b7 Legs 63\u201323",
-   "pnl": "+2.86u"
+   "line": "Slips 18\u201317 \u00b7 Legs 66\u201323",
+   "pnl": "+4.06u"
   },
   {
    "name": "The Tell \u2014 Measured Distance era",
-   "line": "1\u20130 \u00b7 100%",
-   "pnl": "hypo +0.17u"
+   "line": "2\u20131 \u00b7 67%",
+   "pnl": "hypo \u22120.50u"
   },
   {
    "name": "The Tell \u2014 composite era (to Dec 27)",
@@ -18,8 +18,13 @@
    "pnl": "hypo \u221230.53u"
   },
   {
+   "name": "\ud83d\udc7b Composite (shadow, since the promotion)",
+   "line": "6\u20136",
+   "pnl": "hypo \u22124.30u"
+  },
+  {
    "name": "The Bluff \u2014 disagreements (vs promoted Tell)",
-   "line": "0\u20130"
+   "line": "0\u20131"
   },
   {
    "name": "The Bluff \u2014 disagreements (composite era)",
@@ -27,7 +32,7 @@
   },
   {
    "name": "\ud83d\udd12 LOCK Alerts",
-   "line": "10\u20131 since Dec 14"
+   "line": "11\u20131 since Dec 14"
   },
   {
    "name": "Prime Calls \u2014 grading quietly",
@@ -301,6 +306,35 @@
  },
  "recent_slips": [
   {
+   "key": "settle-2026-12-26",
+   "date": "2026-12-26",
+   "sport": "NBA",
+   "result": "HIT",
+   "legs": [
+    {
+     "player": "Ja Morant",
+     "market": "3PM",
+     "line": 0.5,
+     "price": 77,
+     "result": "W"
+    },
+    {
+     "player": "Yves Missi",
+     "market": "PRA",
+     "line": 9.5,
+     "price": 72,
+     "result": "W"
+    },
+    {
+     "player": "Desmond Bane",
+     "market": "3PM",
+     "line": 1.5,
+     "price": 82,
+     "result": "W"
+    }
+   ]
+  },
+  {
    "key": "settle-2026-12-25-nfl",
    "date": "2026-12-25",
    "sport": "NFL",
@@ -442,35 +476,6 @@
      "line": 0.5,
      "price": 78,
      "result": "L"
-    }
-   ]
-  },
-  {
-   "key": "settle-2026-12-20",
-   "date": "2026-12-20",
-   "sport": "NBA",
-   "result": "MISS",
-   "legs": [
-    {
-     "player": "Fred VanVleet",
-     "market": "PRA",
-     "line": 14.5,
-     "price": 71,
-     "result": "W"
-    },
-    {
-     "player": "Amen Thompson",
-     "market": "PRA",
-     "line": 19.5,
-     "price": 81,
-     "result": "L"
-    },
-    {
-     "player": "Fred VanVleet",
-     "market": "3PM",
-     "line": 0.5,
-     "price": 86,
-     "result": "W"
     }
    ]
   }
