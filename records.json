@@ -1,6 +1,6 @@
 {
- "generated_at": 1798327610,
- "generated_label": "Sat Dec 26 \u00b7 6:26 PM ET",
+ "generated_at": 1798334816,
+ "generated_label": "Sat Dec 26 \u00b7 8:26 PM ET",
  "books": [
   {
    "name": "Game Day Slip \u2014 Era 5",
@@ -8,12 +8,21 @@
    "pnl": "+2.86u"
   },
   {
-   "name": "The Wick \u2014 BTC 15m calls",
-   "line": "1861\u2013680 \u00b7 73%",
-   "pnl": "hypo \u221233.20u"
+   "name": "The Tell \u2014 Measured Distance era",
+   "line": "1\u20130 \u00b7 100%",
+   "pnl": "hypo +0.17u"
   },
   {
-   "name": "The Bluff \u2014 disagreements",
+   "name": "The Tell \u2014 composite era (to Dec 27)",
+   "line": "1864\u2013681 \u00b7 73%",
+   "pnl": "hypo \u221230.53u"
+  },
+  {
+   "name": "The Bluff \u2014 disagreements (vs promoted Tell)",
+   "line": "0\u20130"
+  },
+  {
+   "name": "The Bluff \u2014 disagreements (composite era)",
    "line": "228\u2013663"
   },
   {
